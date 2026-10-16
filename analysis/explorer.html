@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Nutley Connection Explorer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..800&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap">
+<style>
+/* Layout: a civic-records ledger. Controls rail on top, the tiered map with a
+   source panel beside it, then the ledgers (relationships, claims that failed,
+   timeline). Colour is reserved for the data; the interface stays ink on paper. */
+:root {
+  --paper: #f3f5f6;
+  --surface: #fcfcfb;
+  --ink: #12161b;
+  --ink-2: #48505a;
+  --muted: #6f7782;
+  --rule: #d8dde2;
+  --rule-strong: #b9c0c8;
+  --band-a: #e9eef2;
+  --band-b: #f6f8f9;
+  --accent: #1d3b5c;
+  --accent-ink: #ffffff;
+  --focus: #2a78d6;
+  --halo: #fcfcfb;
+  --auth: #2a78d6;
+  --money: #eb6834;
+  --family: #1baf7a;
+  --other: #898781;
+  --st-critical: #d03b3b;
+  --st-serious: #ec835a;
+  --st-warning: #fab219;
+  --st-good: #0ca30c;
+  --font-display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: clamp(1.9rem, 1.3rem + 2.4vw, 2.9rem);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0e1114; --surface: #1a1a19; --ink: #eef0f2; --ink-2: #c3c7cc; --muted: #959ca4;
+    --rule: #2c3136; --rule-strong: #454c54; --band-a: #161a1e; --band-b: #111417;
+    --accent: #a9c2e0; --accent-ink: #0e1114; --focus: #3987e5; --halo: #1a1a19;
+    --auth: #3987e5; --money: #d95926; --family: #199e70; --other: #8a8e93;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0e1114; --surface: #1a1a19; --ink: #eef0f2; --ink-2: #c3c7cc; --muted: #959ca4;
+  --rule: #2c3136; --rule-strong: #454c54; --band-a: #161a1e; --band-b: #111417;
+  --accent: #a9c2e0; --accent-ink: #0e1114; --focus: #3987e5; --halo: #1a1a19;
+  --auth: #3987e5; --money: #d95926; --family: #199e70; --other: #8a8e93;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.55;
+}
+.wrap {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+a { color: var(--ink); text-underline-offset: 3px; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; }
+
+/* ---------- header ---------- */
+header.page { padding-block: 28px 18px; border-bottom: 1px solid var(--rule); background: var(--surface); }
+.eyebrow {
+  font-family: var(--font-data); font-size: var(--step--1); letter-spacing: 0.04em;
+  color: var(--muted); text-transform: uppercase;
+}
+header.page h1 {
+  font-size: var(--step-3); font-weight: 800; font-stretch: 72%; line-height: 1.02;
+  letter-spacing: -0.01em; margin-top: 6px;
+}
+.lede { max-width: 68ch; color: var(--ink-2); margin: 10px 0 0; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 16px 0 0; padding: 0; list-style: none; }
+.facts li { display: flex; align-items: baseline; gap: 7px; }
+.facts strong { font-family: var(--font-data); font-weight: 500; font-variant-numeric: tabular-nums; font-size: var(--step-1); }
+.facts span { color: var(--ink-2); font-size: var(--step--1); }
+
+/* ---------- controls ---------- */
+.controls { padding-block: 14px; display: grid; gap: 10px; }
+.control-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.control-label {
+  font-family: var(--font-data); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--muted); min-width: 64px;
+}
+.chip {
+  font: 500 var(--step--1)/1 var(--font-body); color: var(--ink); background: var(--surface);
+  border: 1px solid var(--rule-strong); border-radius: 999px; padding: 7px 12px; cursor: pointer;
+}
+.chip:hover { border-color: var(--ink-2); }
+.chip[aria-pressed="true"], .chip[aria-checked="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.chip .count { font-family: var(--font-data); opacity: .75; margin-left: 4px; font-variant-numeric: tabular-nums; }
+.search { position: relative; flex: 1 1 220px; max-width: 340px; }
+.search input {
+  width: 100%; box-sizing: border-box; font: inherit; font-size: var(--step--1);
+  padding: 8px 12px; border-radius: 8px; border: 1px solid var(--rule-strong);
+  background: var(--surface); color: var(--ink);
+}
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: var(--step--1); color: var(--ink-2); }
+.legend .key { display: inline-flex; align-items: center; gap: 7px; }
+.legend svg { flex: none; }
+.sw-line { stroke-width: 2.5; fill: none; }
+.k-auth { stroke: var(--auth); } .k-money { stroke: var(--money); } .k-family { stroke: var(--family); } .k-other { stroke: var(--other); }
+.k-ink { stroke: var(--ink-2); }
+
+/* ---------- map + panel ---------- */
+.explore { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; align-items: start; padding-bottom: 28px; }
+.canvas {
+  position: relative; background: var(--surface); border: 1px solid var(--rule);
+  border-radius: 10px; overflow-x: auto; min-width: 0;
+}
+.canvas svg { display: block; width: max(100%, 940px); height: auto; }
+.layer-head { padding: 14px 16px 0; }
+.layer-head h2 { font-size: var(--step-2); font-weight: 700; font-stretch: 80%; }
+.layer-head p { margin: 4px 0 0; color: var(--ink-2); max-width: 78ch; font-size: var(--step--1); }
+.empty { padding: 40px 16px; color: var(--ink-2); }
+
+.band { fill: var(--band-a); }
+.band.alt { fill: var(--band-b); }
+.band-title { font: 600 10.5px var(--font-data); letter-spacing: .08em; text-transform: uppercase; fill: var(--muted); }
+.node { cursor: pointer; }
+.node rect { fill: var(--surface); stroke: var(--rule-strong); stroke-width: 1; }
+.node .kind { font: 500 9.5px var(--font-data); letter-spacing: .05em; text-transform: uppercase; fill: var(--muted); }
+.node .name { font: 600 12px var(--font-body); fill: var(--ink); }
+.node:hover rect { stroke: var(--ink-2); }
+.node.match rect { stroke: var(--focus); stroke-width: 2; }
+.node.selected rect { stroke: var(--ink); stroke-width: 2.25; }
+.node:focus-visible { outline: none; }
+.node:focus-visible rect { stroke: var(--focus); stroke-width: 2.5; }
+.edge { fill: none; stroke-width: 2; }
+.edge.c-auth { stroke: var(--auth); } .edge.c-money { stroke: var(--money); }
+.edge.c-family { stroke: var(--family); } .edge.c-other { stroke: var(--other); }
+.edge.g-C { stroke-dasharray: 6 5; }
+.edge.on { stroke-width: 3.25; }
+.hit { fill: none; stroke: transparent; stroke-width: 14; cursor: pointer; }
+.mk-auth { fill: var(--auth); } .mk-money { fill: var(--money); } .mk-family { fill: var(--family); } .mk-other { fill: var(--other); }
+.faded { opacity: .13; }
+.elabel { font: 500 10.5px var(--font-body); fill: var(--ink); paint-order: stroke; stroke: var(--halo); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) { .node, .edge, .hit { transition: opacity .18s ease; } }
+
+.tip {
+  position: absolute; z-index: 3; pointer-events: none; max-width: 280px;
+  background: var(--ink); color: var(--paper); border-radius: 6px; padding: 7px 9px;
+  font-size: var(--step--1); line-height: 1.35; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+}
+.tip b { font-weight: 600; }
+
+aside.panel {
+  position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px);
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 16px; display: grid; gap: 12px; min-width: 0; max-height: calc(100vh - 32px); overflow: auto;
+}
+.panel h3 { font-size: var(--step-1); font-weight: 700; line-height: 1.25; }
+.panel p { margin: 0; color: var(--ink-2); font-size: var(--step--1); }
+.panel .hint { color: var(--muted); }
+.panel dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; margin: 0; font-size: var(--step--1); }
+.panel dt { color: var(--muted); }
+.panel dd { margin: 0; overflow-wrap: anywhere; }
+.mono { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+.parties { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: var(--step--1); }
+.linkish {
+  font: inherit; color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px; text-align: left;
+}
+.source {
+  display: inline-flex; align-items: center; gap: 8px; justify-self: start;
+  font: 600 var(--step--1) var(--font-body); color: var(--accent-ink); background: var(--accent);
+  border-radius: 8px; padding: 8px 12px; text-decoration: none;
+}
+.source:hover { color: var(--accent-ink); opacity: .92; }
+.host { font-family: var(--font-data); font-size: 0.75rem; color: var(--muted); overflow-wrap: anywhere; }
+.grade {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 1.5em; height: 1.5em;
+  font: 600 0.72rem var(--font-data); border-radius: 4px; padding: 0 4px; box-sizing: border-box;
+  color: var(--ink); border: 1.5px solid var(--ink-2);
+}
+.grade.A { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.grade.C { border-style: dashed; }
+.rel-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.rel-list button {
+  width: 100%; display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 8px; align-items: center;
+  font: inherit; font-size: var(--step--1); text-align: left; color: var(--ink);
+  background: none; border: 0; border-radius: 6px; padding: 6px 6px; cursor: pointer;
+}
+.rel-list button:hover { background: var(--band-a); }
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.dot.c-auth { background: var(--auth); } .dot.c-money { background: var(--money); }
+.dot.c-family { background: var(--family); } .dot.c-other { background: var(--other); }
+.section-title { font-size: var(--step-1); font-weight: 700; margin-top: 4px; }
+
+/* ---------- ledgers ---------- */
+section.ledger { padding-block: 26px; border-top: 1px solid var(--rule); }
+section.ledger > h2 { font-size: var(--step-2); font-weight: 700; font-stretch: 80%; }
+section.ledger > p { color: var(--ink-2); max-width: 72ch; margin: 6px 0 14px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: var(--step--1); }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 600 0.72rem var(--font-data); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); background: var(--band-b); position: sticky; top: 0; }
+tbody tr:hover { background: var(--band-a); }
+td .linkish { font-family: var(--font-data); }
+.claims { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.claims li { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; min-width: 0; }
+.claims .top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.claims .claim { font-weight: 600; }
+.claims p { margin: 0; font-size: var(--step--1); color: var(--ink-2); max-width: 90ch; }
+.claims p b { color: var(--ink); font-weight: 600; }
+.pill {
+  display: inline-flex; align-items: center; gap: 6px; font: 600 0.72rem var(--font-data); text-transform: uppercase;
+  letter-spacing: .05em; border-radius: 999px; padding: 3px 9px 3px 4px; color: var(--ink); background: var(--band-a);
+}
+.pill .ic { width: 16px; height: 16px; border-radius: 50%; display: inline-grid; place-items: center; }
+.pill .ic svg { width: 10px; height: 10px; stroke: var(--surface); stroke-width: 2.4; fill: none; }
+.s-contradicted .ic { background: var(--st-critical); }
+.s-misread .ic, .s-unsupported .ic { background: var(--st-serious); }
+.s-unverified .ic { background: var(--st-warning); }
+.s-corrected .ic { background: var(--st-good); }
+.tl { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-left: 2px solid var(--rule-strong); }
+.tl li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: 4px 14px; padding: 8px 0 8px 14px; position: relative; font-size: var(--step--1); }
+.tl li::before { content: ""; position: absolute; left: -6px; top: 14px; width: 10px; height: 10px; border-radius: 50%; background: var(--surface); border: 2px solid var(--ink-2); }
+.tl .when { font-family: var(--font-data); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+footer.page { padding-block: 22px 40px; border-top: 1px solid var(--rule); color: var(--muted); font-size: var(--step--1); }
+footer.page p { max-width: 90ch; margin: 0 0 6px; }
+
+@media (max-width: 960px) {
+  .explore { grid-template-columns: minmax(0, 1fr); }
+  aside.panel { position: static; max-height: none; }
+}
+@media (max-width: 560px) {
+  .tl li { grid-template-columns: minmax(0, 1fr) auto; }
+  .tl .when { grid-column: 1 / -1; }
+  .control-label { min-width: 0; width: 100%; }
+}
+</style>
+</head>
+<body>
+
+<header class="page">
+  <div class="wrap">
+    <div class="eyebrow">Township of Nutley · Essex County, NJ · Walsh Act commission government</div>
+    <h1>Nutley Connection Explorer</h1>
+    <p class="lede">Every line on this map is tied to the document that supports it. Pick a layer, then select any box or line to read the evidence. Claims from the research files that did not hold up are listed at the bottom, not drawn.</p>
+    <ul class="facts" id="facts"></ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="control-row" role="group" aria-label="Map layer">
+      <span class="control-label">Layer</span>
+      <div class="control-row" id="layers"></div>
+    </div>
+    <div class="control-row">
+      <span class="control-label">Evidence</span>
+      <div class="control-row" id="grades" role="group" aria-label="Evidence grades shown"></div>
+      <label class="search" for="q"><span class="control-label" hidden>Find</span>
+        <input id="q" type="search" placeholder="Find a person, board, company or site" autocomplete="off">
+      </label>
+    </div>
+    <div class="legend" aria-label="How to read the lines">
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-auth" x1="1" y1="5" x2="27" y2="5"/></svg>Authority, appointments &amp; oversight</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-money" x1="1" y1="5" x2="27" y2="5"/></svg>Money</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-family" x1="1" y1="5" x2="27" y2="5"/></svg>Family ties &amp; decisions affecting relatives</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-other" x1="1" y1="5" x2="27" y2="5"/></svg>Ownership &amp; other</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-ink" x1="1" y1="5" x2="27" y2="5"/></svg>Solid: grade A or B</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-ink" x1="1" y1="5" x2="27" y2="5" stroke-dasharray="6 5"/></svg>Dashed: grade C (press, or implied)</span>
+    </div>
+  </div>
+
+  <div class="explore">
+    <div class="canvas" id="canvas">
+      <div class="layer-head"><h2 id="layer-title"></h2><p id="layer-intro"></p></div>
+      <div id="map"></div>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+</div>
+
+<section class="ledger">
+  <div class="wrap">
+    <h2>Relationships in this view</h2>
+    <p>The same lines as the map, as a table. Select an ID to show it on the map. Record numbers (S#) are the 550-record spreadsheet's.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>ID</th><th>From</th><th>Relationship</th><th>To</th><th>Grade</th><th>Source</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="ledger">
+  <div class="wrap">
+    <h2>Claims that did not hold up</h2>
+    <p>These appear in the research files but are contradicted by, or missing from, the documents they cite. None of them is drawn on the map.</p>
+    <ol class="claims" id="claims"></ol>
+  </div>
+</section>
+
+<section class="ledger">
+  <div class="wrap">
+    <h2>Timeline</h2>
+    <p>Dated events from official records (grade A) and press reports (grade C), in order.</p>
+    <ol class="tl" id="timeline"></ol>
+  </div>
+</section>
+
+<footer class="page">
+  <div class="wrap">
+    <p>Built from the investigation's 550-record spreadsheet and the documents it cites, checked October 16, 2026. Officials, board members, vendors and parties to Township deals are named; rank-and-file employees appear by job title.</p>
+    <p>Grades: A, confirmed in an official document. B, an official record exists but the specific point is not confirmed. C, a press report, or strongly implied by official records. Campaign donations from NJ ELEC are not yet included.</p>
+  </div>
+</footer>
+
+<script id="network-data" type="application/json">{"entities": [{"entity_id": "BOC", "name": "Board of Commissioners", "type": "body", "tier": "1", "public_role": "governing body", "description": "Five elected commissioners under the Walsh Act; together they adopt ordinances, award contracts and make appointments; each also heads one department.", "records": "1;2;3;4;5"}, {"entity_id": "KELLY", "name": "Mayor John V. Kelly III", "type": "person", "tier": "1", "public_role": "elected official", "description": "Commissioner and Director of Public Affairs & Health; chosen Mayor by the Board in May 2024. Official bio and law-firm profile: attorney (Norris McLaughlin) and Army National Guard officer.", "records": "1"}, {"entity_id": "EVANS", "name": "Deputy Mayor Thomas J. Evans", "type": "person", "tier": "1", "public_role": "elected official", "description": "Commissioner and Director of Revenue & Finance since 2003. Official bio: retired senior partner, PricewaterhouseCoopers; full-time commissioner.", "records": "2"}, {"entity_id": "PETRACCO", "name": "Comm. Alphonse Petracco", "type": "person", "tier": "1", "public_role": "elected official", "description": "Commissioner and Director of Public Safety since 2008; former Mayor (2012-2016).", "records": "3"}, {"entity_id": "SCARPELLI", "name": "Comm. Joseph P. Scarpelli", "type": "person", "tier": "1", "public_role": "elected official", "description": "Commissioner and Director of Public Works since 2008; former Mayor; chiropractor; former Essex County freeholder.", "records": "4"}, {"entity_id": "TUCCI", "name": "Comm. Mauro G. Tucci", "type": "person", "tier": "1", "public_role": "elected official", "description": "Commissioner and Director of Parks & Public Property since 2000; former Mayor.", "records": "5"}, {"entity_id": "PAH", "name": "Dept. of Public Affairs & Health", "type": "department", "tier": "1", "public_role": "department", "description": "Headed by Mayor Kelly.", "records": "1"}, {"entity_id": "RF", "name": "Dept. of Revenue & Finance", "type": "department", "tier": "1", "public_role": "department", "description": "Headed by Comm. Evans; includes Treasurer/CFO, Tax Assessor, Tax Collector, Purchasing and Code Enforcement.", "records": "2"}, {"entity_id": "PS", "name": "Dept. of Public Safety", "type": "department", "tier": "1", "public_role": "department", "description": "Headed by Comm. Petracco; Police and Fire.", "records": "3"}, {"entity_id": "PW", "name": "Dept. of Public Works", "type": "department", "tier": "1", "public_role": "department", "description": "Headed by Comm. Scarpelli; roads, engineering, and the dedicated Water & Sewer Utility.", "records": "4"}, {"entity_id": "PPP", "name": "Dept. of Parks & Public Property", "type": "department", "tier": "1", "public_role": "department", "description": "Headed by Comm. Tucci; parks, recreation, buildings, shade tree.", "records": "5"}, {"entity_id": "CLERK", "name": "Eleni Pettas, Municipal Clerk", "type": "person", "tier": "1", "public_role": "department head", "description": "Municipal Clerk and records custodian.", "records": "58"}, {"entity_id": "ATTY", "name": "Jonathan J. Bruno, Township Attorney", "type": "person", "tier": "1", "public_role": "appointed official", "description": "Township Attorney (Legal Department).", "records": "106"}, {"entity_id": "CFO", "name": "Deyanira Bartlett, Chief Financial Officer", "type": "person", "tier": "1", "public_role": "department head", "description": "CFO/Treasurer (2026 budget, Sheet A).", "records": "56"}, {"entity_id": "ASSESSOR", "name": "Edmund B. Brown, Tax Assessor", "type": "person", "tier": "1", "public_role": "appointed official", "description": "Tax Assessor (Revenue & Finance directory).", "records": "60"}, {"entity_id": "COLLECTOR", "name": "Rosemarie Berry, Tax Collector", "type": "person", "tier": "1", "public_role": "appointed official", "description": "Tax Collector (2026 budget, Sheet A).", "records": "37"}, {"entity_id": "CONSTR", "name": "David B. Berry Sr., Construction & Zoning Official", "type": "person", "tier": "1", "public_role": "appointed official", "description": "Construction and Zoning Official; Res. 245-25 describes him as an employee of Revenue & Finance.", "records": "36"}, {"entity_id": "QPA", "name": "Denise Cafone, Qualified Purchasing Agent", "type": "person", "tier": "1", "public_role": "appointed official", "description": "QPA appointed by Res. 247-25.", "records": "29"}, {"entity_id": "POLICECHIEF", "name": "Thomas J. Strumolo Jr., Chief of Police", "type": "person", "tier": "1", "public_role": "department head", "description": "Chief of Police.", "records": "70"}, {"entity_id": "FIRECHIEF", "name": "Paul Cafone, Fire Chief", "type": "person", "tier": "1", "public_role": "department head", "description": "Fire Chief / Fire Official.", "records": "27"}, {"entity_id": "DPWSUPT", "name": "Michael Luzzi, Superintendent of Public Works", "type": "person", "tier": "1", "public_role": "department head", "description": "Superintendent of Public Works.", "records": "34"}, {"entity_id": "DPWASST", "name": "Salvatore Ferraro, Asst. Director of Public Works", "type": "person", "tier": "1", "public_role": "appointed official", "description": "Assistant Director of Public Works; named Public Works Manager by Res. 173-26 (July 2026); also elected President of the Board of Education.", "records": "14;417"}, {"entity_id": "CTO", "name": "Jason M. Kirk, Chief Technology Officer", "type": "person", "tier": "1", "public_role": "department head", "description": "Heads the Office of Information Technology; also Rent Leveling Board alternate.", "records": "39"}, {"entity_id": "HEALTH", "name": "Michele O'Reilly, Health Officer", "type": "person", "tier": "1", "public_role": "department head", "description": "Health Officer (Public Affairs & Health).", "records": "68"}, {"entity_id": "PB", "name": "Planning Board", "type": "board", "tier": "2", "public_role": "board", "description": "Land-use board: master plan, redevelopment plans, site plans, subdivisions.", "records": "76-82"}, {"entity_id": "ZBA", "name": "Zoning Board of Adjustment", "type": "board", "tier": "2", "public_role": "board", "description": "Seven members and three alternates appointed by the governing body.", "records": "83-88"}, {"entity_id": "LIB", "name": "Library Board of Trustees", "type": "board", "tier": "2", "public_role": "board", "description": "Oversees the Free Public Library (2026 minimum library tax $2,033,161).", "records": "89-92"}, {"entity_id": "RLB", "name": "Rent Leveling Board", "type": "board", "tier": "2", "public_role": "board", "description": "Hears rent-control matters.", "records": "93;94"}, {"entity_id": "STC", "name": "Shade Tree Advisory Committee", "type": "board", "tier": "2", "public_role": "board", "description": "Five members appointed by the Director of Parks & Public Property (Ord. 3547).", "records": "95;96;171"}, {"entity_id": "BOE", "name": "Nutley Board of Education", "type": "body", "tier": "2", "public_role": "separately elected body", "description": "Elected school board; state fiscal monitor assigned May 2024; offices and Early Development Center at 777 Bloomfield Ave since Sept 2025.", "records": "14-23;144"}, {"entity_id": "ONE", "name": "One Nutley Committee", "type": "committee", "tier": "2", "public_role": "joint committee", "description": "Township-BOE shared-services committee established 2022.", "records": "453;368"}, {"entity_id": "INGLESINO", "name": "Inglesino Taylor, LLC", "type": "company", "tier": "2", "public_role": "professional (vendor)", "description": "Outside counsel: special development counsel, affordable-housing and general legal matters.", "records": "112-115"}, {"entity_id": "PENNONI", "name": "Pennoni Associates", "type": "company", "tier": "2", "public_role": "professional (vendor)", "description": "Engineering consultant; its engineer is listed as Municipal Engineer in the DPW directory.", "records": "127"}, {"entity_id": "GABRIELE", "name": "Gabriele Roofing & Siding, Inc.", "type": "company", "tier": "3b", "public_role": "vendor", "description": "Nutley roofing contractor.", "records": "46;215"}, {"entity_id": "GARGIULO", "name": "Louis Gargiulo, Inc.", "type": "company", "tier": "3b", "public_role": "vendor", "description": "Jersey City contractor; Town Hall Commission Chambers improvements.", "records": "130;214"}, {"entity_id": "DASSA", "name": "Dassa-Haines Architectural Group", "type": "company", "tier": "3b", "public_role": "vendor", "description": "Nutley architecture firm; Township contracts and private applicants' architect.", "records": "118-120;282;539"}, {"entity_id": "MILLENNIUM", "name": "Millennium Strategies, LLC", "type": "company", "tier": "3b", "public_role": "vendor", "description": "Grant consultant.", "records": "123;276"}, {"entity_id": "BRUNOFERRARO", "name": "The Law Firm of Bruno and Ferraro", "type": "company", "tier": "3b", "public_role": "vendor", "description": "Outside litigation counsel.", "records": "107;277"}, {"entity_id": "PVSC", "name": "Passaic Valley Sewerage Commission", "type": "agency", "tier": "3a", "public_role": "regional authority", "description": "Regional sewer authority; Nutley's utility pays its annual charge.", "records": "139;252;384"}, {"entity_id": "TTUCCIJR", "name": "Thomas Tucci Jr.", "type": "person", "tier": "3a", "public_role": "regional official", "description": "PVSC chairman (elected chair 2015; re-elected May 2024). Brother of Comm. Mauro Tucci.", "records": "139;384"}, {"entity_id": "ESSEX", "name": "Essex County", "type": "government", "tier": "3a", "public_role": "county government", "description": "Administers federal CDBG grants to Nutley.", "records": "181;318"}, {"entity_id": "JIF", "name": "Suburban Metro Joint Insurance Fund", "type": "agency", "tier": "3a", "public_role": "insurance pool", "description": "Insurance pool for 13 municipal bodies including Nutley.", "records": "455"}, {"entity_id": "DCA", "name": "NJ DCA, Division of Local Government Services", "type": "agency", "tier": "3a", "public_role": "state oversight", "description": "Reviews municipal budgets, debt statements and audits.", "records": "527-529"}, {"entity_id": "DOE", "name": "NJ Department of Education", "type": "agency", "tier": "3a", "public_role": "state oversight", "description": "Assigned a State Monitor to the Nutley school district (May 2024).", "records": "144;270"}, {"entity_id": "ELEC", "name": "NJ pay-to-play law (P.L. 2023, c.30) / NJ ELEC", "type": "agency", "tier": "3a", "public_role": "state law and regulator", "description": "State law that pre-empted stricter local pay-to-play rules.", "records": "170;311-314"}, {"entity_id": "PRISM", "name": "Prism Capital Partners", "type": "company", "tier": "3b", "public_role": "redeveloper", "description": "Bought the former Hoffmann-La Roche campus and markets it as ON3; designated redeveloper.", "records": "147;148;387"}, {"entity_id": "ON3", "name": "ON3 campus (former Roche site)", "type": "parcel", "tier": "3b", "public_role": "property", "description": "Redevelopment area on Kingsland St / Metro Blvd spanning Nutley and Clifton.", "records": "151-153;522-526"}, {"entity_id": "HMH", "name": "Hackensack Meridian Health / HMH School of Medicine", "type": "organization", "tier": "3b", "public_role": "institution", "description": "Medical school at ON3 under a long-term PILOT (2016-2046).", "records": "153"}, {"entity_id": "L777", "name": "777 Nutley, LLC", "type": "company", "tier": "3b", "public_role": "seller to Township", "description": "Owned 25% each by Gerard Tucci, Robert Grogan, John Canella and Charles Gambino (Planning Board disclosure).", "records": "140;326"}, {"entity_id": "L413", "name": "413 Nutley, LLC", "type": "company", "tier": "3b", "public_role": "seller to Township", "description": "Co-seller of the 777-789 Bloomfield Ave / 413 Kingsland St property (Ord. 3575).", "records": "140;326"}, {"entity_id": "P777", "name": "777-789 Bloomfield Ave & 413 Kingsland St", "type": "parcel", "tier": "3b", "public_role": "property", "description": "Block 2304, Lots 17-18. Now BOE offices and Early Development Center.", "records": "140;142;367"}, {"entity_id": "GTUCCI", "name": "Gerard Tucci", "type": "person", "tier": "3b", "public_role": "private counterparty", "description": "25% owner of 777 Nutley, LLC; represented the owners before the Planning Board (Aug 2025); brother of Comm. Tucci.", "records": "140;143;326"}, {"entity_id": "GROGAN", "name": "Robert Grogan", "type": "person", "tier": "3b", "public_role": "private counterparty", "description": "25% owner of 777 Nutley, LLC; 75% owner of Diamond Springs Real Estate Investment, LLC.", "records": "140;541"}, {"entity_id": "CANELLA", "name": "John Canella", "type": "person", "tier": "3b", "public_role": "private counterparty", "description": "25% owner of 777 Nutley, LLC and of Diamond Springs Real Estate Investment, LLC (spelled 'Canolla' on that form).", "records": "140;541"}, {"entity_id": "GAMBINO", "name": "Charles Gambino", "type": "person", "tier": "3b", "public_role": "private counterparty", "description": "25% owner of 777 Nutley, LLC.", "records": "140"}, {"entity_id": "DSREI", "name": "Diamond Springs Real Estate Investment (Urban Renewal)", "type": "company", "tier": "3b", "public_role": "redeveloper", "description": "Redeveloper of the Diamond Spring site; PILOT under Ord. 3562, assigned to SoHo Park Realty Urban Renewal, LLC by Ord. 3576.", "records": "156;389;495"}, {"entity_id": "P35E", "name": "Diamond Spring site, 35 Evergreen Ave / 116 Harrison St", "type": "parcel", "tier": "3b", "public_role": "property", "description": "Block 7400, Lots 1 and 13.", "records": "156;247;293;495"}, {"entity_id": "SSCARPELLI", "name": "Salvatore Scarpelli", "type": "person", "tier": "2", "public_role": "board member and Township employee", "description": "Library Board trustee (2025-2029) and Senior Computer Service Technician in the Township IT office.", "records": "25"}, {"entity_id": "YEVANS", "name": "Yolanda Perrotta Evans (late)", "type": "person", "tier": "2", "public_role": "former board counsel", "description": "Attorney; served as counsel to the Zoning Board of Adjustment (per Comm. Evans' official bio).", "records": "474"}, {"entity_id": "BERRYJR", "name": "DPW employee (\"Jr.\" of the Construction Official)", "type": "role", "tier": "2", "public_role": "rank-and-file employee", "description": "Department of Public Works employee named as the Construction Official's namesake 'Jr.' in Res. 245-25.", "records": "38"}, {"entity_id": "GILL", "name": "Brendan Gill, Essex County Commissioner", "type": "person", "tier": "3a", "public_role": "county official / congressional candidate", "description": "Candidate for Congress (NJ-11), 2026.", "records": "317"}], "relationships": [{"rel_id": "G01", "layers": "1", "source": "KELLY", "target": "PAH", "rel_type": "heads", "label": "heads", "detail": "Mayor Kelly is Director of Public Affairs & Health.", "amount": "", "date": "", "authority": "", "records": "1", "evidence_url": "https://www.nutleynj.org/Mayor-John-V-Kelly-III", "grade": "A", "note": ""}, {"rel_id": "G02", "layers": "1", "source": "EVANS", "target": "RF", "rel_type": "heads", "label": "heads", "detail": "Comm. Evans is Director of Revenue & Finance.", "amount": "", "date": "", "authority": "", "records": "2", "evidence_url": "https://www.nutleynj.org/commissioner-thomas-j-evans", "grade": "A", "note": ""}, {"rel_id": "G03", "layers": "1", "source": "PETRACCO", "target": "PS", "rel_type": "heads", "label": "heads", "detail": "Comm. Petracco is Director of Public Safety.", "amount": "", "date": "", "authority": "", "records": "3", "evidence_url": "https://www.nutleynj.org/commissioner-alphonse-petracco", "grade": "A", "note": ""}, {"rel_id": "G04", "layers": "1", "source": "SCARPELLI", "target": "PW", "rel_type": "heads", "label": "heads", "detail": "Comm. Scarpelli is Director of Public Works.", "amount": "", "date": "", "authority": "", "records": "4", "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli", "grade": "A", "note": ""}, {"rel_id": "G05", "layers": "1", "source": "TUCCI", "target": "PPP", "rel_type": "heads", "label": "heads", "detail": "Comm. Tucci is Director of Parks & Public Property.", "amount": "", "date": "", "authority": "", "records": "5", "evidence_url": "https://www.nutleynj.org/commissioner-mauro-g-tucci", "grade": "A", "note": ""}, {"rel_id": "G06", "layers": "1", "source": "KELLY", "target": "BOC", "rel_type": "member_of", "label": "1 of 5 votes", "detail": "Elected member of the Board of Commissioners.", "amount": "", "date": "", "authority": "", "records": "1", "evidence_url": "https://www.nutleynj.org/Mayor-John-V-Kelly-III", "grade": "A", "note": ""}, {"rel_id": "G07", "layers": "1", "source": "EVANS", "target": "BOC", "rel_type": "member_of", "label": "1 of 5 votes", "detail": "Elected member of the Board of Commissioners.", "amount": "", "date": "", "authority": "", "records": "2", "evidence_url": "https://www.nutleynj.org/commissioner-thomas-j-evans", "grade": "A", "note": ""}, {"rel_id": "G08", "layers": "1", "source": "PETRACCO", "target": "BOC", "rel_type": "member_of", "label": "1 of 5 votes", "detail": "Elected member of the Board of Commissioners.", "amount": "", "date": "", "authority": "", "records": "3", "evidence_url": "https://www.nutleynj.org/commissioner-alphonse-petracco", "grade": "A", "note": ""}, {"rel_id": "G09", "layers": "1", "source": "SCARPELLI", "target": "BOC", "rel_type": "member_of", "label": "1 of 5 votes", "detail": "Elected member of the Board of Commissioners.", "amount": "", "date": "", "authority": "", "records": "4", "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli", "grade": "A", "note": ""}, {"rel_id": "G10", "layers": "1", "source": "TUCCI", "target": "BOC", "rel_type": "member_of", "label": "1 of 5 votes", "detail": "Elected member of the Board of Commissioners.", "amount": "", "date": "", "authority": "", "records": "5", "evidence_url": "https://www.nutleynj.org/commissioner-mauro-g-tucci", "grade": "A", "note": ""}, {"rel_id": "G11", "layers": "1", "source": "CLERK", "target": "BOC", "rel_type": "serves", "label": "Municipal Clerk", "detail": "Clerk to the Board; signs contract and ordinance notices.", "amount": "", "date": "", "authority": "", "records": "58", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf", "grade": "A", "note": ""}, {"rel_id": "G12", "layers": "1", "source": "ATTY", "target": "BOC", "rel_type": "serves", "label": "Township Attorney", "detail": "Listed as Township Attorney in the Legal Department.", "amount": "", "date": "", "authority": "", "records": "106", "evidence_url": "https://www.nutleynj.org/legal-department", "grade": "A", "note": ""}, {"rel_id": "G13", "layers": "1", "source": "CFO", "target": "RF", "rel_type": "reports_to", "label": "CFO", "detail": "Chief Financial Officer (2026 budget, Sheet A).", "amount": "", "date": "", "authority": "", "records": "56", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf", "grade": "A", "note": ""}, {"rel_id": "G14", "layers": "1", "source": "ASSESSOR", "target": "RF", "rel_type": "reports_to", "label": "Tax Assessor", "detail": "Tax Assessor's Office, Revenue & Finance.", "amount": "", "date": "", "authority": "", "records": "60", "evidence_url": "https://www.nutleynj.org/departments/revenueandfinance/tax-assessors-office-contact-information", "grade": "A", "note": ""}, {"rel_id": "G15", "layers": "1", "source": "COLLECTOR", "target": "RF", "rel_type": "reports_to", "label": "Tax Collector", "detail": "Tax Collector (2026 budget, Sheet A).", "amount": "", "date": "", "authority": "", "records": "37", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf", "grade": "A", "note": ""}, {"rel_id": "G16", "layers": "1", "source": "CONSTR", "target": "RF", "rel_type": "reports_to", "label": "Construction Official", "detail": "Res. 245-25 calls him an employee of Revenue & Finance.", "amount": "", "date": "", "authority": "", "records": "36", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf", "grade": "A", "note": ""}, {"rel_id": "G17", "layers": "1", "source": "QPA", "target": "RF", "rel_type": "reports_to", "label": "Purchasing (QPA)", "detail": "Qualified Purchasing Agent, Purchasing Department (Res. 247-25).", "amount": "", "date": "", "authority": "", "records": "29", "evidence_url": "https://www.nutleynj.org/revenue-and-finance-contact-information", "grade": "A", "note": ""}, {"rel_id": "G18", "layers": "1", "source": "POLICECHIEF", "target": "PS", "rel_type": "reports_to", "label": "Chief of Police", "detail": "Police Chief's Office.", "amount": "", "date": "", "authority": "", "records": "70", "evidence_url": "https://www.nutleynj.org/police-department-directory", "grade": "A", "note": ""}, {"rel_id": "G19", "layers": "1", "source": "FIRECHIEF", "target": "PS", "rel_type": "reports_to", "label": "Fire Chief", "detail": "Fire Department administrative offices.", "amount": "", "date": "", "authority": "", "records": "27", "evidence_url": "https://www.nutleynj.org/departments/PublicSafety/fire-department-contact-information", "grade": "A", "note": ""}, {"rel_id": "G20", "layers": "1", "source": "DPWSUPT", "target": "PW", "rel_type": "reports_to", "label": "Superintendent", "detail": "Road, Sewer and Water Department.", "amount": "", "date": "", "authority": "", "records": "34", "evidence_url": "https://www.nutleynj.org/public-works-contact-information", "grade": "A", "note": ""}, {"rel_id": "G21", "layers": "1|4", "source": "DPWASST", "target": "PW", "rel_type": "reports_to", "label": "Asst. Director / PW Manager", "detail": "Assistant Director of Public Works; named Public Works Manager by Res. 173-26 (July 7, 2026).", "amount": "", "date": "2026-07-07", "authority": "Res. 173-26", "records": "14;417", "evidence_url": "https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf", "grade": "A", "note": ""}, {"rel_id": "G22", "layers": "1", "source": "CTO", "target": "PPP", "rel_type": "reports_to", "label": "IT office", "detail": "Heads the Office of Information Technology. The spreadsheet places IT under Parks & Public Property; the Township site lists it as a separate office.", "amount": "", "date": "", "authority": "", "records": "39", "evidence_url": "https://www.nutleynj.org/departments/oit/office-of-information-technology-contact-information", "grade": "B", "note": ""}, {"rel_id": "G23", "layers": "1", "source": "HEALTH", "target": "PAH", "rel_type": "reports_to", "label": "Health Officer", "detail": "Health Department, Public Affairs & Health.", "amount": "", "date": "", "authority": "", "records": "68", "evidence_url": "https://www.nutleynj.org/public-affairs-contact-information", "grade": "A", "note": ""}, {"rel_id": "G24", "layers": "1", "source": "KELLY", "target": "PB", "rel_type": "appoints", "label": "appoints Class I designee, Class II & IV", "detail": "Roster: Class I seat held by the Mayor's designee; Class II and Class IV members. N.J.S.A. 40:55D-23 gives the mayor these appointments.", "amount": "", "date": "", "authority": "", "records": "76;77;78;80;81;82", "evidence_url": "https://www.nutleynj.org/planning-board", "grade": "A", "note": "Appointing authority from statute; roster confirms the seats."}, {"rel_id": "G25", "layers": "1", "source": "KELLY", "target": "PB", "rel_type": "member_of", "label": "sits (Class III)", "detail": "Roster lists Mayor Kelly as a Class III member.", "amount": "", "date": "", "authority": "", "records": "1", "evidence_url": "https://www.nutleynj.org/planning-board", "grade": "A", "note": ""}, {"rel_id": "G26", "layers": "1", "source": "SCARPELLI", "target": "PB", "rel_type": "member_of", "label": "sits (Class III)", "detail": "Roster lists Comm. Scarpelli as a Class III member (5/21/2024-5/16/2028).", "amount": "", "date": "", "authority": "", "records": "4", "evidence_url": "https://www.nutleynj.org/planning-board", "grade": "A", "note": ""}, {"rel_id": "G27", "layers": "1", "source": "BOC", "target": "ZBA", "rel_type": "appoints", "label": "appoints", "detail": "Seven regular and three alternate members 'appointed by the governing body'.", "amount": "", "date": "", "authority": "", "records": "83-88", "evidence_url": "https://www.nutleynj.org/zoning-board-of-adjustment", "grade": "A", "note": ""}, {"rel_id": "G28", "layers": "1", "source": "KELLY", "target": "LIB", "rel_type": "appoints", "label": "appoints trustees; ex officio", "detail": "Roster lists the Mayor as ex officio with a delegate; library trustees are mayoral appointments under N.J.S.A. 40:54-9.", "amount": "", "date": "", "authority": "", "records": "89-92", "evidence_url": "https://www.nutleynj.org/library-board-of-trustees", "grade": "A", "note": "Appointing authority from statute."}, {"rel_id": "G29", "layers": "1", "source": "KELLY", "target": "RLB", "rel_type": "appoints", "label": "appoints (per records)", "detail": "Spreadsheet records say rent board members were appointed by the Mayor; the roster does not state who appoints.", "amount": "", "date": "", "authority": "", "records": "93;94", "evidence_url": "https://www.nutleynj.org/rent-leveling-board", "grade": "B", "note": ""}, {"rel_id": "G30", "layers": "1", "source": "TUCCI", "target": "STC", "rel_type": "appoints", "label": "sole appointer (Ord. 3547)", "detail": "Ord. 3547 (introduced by Comm. Tucci, adopted May 7, 2024): all five members appointed by the Director of Parks & Public Property.", "amount": "", "date": "2024-05-07", "authority": "Ord. 3547", "records": "95;96;171", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/267.pdf", "grade": "A", "note": ""}, {"rel_id": "G31", "layers": "1|2", "source": "EVANS", "target": "ONE", "rel_type": "leads", "label": "led One Nutley initiative", "detail": "Township release: Comm. Evans used the One Nutley Committee to fund school capital projects without a referendum.", "amount": "", "date": "", "authority": "", "records": "368", "evidence_url": "https://www.nutleynj.org/news/post/23287/", "grade": "A", "note": ""}, {"rel_id": "G32", "layers": "1|2", "source": "ONE", "target": "BOE", "rel_type": "shared_services", "label": "shared-services agreement (2022)", "detail": "One Nutley Committee established in 2022 through a Township-BOE shared-services agreement.", "amount": "", "date": "2022", "authority": "", "records": "453", "evidence_url": "https://www.nutleynj.org/news/post/23287/", "grade": "A", "note": ""}, {"rel_id": "G33", "layers": "1|2|6", "source": "BOC", "target": "INGLESINO", "rel_type": "contracts_with", "label": "special development counsel ≤$95k (2026)", "detail": "Res. 361-25: special development counsel, 2026, not to exceed $95,000. Also Res. 300-25 (affordable housing, ≤$15,000) and change orders (Res. 246-25 $25,000; Res. 52-26 $17,799.58).", "amount": "95000", "date": "2025-12-17", "authority": "Res. 361-25; 300-25; 246-25; 52-26", "records": "112-115", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20December%2017th%20Contracts%20Awarded.pdf", "grade": "A", "note": ""}, {"rel_id": "G34", "layers": "1|2|6", "source": "BOC", "target": "PENNONI", "rel_type": "contracts_with", "label": "engineering consultant ≤$165k (2026)", "detail": "Res. 95-26: amended non-fair-and-open contract, engineering consultant, 2026, not to exceed $165,000; its engineer is listed as Municipal Engineer.", "amount": "165000", "date": "2026-04-21", "authority": "Res. 95-26", "records": "127", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/d1bbbc08c47e4aad98576e1f196e4010.pdf", "grade": "A", "note": ""}, {"rel_id": "M01", "layers": "2|3", "source": "ON3", "target": "RF", "rel_type": "pays", "label": "PILOTs: $2.91M billed (2025)", "detail": "Official UFB-6 form: 2025 PILOT billings 100 Metro Blvd $1,246,447.72; 200 Metro Blvd $1,277,414.28; HMH Medical School $390,887.80. Under NJ's long-term tax exemption law PILOTs go to the municipality, not the school levy.", "amount": "2914749.80", "date": "2025", "authority": "", "records": "151-154", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf", "grade": "A", "note": ""}, {"rel_id": "M02", "layers": "2", "source": "BOE", "target": "RF", "rel_type": "pays", "label": "lease, 777 building: $220k", "detail": "2026 budget revenue line 'BOE Lease Payment - 777 Building' (FCOA 08-250): $220,000.", "amount": "220000", "date": "2026", "authority": "", "records": "145", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf", "grade": "A", "note": ""}, {"rel_id": "M03", "layers": "2|4", "source": "PW", "target": "PVSC", "rel_type": "pays", "label": "sewer charge: $5.06M (2026)", "detail": "Water & Sewer Utility appropriation 'Passaic Valley Sewer Commission' $5,064,992.90 in 2026 (2025: $4,723,463.54).", "amount": "5064992.90", "date": "2026", "authority": "", "records": "139;252", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf", "grade": "A", "note": ""}, {"rel_id": "M04", "layers": "2|3", "source": "BOC", "target": "L777", "rel_type": "transacts", "label": "$9.8M installment purchase (Ord. 3575)", "detail": "Ord. 3575 (introduced by Comm. Evans Dec 17, 2024): installment purchase agreement with 777 Nutley, LLC and 413 Nutley, LLC; $9,800,000 for title plus the seller's renovation of the building to Township specifications; agreement authorized by Res. 01-25 (Jan 7, 2025).", "amount": "9800000", "date": "2025-01-07", "authority": "Ord. 3575; Res. 01-25", "records": "140;326;367", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf", "grade": "A", "note": ""}, {"rel_id": "M05", "layers": "2|3", "source": "BOC", "target": "L413", "rel_type": "transacts", "label": "co-seller", "detail": "413 Nutley, LLC is the other owner and collective seller under Ord. 3575.", "amount": "", "date": "", "authority": "", "records": "140;326", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf", "grade": "A", "note": ""}, {"rel_id": "M06", "layers": "2|6", "source": "PPP", "target": "GABRIELE", "rel_type": "contracts_with", "label": "emergency roofs ≤$395k (Res. 58-26)", "detail": "Res. 58-26, on Comm. Tucci's agenda section: emergency contract for roof replacement at the DPW Garage and Town Hall, not to exceed $395,000, subject to Ord. 3609.", "amount": "395000", "date": "2026-03-03", "authority": "Res. 58-26", "records": "46;215", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf", "grade": "A", "note": ""}, {"rel_id": "M07", "layers": "2", "source": "BOC", "target": "GARGIULO", "rel_type": "contracts_with", "label": "Commission Chambers $802k (fair-and-open)", "detail": "Res. 389-25: fair-and-open contract for Town Hall Commission Chambers improvements: $299,520.32 from capital and $502,479.68 from the American Rescue Plan grant.", "amount": "802000", "date": "2025-12-31", "authority": "Res. 389-25", "records": "130;214;263", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025.12.31%20Contract%20Awarded%20Gargiulo.pdf", "grade": "A", "note": ""}, {"rel_id": "M08", "layers": "2|6", "source": "PPP", "target": "DASSA", "rel_type": "contracts_with", "label": "fire-station architecture ≥$58k", "detail": "Non-fair-and-open architecture contracts: Res. 265-25 ($19,750, Fire HQ bunk area), Res. 54-26 ($10,900, Station 2; on Comm. Tucci's agenda section), Res. 123-26 ($27,700, 119 Chestnut St bathrooms/dormitory); plus extension Res. 131-26 and field-house award Res. 245-26.", "amount": "58350", "date": "2025-2026", "authority": "Res. 265-25; 54-26; 123-26; 131-26; 245-26", "records": "118-120;282", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/contracts-awarded-and-extended---5-19-26.pdf", "grade": "A", "note": ""}, {"rel_id": "M09", "layers": "2|6", "source": "RF", "target": "MILLENNIUM", "rel_type": "contracts_with", "label": "grant consulting $43.2k (2026)", "detail": "Revenue & Finance non-fair-and-open contract, $3,600/month, not to exceed $43,200 for 2026.", "amount": "43200", "date": "2026", "authority": "", "records": "123;276", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1443.pdf", "grade": "A", "note": ""}, {"rel_id": "M10", "layers": "2|6", "source": "BOC", "target": "BRUNOFERRARO", "rel_type": "contracts_with", "label": "outside litigation ≤$15k", "detail": "Res. 283-25: outside litigation counsel Oct 15, 2025-Oct 14, 2026, not to exceed $15,000.", "amount": "15000", "date": "2025-10-21", "authority": "Res. 283-25", "records": "107;277", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Contracts%20Awarded%20Reso%20277-25%20279-25%20280-25%20282-25%20283-25.pdf", "grade": "A", "note": ""}, {"rel_id": "M11", "layers": "2|4", "source": "ESSEX", "target": "PW", "rel_type": "pays", "label": "CDBG $295k (Franklin Ave sidewalk)", "detail": "$295,000 federal Community Development Block Grant administered through Essex County for the Franklin Avenue sidewalk project.", "amount": "295000", "date": "", "authority": "", "records": "181;318", "evidence_url": "https://www.nutleynj.org/news/post/22048/", "grade": "A", "note": ""}, {"rel_id": "M12", "layers": "2", "source": "RF", "target": "LIB", "rel_type": "pays", "label": "minimum library tax $2.03M", "detail": "2026 minimum library tax $2,033,161 (2025: $1,851,813.10).", "amount": "2033161", "date": "2026", "authority": "", "records": "253", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf", "grade": "A", "note": ""}, {"rel_id": "M13", "layers": "2|3", "source": "DSREI", "target": "RF", "rel_type": "pays", "label": "long-term PILOT (Ord. 3562)", "detail": "Ord. 3562 (Sept 3, 2024) authorized a financial agreement (PILOT) with the Diamond Spring redeveloper; Ord. 3576 assigned it to SoHo Park Realty Urban Renewal, LLC.", "amount": "", "date": "2024-09-03", "authority": "Ord. 3562; Ord. 3576", "records": "389;156", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/359.pdf", "grade": "A", "note": ""}, {"rel_id": "M14", "layers": "2|3", "source": "HMH", "target": "RF", "rel_type": "pays", "label": "PILOT $391k (2025)", "detail": "Hackensack Meridian Med School PILOT, 9/29/2016-9/29/2046; 2025 billing $390,887.80.", "amount": "390887.80", "date": "2025", "authority": "", "records": "153", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf", "grade": "A", "note": ""}, {"rel_id": "P01", "layers": "3", "source": "GTUCCI", "target": "L777", "rel_type": "owns", "label": "25%", "detail": "Planning Board application PB-25-00008 disclosure: 25% owner of 777 Nutley, LLC; the Aug 27, 2025 minutes list the same four owners.", "amount": "", "date": "", "authority": "", "records": "140;143", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/19003.pdf", "grade": "A", "note": ""}, {"rel_id": "P02", "layers": "3", "source": "GROGAN", "target": "L777", "rel_type": "owns", "label": "25%", "detail": "Planning Board application PB-25-00008 disclosure: 25% owner of 777 Nutley, LLC; the Aug 27, 2025 minutes list the same four owners.", "amount": "", "date": "", "authority": "", "records": "140", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/19003.pdf", "grade": "A", "note": ""}, {"rel_id": "P03", "layers": "3", "source": "CANELLA", "target": "L777", "rel_type": "owns", "label": "25%", "detail": "Planning Board application PB-25-00008 disclosure: 25% owner of 777 Nutley, LLC; the Aug 27, 2025 minutes list the same four owners.", "amount": "", "date": "", "authority": "", "records": "140", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/19003.pdf", "grade": "A", "note": ""}, {"rel_id": "P04", "layers": "3", "source": "GAMBINO", "target": "L777", "rel_type": "owns", "label": "25%", "detail": "Planning Board application PB-25-00008 disclosure: 25% owner of 777 Nutley, LLC; the Aug 27, 2025 minutes list the same four owners.", "amount": "", "date": "", "authority": "", "records": "140", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/19003.pdf", "grade": "A", "note": ""}, {"rel_id": "P05", "layers": "3", "source": "L777", "target": "P777", "rel_type": "owns", "label": "owner/seller", "detail": "Ord. 3575: owners and collective seller of Block 2304, Lots 17-18.", "amount": "", "date": "", "authority": "", "records": "140;326", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf", "grade": "A", "note": ""}, {"rel_id": "P06", "layers": "3", "source": "L413", "target": "P777", "rel_type": "owns", "label": "owner/seller", "detail": "Ord. 3575: owners and collective seller of Block 2304, Lots 17-18.", "amount": "", "date": "", "authority": "", "records": "140;326", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf", "grade": "A", "note": ""}, {"rel_id": "P07", "layers": "3", "source": "PB", "target": "P777", "rel_type": "approves", "label": "subdivision & variances (Aug 27, 2025)", "detail": "Special meeting Aug 27, 2025: approved subdivision/variances 'to ensure that timelines were met for the completion of the sale'; Comm. Scarpelli voted yes; Mayor Kelly and Ms. Rempusheski were excused.", "amount": "", "date": "2025-08-27", "authority": "", "records": "142;373", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf", "grade": "A", "note": ""}, {"rel_id": "P08", "layers": "3", "source": "GTUCCI", "target": "PB", "rel_type": "appears_before", "label": "represented the owners", "detail": "Aug 27, 2025 minutes: counsel introduced Gerard Tucci as the representative for the owners.", "amount": "", "date": "2025-08-27", "authority": "", "records": "142", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf", "grade": "A", "note": ""}, {"rel_id": "P09", "layers": "3", "source": "DASSA", "target": "P777", "rel_type": "designs", "label": "applicant's architect/planner", "detail": "PB-25-00008 lists Joseph Haines, AIA, PP (Dassa-Haines) as the applicant's planning consultant; he testified Aug 27, 2025.", "amount": "", "date": "2025-08-27", "authority": "", "records": "142;539", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf", "grade": "A", "note": ""}, {"rel_id": "P10", "layers": "3", "source": "BOE", "target": "P777", "rel_type": "occupies", "label": "BOE offices + Early Development Center (Sept 2025)", "detail": "Township release: the building was gutted and rebuilt as BOE offices, 10 classrooms and the Early Development Center, opened Sept 2025.", "amount": "", "date": "2025-09", "authority": "", "records": "368;545", "evidence_url": "https://www.nutleynj.org/news/post/23287/", "grade": "A", "note": ""}, {"rel_id": "P11", "layers": "3", "source": "GROGAN", "target": "DSREI", "rel_type": "owns", "label": "75%", "detail": "Planning Board application PB-23-00005 (filed Nov 16, 2023): Robert Grogan 75%.", "amount": "", "date": "2023-11-16", "authority": "", "records": "541;495", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf", "grade": "A", "note": ""}, {"rel_id": "P12", "layers": "3", "source": "CANELLA", "target": "DSREI", "rel_type": "owns", "label": "25%", "detail": "PB-23-00005: John 'Canolla' 25% (same P.O. Box 295, Florham Park, as 777 Nutley's disclosure).", "amount": "", "date": "2023-11-16", "authority": "", "records": "541;495", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf", "grade": "A", "note": ""}, {"rel_id": "P13", "layers": "3", "source": "DSREI", "target": "P35E", "rel_type": "redevelops", "label": "applicant/redeveloper", "detail": "PB-23-00005 for 35 Evergreen Ave (Block 7400, Lots 1 and 13); redevelopment agreement July 6, 2023.", "amount": "", "date": "", "authority": "", "records": "156;495", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf", "grade": "A", "note": ""}, {"rel_id": "P14", "layers": "3", "source": "BOC", "target": "P35E", "rel_type": "designates", "label": "redevelopment area & plan", "detail": "Res. 50-22 (Feb 1, 2022) area in need of redevelopment; Ord. 3497 (Aug 16, 2022) redevelopment plan.", "amount": "", "date": "2022", "authority": "", "records": "247;293", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/359.pdf", "grade": "A", "note": ""}, {"rel_id": "P15", "layers": "3", "source": "PRISM", "target": "ON3", "rel_type": "owns", "label": "owner/redeveloper", "detail": "Township FAQ: Prism purchased the former Hoffmann-La Roche campus, marketed as ON3; designated redeveloper.", "amount": "", "date": "", "authority": "", "records": "147;148", "evidence_url": "https://www.nutleynj.org/news/post/23273/", "grade": "A", "note": ""}, {"rel_id": "P16", "layers": "3", "source": "BOC", "target": "PRISM", "rel_type": "litigates_settles", "label": "lawsuits, then settlement (2026)", "detail": "Township FAQ (Sept 25, 2026): several rulings went against Nutley; a comprehensive settlement contemplates a data center or other uses on Kingsland Ave; no data center application filed.", "amount": "", "date": "2026-09-25", "authority": "", "records": "147;148;387;400", "evidence_url": "https://www.nutleynj.org/news/post/23273/", "grade": "A", "note": ""}, {"rel_id": "P17", "layers": "3", "source": "HMH", "target": "ON3", "rel_type": "occupies", "label": "medical school", "detail": "HMH Med School PILOT parcel at ON3 (UFB-6).", "amount": "", "date": "", "authority": "", "records": "153", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf", "grade": "A", "note": ""}, {"rel_id": "P18", "layers": "3", "source": "KELLY", "target": "ON3", "rel_type": "sponsors", "label": "Ord. 3617 Roche Townhome plan", "detail": "Ord. 3617 introduced by Mayor Kelly on behalf of the Board; adopted 2026.", "amount": "", "date": "2026-07-07", "authority": "Ord. 3617", "records": "149;526", "evidence_url": "https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf", "grade": "A", "note": ""}, {"rel_id": "R01", "layers": "4", "source": "TTUCCIJR", "target": "PVSC", "rel_type": "chairs", "label": "chairman (since 2015)", "detail": "Elected PVSC chairman Nov 2015 (Observer); re-elected chair May 2024 (Patch).", "amount": "", "date": "2015-2024", "authority": "", "records": "139;384", "evidence_url": "https://patch.com/new-jersey/newarknj/sewerage-commission-re-elects-tucci-quintana-annual-meeting", "grade": "C", "note": ""}, {"rel_id": "R02", "layers": "4|5", "source": "TTUCCIJR", "target": "TUCCI", "rel_type": "related_to", "label": "brother", "detail": "The Observer (2015): 'brother of Nutley Township Councilman Dr. Mauro Tucci'.", "amount": "", "date": "", "authority": "", "records": "139", "evidence_url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/", "grade": "C", "note": ""}, {"rel_id": "R03", "layers": "4", "source": "TUCCI", "target": "JIF", "rel_type": "chairs", "label": "chairman (21 yrs)", "detail": "Official bio: Chairman of the Suburban Metro JIF for 21 years; it manages insurance for 13 municipal bodies including Nutley.", "amount": "", "date": "", "authority": "", "records": "455", "evidence_url": "https://www.nutleynj.org/commissioner-mauro-g-tucci", "grade": "A", "note": ""}, {"rel_id": "R04", "layers": "4", "source": "BOC", "target": "JIF", "rel_type": "member_of", "label": "Nutley insured through JIF", "detail": "Official bio states Nutley is one of the 13 member bodies.", "amount": "", "date": "", "authority": "", "records": "455", "evidence_url": "https://www.nutleynj.org/commissioner-mauro-g-tucci", "grade": "A", "note": ""}, {"rel_id": "R05", "layers": "4", "source": "SCARPELLI", "target": "ESSEX", "rel_type": "serves", "label": "Exec. Secretary, County Mental Health Advisory Board", "detail": "Official bio: Executive Secretary to the Essex County Mental Health Advisory Board; former freeholder.", "amount": "", "date": "", "authority": "", "records": "456", "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli", "grade": "A", "note": ""}, {"rel_id": "R06", "layers": "4", "source": "EVANS", "target": "HMH", "rel_type": "serves", "label": "HUMC Foundation Board; HMH cancer center advisory board", "detail": "Official bio: current member of the Hackensack University Medical Center Foundation Board and the HMH John Theurer Cancer Center advisory board. HMH pays a PILOT for its ON3 medical school (M14).", "amount": "", "date": "", "authority": "", "records": "2", "evidence_url": "https://www.nutleynj.org/commissioner-thomas-j-evans", "grade": "A", "note": ""}, {"rel_id": "R07", "layers": "4", "source": "DPWASST", "target": "BOE", "rel_type": "member_of", "label": "BOE President", "detail": "School district site lists Salvatore Ferraro as Board of Education President; he is also Assistant Director of Public Works.", "amount": "", "date": "", "authority": "", "records": "14;417", "evidence_url": "https://www.nutleyschools.org/district/boe/members", "grade": "A", "note": ""}, {"rel_id": "R08", "layers": "4", "source": "DCA", "target": "RF", "rel_type": "oversees", "label": "budget, debt & audit oversight", "detail": "Budgets are filed on DLGS forms (user-friendly budget, Sheet A).", "amount": "", "date": "", "authority": "", "records": "527-529", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf", "grade": "A", "note": ""}, {"rel_id": "R09", "layers": "4", "source": "DOE", "target": "BOE", "rel_type": "oversees", "label": "State Monitor (May 6, 2024)", "detail": "District notice: NJDOE assigned a State Monitor effective May 6, 2024, assuming fiscal control.", "amount": "", "date": "2024-05-06", "authority": "", "records": "144;270", "evidence_url": "https://www.nutleyschools.org/news/2024-05-07/district-update-may-7th", "grade": "A", "note": ""}, {"rel_id": "R10", "layers": "4|6", "source": "ELEC", "target": "BOC", "rel_type": "regulates", "label": "Ord. 3539 repealed local pay-to-play", "detail": "Ord. 3539 (introduced by Comm. Evans Dec 19, 2023; adopted 2024) repealed Ord. 3403's stricter local limits, citing P.L. 2023, c.30.", "amount": "", "date": "2024-01-16", "authority": "Ord. 3539", "records": "170;262", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/238.pdf", "grade": "A", "note": ""}, {"rel_id": "R11", "layers": "4|6", "source": "PETRACCO", "target": "GILL", "rel_type": "endorses", "label": "endorsed for Congress (Jan 2026)", "detail": "Press release: Comms. Petracco and Evans endorse Essex County Commissioner Brendan Gill for Congress (NJ-11).", "amount": "", "date": "2026-01-27", "authority": "", "records": "317", "evidence_url": "https://www.insidernj.com/press-release/nutley-commissioners-alphonse-petracco-and-thomas-j-evans-endorse-brendan-gill-for-congress-in-nj-11/", "grade": "C", "note": ""}, {"rel_id": "R12", "layers": "4|6", "source": "EVANS", "target": "GILL", "rel_type": "endorses", "label": "endorsed for Congress (Jan 2026)", "detail": "Same press release; Gill's campaign announcement lists Thomas J. Evans as Nutley Democratic Chair.", "amount": "", "date": "2026-01-27", "authority": "", "records": "317", "evidence_url": "https://www.insidernj.com/press-release/nutley-commissioners-alphonse-petracco-and-thomas-j-evans-endorse-brendan-gill-for-congress-in-nj-11/", "grade": "C", "note": ""}, {"rel_id": "F01", "layers": "5", "source": "GTUCCI", "target": "TUCCI", "rel_type": "related_to", "label": "brother", "detail": "Essex News Daily (Oct 2021) lists Thomas J. Tucci Sr.'s children as Tom Tucci, Michele Pucci, Cathie Soriano, Mauro Tucci and Gerard Tucci.", "amount": "", "date": "", "authority": "", "records": "140;143", "evidence_url": "https://essexnewsdaily.com/news/cedar-grove/cedar-grove-playground-renamed-in-honor-of-nutley-mayors-father/", "grade": "C", "note": ""}, {"rel_id": "F02", "layers": "5", "source": "BOC", "target": "GTUCCI", "rel_type": "decision_benefits", "label": "$9.8M purchase from LLC he co-owns (25%)", "detail": "Ord. 3575 / Res. 01-25 buy the property from 777 Nutley, LLC (Gerard Tucci 25%). The files say Comm. Tucci abstained; no vote record was found to confirm.", "amount": "9800000", "date": "2025-01-07", "authority": "", "records": "140;326;345", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf", "grade": "A", "note": "Abstention unverified."}, {"rel_id": "F03", "layers": "5", "source": "TUCCI", "target": "GTUCCI", "rel_type": "decision_benefits", "label": "Res. 43-26: surplus Can-Am sold on $200 bid", "detail": "Res. 43-26, listed in Comm. Tucci's own agenda section (Mar 3, 2026): award of surplus equipment bid, 2020 CAN-AM Defender, to Gerard Tucci; amount received $200.00.", "amount": "200", "date": "2026-03-03", "authority": "Res. 43-26", "records": "143;366", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf", "grade": "A", "note": ""}, {"rel_id": "F04", "layers": "5", "source": "SSCARPELLI", "target": "SCARPELLI", "rel_type": "related_to", "label": "son (name match)", "detail": "Comm. Scarpelli's official bio lists three children: Salvatore, Arielle and Gianna; Township directories list Salvatore Scarpelli. The bio does not list an 'Anthony'.", "amount": "", "date": "", "authority": "", "records": "25", "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli", "grade": "C", "note": ""}, {"rel_id": "F05", "layers": "5", "source": "CTO", "target": "SSCARPELLI", "rel_type": "supervises", "label": "IT office employs (Sr. Computer Service Technician)", "detail": "IT directory: Salvatore Scarpelli, Senior Computer Service Technician, in the office headed by CTO Jason Kirk.", "amount": "", "date": "", "authority": "", "records": "25;39", "evidence_url": "https://www.nutleynj.org/departments/oit/office-of-information-technology-contact-information", "grade": "A", "note": ""}, {"rel_id": "F06", "layers": "5", "source": "KELLY", "target": "SSCARPELLI", "rel_type": "appoints", "label": "Library trustee 2025-2029", "detail": "Library roster: Salvatore Scarpelli, Trustee 1/1/2025-12/31/2029 (library trustees are mayoral appointments).", "amount": "", "date": "2025-01-01", "authority": "", "records": "25;272", "evidence_url": "https://www.nutleynj.org/library-board-of-trustees", "grade": "A", "note": ""}, {"rel_id": "F07", "layers": "5", "source": "YEVANS", "target": "EVANS", "rel_type": "related_to", "label": "late wife", "detail": "Comm. Evans' official bio: his late wife Yolanda Perrotta Evans, an attorney, served as counsel to the Zoning Board of Adjustment.", "amount": "", "date": "", "authority": "", "records": "474", "evidence_url": "https://www.nutleynj.org/commissioner-thomas-j-evans", "grade": "A", "note": ""}, {"rel_id": "F08", "layers": "5", "source": "ZBA", "target": "YEVANS", "rel_type": "appoints", "label": "board counsel (date not stated)", "detail": "Same bio; the date and appointing vote are not stated.", "amount": "", "date": "", "authority": "", "records": "474", "evidence_url": "https://www.nutleynj.org/commissioner-thomas-j-evans", "grade": "A", "note": ""}, {"rel_id": "F09", "layers": "5", "source": "BOC", "target": "BERRYJR", "rel_type": "decision_benefits", "label": "Res. 245-25: 10 sick days transferred from Sr.", "detail": "Res. 245-25 (Sept 16, 2025 agenda): transfer of ten sick days from David Berry, Sr. (Revenue & Finance) to David Berry, Jr. (Public Works).", "amount": "", "date": "2025-09-16", "authority": "Res. 245-25", "records": "38", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf", "grade": "A", "note": ""}, {"rel_id": "F10", "layers": "5", "source": "BERRYJR", "target": "CONSTR", "rel_type": "related_to", "label": "'Jr.' / 'Sr.' (implied)", "detail": "Kinship is implied by the Sr./Jr. names in Res. 245-25; no document states it.", "amount": "", "date": "", "authority": "", "records": "36;38", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf", "grade": "C", "note": ""}], "events": [{"date": "2015-11", "event": "Thomas Tucci Jr. elected PVSC chairman", "entities": "TTUCCIJR;PVSC", "grade": "C", "evidence_url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/", "records": "139;384"}, {"date": "2016-09-29", "event": "HMH Medical School PILOT begins (to 2046)", "entities": "HMH;ON3", "grade": "A", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf", "records": "153"}, {"date": "2018-12-04", "event": "200 Metro Blvd PILOT begins (to 2053)", "entities": "ON3", "grade": "A", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf", "records": "152"}, {"date": "2019-03-05", "event": "100 Metro Blvd PILOT begins (to 2054)", "entities": "ON3", "grade": "A", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf", "records": "151"}, {"date": "2021-10", "event": "Press lists Thomas Tucci Sr.'s children incl. Mauro and Gerard Tucci", "entities": "TUCCI;GTUCCI", "grade": "C", "evidence_url": "https://essexnewsdaily.com/news/cedar-grove/cedar-grove-playground-renamed-in-honor-of-nutley-mayors-father/", "records": "143"}, {"date": "2022-02-01", "event": "Diamond Spring site declared in need of redevelopment (Res. 50-22)", "entities": "BOC;P35E", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/359.pdf", "records": "247;293"}, {"date": "2022", "event": "One Nutley shared-services agreement (Township-BOE)", "entities": "ONE;BOE", "grade": "A", "evidence_url": "https://www.nutleynj.org/news/post/23287/", "records": "453"}, {"date": "2023-07-06", "event": "Redevelopment agreement with Diamond Spring redeveloper", "entities": "BOC;DSREI", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/359.pdf", "records": "156"}, {"date": "2023-11-16", "event": "Diamond Springs application filed (Grogan 75% / Canella 25%)", "entities": "DSREI;GROGAN;CANELLA", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf", "records": "495;541"}, {"date": "2023-12-19", "event": "Ord. 3539 (repeal of local pay-to-play) introduced by Comm. Evans", "entities": "EVANS;ELEC", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/238.pdf", "records": "170"}, {"date": "2024-01-16", "event": "Ord. 3539 adopted", "entities": "BOC;ELEC", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/238.pdf", "records": "170"}, {"date": "2024-05-06", "event": "NJDOE assigns State Monitor to Nutley schools", "entities": "DOE;BOE", "grade": "A", "evidence_url": "https://www.nutleyschools.org/news/2024-05-07/district-update-may-7th", "records": "144;270"}, {"date": "2024-05-07", "event": "Ord. 3547: Shade Tree appointments vested in Parks Director", "entities": "TUCCI;STC", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/267.pdf", "records": "171"}, {"date": "2024-05-14", "event": "Municipal election; Kelly chosen Mayor May 21", "entities": "BOC", "grade": "A", "evidence_url": "https://www.nutleynj.org/Mayor-John-V-Kelly-III", "records": "1;268"}, {"date": "2024-09-03", "event": "Ord. 3562: Diamond Spring PILOT financial agreement", "entities": "BOC;DSREI", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/359.pdf", "records": "389"}, {"date": "2024-12-17", "event": "Ord. 3575 ($9.8M 777 Bloomfield installment purchase) introduced by Comm. Evans", "entities": "EVANS;L777", "grade": "A", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf", "records": "140"}, {"date": "2025-01-07", "event": "Res. 01-25 authorizes purchase agreement with 777 Nutley / 413 Nutley", "entities": "BOC;L777;L413", "grade": "A", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf", "records": "140;326"}, {"date": "2025-08-27", "event": "Planning Board approves 777-789 Bloomfield subdivision; Gerard Tucci represents owners", "entities": "PB;P777;GTUCCI", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf", "records": "142"}, {"date": "2025-09", "event": "Early Development Center opens at 777 Bloomfield Ave", "entities": "BOE;P777", "grade": "A", "evidence_url": "https://www.nutleynj.org/news/post/23287/", "records": "545"}, {"date": "2025-09-16", "event": "Res. 245-25 sick-day transfer (Berry Sr. to Jr.)", "entities": "BOC;CONSTR;BERRYJR", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf", "records": "38"}, {"date": "2025-12-31", "event": "Res. 389-25: $802k Commission Chambers contract ($502k ARPA)", "entities": "BOC;GARGIULO", "grade": "A", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025.12.31%20Contract%20Awarded%20Gargiulo.pdf", "records": "130;214"}, {"date": "2026-01-27", "event": "Petracco and Evans endorse Brendan Gill for Congress", "entities": "PETRACCO;EVANS;GILL", "grade": "C", "evidence_url": "https://www.insidernj.com/press-release/nutley-commissioners-alphonse-petracco-and-thomas-j-evans-endorse-brendan-gill-for-congress-in-nj-11/", "records": "317"}, {"date": "2026-03-03", "event": "Res. 43-26 (Can-Am to Gerard Tucci, $200) and Res. 58-26 (Gabriele $395k) on Tucci's agenda", "entities": "TUCCI;GTUCCI;GABRIELE", "grade": "A", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf", "records": "143;215"}, {"date": "2026", "event": "2026 budget: BOE lease $220,000; PVSC $5.06M; library tax $2.03M", "entities": "BOE;PVSC;LIB", "grade": "A", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf", "records": "145;139;253"}, {"date": "2026-07-07", "event": "Ord. 3617 Roche Townhome plan (Kelly); Res. 173-26 names Ferraro PW Manager", "entities": "KELLY;DPWASST;ON3", "grade": "A", "evidence_url": "https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf", "records": "149;14"}, {"date": "2026-09-25", "event": "Township FAQ on potential ON3 data center and Prism settlement", "entities": "BOC;PRISM;ON3", "grade": "A", "evidence_url": "https://www.nutleynj.org/news/post/23273/", "records": "387;546"}, {"date": "2026-09-28", "event": "Township release on One Nutley (avoided $70-80M referendum)", "entities": "EVANS;ONE;BOE", "grade": "A", "evidence_url": "https://www.nutleynj.org/news/post/23287/", "records": "368"}], "conflicts": [{"conflict_id": "C01", "claim": "Thomas Tucci Jr. is Comm. Tucci's son", "records": "309;310;316;325;358;363;381;382;414", "files_say": "Calls PVSC chairman Thomas Tucci Jr. the commissioner's son and builds 'father/uncle on PVSC payroll' claims on it.", "sources_show": "The Observer (2015) and Essex News Daily (2021) identify him as the commissioner's brother; spreadsheet #5 and #139 also say brother.", "status": "contradicted", "evidence_url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/"}, {"conflict_id": "C02", "claim": "Mayor Kelly is a PVSC Vice President ($155,000+)", "records": "261;316;358", "files_say": "Mayor Kelly draws a six-figure PVSC salary.", "sources_show": "No source supports it. His Township bio and Norris McLaughlin profile describe an attorney in private practice and Army National Guard officer.", "status": "unsupported", "evidence_url": "https://www.nutleynj.org/Mayor-John-V-Kelly-III"}, {"conflict_id": "C03", "claim": "Mayor Kelly is an Alamo Insurance VP and abstains on its contract", "records": "Word doc #61", "files_say": "Kelly is employed by the Township's insurance broker.", "sources_show": "Not in the spreadsheet; both cited resolution links return 404; official bio and law-firm profile describe other employment.", "status": "unsupported", "evidence_url": "https://norrismclaughlin.com/Attorneys/john-v-kelly-iii/"}, {"conflict_id": "C04", "claim": "Comm. Tucci earned $159,076 as PVSC SVP (now $97,355 pension)", "records": "261;358", "files_say": "Commissioner holds a PVSC executive salary.", "sources_show": "No cited source contains these figures; his official bio lists other career posts and no PVSC role.", "status": "unsupported", "evidence_url": "https://www.nutleynj.org/commissioner-mauro-g-tucci"}, {"conflict_id": "C05", "claim": "Frank Tucci is Comm. Tucci's brother and ZBA Vice Chairman", "records": "303;345;367;Word doc #6", "files_say": "A third Tucci brother sits as Zoning Board vice chair.", "sources_show": "The official ZBA roster lists Daniel Tolve as Vice-Chairman and no Tucci; the 2021 article listing Thomas Tucci Sr.'s children does not include a Frank.", "status": "contradicted", "evidence_url": "https://www.nutleynj.org/zoning-board-of-adjustment"}, {"conflict_id": "C06", "claim": "The 777 Bloomfield sellers were 777 Partners LLC (Frank & Rossa Tucci)", "records": "219;303;345;367", "files_say": "Names 777 Partners LLC (or calls it Gerard Tucci's LLC).", "sources_show": "Ord. 3575 names 777 Nutley, LLC and 413 Nutley, LLC as owners and collective seller.", "status": "contradicted", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf"}, {"conflict_id": "C07", "claim": "Res. 52-26 awarded Gerard Tucci a municipal contract", "records": "327", "files_say": "A second, separate award to Gerard Tucci.", "sources_show": "Res. 52-26 is Inglesino Taylor's Change Order No. 3; the only Gerard Tucci item is Res. 43-26 (surplus vehicle, $200).", "status": "misread", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf"}, {"conflict_id": "C08", "claim": "Comm. Scarpelli employs his son Anthony in DPW", "records": "4;26;Word doc #25", "files_say": "Intra-department hiring of the commissioner's son.", "sources_show": "The commissioner's official bio lists three children: Salvatore, Arielle and Gianna.", "status": "contradicted", "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli"}, {"conflict_id": "C09", "claim": "Comm. Scarpelli holds a $75,551 Essex County DPW job", "records": "318;358", "files_say": "County payroll job tied to a county grant.", "sources_show": "The cited sources do not show it; his bio lists other county roles (former freeholder; mental health advisory board).", "status": "unsupported", "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli"}, {"conflict_id": "C10", "claim": "Comm. Evans is Belleville BOE Business Administrator ($191,920)", "records": "260;358;385;532;538", "files_say": "Outside public payroll job.", "sources_show": "His official bio: full-time commissioner, retired senior partner at PricewaterhouseCoopers. No source supports the Belleville post.", "status": "unsupported", "evidence_url": "https://www.nutleynj.org/commissioner-thomas-j-evans"}, {"conflict_id": "C11", "claim": "ON3 PILOTs bring in $14.81M a year", "records": "260;269;298;310;325;339;348;356;363;365;414;533;537;550", "files_say": "Township keeps $14.81M/yr in ON3 PILOTs.", "sources_show": "The official user-friendly budget (UFB-6) shows $2,962,017 in total 2025 PILOT billings ($2.91M from ON3-related projects); no cached source contains $14.8M and its citation is a dead link.", "status": "contradicted", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf"}, {"conflict_id": "C12", "claim": "Nutley pays PVSC $2,681,500 a year", "records": "252;261;310;358;384;414;532;538", "files_say": "Annual PVSC charge of $2.68M.", "sources_show": "2026 budget: Passaic Valley Sewer Commission $5,064,992.90 (2025: $4,723,463.54).", "status": "contradicted", "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf"}, {"conflict_id": "C13", "claim": "Kathy Rempusheski and Mayor Kelly voted yes on the 777 approval", "records": "31;373;Word doc §13", "files_say": "Both voted to approve.", "sources_show": "Minutes of the Aug 27, 2025 special meeting: both were excused; an alternate sat in for Ms. Rempusheski.", "status": "contradicted", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf"}, {"conflict_id": "C14", "claim": "A salaried Township purchasing agent holds a Class IV Planning Board seat 'unlawfully'", "records": "31;349", "files_say": "Violation of N.J.S.A. 40:55D-23.", "sources_show": "The Planning Board roster confirms the Class IV alternate seat, but the Purchasing Department directory does not list her; her Township employment is unconfirmed, so no violation can be shown.", "status": "unsupported", "evidence_url": "https://www.nutleynj.org/revenue-and-finance-contact-information"}, {"conflict_id": "C15", "claim": "Comm. Tucci abstained on the $9.8M purchase", "records": "140;326;345", "files_say": "Recorded abstention.", "sources_show": "No vote record was located; Ord. 3575's text does not record votes.", "status": "unverified", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf"}, {"conflict_id": "C16", "claim": "The Township 'avoided a referendum' on the $9.8M purchase", "records": "219;348;368", "files_say": "Bond financing used to dodge a vote on the purchase.", "sources_show": "The Township release refers to avoiding a proposed $70-80M middle-school referendum.", "status": "misread", "evidence_url": "https://www.nutleynj.org/news/post/23287/"}, {"conflict_id": "C17", "claim": "777-789 Bloomfield Ave is in Block 3100", "records": "326;367;533", "files_say": "Block 3100, Lots 103-104 / 29.", "sources_show": "Ord. 3575 and PB-25-00008: Block 2304, Lots 17-18.", "status": "contradicted", "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf"}, {"conflict_id": "C18", "claim": "The Diamond Spring site is Block 7100, Lot 1", "records": "541;Word doc §13.2", "files_say": "Block 7100, Lot 1.", "sources_show": "PB-23-00005 and Ord. 3576: Block 7400, Lots 1 and 13.", "status": "contradicted", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf"}, {"conflict_id": "C19", "claim": "The $802k Gargiulo chambers contract was no-bid", "records": "130;214;263;361", "files_say": "No-bid award.", "sources_show": "Contract notice: awarded fair-and-open under N.J.S.A. 19:44A-20.5.", "status": "contradicted", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025.12.31%20Contract%20Awarded%20Gargiulo.pdf"}, {"conflict_id": "C20", "claim": "George Librizzi is the current Tax Assessor", "records": "Word doc #21", "files_say": "Librizzi is assessor.", "sources_show": "Tax Assessor directory lists Edmund B. Brown, CTA; spreadsheet #60 calls Librizzi the former assessor.", "status": "contradicted", "evidence_url": "https://www.nutleynj.org/departments/revenueandfinance/tax-assessors-office-contact-information"}, {"conflict_id": "C21", "claim": "Thomas Tucci Jr. is Cedar Grove's Township Manager in 2026 ($236,267)", "records": "363;381;382", "files_say": "Current Cedar Grove manager.", "sources_show": "Cedar Grove council minutes of June 22, 2026 list 'Township Manager Zichelli'. He was manager in 2015 (Observer).", "status": "contradicted", "evidence_url": "https://cedargrovenj.org/AgendaCenter/ViewFile/Minutes/_06222026-140"}, {"conflict_id": "C22", "claim": "The ON3 settlement is a data center + 266-room hotel + 1,074 apartments", "records": "Word doc §13; 387", "files_say": "Specific approved package.", "sources_show": "Township FAQ (Sept 25, 2026): settlement 'contemplates' a data center or other uses; no data center application has been filed.", "status": "unsupported", "evidence_url": "https://www.nutleynj.org/news/post/23273/"}, {"conflict_id": "C23", "claim": "Fire Chief's son and DPW Superintendent's son work under them", "records": "27;28;34;35", "files_say": "Father-son chains of command.", "sources_show": "Neither son appears in any official directory; the only citation is the researcher's own Google Sheet.", "status": "unsupported", "evidence_url": "https://www.nutleynj.org/departments/PublicSafety/fire-department-contact-information"}, {"conflict_id": "C24", "claim": "Family 'networks' that rest on shared surnames", "records": "29;30;37;40-51;53-55;442", "files_say": "Kinship between employees/board members with the same surname.", "sources_show": "These records state no relationship; their sources are directories that show employment only. Not mapped.", "status": "unsupported", "evidence_url": ""}, {"conflict_id": "C25", "claim": "Cheryl Kozyra is the Planning Board attorney's wife", "records": "95;473", "files_say": "Shade Tree appointee is the PB attorney's spouse.", "sources_show": "No cited source states the relationship.", "status": "unsupported", "evidence_url": "https://www.nutleynj.org/shade-tree-committee"}, {"conflict_id": "C26", "claim": "Township Attorney Jonathan Bruno's own firm got the $15k litigation contract", "records": "107;277", "files_say": "Firm of the salaried Township Attorney.", "sources_show": "The contract to 'The Law Firm of Bruno and Ferraro' is confirmed; no source states that the Township Attorney is a member of that firm.", "status": "unverified", "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Contracts%20Awarded%20Reso%20277-25%20279-25%20280-25%20282-25%20283-25.pdf"}, {"conflict_id": "C27", "claim": "Building Inspector Frank Gabriele is tied to Gabriele Roofing", "records": "46;215;347;542", "files_say": "Inspector's family firm received $395k emergency contract.", "sources_show": "The contract and the inspector's job are both confirmed; no source links the two.", "status": "unverified", "evidence_url": "https://www.nutleynj.org/code-enforcement-contact-information"}, {"conflict_id": "C28", "claim": "Ord. 3566 is a $9.8M bond ordinance", "records": "345;348;367", "files_say": "Bonding for the purchase.", "sources_show": "The cited Ord. 3566 link returns 404 and no cached source describes it; Ord. 3575 describes an installment purchase agreement.", "status": "unverified", "evidence_url": ""}, {"conflict_id": "C29", "claim": "Comm. Scarpelli registered Millennium Strategies as lobbyist (NJELEC Form L-2)", "records": "313;Word doc §13.3", "files_say": "Lobbying registration.", "sources_show": "The cited ELEC 'PDF' is a 212-byte placeholder; the file path suggests a 2009 scan.", "status": "unverified", "evidence_url": ""}, {"conflict_id": "C30", "claim": "The 777 approval was Aug 20, 2025", "records": "142;373;539", "files_say": "Aug 20, 2025 special meeting.", "sources_show": "The minutes are for the special meeting of Wednesday, Aug 27, 2025.", "status": "corrected", "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf"}], "layers": [{"n": 0, "title": "Overview: core structure, money and property", "intro": "The main lines from every layer on one page. Commissioners are drawn together with the department each one runs, as in Nutley's commission form of government.", "rels": ["G24", "G27", "G30", "G31", "G32", "M01", "M02", "M03", "M04", "P01", "P05", "P10", "R01", "R02", "R09", "R10", "F03"]}, {"n": 1, "title": "Layer 1: Governance, reporting lines & appointments", "intro": "Who runs which department, who reports to whom, and who appoints the local boards. Department heads are listed inside their department's box.", "rels": null}, {"n": 2, "title": "Layer 2: Money flows", "intro": "Payments into and out of the Township, with amounts from the 2026 budget, the state user-friendly budget form (UFB-6) and contract notices.", "rels": null}, {"n": 3, "title": "Layer 3: Property & redevelopment chains", "intro": "Who owns each site, and what the Township did about it: purchase, PILOT, approval or litigation. Ownership comes from Planning Board disclosure forms and ordinances.", "rels": null}, {"n": 4, "title": "Layer 4: Regional, county & state links", "intro": "Officials' roles outside Township government, plus state oversight. Commissioners are drawn as individuals here, because these roles are personal.", "rels": null}, {"n": 5, "title": "Layer 5: Family ties where an official decision touched a relative", "intro": "Only documented family relationships where an official decision (purchase, sale, hire, appointment, benefit) affected the relative. Ties resting only on shared surnames are excluded (see the verification report). Rank-and-file employees are shown by job title.", "rels": null}, {"n": 6, "title": "Layer 6: Pay-to-play rules, political roles & contracts awarded without competitive bidding", "intro": "Donation records from NJ ELEC are not yet in the dataset (see campaign-finance-request.md). This layer shows the rule change, the documented political roles, and the non-fair-and-open contracts whose vendors' donations need checking.", "rels": null}, {"n": 7, "title": "Layer 7: Timeline", "intro": "Dated events."}]}</script>
+<script>
+(function () {
+  "use strict";
+  var DATA = JSON.parse(document.getElementById("network-data").textContent);
+  var ENT = new Map(DATA.entities.map(function (e) { return [e.entity_id, e]; }));
+  var ORDER = new Map(DATA.entities.map(function (e, i) { return [e.entity_id, i]; }));
+  var RELS = DATA.relationships;
+  var REL = new Map(RELS.map(function (r) { return [r.rel_id, r]; }));
+  var LAYER_INFO = {};
+  DATA.layers.forEach(function (l) { LAYER_INFO[String(l.n)] = l; });
+  var OVERVIEW = (LAYER_INFO["0"] && LAYER_INFO["0"].rels) || [];
+
+  var LAYERS = [
+    { key: "0", slug: "overview", label: "Overview" },
+    { key: "1", slug: "governance", label: "Governance" },
+    { key: "2", slug: "money", label: "Money" },
+    { key: "3", slug: "property", label: "Property" },
+    { key: "4", slug: "regional", label: "Regional & state" },
+    { key: "5", slug: "family", label: "Family ties" },
+    { key: "6", slug: "pay-to-play", label: "Pay-to-play" },
+    { key: "all", slug: "everything", label: "Everything" }
+  ];
+  var GRADES = [
+    { g: "A", label: "A · official document" },
+    { g: "B", label: "B · pending" },
+    { g: "C", label: "C · press / implied" }
+  ];
+  var GRADE_TEXT = {
+    A: "Confirmed in an official document.",
+    B: "An official record exists, but this specific point is not confirmed in it.",
+    C: "A press report, or strongly implied by official records."
+  };
+  var CAT = {
+    heads: "auth", appoints: "auth", member_of: "auth", reports_to: "auth", serves: "auth", leads: "auth",
+    supervises: "auth", sponsors: "auth", approves: "auth", designates: "auth", chairs: "auth",
+    shared_services: "auth", oversees: "auth", regulates: "auth",
+    pays: "money", contracts_with: "money", transacts: "money",
+    related_to: "family", decision_benefits: "family",
+    owns: "other", occupies: "other", redevelops: "other", designs: "other", appears_before: "other",
+    litigates_settles: "other", endorses: "other"
+  };
+  var CAT_NAME = { auth: "Authority & oversight", money: "Money", family: "Family tie or decision affecting a relative", other: "Ownership & other" };
+  var DIRECTED = new Set(["heads", "appoints", "pays", "contracts_with", "transacts", "owns", "sponsors",
+    "decision_benefits", "oversees", "regulates", "endorses", "chairs", "supervises", "leads", "approves",
+    "designates", "redevelops", "designs", "appears_before", "litigates_settles"]);
+  var COMM = new Set(["KELLY", "EVANS", "PETRACCO", "SCARPELLI", "TUCCI"]);
+  var KIND = { body: "Governing body", department: "Department", board: "Board", committee: "Committee",
+    company: "Company", parcel: "Property", agency: "Agency", government: "Government",
+    organization: "Institution", role: "Employee · title only" };
+  var ROLE_KIND = { "elected official": "Elected", "department head": "Department head",
+    "appointed official": "Official", "regional official": "Regional official",
+    "board member and Township employee": "Board member", "former board counsel": "Former counsel",
+    "private counterparty": "Private party", "county official / congressional candidate": "County official" };
+  var BANDS = [
+    { rows: [0, 1, 2, 3], title: "Tier 1 · Board of Commissioners, departments & officials" },
+    { rows: [4], title: "Tier 2 · Local boards, agencies & professionals" },
+    { rows: [5], title: "Tier 3 · State, county & regional" },
+    { rows: [6], title: "Tier 3 · Commercial & property stakeholders" }
+  ];
+  var NODE_W = 160, NODE_H = 52, COL_W = 182, LANE_GAP = 62, PAD_X = 26, BAND_TOP = 30, BAND_GAP = 16, MAX_PER = 7;
+  var SVGNS = "http://www.w3.org/2000/svg";
+
+  var state = { layer: "0", grades: new Set(["A", "B", "C"]), sel: null, query: "" };
+  try {
+    var saved = localStorage.getItem("nutley-explorer-layer");
+    if (saved && LAYERS.some(function (l) { return l.key === saved; })) state.layer = saved;
+  } catch (e) { /* storage unavailable: use defaults */ }
+  var fromHash = LAYERS.find(function (l) { return "#" + l.slug === location.hash; });
+  if (fromHash) state.layer = fromHash.key;
+
+  function rowOf(id) {
+    var e = ENT.get(id);
+    if (id === "BOC") return 0;
+    if (COMM.has(id)) return 1;
+    if (e.type === "department") return 2;
+    if (e.tier === "1") return 3;
+    if (e.tier === "2") return 4;
+    if (e.tier === "3a") return 5;
+    return 6;
+  }
+  function kindOf(e) { return e.type === "person" ? (ROLE_KIND[e.public_role] || "Person") : (KIND[e.type] || e.type); }
+  function catOf(r) { return CAT[r.rel_type] || "other"; }
+  function name(id) { return ENT.get(id).name; }
+  function layerRels(key) {
+    var rs = key === "0" ? RELS.filter(function (r) { return OVERVIEW.indexOf(r.rel_id) >= 0; })
+      : key === "all" ? RELS.slice()
+      : RELS.filter(function (r) { return r.layers.split("|").indexOf(key) >= 0; });
+    return rs;
+  }
+  function visibleRels() { return layerRels(state.layer).filter(function (r) { return state.grades.has(r.grade); }); }
+  function el(tag, attrs, parent, ns) {
+    var n = ns ? document.createElementNS(SVGNS, tag) : document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === "text") n.textContent = attrs[k]; else n.setAttribute(k, attrs[k]);
+    });
+    if (parent) parent.appendChild(n);
+    return n;
+  }
+  function money(v) {
+    if (!v) return "";
+    var n = Number(v);
+    if (!isFinite(n)) return v;
+    var cents = Math.round(n * 100) % 100 !== 0;
+    return "$" + n.toLocaleString("en-US", { minimumFractionDigits: cents ? 2 : 0, maximumFractionDigits: 2 });
+  }
+  function records(s) { return s ? s.split(";").map(function (x) { return "S#" + x.trim(); }).join(", ") : ""; }
+  function host(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return u; } }
+  function wrap(text, max) {
+    var words = text.split(/\s+/), lines = [""];
+    words.forEach(function (w) {
+      var cur = lines[lines.length - 1];
+      if ((cur + " " + w).trim().length > max && cur) lines.push(w); else lines[lines.length - 1] = (cur + " " + w).trim();
+    });
+    if (lines.length > 2) { lines = lines.slice(0, 2); lines[1] = lines[1].replace(/.{0,2}$/, "") + "…"; }
+    return lines;
+  }
+
+  /* ---------- layout: tier lanes, reserved slots for long lines, barycentre ordering ----------
+     A line that skips a lane gets a narrow reserved slot in every lane it crosses, so it
+     always passes through a gap between boxes and never behind an unrelated one. */
+  var DUMMY_W = 22;
+  function layout(ids, rels) {
+    var byRow = new Map();
+    ids.forEach(function (id) { var r = rowOf(id); if (!byRow.has(r)) byRow.set(r, []); byRow.get(r).push(id); });
+    var rows = Array.from(byRow.keys()).sort(function (a, b) { return a - b; });
+    var lanes = [], laneOf = new Map();
+    rows.forEach(function (r) {
+      var list = byRow.get(r).sort(function (a, b) { return ORDER.get(a) - ORDER.get(b); });
+      var n = Math.ceil(list.length / MAX_PER);
+      for (var j = 0; j < n; j++) {
+        var laneIds = list.filter(function (_, i) { return i % n === j; });
+        laneIds.forEach(function (id) { laneOf.set(id, lanes.length); });
+        lanes.push({ row: r, verts: laneIds.slice() });
+      }
+    });
+    var nb = new Map(ids.map(function (id) { return [id, []]; }));
+    function link(a, b) { nb.get(a).push(b); nb.get(b).push(a); }
+    var chains = new Map();
+    rels.forEach(function (r) {
+      var ls = laneOf.get(r.source), lt = laneOf.get(r.target), step = lt > ls ? 1 : -1, prev = r.source, chain = [];
+      for (var l = ls + step; ls !== lt && l !== lt; l += step) {
+        var d = "~" + r.rel_id + "@" + l;
+        nb.set(d, []); lanes[l].verts.push(d); laneOf.set(d, l); link(prev, d); chain.push(d); prev = d;
+      }
+      link(prev, r.target);
+      chains.set(r.rel_id, chain);
+    });
+    var pos = new Map();
+    function index() { lanes.forEach(function (lane) { lane.verts.forEach(function (v, i) { pos.set(v, (i + 0.5) / lane.verts.length); }); }); }
+    index();
+    for (var sweep = 0; sweep < 12; sweep++) {
+      var order = sweep % 2 ? lanes.slice().reverse() : lanes;
+      order.forEach(function (lane) {
+        var li = lanes.indexOf(lane);
+        var bc = new Map(lane.verts.map(function (v) {
+          var ns = nb.get(v).filter(function (n) { return laneOf.get(n) !== li; });
+          return [v, ns.length ? ns.reduce(function (s, n) { return s + pos.get(n); }, 0) / ns.length : pos.get(v)];
+        }));
+        lane.verts.sort(function (a, b) {
+          return (bc.get(a) - bc.get(b)) || ((ORDER.get(a) || 0) - (ORDER.get(b) || 0)) || (a < b ? -1 : 1);
+        });
+        lane.verts.forEach(function (v, i) { pos.set(v, (i + 0.5) / lane.verts.length); });
+      });
+    }
+    function slot(v) { return v.charAt(0) === "~" ? DUMMY_W : COL_W; }
+    var widest = Math.max.apply(null, lanes.map(function (l) { return l.verts.reduce(function (s, v) { return s + slot(v); }, 0); }));
+    var W = Math.max(940, PAD_X * 2 + widest);
+    var y = 0, xy = new Map(), bands = [], current = null;
+    lanes.forEach(function (lane) {
+      var band = BANDS.find(function (b) { return b.rows.indexOf(lane.row) >= 0; });
+      if (band !== current) {
+        if (current) { bands[bands.length - 1].y2 = y - LANE_GAP + NODE_H + 18; y += BAND_GAP; }
+        bands.push({ title: band.title, y1: y }); current = band; y += BAND_TOP;
+      }
+      var total = lane.verts.reduce(function (s, v) { return s + slot(v); }, 0), acc = 0;
+      var scale = (W - 2 * PAD_X) / total;  // spread the lane across the full width
+      lane.verts.forEach(function (v) {
+        var w = slot(v);
+        xy.set(v, { x: PAD_X + (acc + w / 2) * scale, y: y + NODE_H / 2 });
+        acc += w;
+      });
+      y += NODE_H + LANE_GAP;
+    });
+    if (bands.length) bands[bands.length - 1].y2 = y - LANE_GAP + NODE_H + 18;
+    return { W: W, H: (bands.length ? bands[bands.length - 1].y2 : 200) + 12, xy: xy, bands: bands, chains: chains };
+  }
+
+  function edgePath(r, L, k) {
+    var a = L.xy.get(r.source), b = L.xy.get(r.target), off = k * 10;
+    if (Math.abs(a.y - b.y) < 1) {  // same lane: arc through the gap above it
+      var y0 = a.y - NODE_H / 2, lift = Math.min(LANE_GAP - 14, 30 + Math.abs(b.x - a.x) * 0.06) + off;
+      return "M" + a.x + "," + y0 + " C" + a.x + "," + (y0 - lift) + " " + b.x + "," + (y0 - lift) + " " + b.x + "," + y0;
+    }
+    var down = b.y > a.y, h = NODE_H / 2, pts = [{ x: a.x + off, y: down ? a.y + h : a.y - h }];
+    L.chains.get(r.rel_id).forEach(function (d) {
+      var p = L.xy.get(d);
+      pts.push({ x: p.x + off, y: down ? p.y - h : p.y + h });
+      pts.push({ x: p.x + off, y: down ? p.y + h : p.y - h });
+    });
+    pts.push({ x: b.x + off, y: down ? b.y - h - 2 : b.y + h + 2 });
+    var s = "M" + pts[0].x + "," + pts[0].y;
+    for (var i = 1; i < pts.length; i++) {
+      var p0 = pts[i - 1], p1 = pts[i];
+      if (p0.x === p1.x) { s += " L" + p1.x + "," + p1.y; continue; }
+      var d2 = (p1.y - p0.y) * 0.5;
+      s += " C" + p0.x + "," + (p0.y + d2) + " " + p1.x + "," + (p1.y - d2) + " " + p1.x + "," + p1.y;
+    }
+    return s;
+  }
+
+  /* ---------- rendering ---------- */
+  var map = document.getElementById("map"), tip = document.getElementById("tip");
+  var nodeEls = new Map(), edgeEls = new Map();
+
+  function render() {
+    var rels = visibleRels();
+    var info = LAYER_INFO[state.layer];
+    document.getElementById("layer-title").textContent = state.layer === "all" ? "Everything" : info.title;
+    document.getElementById("layer-intro").textContent = state.layer === "all"
+      ? "Every relationship in the dataset at once. Use a layer for a readable view." : info.intro;
+    map.textContent = "";
+    nodeEls.clear(); edgeEls.clear();
+    if (!rels.length) {
+      el("p", { "class": "empty", text: "No relationships match. Turn an evidence grade back on to see this layer." }, map);
+      renderTable(rels); renderPanel(rels); return;
+    }
+    var ids = [];
+    rels.forEach(function (r) { [r.source, r.target].forEach(function (x) { if (ids.indexOf(x) < 0) ids.push(x); }); });
+    var L = layout(ids, rels);
+    var svg = el("svg", { viewBox: "0 0 " + L.W + " " + L.H, role: "img",
+      "aria-label": "Network map: " + ids.length + " entities and " + rels.length + " relationships" }, map, true);
+    var defs = el("defs", null, svg, true);
+    ["auth", "money", "family", "other"].forEach(function (c) {
+      var m = el("marker", { id: "arr-" + c, viewBox: "0 0 10 10", refX: "9", refY: "5", markerWidth: "7", markerHeight: "7", orient: "auto-start-reverse" }, defs, true);
+      el("path", { d: "M0,0 L10,5 L0,10 z", "class": "mk-" + c }, m, true);
+    });
+    L.bands.forEach(function (b, i) {
+      el("rect", { x: 6, y: b.y1, width: L.W - 12, height: b.y2 - b.y1, rx: 8, "class": "band" + (i % 2 ? " alt" : "") }, svg, true);
+      el("text", { x: 18, y: b.y1 + 19, "class": "band-title", text: b.title }, svg, true);
+    });
+    var gEdges = el("g", null, svg, true), gNodes = el("g", null, svg, true), gLabels = el("g", null, svg, true);
+    var pairCount = new Map();
+    rels.forEach(function (r) {
+      var key = [r.source, r.target].sort().join("|");
+      var k = pairCount.get(key) || 0; pairCount.set(key, k + 1);
+      var c = catOf(r);
+      var d = edgePath(r, L, k);
+      var g = el("g", { "data-rel": r.rel_id }, gEdges, true);
+      var p = el("path", { d: d, "class": "edge c-" + c + " g-" + r.grade }, g, true);
+      if (DIRECTED.has(r.rel_type)) p.setAttribute("marker-end", "url(#arr-" + c + ")");
+      var hit = el("path", { d: d, "class": "hit" }, g, true);
+      hit.addEventListener("mouseenter", function (ev) { showTip(ev, r); });
+      hit.addEventListener("mousemove", function (ev) { moveTip(ev); });
+      hit.addEventListener("mouseleave", hideTip);
+      hit.addEventListener("click", function () { select({ kind: "edge", id: r.rel_id }); });
+      edgeEls.set(r.rel_id, { g: g, path: p, rel: r });
+    });
+    ids.forEach(function (id) {
+      var e = ENT.get(id), p = L.xy.get(id);
+      var g = el("g", { "class": "node", transform: "translate(" + (p.x - NODE_W / 2) + "," + (p.y - NODE_H / 2) + ")",
+        tabindex: "0", role: "button", "aria-label": e.name + ", " + kindOf(e) }, gNodes, true);
+      el("rect", { width: NODE_W, height: NODE_H, rx: e.type === "person" || e.type === "role" ? 16 : 5 }, g, true);
+      el("text", { x: 11, y: 15, "class": "kind", text: kindOf(e) }, g, true);
+      var t = el("text", { x: 11, y: 31, "class": "name" }, g, true);
+      wrap(e.name, 23).forEach(function (line, i) { el("tspan", { x: 11, dy: i ? 14 : 0, text: line }, t, true); });
+      el("title", { text: e.name }, g, true);
+      g.addEventListener("click", function () { select({ kind: "node", id: id }); });
+      g.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select({ kind: "node", id: id }); } });
+      nodeEls.set(id, g);
+    });
+    map._labels = gLabels;
+    applySelection(); renderTable(rels); renderPanel(rels);
+  }
+
+  function applySelection() {
+    var sel = state.sel, q = state.query.trim().toLowerCase();
+    var labels = map._labels; if (labels) labels.textContent = "";
+    var keepNodes = null, keepEdges = null;
+    if (sel && sel.kind === "node" && nodeEls.has(sel.id)) {
+      keepNodes = new Set([sel.id]); keepEdges = new Set();
+      edgeEls.forEach(function (v, id) { if (v.rel.source === sel.id || v.rel.target === sel.id) { keepEdges.add(id); keepNodes.add(v.rel.source); keepNodes.add(v.rel.target); } });
+    } else if (sel && sel.kind === "edge" && edgeEls.has(sel.id)) {
+      var r = edgeEls.get(sel.id).rel; keepEdges = new Set([sel.id]); keepNodes = new Set([r.source, r.target]);
+    }
+    nodeEls.forEach(function (g, id) {
+      g.classList.toggle("faded", !!keepNodes && !keepNodes.has(id));
+      g.classList.toggle("selected", !!sel && sel.kind === "node" && sel.id === id);
+      g.classList.toggle("match", !!q && ENT.get(id).name.toLowerCase().indexOf(q) >= 0);
+    });
+    edgeEls.forEach(function (v, id) {
+      var on = !!keepEdges && keepEdges.has(id);
+      v.g.classList.toggle("faded", !!keepEdges && !on);
+      v.path.classList.toggle("on", on);
+      if (on && labels) {
+        var len = v.path.getTotalLength(), pt = v.path.getPointAtLength(len / 2);
+        el("text", { x: pt.x, y: pt.y - 4, "text-anchor": "middle", "class": "elabel", text: v.rel.label }, labels, true);
+      }
+    });
+  }
+
+  function select(sel) {
+    var same = state.sel && sel && state.sel.kind === sel.kind && state.sel.id === sel.id;
+    state.sel = same ? null : sel;
+    applySelection(); renderPanel(visibleRels());
+  }
+
+  function showTip(ev, r) {
+    tip.textContent = "";
+    el("b", { text: r.label }, tip);
+    el("div", { text: name(r.source) + " → " + name(r.target) }, tip);
+    el("div", { text: "Grade " + r.grade + " · " + CAT_NAME[catOf(r)] }, tip);
+    tip.hidden = false; moveTip(ev);
+  }
+  function moveTip(ev) {
+    var box = document.getElementById("canvas").getBoundingClientRect();
+    var x = ev.clientX - box.left + document.getElementById("canvas").scrollLeft + 14, y = ev.clientY - box.top + 14;
+    tip.style.left = Math.min(x, box.width + document.getElementById("canvas").scrollLeft - 290) + "px";
+    tip.style.top = y + "px";
+  }
+  function hideTip() { tip.hidden = true; }
+
+  /* ---------- side panel ---------- */
+  var panel = document.getElementById("panel");
+  function gradeChip(g, parent) { return el("span", { "class": "grade " + g, title: GRADE_TEXT[g], text: g }, parent); }
+  function relButton(r, from, list) {
+    var li = el("li", null, list), b = el("button", { type: "button" }, li);
+    el("span", { "class": "dot c-" + catOf(r), "aria-hidden": "true" }, b);
+    var other = r.source === from ? r.target : r.source;
+    el("span", { text: r.label + (r.source === from ? " → " : " ← ") + name(other) }, b);
+    gradeChip(r.grade, b);
+    b.addEventListener("click", function () { select({ kind: "edge", id: r.rel_id }); });
+  }
+  function renderPanel(rels) {
+    panel.textContent = "";
+    var sel = state.sel;
+    if (sel && sel.kind === "edge" && REL.has(sel.id)) {
+      var r = REL.get(sel.id);
+      el("div", { "class": "eyebrow", text: CAT_NAME[catOf(r)] + " · " + r.rel_id }, panel);
+      el("h3", { text: r.label }, panel);
+      var parties = el("div", { "class": "parties" }, panel);
+      [r.source, "→", r.target].forEach(function (x) {
+        if (x === "→") { el("span", { text: DIRECTED.has(r.rel_type) ? "→" : "·", "aria-hidden": "true" }, parties); return; }
+        var b = el("button", { type: "button", "class": "linkish", text: name(x) }, parties);
+        b.addEventListener("click", function () { select({ kind: "node", id: x }); });
+      });
+      el("p", { text: r.detail }, panel);
+      var dl = el("dl", null, panel);
+      function row(k, v, mono) { if (!v) return; el("dt", { text: k }, dl); el("dd", { text: v, "class": mono ? "mono" : "" }, dl); }
+      row("Amount", money(r.amount), true); row("Date", r.date, true); row("Authority", r.authority);
+      row("Records", records(r.records), true);
+      el("dt", { text: "Grade" }, dl);
+      var dd = el("dd", null, dl); gradeChip(r.grade, dd); el("span", { text: " " + GRADE_TEXT[r.grade] }, dd);
+      if (r.note) row("Note", r.note);
+      if (r.evidence_url) {
+        el("a", { "class": "source", href: r.evidence_url, target: "_blank", rel: "noopener noreferrer", text: "Open the source document ↗" }, panel);
+        el("div", { "class": "host", text: host(r.evidence_url) }, panel);
+      }
+      return;
+    }
+    if (sel && sel.kind === "node" && ENT.has(sel.id)) {
+      var e = ENT.get(sel.id);
+      el("div", { "class": "eyebrow", text: kindOf(e) }, panel);
+      el("h3", { text: e.name }, panel);
+      el("p", { text: e.description }, panel);
+      var dl2 = el("dl", null, panel);
+      el("dt", { text: "Role" }, dl2); el("dd", { text: e.public_role }, dl2);
+      if (e.records) { el("dt", { text: "Records" }, dl2); el("dd", { "class": "mono", text: records(e.records) }, dl2); }
+      var mine = RELS.filter(function (r) { return r.source === e.entity_id || r.target === e.entity_id; });
+      var shown = mine.filter(function (r) { return rels.indexOf(r) >= 0; });
+      el("div", { "class": "section-title", text: "In this view (" + shown.length + ")" }, panel);
+      var list = el("ul", { "class": "rel-list" }, panel);
+      shown.forEach(function (r) { relButton(r, e.entity_id, list); });
+      var elsewhere = mine.filter(function (r) { return shown.indexOf(r) < 0; });
+      if (elsewhere.length) {
+        el("div", { "class": "section-title", text: "In other layers (" + elsewhere.length + ")" }, panel);
+        var list2 = el("ul", { "class": "rel-list" }, panel);
+        elsewhere.forEach(function (r) { relButton(r, e.entity_id, list2); });
+      }
+      return;
+    }
+    var info = LAYER_INFO[state.layer] || {};
+    el("div", { "class": "eyebrow", text: "About this view" }, panel);
+    el("h3", { text: state.layer === "all" ? "Everything" : (info.title || "") }, panel);
+    var counts = { A: 0, B: 0, C: 0 }, cats = {};
+    rels.forEach(function (r) { counts[r.grade]++; cats[catOf(r)] = (cats[catOf(r)] || 0) + 1; });
+    el("p", { text: rels.length + " relationships shown: " + counts.A + " grade A, " + counts.B + " grade B, " + counts.C + " grade C." }, panel);
+    var list3 = el("ul", { "class": "rel-list" }, panel);
+    Object.keys(CAT_NAME).forEach(function (c) {
+      if (!cats[c]) return;
+      var li = el("li", null, list3), s = el("span", { "class": "parties" }, li);
+      el("span", { "class": "dot c-" + c, "aria-hidden": "true" }, s);
+      el("span", { text: CAT_NAME[c] + ": " + cats[c] }, s);
+    });
+    el("p", { "class": "hint", text: "Select any box to see everything connected to it, or any line to see the document behind it." }, panel);
+  }
+
+  /* ---------- table ---------- */
+  function renderTable(rels) {
+    var body = document.getElementById("rows"); body.textContent = "";
+    rels.forEach(function (r) {
+      var tr = el("tr", null, body);
+      var td = el("td", null, tr), b = el("button", { type: "button", "class": "linkish", text: r.rel_id }, td);
+      b.addEventListener("click", function () {
+        state.sel = { kind: "edge", id: r.rel_id }; applySelection(); renderPanel(visibleRels());
+        document.getElementById("canvas").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      el("td", { text: name(r.source) }, tr);
+      var rel = el("td", null, tr);
+      el("span", { "class": "dot c-" + catOf(r), style: "display:inline-block;margin-right:6px", "aria-hidden": "true" }, rel);
+      el("span", { text: r.label }, rel);
+      el("td", { text: name(r.target) }, tr);
+      gradeChip(r.grade, el("td", null, tr));
+      var src = el("td", null, tr);
+      if (r.evidence_url) el("a", { href: r.evidence_url, target: "_blank", rel: "noopener noreferrer", text: host(r.evidence_url) }, src);
+    });
+  }
+
+  /* ---------- static ledgers ---------- */
+  var ICONS = {
+    contradicted: "M3 3 L13 13 M13 3 L3 13",
+    misread: "M8 3 L8 9 M8 12.5 L8 13",
+    unsupported: "M5.5 5.5 Q5.5 3 8 3 Q10.5 3 10.5 5.5 Q10.5 7.5 8 8.5 L8 10 M8 12.5 L8 13",
+    unverified: "M5.5 5.5 Q5.5 3 8 3 Q10.5 3 10.5 5.5 Q10.5 7.5 8 8.5 L8 10 M8 12.5 L8 13",
+    corrected: "M3 8.5 L6.5 12 L13 4"
+  };
+  function renderClaims() {
+    var order = { contradicted: 0, misread: 1, unsupported: 2, unverified: 3, corrected: 4 };
+    var list = document.getElementById("claims");
+    DATA.conflicts.slice().sort(function (a, b) { return (order[a.status] - order[b.status]) || a.conflict_id.localeCompare(b.conflict_id); })
+      .forEach(function (c) {
+        var li = el("li", null, list), top = el("div", { "class": "top" }, li);
+        var pill = el("span", { "class": "pill s-" + c.status }, top);
+        var ic = el("span", { "class": "ic", "aria-hidden": "true" }, pill);
+        var s = el("svg", { viewBox: "0 0 16 16" }, ic, true); el("path", { d: ICONS[c.status] || ICONS.unverified }, s, true);
+        el("span", { text: c.status }, pill);
+        el("span", { "class": "claim", text: c.claim }, top);
+        var p1 = el("p", null, li); el("b", { text: "The files say: " }, p1); p1.appendChild(document.createTextNode(c.files_say));
+        var p2 = el("p", null, li); el("b", { text: "The sources show: " }, p2); p2.appendChild(document.createTextNode(c.sources_show));
+        var p3 = el("p", { "class": "host" }, li);
+        p3.appendChild(document.createTextNode("Records: " + c.records.split(";").join(", ")));
+        if (c.evidence_url) {
+          p3.appendChild(document.createTextNode(" · "));
+          el("a", { href: c.evidence_url, target: "_blank", rel: "noopener noreferrer", text: host(c.evidence_url) }, p3);
+        }
+      });
+  }
+  function renderTimeline() {
+    var list = document.getElementById("timeline");
+    DATA.events.slice().sort(function (a, b) { return a.date.localeCompare(b.date); }).forEach(function (e) {
+      var li = el("li", null, list);
+      el("span", { "class": "when", text: e.date }, li);
+      var what = el("span", null, li); what.appendChild(document.createTextNode(e.event + " "));
+      if (e.evidence_url) el("a", { href: e.evidence_url, target: "_blank", rel: "noopener noreferrer", "class": "host", text: host(e.evidence_url) }, what);
+      gradeChip(e.grade, li);
+    });
+  }
+  function renderFacts() {
+    var c = { A: 0, B: 0, C: 0 }; RELS.forEach(function (r) { c[r.grade]++; });
+    var facts = document.getElementById("facts");
+    [[RELS.length, "relationships mapped"], [DATA.entities.length, "people, bodies, firms & sites"],
+     [c.A, "confirmed in official documents (A)"], [c.B + c.C, "pending or press-based (B, C)"],
+     [DATA.conflicts.length, "claims that did not hold up"]].forEach(function (f) {
+      var li = el("li", null, facts); el("strong", { text: String(f[0]) }, li); el("span", { text: f[1] }, li);
+    });
+  }
+
+  /* ---------- controls ---------- */
+  function counts(key) { return layerRels(key).length; }
+  function renderControls() {
+    var box = document.getElementById("layers"); box.textContent = "";
+    LAYERS.forEach(function (l) {
+      var b = el("button", { type: "button", "class": "chip", "aria-pressed": String(state.layer === l.key) }, box);
+      b.appendChild(document.createTextNode(l.label));
+      el("span", { "class": "count", text: String(counts(l.key)) }, b);
+      b.addEventListener("click", function () {
+        state.layer = l.key; state.sel = null;
+        try { localStorage.setItem("nutley-explorer-layer", l.key); } catch (e) { /* ignore */ }
+        try { history.replaceState(null, "", "#" + l.slug); } catch (e) { /* ignore */ }
+        renderControls(); render();
+      });
+    });
+    var gbox = document.getElementById("grades"); gbox.textContent = "";
+    GRADES.forEach(function (g) {
+      var on = state.grades.has(g.g);
+      var b = el("button", { type: "button", "class": "chip", role: "checkbox", "aria-checked": String(on), text: g.label }, gbox);
+      b.addEventListener("click", function () {
+        if (on) state.grades.delete(g.g); else state.grades.add(g.g);
+        state.sel = null; renderControls(); render();
+      });
+    });
+  }
+  document.getElementById("q").addEventListener("input", function (ev) {
+    state.query = ev.target.value; applySelection();
+  });
+  document.getElementById("q").addEventListener("keydown", function (ev) {
+    if (ev.key !== "Enter") return;
+    var q = state.query.trim().toLowerCase(); if (!q) return;
+    var hit = DATA.entities.find(function (e) { return e.name.toLowerCase().indexOf(q) >= 0; });
+    if (!hit) return;
+    if (!nodeEls.has(hit.entity_id)) { state.layer = "all"; renderControls(); render(); }
+    state.sel = { kind: "node", id: hit.entity_id }; applySelection(); renderPanel(visibleRels());
+  });
+
+  renderFacts(); renderControls(); render(); renderClaims(); renderTimeline();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+date,event,entities,grade,evidence_url,records
+2015-11,Thomas Tucci Jr. elected PVSC chairman,TTUCCIJR;PVSC,C,https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/,139;384
+2016-09-29,HMH Medical School PILOT begins (to 2046),HMH;ON3,A,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf,153
+2018-12-04,200 Metro Blvd PILOT begins (to 2053),ON3,A,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf,152
+2019-03-05,100 Metro Blvd PILOT begins (to 2054),ON3,A,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf,151
+2021-10,Press lists Thomas Tucci Sr.'s children incl. Mauro and Gerard Tucci,TUCCI;GTUCCI,C,https://essexnewsdaily.com/news/cedar-grove/cedar-grove-playground-renamed-in-honor-of-nutley-mayors-father/,143
+2022-02-01,Diamond Spring site declared in need of redevelopment (Res. 50-22),BOC;P35E,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/359.pdf,247;293
+2022,One Nutley shared-services agreement (Township-BOE),ONE;BOE,A,https://www.nutleynj.org/news/post/23287/,453
+2023-07-06,Redevelopment agreement with Diamond Spring redeveloper,BOC;DSREI,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/359.pdf,156
+2023-11-16,Diamond Springs application filed (Grogan 75% / Canella 25%),DSREI;GROGAN;CANELLA,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf,495;541
+2023-12-19,Ord. 3539 (repeal of local pay-to-play) introduced by Comm. Evans,EVANS;ELEC,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/238.pdf,170
+2024-01-16,Ord. 3539 adopted,BOC;ELEC,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/238.pdf,170
+2024-05-06,NJDOE assigns State Monitor to Nutley schools,DOE;BOE,A,https://www.nutleyschools.org/news/2024-05-07/district-update-may-7th,144;270
+2024-05-07,Ord. 3547: Shade Tree appointments vested in Parks Director,TUCCI;STC,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/267.pdf,171
+2024-05-14,Municipal election; Kelly chosen Mayor May 21,BOC,A,https://www.nutleynj.org/Mayor-John-V-Kelly-III,1;268
+2024-09-03,Ord. 3562: Diamond Spring PILOT financial agreement,BOC;DSREI,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/359.pdf,389
+2024-12-17,Ord. 3575 ($9.8M 777 Bloomfield installment purchase) introduced by Comm. Evans,EVANS;L777,A,https://ecode360.com/NU0665/document/753129268.pdf,140
+2025-01-07,Res. 01-25 authorizes purchase agreement with 777 Nutley / 413 Nutley,BOC;L777;L413,A,https://ecode360.com/NU0665/document/753129268.pdf,140;326
+2025-08-27,Planning Board approves 777-789 Bloomfield subdivision; Gerard Tucci represents owners,PB;P777;GTUCCI,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf,142
+2025-09,Early Development Center opens at 777 Bloomfield Ave,BOE;P777,A,https://www.nutleynj.org/news/post/23287/,545
+2025-09-16,Res. 245-25 sick-day transfer (Berry Sr. to Jr.),BOC;CONSTR;BERRYJR,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf,38
+2025-12-31,Res. 389-25: $802k Commission Chambers contract ($502k ARPA),BOC;GARGIULO,A,https://www.nutleynj.org/media/Public%20Notices/2025/2025.12.31%20Contract%20Awarded%20Gargiulo.pdf,130;214
+2026-01-27,Petracco and Evans endorse Brendan Gill for Congress,PETRACCO;EVANS;GILL,C,https://www.insidernj.com/press-release/nutley-commissioners-alphonse-petracco-and-thomas-j-evans-endorse-brendan-gill-for-congress-in-nj-11/,317
+2026-03-03,"Res. 43-26 (Can-Am to Gerard Tucci, $200) and Res. 58-26 (Gabriele $395k) on Tucci's agenda",TUCCI;GTUCCI;GABRIELE,A,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf,143;215
+2026,"2026 budget: BOE lease $220,000; PVSC $5.06M; library tax $2.03M",BOE;PVSC;LIB,A,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf,145;139;253
+2026-07-07,Ord. 3617 Roche Townhome plan (Kelly); Res. 173-26 names Ferraro PW Manager,KELLY;DPWASST;ON3,A,https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf,149;14
+2026-09-25,Township FAQ on potential ON3 data center and Prism settlement,BOC;PRISM;ON3,A,https://www.nutleynj.org/news/post/23273/,387;546
+2026-09-28,Township release on One Nutley (avoided $70-80M referendum),EVANS;ONE;BOE,A,https://www.nutleynj.org/news/post/23287/,368

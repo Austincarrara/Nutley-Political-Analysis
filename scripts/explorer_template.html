@@ -1,0 +1,830 @@
+<title>Nutley Connection Explorer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..800&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap">
+<style>
+/* Layout: a civic-records ledger. Controls rail on top, the tiered map with a
+   source panel beside it, then the ledgers (relationships, claims that failed,
+   timeline). Colour is reserved for the data; the interface stays ink on paper. */
+:root {
+  --paper: #f3f5f6;
+  --surface: #fcfcfb;
+  --ink: #12161b;
+  --ink-2: #48505a;
+  --muted: #6f7782;
+  --rule: #d8dde2;
+  --rule-strong: #b9c0c8;
+  --band-a: #e9eef2;
+  --band-b: #f6f8f9;
+  --accent: #1d3b5c;
+  --accent-ink: #ffffff;
+  --focus: #2a78d6;
+  --halo: #fcfcfb;
+  --auth: #2a78d6;
+  --money: #eb6834;
+  --family: #1baf7a;
+  --other: #898781;
+  --st-critical: #d03b3b;
+  --st-serious: #ec835a;
+  --st-warning: #fab219;
+  --st-good: #0ca30c;
+  --font-display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: clamp(1.9rem, 1.3rem + 2.4vw, 2.9rem);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0e1114; --surface: #1a1a19; --ink: #eef0f2; --ink-2: #c3c7cc; --muted: #959ca4;
+    --rule: #2c3136; --rule-strong: #454c54; --band-a: #161a1e; --band-b: #111417;
+    --accent: #a9c2e0; --accent-ink: #0e1114; --focus: #3987e5; --halo: #1a1a19;
+    --auth: #3987e5; --money: #d95926; --family: #199e70; --other: #8a8e93;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0e1114; --surface: #1a1a19; --ink: #eef0f2; --ink-2: #c3c7cc; --muted: #959ca4;
+  --rule: #2c3136; --rule-strong: #454c54; --band-a: #161a1e; --band-b: #111417;
+  --accent: #a9c2e0; --accent-ink: #0e1114; --focus: #3987e5; --halo: #1a1a19;
+  --auth: #3987e5; --money: #d95926; --family: #199e70; --other: #8a8e93;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.55;
+}
+.wrap {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+a { color: var(--ink); text-underline-offset: 3px; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; }
+
+/* ---------- header ---------- */
+header.page { padding-block: 28px 18px; border-bottom: 1px solid var(--rule); background: var(--surface); }
+.eyebrow {
+  font-family: var(--font-data); font-size: var(--step--1); letter-spacing: 0.04em;
+  color: var(--muted); text-transform: uppercase;
+}
+header.page h1 {
+  font-size: var(--step-3); font-weight: 800; font-stretch: 72%; line-height: 1.02;
+  letter-spacing: -0.01em; margin-top: 6px;
+}
+.lede { max-width: 68ch; color: var(--ink-2); margin: 10px 0 0; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 16px 0 0; padding: 0; list-style: none; }
+.facts li { display: flex; align-items: baseline; gap: 7px; }
+.facts strong { font-family: var(--font-data); font-weight: 500; font-variant-numeric: tabular-nums; font-size: var(--step-1); }
+.facts span { color: var(--ink-2); font-size: var(--step--1); }
+
+/* ---------- controls ---------- */
+.controls { padding-block: 14px; display: grid; gap: 10px; }
+.control-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.control-label {
+  font-family: var(--font-data); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--muted); min-width: 64px;
+}
+.chip {
+  font: 500 var(--step--1)/1 var(--font-body); color: var(--ink); background: var(--surface);
+  border: 1px solid var(--rule-strong); border-radius: 999px; padding: 7px 12px; cursor: pointer;
+}
+.chip:hover { border-color: var(--ink-2); }
+.chip[aria-pressed="true"], .chip[aria-checked="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.chip .count { font-family: var(--font-data); opacity: .75; margin-left: 4px; font-variant-numeric: tabular-nums; }
+.search { position: relative; flex: 1 1 220px; max-width: 340px; }
+.search input {
+  width: 100%; box-sizing: border-box; font: inherit; font-size: var(--step--1);
+  padding: 8px 12px; border-radius: 8px; border: 1px solid var(--rule-strong);
+  background: var(--surface); color: var(--ink);
+}
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: var(--step--1); color: var(--ink-2); }
+.legend .key { display: inline-flex; align-items: center; gap: 7px; }
+.legend svg { flex: none; }
+.sw-line { stroke-width: 2.5; fill: none; }
+.k-auth { stroke: var(--auth); } .k-money { stroke: var(--money); } .k-family { stroke: var(--family); } .k-other { stroke: var(--other); }
+.k-ink { stroke: var(--ink-2); }
+
+/* ---------- map + panel ---------- */
+.explore { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; align-items: start; padding-bottom: 28px; }
+.canvas {
+  position: relative; background: var(--surface); border: 1px solid var(--rule);
+  border-radius: 10px; overflow-x: auto; min-width: 0;
+}
+.canvas svg { display: block; width: max(100%, 940px); height: auto; }
+.layer-head { padding: 14px 16px 0; }
+.layer-head h2 { font-size: var(--step-2); font-weight: 700; font-stretch: 80%; }
+.layer-head p { margin: 4px 0 0; color: var(--ink-2); max-width: 78ch; font-size: var(--step--1); }
+.empty { padding: 40px 16px; color: var(--ink-2); }
+
+.band { fill: var(--band-a); }
+.band.alt { fill: var(--band-b); }
+.band-title { font: 600 10.5px var(--font-data); letter-spacing: .08em; text-transform: uppercase; fill: var(--muted); }
+.node { cursor: pointer; }
+.node rect { fill: var(--surface); stroke: var(--rule-strong); stroke-width: 1; }
+.node .kind { font: 500 9.5px var(--font-data); letter-spacing: .05em; text-transform: uppercase; fill: var(--muted); }
+.node .name { font: 600 12px var(--font-body); fill: var(--ink); }
+.node:hover rect { stroke: var(--ink-2); }
+.node.match rect { stroke: var(--focus); stroke-width: 2; }
+.node.selected rect { stroke: var(--ink); stroke-width: 2.25; }
+.node:focus-visible { outline: none; }
+.node:focus-visible rect { stroke: var(--focus); stroke-width: 2.5; }
+.edge { fill: none; stroke-width: 2; }
+.edge.c-auth { stroke: var(--auth); } .edge.c-money { stroke: var(--money); }
+.edge.c-family { stroke: var(--family); } .edge.c-other { stroke: var(--other); }
+.edge.g-C { stroke-dasharray: 6 5; }
+.edge.on { stroke-width: 3.25; }
+.hit { fill: none; stroke: transparent; stroke-width: 14; cursor: pointer; }
+.mk-auth { fill: var(--auth); } .mk-money { fill: var(--money); } .mk-family { fill: var(--family); } .mk-other { fill: var(--other); }
+.faded { opacity: .13; }
+.elabel { font: 500 10.5px var(--font-body); fill: var(--ink); paint-order: stroke; stroke: var(--halo); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) { .node, .edge, .hit { transition: opacity .18s ease; } }
+
+.tip {
+  position: absolute; z-index: 3; pointer-events: none; max-width: 280px;
+  background: var(--ink); color: var(--paper); border-radius: 6px; padding: 7px 9px;
+  font-size: var(--step--1); line-height: 1.35; box-shadow: 0 4px 14px rgba(0,0,0,.18);
+}
+.tip b { font-weight: 600; }
+
+aside.panel {
+  position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px);
+  background: var(--surface); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 16px; display: grid; gap: 12px; min-width: 0; max-height: calc(100vh - 32px); overflow: auto;
+}
+.panel h3 { font-size: var(--step-1); font-weight: 700; line-height: 1.25; }
+.panel p { margin: 0; color: var(--ink-2); font-size: var(--step--1); }
+.panel .hint { color: var(--muted); }
+.panel dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; margin: 0; font-size: var(--step--1); }
+.panel dt { color: var(--muted); }
+.panel dd { margin: 0; overflow-wrap: anywhere; }
+.mono { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+.parties { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: var(--step--1); }
+.linkish {
+  font: inherit; color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer;
+  text-decoration: underline; text-underline-offset: 3px; text-align: left;
+}
+.source {
+  display: inline-flex; align-items: center; gap: 8px; justify-self: start;
+  font: 600 var(--step--1) var(--font-body); color: var(--accent-ink); background: var(--accent);
+  border-radius: 8px; padding: 8px 12px; text-decoration: none;
+}
+.source:hover { color: var(--accent-ink); opacity: .92; }
+.host { font-family: var(--font-data); font-size: 0.75rem; color: var(--muted); overflow-wrap: anywhere; }
+.grade {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 1.5em; height: 1.5em;
+  font: 600 0.72rem var(--font-data); border-radius: 4px; padding: 0 4px; box-sizing: border-box;
+  color: var(--ink); border: 1.5px solid var(--ink-2);
+}
+.grade.A { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.grade.C { border-style: dashed; }
+.rel-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.rel-list button {
+  width: 100%; display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 8px; align-items: center;
+  font: inherit; font-size: var(--step--1); text-align: left; color: var(--ink);
+  background: none; border: 0; border-radius: 6px; padding: 6px 6px; cursor: pointer;
+}
+.rel-list button:hover { background: var(--band-a); }
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.dot.c-auth { background: var(--auth); } .dot.c-money { background: var(--money); }
+.dot.c-family { background: var(--family); } .dot.c-other { background: var(--other); }
+.section-title { font-size: var(--step-1); font-weight: 700; margin-top: 4px; }
+
+/* ---------- ledgers ---------- */
+section.ledger { padding-block: 26px; border-top: 1px solid var(--rule); }
+section.ledger > h2 { font-size: var(--step-2); font-weight: 700; font-stretch: 80%; }
+section.ledger > p { color: var(--ink-2); max-width: 72ch; margin: 6px 0 14px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: var(--step--1); }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 600 0.72rem var(--font-data); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); background: var(--band-b); position: sticky; top: 0; }
+tbody tr:hover { background: var(--band-a); }
+td .linkish { font-family: var(--font-data); }
+.claims { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.claims li { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; min-width: 0; }
+.claims .top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.claims .claim { font-weight: 600; }
+.claims p { margin: 0; font-size: var(--step--1); color: var(--ink-2); max-width: 90ch; }
+.claims p b { color: var(--ink); font-weight: 600; }
+.pill {
+  display: inline-flex; align-items: center; gap: 6px; font: 600 0.72rem var(--font-data); text-transform: uppercase;
+  letter-spacing: .05em; border-radius: 999px; padding: 3px 9px 3px 4px; color: var(--ink); background: var(--band-a);
+}
+.pill .ic { width: 16px; height: 16px; border-radius: 50%; display: inline-grid; place-items: center; }
+.pill .ic svg { width: 10px; height: 10px; stroke: var(--surface); stroke-width: 2.4; fill: none; }
+.s-contradicted .ic { background: var(--st-critical); }
+.s-misread .ic, .s-unsupported .ic { background: var(--st-serious); }
+.s-unverified .ic { background: var(--st-warning); }
+.s-corrected .ic { background: var(--st-good); }
+.tl { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-left: 2px solid var(--rule-strong); }
+.tl li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: 4px 14px; padding: 8px 0 8px 14px; position: relative; font-size: var(--step--1); }
+.tl li::before { content: ""; position: absolute; left: -6px; top: 14px; width: 10px; height: 10px; border-radius: 50%; background: var(--surface); border: 2px solid var(--ink-2); }
+.tl .when { font-family: var(--font-data); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+footer.page { padding-block: 22px 40px; border-top: 1px solid var(--rule); color: var(--muted); font-size: var(--step--1); }
+footer.page p { max-width: 90ch; margin: 0 0 6px; }
+
+@media (max-width: 960px) {
+  .explore { grid-template-columns: minmax(0, 1fr); }
+  aside.panel { position: static; max-height: none; }
+}
+@media (max-width: 560px) {
+  .tl li { grid-template-columns: minmax(0, 1fr) auto; }
+  .tl .when { grid-column: 1 / -1; }
+  .control-label { min-width: 0; width: 100%; }
+}
+</style>
+
+<header class="page">
+  <div class="wrap">
+    <div class="eyebrow">Township of Nutley · Essex County, NJ · Walsh Act commission government</div>
+    <h1>Nutley Connection Explorer</h1>
+    <p class="lede">Every line on this map is tied to the document that supports it. Pick a layer, then select any box or line to read the evidence. Claims from the research files that did not hold up are listed at the bottom, not drawn.</p>
+    <ul class="facts" id="facts"></ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="control-row" role="group" aria-label="Map layer">
+      <span class="control-label">Layer</span>
+      <div class="control-row" id="layers"></div>
+    </div>
+    <div class="control-row">
+      <span class="control-label">Evidence</span>
+      <div class="control-row" id="grades" role="group" aria-label="Evidence grades shown"></div>
+      <label class="search" for="q"><span class="control-label" hidden>Find</span>
+        <input id="q" type="search" placeholder="Find a person, board, company or site" autocomplete="off">
+      </label>
+    </div>
+    <div class="legend" aria-label="How to read the lines">
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-auth" x1="1" y1="5" x2="27" y2="5"/></svg>Authority, appointments &amp; oversight</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-money" x1="1" y1="5" x2="27" y2="5"/></svg>Money</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-family" x1="1" y1="5" x2="27" y2="5"/></svg>Family ties &amp; decisions affecting relatives</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-other" x1="1" y1="5" x2="27" y2="5"/></svg>Ownership &amp; other</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-ink" x1="1" y1="5" x2="27" y2="5"/></svg>Solid: grade A or B</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line class="sw-line k-ink" x1="1" y1="5" x2="27" y2="5" stroke-dasharray="6 5"/></svg>Dashed: grade C (press, or implied)</span>
+    </div>
+  </div>
+
+  <div class="explore">
+    <div class="canvas" id="canvas">
+      <div class="layer-head"><h2 id="layer-title"></h2><p id="layer-intro"></p></div>
+      <div id="map"></div>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+</div>
+
+<section class="ledger">
+  <div class="wrap">
+    <h2>Relationships in this view</h2>
+    <p>The same lines as the map, as a table. Select an ID to show it on the map. Record numbers (S#) are the 550-record spreadsheet's.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>ID</th><th>From</th><th>Relationship</th><th>To</th><th>Grade</th><th>Source</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="ledger">
+  <div class="wrap">
+    <h2>Claims that did not hold up</h2>
+    <p>These appear in the research files but are contradicted by, or missing from, the documents they cite. None of them is drawn on the map.</p>
+    <ol class="claims" id="claims"></ol>
+  </div>
+</section>
+
+<section class="ledger">
+  <div class="wrap">
+    <h2>Timeline</h2>
+    <p>Dated events from official records (grade A) and press reports (grade C), in order.</p>
+    <ol class="tl" id="timeline"></ol>
+  </div>
+</section>
+
+<footer class="page">
+  <div class="wrap">
+    <p>Built from the investigation's 550-record spreadsheet and the documents it cites, checked October 16, 2026. Officials, board members, vendors and parties to Township deals are named; rank-and-file employees appear by job title.</p>
+    <p>Grades: A, confirmed in an official document. B, an official record exists but the specific point is not confirmed. C, a press report, or strongly implied by official records. Campaign donations from NJ ELEC are not yet included.</p>
+  </div>
+</footer>
+
+<script id="network-data" type="application/json">__NETWORK_JSON__</script>
+<script>
+(function () {
+  "use strict";
+  var DATA = JSON.parse(document.getElementById("network-data").textContent);
+  var ENT = new Map(DATA.entities.map(function (e) { return [e.entity_id, e]; }));
+  var ORDER = new Map(DATA.entities.map(function (e, i) { return [e.entity_id, i]; }));
+  var RELS = DATA.relationships;
+  var REL = new Map(RELS.map(function (r) { return [r.rel_id, r]; }));
+  var LAYER_INFO = {};
+  DATA.layers.forEach(function (l) { LAYER_INFO[String(l.n)] = l; });
+  var OVERVIEW = (LAYER_INFO["0"] && LAYER_INFO["0"].rels) || [];
+
+  var LAYERS = [
+    { key: "0", slug: "overview", label: "Overview" },
+    { key: "1", slug: "governance", label: "Governance" },
+    { key: "2", slug: "money", label: "Money" },
+    { key: "3", slug: "property", label: "Property" },
+    { key: "4", slug: "regional", label: "Regional & state" },
+    { key: "5", slug: "family", label: "Family ties" },
+    { key: "6", slug: "pay-to-play", label: "Pay-to-play" },
+    { key: "all", slug: "everything", label: "Everything" }
+  ];
+  var GRADES = [
+    { g: "A", label: "A · official document" },
+    { g: "B", label: "B · pending" },
+    { g: "C", label: "C · press / implied" }
+  ];
+  var GRADE_TEXT = {
+    A: "Confirmed in an official document.",
+    B: "An official record exists, but this specific point is not confirmed in it.",
+    C: "A press report, or strongly implied by official records."
+  };
+  var CAT = {
+    heads: "auth", appoints: "auth", member_of: "auth", reports_to: "auth", serves: "auth", leads: "auth",
+    supervises: "auth", sponsors: "auth", approves: "auth", designates: "auth", chairs: "auth",
+    shared_services: "auth", oversees: "auth", regulates: "auth",
+    pays: "money", contracts_with: "money", transacts: "money",
+    related_to: "family", decision_benefits: "family",
+    owns: "other", occupies: "other", redevelops: "other", designs: "other", appears_before: "other",
+    litigates_settles: "other", endorses: "other"
+  };
+  var CAT_NAME = { auth: "Authority & oversight", money: "Money", family: "Family tie or decision affecting a relative", other: "Ownership & other" };
+  var DIRECTED = new Set(["heads", "appoints", "pays", "contracts_with", "transacts", "owns", "sponsors",
+    "decision_benefits", "oversees", "regulates", "endorses", "chairs", "supervises", "leads", "approves",
+    "designates", "redevelops", "designs", "appears_before", "litigates_settles"]);
+  var COMM = new Set(["KELLY", "EVANS", "PETRACCO", "SCARPELLI", "TUCCI"]);
+  var KIND = { body: "Governing body", department: "Department", board: "Board", committee: "Committee",
+    company: "Company", parcel: "Property", agency: "Agency", government: "Government",
+    organization: "Institution", role: "Employee · title only" };
+  var ROLE_KIND = { "elected official": "Elected", "department head": "Department head",
+    "appointed official": "Official", "regional official": "Regional official",
+    "board member and Township employee": "Board member", "former board counsel": "Former counsel",
+    "private counterparty": "Private party", "county official / congressional candidate": "County official" };
+  var BANDS = [
+    { rows: [0, 1, 2, 3], title: "Tier 1 · Board of Commissioners, departments & officials" },
+    { rows: [4], title: "Tier 2 · Local boards, agencies & professionals" },
+    { rows: [5], title: "Tier 3 · State, county & regional" },
+    { rows: [6], title: "Tier 3 · Commercial & property stakeholders" }
+  ];
+  var NODE_W = 160, NODE_H = 52, COL_W = 182, LANE_GAP = 62, PAD_X = 26, BAND_TOP = 30, BAND_GAP = 16, MAX_PER = 7;
+  var SVGNS = "http://www.w3.org/2000/svg";
+
+  var state = { layer: "0", grades: new Set(["A", "B", "C"]), sel: null, query: "" };
+  try {
+    var saved = localStorage.getItem("nutley-explorer-layer");
+    if (saved && LAYERS.some(function (l) { return l.key === saved; })) state.layer = saved;
+  } catch (e) { /* storage unavailable: use defaults */ }
+  var fromHash = LAYERS.find(function (l) { return "#" + l.slug === location.hash; });
+  if (fromHash) state.layer = fromHash.key;
+
+  function rowOf(id) {
+    var e = ENT.get(id);
+    if (id === "BOC") return 0;
+    if (COMM.has(id)) return 1;
+    if (e.type === "department") return 2;
+    if (e.tier === "1") return 3;
+    if (e.tier === "2") return 4;
+    if (e.tier === "3a") return 5;
+    return 6;
+  }
+  function kindOf(e) { return e.type === "person" ? (ROLE_KIND[e.public_role] || "Person") : (KIND[e.type] || e.type); }
+  function catOf(r) { return CAT[r.rel_type] || "other"; }
+  function name(id) { return ENT.get(id).name; }
+  function layerRels(key) {
+    var rs = key === "0" ? RELS.filter(function (r) { return OVERVIEW.indexOf(r.rel_id) >= 0; })
+      : key === "all" ? RELS.slice()
+      : RELS.filter(function (r) { return r.layers.split("|").indexOf(key) >= 0; });
+    return rs;
+  }
+  function visibleRels() { return layerRels(state.layer).filter(function (r) { return state.grades.has(r.grade); }); }
+  function el(tag, attrs, parent, ns) {
+    var n = ns ? document.createElementNS(SVGNS, tag) : document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === "text") n.textContent = attrs[k]; else n.setAttribute(k, attrs[k]);
+    });
+    if (parent) parent.appendChild(n);
+    return n;
+  }
+  function money(v) {
+    if (!v) return "";
+    var n = Number(v);
+    if (!isFinite(n)) return v;
+    var cents = Math.round(n * 100) % 100 !== 0;
+    return "$" + n.toLocaleString("en-US", { minimumFractionDigits: cents ? 2 : 0, maximumFractionDigits: 2 });
+  }
+  function records(s) { return s ? s.split(";").map(function (x) { return "S#" + x.trim(); }).join(", ") : ""; }
+  function host(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return u; } }
+  function wrap(text, max) {
+    var words = text.split(/\s+/), lines = [""];
+    words.forEach(function (w) {
+      var cur = lines[lines.length - 1];
+      if ((cur + " " + w).trim().length > max && cur) lines.push(w); else lines[lines.length - 1] = (cur + " " + w).trim();
+    });
+    if (lines.length > 2) { lines = lines.slice(0, 2); lines[1] = lines[1].replace(/.{0,2}$/, "") + "…"; }
+    return lines;
+  }
+
+  /* ---------- layout: tier lanes, reserved slots for long lines, barycentre ordering ----------
+     A line that skips a lane gets a narrow reserved slot in every lane it crosses, so it
+     always passes through a gap between boxes and never behind an unrelated one. */
+  var DUMMY_W = 22;
+  function layout(ids, rels) {
+    var byRow = new Map();
+    ids.forEach(function (id) { var r = rowOf(id); if (!byRow.has(r)) byRow.set(r, []); byRow.get(r).push(id); });
+    var rows = Array.from(byRow.keys()).sort(function (a, b) { return a - b; });
+    var lanes = [], laneOf = new Map();
+    rows.forEach(function (r) {
+      var list = byRow.get(r).sort(function (a, b) { return ORDER.get(a) - ORDER.get(b); });
+      var n = Math.ceil(list.length / MAX_PER);
+      for (var j = 0; j < n; j++) {
+        var laneIds = list.filter(function (_, i) { return i % n === j; });
+        laneIds.forEach(function (id) { laneOf.set(id, lanes.length); });
+        lanes.push({ row: r, verts: laneIds.slice() });
+      }
+    });
+    var nb = new Map(ids.map(function (id) { return [id, []]; }));
+    function link(a, b) { nb.get(a).push(b); nb.get(b).push(a); }
+    var chains = new Map();
+    rels.forEach(function (r) {
+      var ls = laneOf.get(r.source), lt = laneOf.get(r.target), step = lt > ls ? 1 : -1, prev = r.source, chain = [];
+      for (var l = ls + step; ls !== lt && l !== lt; l += step) {
+        var d = "~" + r.rel_id + "@" + l;
+        nb.set(d, []); lanes[l].verts.push(d); laneOf.set(d, l); link(prev, d); chain.push(d); prev = d;
+      }
+      link(prev, r.target);
+      chains.set(r.rel_id, chain);
+    });
+    var pos = new Map();
+    function index() { lanes.forEach(function (lane) { lane.verts.forEach(function (v, i) { pos.set(v, (i + 0.5) / lane.verts.length); }); }); }
+    index();
+    for (var sweep = 0; sweep < 12; sweep++) {
+      var order = sweep % 2 ? lanes.slice().reverse() : lanes;
+      order.forEach(function (lane) {
+        var li = lanes.indexOf(lane);
+        var bc = new Map(lane.verts.map(function (v) {
+          var ns = nb.get(v).filter(function (n) { return laneOf.get(n) !== li; });
+          return [v, ns.length ? ns.reduce(function (s, n) { return s + pos.get(n); }, 0) / ns.length : pos.get(v)];
+        }));
+        lane.verts.sort(function (a, b) {
+          return (bc.get(a) - bc.get(b)) || ((ORDER.get(a) || 0) - (ORDER.get(b) || 0)) || (a < b ? -1 : 1);
+        });
+        lane.verts.forEach(function (v, i) { pos.set(v, (i + 0.5) / lane.verts.length); });
+      });
+    }
+    function slot(v) { return v.charAt(0) === "~" ? DUMMY_W : COL_W; }
+    var widest = Math.max.apply(null, lanes.map(function (l) { return l.verts.reduce(function (s, v) { return s + slot(v); }, 0); }));
+    var W = Math.max(940, PAD_X * 2 + widest);
+    var y = 0, xy = new Map(), bands = [], current = null;
+    lanes.forEach(function (lane) {
+      var band = BANDS.find(function (b) { return b.rows.indexOf(lane.row) >= 0; });
+      if (band !== current) {
+        if (current) { bands[bands.length - 1].y2 = y - LANE_GAP + NODE_H + 18; y += BAND_GAP; }
+        bands.push({ title: band.title, y1: y }); current = band; y += BAND_TOP;
+      }
+      var total = lane.verts.reduce(function (s, v) { return s + slot(v); }, 0), acc = 0;
+      var scale = (W - 2 * PAD_X) / total;  // spread the lane across the full width
+      lane.verts.forEach(function (v) {
+        var w = slot(v);
+        xy.set(v, { x: PAD_X + (acc + w / 2) * scale, y: y + NODE_H / 2 });
+        acc += w;
+      });
+      y += NODE_H + LANE_GAP;
+    });
+    if (bands.length) bands[bands.length - 1].y2 = y - LANE_GAP + NODE_H + 18;
+    return { W: W, H: (bands.length ? bands[bands.length - 1].y2 : 200) + 12, xy: xy, bands: bands, chains: chains };
+  }
+
+  function edgePath(r, L, k) {
+    var a = L.xy.get(r.source), b = L.xy.get(r.target), off = k * 10;
+    if (Math.abs(a.y - b.y) < 1) {  // same lane: arc through the gap above it
+      var y0 = a.y - NODE_H / 2, lift = Math.min(LANE_GAP - 14, 30 + Math.abs(b.x - a.x) * 0.06) + off;
+      return "M" + a.x + "," + y0 + " C" + a.x + "," + (y0 - lift) + " " + b.x + "," + (y0 - lift) + " " + b.x + "," + y0;
+    }
+    var down = b.y > a.y, h = NODE_H / 2, pts = [{ x: a.x + off, y: down ? a.y + h : a.y - h }];
+    L.chains.get(r.rel_id).forEach(function (d) {
+      var p = L.xy.get(d);
+      pts.push({ x: p.x + off, y: down ? p.y - h : p.y + h });
+      pts.push({ x: p.x + off, y: down ? p.y + h : p.y - h });
+    });
+    pts.push({ x: b.x + off, y: down ? b.y - h - 2 : b.y + h + 2 });
+    var s = "M" + pts[0].x + "," + pts[0].y;
+    for (var i = 1; i < pts.length; i++) {
+      var p0 = pts[i - 1], p1 = pts[i];
+      if (p0.x === p1.x) { s += " L" + p1.x + "," + p1.y; continue; }
+      var d2 = (p1.y - p0.y) * 0.5;
+      s += " C" + p0.x + "," + (p0.y + d2) + " " + p1.x + "," + (p1.y - d2) + " " + p1.x + "," + p1.y;
+    }
+    return s;
+  }
+
+  /* ---------- rendering ---------- */
+  var map = document.getElementById("map"), tip = document.getElementById("tip");
+  var nodeEls = new Map(), edgeEls = new Map();
+
+  function render() {
+    var rels = visibleRels();
+    var info = LAYER_INFO[state.layer];
+    document.getElementById("layer-title").textContent = state.layer === "all" ? "Everything" : info.title;
+    document.getElementById("layer-intro").textContent = state.layer === "all"
+      ? "Every relationship in the dataset at once. Use a layer for a readable view." : info.intro;
+    map.textContent = "";
+    nodeEls.clear(); edgeEls.clear();
+    if (!rels.length) {
+      el("p", { "class": "empty", text: "No relationships match. Turn an evidence grade back on to see this layer." }, map);
+      renderTable(rels); renderPanel(rels); return;
+    }
+    var ids = [];
+    rels.forEach(function (r) { [r.source, r.target].forEach(function (x) { if (ids.indexOf(x) < 0) ids.push(x); }); });
+    var L = layout(ids, rels);
+    var svg = el("svg", { viewBox: "0 0 " + L.W + " " + L.H, role: "img",
+      "aria-label": "Network map: " + ids.length + " entities and " + rels.length + " relationships" }, map, true);
+    var defs = el("defs", null, svg, true);
+    ["auth", "money", "family", "other"].forEach(function (c) {
+      var m = el("marker", { id: "arr-" + c, viewBox: "0 0 10 10", refX: "9", refY: "5", markerWidth: "7", markerHeight: "7", orient: "auto-start-reverse" }, defs, true);
+      el("path", { d: "M0,0 L10,5 L0,10 z", "class": "mk-" + c }, m, true);
+    });
+    L.bands.forEach(function (b, i) {
+      el("rect", { x: 6, y: b.y1, width: L.W - 12, height: b.y2 - b.y1, rx: 8, "class": "band" + (i % 2 ? " alt" : "") }, svg, true);
+      el("text", { x: 18, y: b.y1 + 19, "class": "band-title", text: b.title }, svg, true);
+    });
+    var gEdges = el("g", null, svg, true), gNodes = el("g", null, svg, true), gLabels = el("g", null, svg, true);
+    var pairCount = new Map();
+    rels.forEach(function (r) {
+      var key = [r.source, r.target].sort().join("|");
+      var k = pairCount.get(key) || 0; pairCount.set(key, k + 1);
+      var c = catOf(r);
+      var d = edgePath(r, L, k);
+      var g = el("g", { "data-rel": r.rel_id }, gEdges, true);
+      var p = el("path", { d: d, "class": "edge c-" + c + " g-" + r.grade }, g, true);
+      if (DIRECTED.has(r.rel_type)) p.setAttribute("marker-end", "url(#arr-" + c + ")");
+      var hit = el("path", { d: d, "class": "hit" }, g, true);
+      hit.addEventListener("mouseenter", function (ev) { showTip(ev, r); });
+      hit.addEventListener("mousemove", function (ev) { moveTip(ev); });
+      hit.addEventListener("mouseleave", hideTip);
+      hit.addEventListener("click", function () { select({ kind: "edge", id: r.rel_id }); });
+      edgeEls.set(r.rel_id, { g: g, path: p, rel: r });
+    });
+    ids.forEach(function (id) {
+      var e = ENT.get(id), p = L.xy.get(id);
+      var g = el("g", { "class": "node", transform: "translate(" + (p.x - NODE_W / 2) + "," + (p.y - NODE_H / 2) + ")",
+        tabindex: "0", role: "button", "aria-label": e.name + ", " + kindOf(e) }, gNodes, true);
+      el("rect", { width: NODE_W, height: NODE_H, rx: e.type === "person" || e.type === "role" ? 16 : 5 }, g, true);
+      el("text", { x: 11, y: 15, "class": "kind", text: kindOf(e) }, g, true);
+      var t = el("text", { x: 11, y: 31, "class": "name" }, g, true);
+      wrap(e.name, 23).forEach(function (line, i) { el("tspan", { x: 11, dy: i ? 14 : 0, text: line }, t, true); });
+      el("title", { text: e.name }, g, true);
+      g.addEventListener("click", function () { select({ kind: "node", id: id }); });
+      g.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select({ kind: "node", id: id }); } });
+      nodeEls.set(id, g);
+    });
+    map._labels = gLabels;
+    applySelection(); renderTable(rels); renderPanel(rels);
+  }
+
+  function applySelection() {
+    var sel = state.sel, q = state.query.trim().toLowerCase();
+    var labels = map._labels; if (labels) labels.textContent = "";
+    var keepNodes = null, keepEdges = null;
+    if (sel && sel.kind === "node" && nodeEls.has(sel.id)) {
+      keepNodes = new Set([sel.id]); keepEdges = new Set();
+      edgeEls.forEach(function (v, id) { if (v.rel.source === sel.id || v.rel.target === sel.id) { keepEdges.add(id); keepNodes.add(v.rel.source); keepNodes.add(v.rel.target); } });
+    } else if (sel && sel.kind === "edge" && edgeEls.has(sel.id)) {
+      var r = edgeEls.get(sel.id).rel; keepEdges = new Set([sel.id]); keepNodes = new Set([r.source, r.target]);
+    }
+    nodeEls.forEach(function (g, id) {
+      g.classList.toggle("faded", !!keepNodes && !keepNodes.has(id));
+      g.classList.toggle("selected", !!sel && sel.kind === "node" && sel.id === id);
+      g.classList.toggle("match", !!q && ENT.get(id).name.toLowerCase().indexOf(q) >= 0);
+    });
+    edgeEls.forEach(function (v, id) {
+      var on = !!keepEdges && keepEdges.has(id);
+      v.g.classList.toggle("faded", !!keepEdges && !on);
+      v.path.classList.toggle("on", on);
+      if (on && labels) {
+        var len = v.path.getTotalLength(), pt = v.path.getPointAtLength(len / 2);
+        el("text", { x: pt.x, y: pt.y - 4, "text-anchor": "middle", "class": "elabel", text: v.rel.label }, labels, true);
+      }
+    });
+  }
+
+  function select(sel) {
+    var same = state.sel && sel && state.sel.kind === sel.kind && state.sel.id === sel.id;
+    state.sel = same ? null : sel;
+    applySelection(); renderPanel(visibleRels());
+  }
+
+  function showTip(ev, r) {
+    tip.textContent = "";
+    el("b", { text: r.label }, tip);
+    el("div", { text: name(r.source) + " → " + name(r.target) }, tip);
+    el("div", { text: "Grade " + r.grade + " · " + CAT_NAME[catOf(r)] }, tip);
+    tip.hidden = false; moveTip(ev);
+  }
+  function moveTip(ev) {
+    var box = document.getElementById("canvas").getBoundingClientRect();
+    var x = ev.clientX - box.left + document.getElementById("canvas").scrollLeft + 14, y = ev.clientY - box.top + 14;
+    tip.style.left = Math.min(x, box.width + document.getElementById("canvas").scrollLeft - 290) + "px";
+    tip.style.top = y + "px";
+  }
+  function hideTip() { tip.hidden = true; }
+
+  /* ---------- side panel ---------- */
+  var panel = document.getElementById("panel");
+  function gradeChip(g, parent) { return el("span", { "class": "grade " + g, title: GRADE_TEXT[g], text: g }, parent); }
+  function relButton(r, from, list) {
+    var li = el("li", null, list), b = el("button", { type: "button" }, li);
+    el("span", { "class": "dot c-" + catOf(r), "aria-hidden": "true" }, b);
+    var other = r.source === from ? r.target : r.source;
+    el("span", { text: r.label + (r.source === from ? " → " : " ← ") + name(other) }, b);
+    gradeChip(r.grade, b);
+    b.addEventListener("click", function () { select({ kind: "edge", id: r.rel_id }); });
+  }
+  function renderPanel(rels) {
+    panel.textContent = "";
+    var sel = state.sel;
+    if (sel && sel.kind === "edge" && REL.has(sel.id)) {
+      var r = REL.get(sel.id);
+      el("div", { "class": "eyebrow", text: CAT_NAME[catOf(r)] + " · " + r.rel_id }, panel);
+      el("h3", { text: r.label }, panel);
+      var parties = el("div", { "class": "parties" }, panel);
+      [r.source, "→", r.target].forEach(function (x) {
+        if (x === "→") { el("span", { text: DIRECTED.has(r.rel_type) ? "→" : "·", "aria-hidden": "true" }, parties); return; }
+        var b = el("button", { type: "button", "class": "linkish", text: name(x) }, parties);
+        b.addEventListener("click", function () { select({ kind: "node", id: x }); });
+      });
+      el("p", { text: r.detail }, panel);
+      var dl = el("dl", null, panel);
+      function row(k, v, mono) { if (!v) return; el("dt", { text: k }, dl); el("dd", { text: v, "class": mono ? "mono" : "" }, dl); }
+      row("Amount", money(r.amount), true); row("Date", r.date, true); row("Authority", r.authority);
+      row("Records", records(r.records), true);
+      el("dt", { text: "Grade" }, dl);
+      var dd = el("dd", null, dl); gradeChip(r.grade, dd); el("span", { text: " " + GRADE_TEXT[r.grade] }, dd);
+      if (r.note) row("Note", r.note);
+      if (r.evidence_url) {
+        el("a", { "class": "source", href: r.evidence_url, target: "_blank", rel: "noopener noreferrer", text: "Open the source document ↗" }, panel);
+        el("div", { "class": "host", text: host(r.evidence_url) }, panel);
+      }
+      return;
+    }
+    if (sel && sel.kind === "node" && ENT.has(sel.id)) {
+      var e = ENT.get(sel.id);
+      el("div", { "class": "eyebrow", text: kindOf(e) }, panel);
+      el("h3", { text: e.name }, panel);
+      el("p", { text: e.description }, panel);
+      var dl2 = el("dl", null, panel);
+      el("dt", { text: "Role" }, dl2); el("dd", { text: e.public_role }, dl2);
+      if (e.records) { el("dt", { text: "Records" }, dl2); el("dd", { "class": "mono", text: records(e.records) }, dl2); }
+      var mine = RELS.filter(function (r) { return r.source === e.entity_id || r.target === e.entity_id; });
+      var shown = mine.filter(function (r) { return rels.indexOf(r) >= 0; });
+      el("div", { "class": "section-title", text: "In this view (" + shown.length + ")" }, panel);
+      var list = el("ul", { "class": "rel-list" }, panel);
+      shown.forEach(function (r) { relButton(r, e.entity_id, list); });
+      var elsewhere = mine.filter(function (r) { return shown.indexOf(r) < 0; });
+      if (elsewhere.length) {
+        el("div", { "class": "section-title", text: "In other layers (" + elsewhere.length + ")" }, panel);
+        var list2 = el("ul", { "class": "rel-list" }, panel);
+        elsewhere.forEach(function (r) { relButton(r, e.entity_id, list2); });
+      }
+      return;
+    }
+    var info = LAYER_INFO[state.layer] || {};
+    el("div", { "class": "eyebrow", text: "About this view" }, panel);
+    el("h3", { text: state.layer === "all" ? "Everything" : (info.title || "") }, panel);
+    var counts = { A: 0, B: 0, C: 0 }, cats = {};
+    rels.forEach(function (r) { counts[r.grade]++; cats[catOf(r)] = (cats[catOf(r)] || 0) + 1; });
+    el("p", { text: rels.length + " relationships shown: " + counts.A + " grade A, " + counts.B + " grade B, " + counts.C + " grade C." }, panel);
+    var list3 = el("ul", { "class": "rel-list" }, panel);
+    Object.keys(CAT_NAME).forEach(function (c) {
+      if (!cats[c]) return;
+      var li = el("li", null, list3), s = el("span", { "class": "parties" }, li);
+      el("span", { "class": "dot c-" + c, "aria-hidden": "true" }, s);
+      el("span", { text: CAT_NAME[c] + ": " + cats[c] }, s);
+    });
+    el("p", { "class": "hint", text: "Select any box to see everything connected to it, or any line to see the document behind it." }, panel);
+  }
+
+  /* ---------- table ---------- */
+  function renderTable(rels) {
+    var body = document.getElementById("rows"); body.textContent = "";
+    rels.forEach(function (r) {
+      var tr = el("tr", null, body);
+      var td = el("td", null, tr), b = el("button", { type: "button", "class": "linkish", text: r.rel_id }, td);
+      b.addEventListener("click", function () {
+        state.sel = { kind: "edge", id: r.rel_id }; applySelection(); renderPanel(visibleRels());
+        document.getElementById("canvas").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      el("td", { text: name(r.source) }, tr);
+      var rel = el("td", null, tr);
+      el("span", { "class": "dot c-" + catOf(r), style: "display:inline-block;margin-right:6px", "aria-hidden": "true" }, rel);
+      el("span", { text: r.label }, rel);
+      el("td", { text: name(r.target) }, tr);
+      gradeChip(r.grade, el("td", null, tr));
+      var src = el("td", null, tr);
+      if (r.evidence_url) el("a", { href: r.evidence_url, target: "_blank", rel: "noopener noreferrer", text: host(r.evidence_url) }, src);
+    });
+  }
+
+  /* ---------- static ledgers ---------- */
+  var ICONS = {
+    contradicted: "M3 3 L13 13 M13 3 L3 13",
+    misread: "M8 3 L8 9 M8 12.5 L8 13",
+    unsupported: "M5.5 5.5 Q5.5 3 8 3 Q10.5 3 10.5 5.5 Q10.5 7.5 8 8.5 L8 10 M8 12.5 L8 13",
+    unverified: "M5.5 5.5 Q5.5 3 8 3 Q10.5 3 10.5 5.5 Q10.5 7.5 8 8.5 L8 10 M8 12.5 L8 13",
+    corrected: "M3 8.5 L6.5 12 L13 4"
+  };
+  function renderClaims() {
+    var order = { contradicted: 0, misread: 1, unsupported: 2, unverified: 3, corrected: 4 };
+    var list = document.getElementById("claims");
+    DATA.conflicts.slice().sort(function (a, b) { return (order[a.status] - order[b.status]) || a.conflict_id.localeCompare(b.conflict_id); })
+      .forEach(function (c) {
+        var li = el("li", null, list), top = el("div", { "class": "top" }, li);
+        var pill = el("span", { "class": "pill s-" + c.status }, top);
+        var ic = el("span", { "class": "ic", "aria-hidden": "true" }, pill);
+        var s = el("svg", { viewBox: "0 0 16 16" }, ic, true); el("path", { d: ICONS[c.status] || ICONS.unverified }, s, true);
+        el("span", { text: c.status }, pill);
+        el("span", { "class": "claim", text: c.claim }, top);
+        var p1 = el("p", null, li); el("b", { text: "The files say: " }, p1); p1.appendChild(document.createTextNode(c.files_say));
+        var p2 = el("p", null, li); el("b", { text: "The sources show: " }, p2); p2.appendChild(document.createTextNode(c.sources_show));
+        var p3 = el("p", { "class": "host" }, li);
+        p3.appendChild(document.createTextNode("Records: " + c.records.split(";").join(", ")));
+        if (c.evidence_url) {
+          p3.appendChild(document.createTextNode(" · "));
+          el("a", { href: c.evidence_url, target: "_blank", rel: "noopener noreferrer", text: host(c.evidence_url) }, p3);
+        }
+      });
+  }
+  function renderTimeline() {
+    var list = document.getElementById("timeline");
+    DATA.events.slice().sort(function (a, b) { return a.date.localeCompare(b.date); }).forEach(function (e) {
+      var li = el("li", null, list);
+      el("span", { "class": "when", text: e.date }, li);
+      var what = el("span", null, li); what.appendChild(document.createTextNode(e.event + " "));
+      if (e.evidence_url) el("a", { href: e.evidence_url, target: "_blank", rel: "noopener noreferrer", "class": "host", text: host(e.evidence_url) }, what);
+      gradeChip(e.grade, li);
+    });
+  }
+  function renderFacts() {
+    var c = { A: 0, B: 0, C: 0 }; RELS.forEach(function (r) { c[r.grade]++; });
+    var facts = document.getElementById("facts");
+    [[RELS.length, "relationships mapped"], [DATA.entities.length, "people, bodies, firms & sites"],
+     [c.A, "confirmed in official documents (A)"], [c.B + c.C, "pending or press-based (B, C)"],
+     [DATA.conflicts.length, "claims that did not hold up"]].forEach(function (f) {
+      var li = el("li", null, facts); el("strong", { text: String(f[0]) }, li); el("span", { text: f[1] }, li);
+    });
+  }
+
+  /* ---------- controls ---------- */
+  function counts(key) { return layerRels(key).length; }
+  function renderControls() {
+    var box = document.getElementById("layers"); box.textContent = "";
+    LAYERS.forEach(function (l) {
+      var b = el("button", { type: "button", "class": "chip", "aria-pressed": String(state.layer === l.key) }, box);
+      b.appendChild(document.createTextNode(l.label));
+      el("span", { "class": "count", text: String(counts(l.key)) }, b);
+      b.addEventListener("click", function () {
+        state.layer = l.key; state.sel = null;
+        try { localStorage.setItem("nutley-explorer-layer", l.key); } catch (e) { /* ignore */ }
+        try { history.replaceState(null, "", "#" + l.slug); } catch (e) { /* ignore */ }
+        renderControls(); render();
+      });
+    });
+    var gbox = document.getElementById("grades"); gbox.textContent = "";
+    GRADES.forEach(function (g) {
+      var on = state.grades.has(g.g);
+      var b = el("button", { type: "button", "class": "chip", role: "checkbox", "aria-checked": String(on), text: g.label }, gbox);
+      b.addEventListener("click", function () {
+        if (on) state.grades.delete(g.g); else state.grades.add(g.g);
+        state.sel = null; renderControls(); render();
+      });
+    });
+  }
+  document.getElementById("q").addEventListener("input", function (ev) {
+    state.query = ev.target.value; applySelection();
+  });
+  document.getElementById("q").addEventListener("keydown", function (ev) {
+    if (ev.key !== "Enter") return;
+    var q = state.query.trim().toLowerCase(); if (!q) return;
+    var hit = DATA.entities.find(function (e) { return e.name.toLowerCase().indexOf(q) >= 0; });
+    if (!hit) return;
+    if (!nodeEls.has(hit.entity_id)) { state.layer = "all"; renderControls(); render(); }
+    state.sel = { kind: "node", id: hit.entity_id }; applySelection(); renderPanel(visibleRels());
+  });
+
+  renderFacts(); renderControls(); render(); renderClaims(); renderTimeline();
+})();
+</script>

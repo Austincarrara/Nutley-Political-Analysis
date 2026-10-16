@@ -1,0 +1,62 @@
+entity_id,name,type,tier,public_role,description,records
+BOC,Board of Commissioners,body,1,governing body,"Five elected commissioners under the Walsh Act; together they adopt ordinances, award contracts and make appointments; each also heads one department.",1;2;3;4;5
+KELLY,Mayor John V. Kelly III,person,1,elected official,Commissioner and Director of Public Affairs & Health; chosen Mayor by the Board in May 2024. Official bio and law-firm profile: attorney (Norris McLaughlin) and Army National Guard officer.,1
+EVANS,Deputy Mayor Thomas J. Evans,person,1,elected official,"Commissioner and Director of Revenue & Finance since 2003. Official bio: retired senior partner, PricewaterhouseCoopers; full-time commissioner.",2
+PETRACCO,Comm. Alphonse Petracco,person,1,elected official,Commissioner and Director of Public Safety since 2008; former Mayor (2012-2016).,3
+SCARPELLI,Comm. Joseph P. Scarpelli,person,1,elected official,Commissioner and Director of Public Works since 2008; former Mayor; chiropractor; former Essex County freeholder.,4
+TUCCI,Comm. Mauro G. Tucci,person,1,elected official,Commissioner and Director of Parks & Public Property since 2000; former Mayor.,5
+PAH,Dept. of Public Affairs & Health,department,1,department,Headed by Mayor Kelly.,1
+RF,Dept. of Revenue & Finance,department,1,department,"Headed by Comm. Evans; includes Treasurer/CFO, Tax Assessor, Tax Collector, Purchasing and Code Enforcement.",2
+PS,Dept. of Public Safety,department,1,department,Headed by Comm. Petracco; Police and Fire.,3
+PW,Dept. of Public Works,department,1,department,"Headed by Comm. Scarpelli; roads, engineering, and the dedicated Water & Sewer Utility.",4
+PPP,Dept. of Parks & Public Property,department,1,department,"Headed by Comm. Tucci; parks, recreation, buildings, shade tree.",5
+CLERK,"Eleni Pettas, Municipal Clerk",person,1,department head,Municipal Clerk and records custodian.,58
+ATTY,"Jonathan J. Bruno, Township Attorney",person,1,appointed official,Township Attorney (Legal Department).,106
+CFO,"Deyanira Bartlett, Chief Financial Officer",person,1,department head,"CFO/Treasurer (2026 budget, Sheet A).",56
+ASSESSOR,"Edmund B. Brown, Tax Assessor",person,1,appointed official,Tax Assessor (Revenue & Finance directory).,60
+COLLECTOR,"Rosemarie Berry, Tax Collector",person,1,appointed official,"Tax Collector (2026 budget, Sheet A).",37
+CONSTR,"David B. Berry Sr., Construction & Zoning Official",person,1,appointed official,Construction and Zoning Official; Res. 245-25 describes him as an employee of Revenue & Finance.,36
+QPA,"Denise Cafone, Qualified Purchasing Agent",person,1,appointed official,QPA appointed by Res. 247-25.,29
+POLICECHIEF,"Thomas J. Strumolo Jr., Chief of Police",person,1,department head,Chief of Police.,70
+FIRECHIEF,"Paul Cafone, Fire Chief",person,1,department head,Fire Chief / Fire Official.,27
+DPWSUPT,"Michael Luzzi, Superintendent of Public Works",person,1,department head,Superintendent of Public Works.,34
+DPWASST,"Salvatore Ferraro, Asst. Director of Public Works",person,1,appointed official,Assistant Director of Public Works; named Public Works Manager by Res. 173-26 (July 2026); also elected President of the Board of Education.,14;417
+CTO,"Jason M. Kirk, Chief Technology Officer",person,1,department head,Heads the Office of Information Technology; also Rent Leveling Board alternate.,39
+HEALTH,"Michele O'Reilly, Health Officer",person,1,department head,Health Officer (Public Affairs & Health).,68
+PB,Planning Board,board,2,board,"Land-use board: master plan, redevelopment plans, site plans, subdivisions.",76-82
+ZBA,Zoning Board of Adjustment,board,2,board,Seven members and three alternates appointed by the governing body.,83-88
+LIB,Library Board of Trustees,board,2,board,"Oversees the Free Public Library (2026 minimum library tax $2,033,161).",89-92
+RLB,Rent Leveling Board,board,2,board,Hears rent-control matters.,93;94
+STC,Shade Tree Advisory Committee,board,2,board,Five members appointed by the Director of Parks & Public Property (Ord. 3547).,95;96;171
+BOE,Nutley Board of Education,body,2,separately elected body,Elected school board; state fiscal monitor assigned May 2024; offices and Early Development Center at 777 Bloomfield Ave since Sept 2025.,14-23;144
+ONE,One Nutley Committee,committee,2,joint committee,Township-BOE shared-services committee established 2022.,453;368
+INGLESINO,"Inglesino Taylor, LLC",company,2,professional (vendor),"Outside counsel: special development counsel, affordable-housing and general legal matters.",112-115
+PENNONI,Pennoni Associates,company,2,professional (vendor),Engineering consultant; its engineer is listed as Municipal Engineer in the DPW directory.,127
+GABRIELE,"Gabriele Roofing & Siding, Inc.",company,3b,vendor,Nutley roofing contractor.,46;215
+GARGIULO,"Louis Gargiulo, Inc.",company,3b,vendor,Jersey City contractor; Town Hall Commission Chambers improvements.,130;214
+DASSA,Dassa-Haines Architectural Group,company,3b,vendor,Nutley architecture firm; Township contracts and private applicants' architect.,118-120;282;539
+MILLENNIUM,"Millennium Strategies, LLC",company,3b,vendor,Grant consultant.,123;276
+BRUNOFERRARO,The Law Firm of Bruno and Ferraro,company,3b,vendor,Outside litigation counsel.,107;277
+PVSC,Passaic Valley Sewerage Commission,agency,3a,regional authority,Regional sewer authority; Nutley's utility pays its annual charge.,139;252;384
+TTUCCIJR,Thomas Tucci Jr.,person,3a,regional official,PVSC chairman (elected chair 2015; re-elected May 2024). Brother of Comm. Mauro Tucci.,139;384
+ESSEX,Essex County,government,3a,county government,Administers federal CDBG grants to Nutley.,181;318
+JIF,Suburban Metro Joint Insurance Fund,agency,3a,insurance pool,Insurance pool for 13 municipal bodies including Nutley.,455
+DCA,"NJ DCA, Division of Local Government Services",agency,3a,state oversight,"Reviews municipal budgets, debt statements and audits.",527-529
+DOE,NJ Department of Education,agency,3a,state oversight,Assigned a State Monitor to the Nutley school district (May 2024).,144;270
+ELEC,"NJ pay-to-play law (P.L. 2023, c.30) / NJ ELEC",agency,3a,state law and regulator,State law that pre-empted stricter local pay-to-play rules.,170;311-314
+PRISM,Prism Capital Partners,company,3b,redeveloper,Bought the former Hoffmann-La Roche campus and markets it as ON3; designated redeveloper.,147;148;387
+ON3,ON3 campus (former Roche site),parcel,3b,property,Redevelopment area on Kingsland St / Metro Blvd spanning Nutley and Clifton.,151-153;522-526
+HMH,Hackensack Meridian Health / HMH School of Medicine,organization,3b,institution,Medical school at ON3 under a long-term PILOT (2016-2046).,153
+L777,"777 Nutley, LLC",company,3b,seller to Township,"Owned 25% each by Gerard Tucci, Robert Grogan, John Canella and Charles Gambino (Planning Board disclosure).",140;326
+L413,"413 Nutley, LLC",company,3b,seller to Township,Co-seller of the 777-789 Bloomfield Ave / 413 Kingsland St property (Ord. 3575).,140;326
+P777,777-789 Bloomfield Ave & 413 Kingsland St,parcel,3b,property,"Block 2304, Lots 17-18. Now BOE offices and Early Development Center.",140;142;367
+GTUCCI,Gerard Tucci,person,3b,private counterparty,"25% owner of 777 Nutley, LLC; represented the owners before the Planning Board (Aug 2025); brother of Comm. Tucci.",140;143;326
+GROGAN,Robert Grogan,person,3b,private counterparty,"25% owner of 777 Nutley, LLC; 75% owner of Diamond Springs Real Estate Investment, LLC.",140;541
+CANELLA,John Canella,person,3b,private counterparty,"25% owner of 777 Nutley, LLC and of Diamond Springs Real Estate Investment, LLC (spelled 'Canolla' on that form).",140;541
+GAMBINO,Charles Gambino,person,3b,private counterparty,"25% owner of 777 Nutley, LLC.",140
+DSREI,Diamond Springs Real Estate Investment (Urban Renewal),company,3b,redeveloper,"Redeveloper of the Diamond Spring site; PILOT under Ord. 3562, assigned to SoHo Park Realty Urban Renewal, LLC by Ord. 3576.",156;389;495
+P35E,"Diamond Spring site, 35 Evergreen Ave / 116 Harrison St",parcel,3b,property,"Block 7400, Lots 1 and 13.",156;247;293;495
+SSCARPELLI,Salvatore Scarpelli,person,2,board member and Township employee,Library Board trustee (2025-2029) and Senior Computer Service Technician in the Township IT office.,25
+YEVANS,Yolanda Perrotta Evans (late),person,2,former board counsel,Attorney; served as counsel to the Zoning Board of Adjustment (per Comm. Evans' official bio).,474
+BERRYJR,"DPW employee (""Jr."" of the Construction Official)",role,2,rank-and-file employee,Department of Public Works employee named as the Construction Official's namesake 'Jr.' in Res. 245-25.,38
+GILL,"Brendan Gill, Essex County Commissioner",person,3a,county official / congressional candidate,"Candidate for Congress (NJ-11), 2026.",317
