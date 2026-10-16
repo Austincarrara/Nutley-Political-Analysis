@@ -1,7 +1,7 @@
 # Nutley, NJ — Core Government Connection Map
 
 **Source analyzed:** `Nutley_Master_Knowledge_Document_1015.docx` (single file; 550 numbered records, Records #1–#550, 2019–2026).
-Record numbers in brackets (e.g. `[#140]`) point back to that document. Every edge below comes from a record in that file. Where the file contradicts itself, the edge is drawn dashed. Where a spot-check of the cited source corrected the file (e.g. Thomas Tucci Jr. is Commissioner Tucci's brother, not his son), the map uses the corrected fact. Both cases are explained in §4, "Data integrity".
+Record numbers in brackets (e.g. `[#140]`) point back to that document. The companion spreadsheet uses different numbers for #1–#25 and #51–#75. Every edge below comes from a record in that file. Where the files contradict each other or the official record, the edge is drawn dashed. Where a spot-check of the cited source corrected the file (e.g. Thomas Tucci Jr. is Commissioner Tucci's brother, not his son), the map uses the corrected fact. Both cases are explained in §4, "Data integrity".
 
 ---
 
@@ -24,7 +24,7 @@ Underlying citations are mostly Township records (nutleynj.org — ~630 links; e
 
 ## 2. Connection map
 
-Legend: **arrow** = appointment or money/contract flow · **solid line** = documented two-way or oversight relationship · **dashed line** = the source file contradicts itself (see §4). Record numbers in labels point to the source document.
+Legend: **arrow** = appointment or money/contract flow · **solid line** = documented two-way or oversight relationship · **dashed line** = disputed claim: the files contradict each other or the official record (see §4). Record numbers in labels point to the source document.
 
 ```mermaid
 graph TD
@@ -80,7 +80,7 @@ graph TD
   PPP -->|"sole appointer, Ord. 3547"| STC
   BOC -->|"non-fair-and-open contracts"| LAW
   BOC -->|"annual appointment"| ENG
-  BOC -->|"$80k/yr; Mayor is VP, abstains"| INS
+  BOC -->|"annual broker appointment [#61]"| INS
   RF -->|"Evans leads"| ONE
   ONE -->|"capital projects (PILOT $ + state aid)"| BOE
   RF ---|"collects $220k/yr lease [#145]"| BOE
@@ -99,9 +99,9 @@ graph TD
   %% ---------- Regional / state (Tier 1–2 → Tier 3a) ----------
   PW -->|"annual sewer charge [#139, #252]"| PVSC
   PPP ---|"brother chairs PVSC [#139, #384]"| PVSC
-  PAH -.-|"PVSC post claimed — conflicting [#261, #358]"| PVSC
+  PAH -.-|"PVSC post claimed [#261] — not in Mayor's official bio"| PVSC
   PW ---|"receives CDBG grant [#318]"| ESSEX
-  PW -.-|"county job — Scarpelli [#318] or Kelly [#358]?"| ESSEX
+  PW -.-|"county DPW job claimed for Scarpelli [#318] — files disagree"| ESSEX
   RF ---|"budget / debt / audit filings [#527–529]"| DCA
   RF ---|"Ord. 3539 repealed local pay-to-play [#170]"| ELEC
   BOE ---|"state fiscal monitor, May 2024 [#144]"| DOE
@@ -117,11 +117,11 @@ graph TD
 
 **3. The ON3 PILOT pipeline.** ON3 redevelopment PILOTs bring in about $14.8M/yr (2026) [#151–#153]. Under NJ PILOT rules that money goes to the municipal budget, not the school tax levy [#537]. The file links this to the school district's ~$7M deficit and the May 2024 state monitor [#144, #270]. That causal link is the document's own inference. The Township's One Nutley release (Post #23287) says PILOT revenue funds school *capital* projects.
 
-**4. The 777 Bloomfield Ave transaction.** This is the clearest place where a family relationship and a public contract meet. The Township bonded $9.8M to buy property from 777 Nutley LLC / 413 Nutley LLC [#140]. Commissioner Tucci's brother Gerard holds 25% of 777 Nutley LLC, which I confirmed from the Planning Board disclosure. Commissioner Tucci abstained [#345]. The building now houses the BOE and its Early Development Center, and the BOE pays the Township rent ($220k/yr in the 2026 budget per #145; $200k elsewhere). Two of Gerard Tucci's co-owners also control the Diamond Springs project, which received a 30-year PILOT [#389, #495, #541].
+**4. The 777 Bloomfield Ave transaction.** This is the clearest place where a family relationship and a public contract meet. The Township bonded $9.8M to buy the property. #140 names the sellers as 777 Nutley LLC / 413 Nutley LLC, but other records name a different company, 777 Partners LLC (see §4). Commissioner Tucci's brother Gerard holds 25% of 777 Nutley LLC, which I confirmed from the Planning Board disclosure. Commissioner Tucci abstained [#345]. The building now houses the BOE and its Early Development Center, and the BOE pays the Township rent ($220k/yr in the 2026 budget per #145; $200k elsewhere). Two of Gerard Tucci's co-owners also control the Diamond Springs project, which received a 30-year PILOT [#389, #495, #541].
 
 **5. Regional overlaps.** Nutley's sewer utility pays PVSC every year. Thomas Tucci Jr., Commissioner Tucci's brother, chaired PVSC from 2015 to 2024 [#139, #384]. The file also links commissioners to Essex County jobs and endorsements [#317, #318], but contradicts itself on who held which post (§4).
 
-**6. Professional-services contracting.** The board awards recurring non-fair-and-open legal, engineering, insurance and architecture contracts [#60–#75, #112–#130]. Two overlaps stand out: the redevelopment counsel also represents the BOE [#271], and the insurance broker employs the Mayor, who abstains on its contract [#61].
+**6. Professional-services contracting.** The board awards recurring non-fair-and-open legal, engineering, insurance and architecture contracts [#60–#75, #112–#130]. One overlap stands out: the redevelopment counsel also represents the BOE [#271].
 
 ---
 
@@ -134,8 +134,13 @@ I spot-checked a few core claims against their cited sources. The file has error
 | **Thomas Tucci Jr.'s relationship** | #139 and #140 say *brother* of Mauro Tucci; #261, #363, #381 and §13 say *son*, and build "father/uncle on PVSC payroll" claims on that. | The cited Observer article (2015) says **brother**. The "son" records and claims built on them are wrong. |
 | **"Avoiding a costly referendum"** | §13 and #219 say the $9.8M bond was used to avoid a referendum on the purchase. | Township Post #23287 says the avoided referendum was a proposed **$70–80M middle-school** referendum. The document misreads it. |
 | **777 Nutley LLC ownership** | Grogan, G. Tucci, Gambino, Canella at 25% each. | **Confirmed** (Planning Board application PB-25-00008, file 19003.pdf). The same form lists the parcel as **Block 2304, Lot 18**, not Block 3100 as §13 says. |
-| Essex County job | #318 says Scarpelli works for the Essex County DPW; #358 attributes the same $75.5k to Mayor Kelly. | Unresolved |
-| PVSC posts | Kelly is described as both an Alamo Insurance VP [#61] and a PVSC VP [#261]; Mauro Tucci's PVSC pay is given as both $159k and $69.6k. | Unresolved |
+| **Mayor Kelly's employer** | Word #61 says he is a VP at Alamo Insurance (the Township's broker) and abstains on its contract; #261 says he is a PVSC VP at $155k+. | **Not supported.** His official Township bio and his Norris McLaughlin profile (cited in spreadsheet #1) describe an attorney at that law firm and an Army National Guard officer. Neither mentions Alamo or PVSC. Both Alamo resolution links (Res. 354-24, 61-26) return 404. The spreadsheet doesn't carry the Alamo claim. The map's earlier "Mayor is VP, abstains" label has been removed. |
+| Essex County job | #318 says Scarpelli works for the Essex County DPW. The Word doc's #358 attributes the same $75.5k to Mayor Kelly; the spreadsheet's #358 says Scarpelli. | Unverified |
+| PVSC posts | Mauro Tucci's PVSC pay is given as both $159k and $69.6k. | Unresolved |
+| **Who sold 777 Bloomfield** | #140 names 777 Nutley LLC / 413 Nutley LLC. #303 and #345 name 777 Partners LLC (Frank & Rossa Tucci). Spreadsheet #219 calls 777 Partners "Gerard Tucci's LLC". | Unresolved. Needs the deed or closing statement. |
+| Tax assessor | Word #21 names George Librizzi as assessor. Spreadsheet #60 names Edmund B. Brown as assessor and Librizzi as *former* assessor. | Unresolved |
+| NJELEC Form L-2 link | The cited elec.nj.gov L-2 "PDF" returns a 212-byte placeholder, not a filing. | Re-source |
+| Record numbering | The spreadsheet's #1–#25 and #51–#75 are different records from the Word doc's. This map cites the **Word doc** numbering. | See the mapping plan |
 | PVSC annual charge | $2,681,500 (§13), $2,860,000 (#252), $5,064,992.90 (#139). These may be different budget lines (sewer charge vs. total utility payment). | Unresolved |
 | BOE lease | $200k/yr (§13) vs. $220k/yr (#145, citing a budget sheet). | Map uses $220k |
 | Ord. 3566 link | The nutleynj.org DocumentCenter link returned HTTP 404 on 2026-10-16. | Re-source |
