@@ -1854,7 +1854,7 @@
    "target": "SCARPELLI",
    "rel_type": "related_to",
    "label": "son (name match)",
-   "detail": "Comm. Scarpelli's official bio lists three children: Salvatore, Arielle and Gianna; Township directories list Salvatore Scarpelli. The bio does not list an 'Anthony'.",
+   "detail": "Comm. Scarpelli's official bio lists three children: Salvatore, Arielle and Gianna; Township directories list Salvatore Scarpelli. The DPW employee the files call his son is not among them.",
    "amount": "",
    "date": "",
    "authority": "",
@@ -1934,7 +1934,7 @@
    "target": "BERRYJR",
    "rel_type": "decision_benefits",
    "label": "Res. 245-25: 10 sick days transferred from Sr.",
-   "detail": "Res. 245-25 (Sept 16, 2025 agenda): transfer of ten sick days from David Berry, Sr. (Revenue & Finance) to David Berry, Jr. (Public Works).",
+   "detail": "Res. 245-25 (Sept 16, 2025 agenda): transfer of ten sick days from the Construction Official (listed as 'Sr.', Revenue & Finance) to a Public Works employee listed as 'Jr.'.",
    "amount": "",
    "date": "2025-09-16",
    "authority": "Res. 245-25",
@@ -2115,7 +2115,7 @@
   },
   {
    "date": "2025-09-16",
-   "event": "Res. 245-25 sick-day transfer (Berry Sr. to Jr.)",
+   "event": "Res. 245-25: sick days transferred from the Construction Official (Sr.) to a DPW employee (Jr.)",
    "entities": "BOC;CONSTR;BERRYJR",
    "grade": "A",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf",
@@ -2244,10 +2244,10 @@
   },
   {
    "conflict_id": "C08",
-   "claim": "Comm. Scarpelli employs his son Anthony in DPW",
+   "claim": "Comm. Scarpelli employs his son in DPW water operations",
    "records": "4;26;Word doc #25",
    "files_say": "Intra-department hiring of the commissioner's son.",
-   "sources_show": "The commissioner's official bio lists three children: Salvatore, Arielle and Gianna.",
+   "sources_show": "The commissioner's official bio lists three children (Salvatore, Arielle and Gianna); the DPW employee the files name is not among them.",
    "status": "contradicted",
    "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli"
   },
@@ -2397,7 +2397,7 @@
   },
   {
    "conflict_id": "C25",
-   "claim": "Cheryl Kozyra is the Planning Board attorney's wife",
+   "claim": "A Shade Tree Committee member is the Planning Board attorney's wife",
    "records": "95;473",
    "files_say": "Shade Tree appointee is the PB attorney's spouse.",
    "sources_show": "No cited source states the relationship.",
@@ -2415,10 +2415,10 @@
   },
   {
    "conflict_id": "C27",
-   "claim": "Building Inspector Frank Gabriele is tied to Gabriele Roofing",
+   "claim": "A Township building inspector with the same surname is tied to Gabriele Roofing",
    "records": "46;215;347;542",
    "files_say": "Inspector's family firm received $395k emergency contract.",
-   "sources_show": "The contract and the inspector's job are both confirmed; no source links the two.",
+   "sources_show": "The contract is confirmed; no source links the inspector to the company.",
    "status": "unverified",
    "evidence_url": "https://www.nutleynj.org/code-enforcement-contact-information"
   },

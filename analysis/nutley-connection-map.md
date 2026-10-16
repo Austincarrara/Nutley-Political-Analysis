@@ -104,7 +104,7 @@ graph TD
 
 **5. Decisions that touched officials' relatives (documented only)** [layer 5]:
 - **Commissioner Tucci's brother:** Res. 43-26, in Commissioner Tucci's own agenda section, sold a surplus 2020 Can-Am to his brother Gerard on a $200 bid [F03].
-- **Commissioner Scarpelli's son:** Salvatore Scarpelli works in the Township IT office and was given a 2025–2029 library trustee seat. His name matches the son listed in Commissioner Scarpelli's official bio [F04–F06]. The files' "son Anthony in DPW" is contradicted by that bio.
+- **Commissioner Scarpelli's son:** Salvatore Scarpelli works in the Township IT office and was given a 2025–2029 library trustee seat. His name matches the son listed in Commissioner Scarpelli's official bio [F04–F06]. The files' claim of a second son working in DPW is contradicted by that bio, which lists no such child.
 - **Commissioner Evans' late wife:** Yolanda Perrotta Evans served as Zoning Board counsel, per his official bio [F07, F08].
 - **The Berry Sr./Jr. sick-day transfer:** a Board resolution moved 10 sick days from the Construction Official (Sr.) to a DPW employee (Jr.). It's a routine benefit and is shown for completeness [F09, F10].
 

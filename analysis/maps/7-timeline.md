@@ -38,7 +38,7 @@ timeline
     2025-01-07 : Res. 01-25 authorizes purchase agreement with 777 Nutley / 413 Nutley
     2025-08-27 : Planning Board approves 777-789 Bloomfield subdivision, Gerard Tucci represents owners
     2025-09 : Early Development Center opens at 777 Bloomfield Ave
-    2025-09-16 : Res. 245-25 sick-day transfer (Berry Sr. to Jr.)
+    2025-09-16 : Res. 245-25 - sick days transferred from the Construction Official (Sr.) to a DPW employee (Jr.)
     2025-12-31 : Res. 389-25 - $802k Commission Chambers contract ($502k ARPA)
   section 2026
     2026 : 2026 budget - BOE lease $220,000, PVSC $5.06M, library tax $2.03M
@@ -70,7 +70,7 @@ timeline
 | 2025-01-07 | Res. 01-25 authorizes purchase agreement with 777 Nutley / 413 Nutley | A | [ecode360.com · 753129268.pdf](https://ecode360.com/NU0665/document/753129268.pdf) | 140, 326 |
 | 2025-08-27 | Planning Board approves 777-789 Bloomfield subdivision; Gerard Tucci represents owners | A | [evogov.s3.us-west-2.amazonaws.com · 15857.pdf](https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf) | 142 |
 | 2025-09 | Early Development Center opens at 777 Bloomfield Ave | A | [nutleynj.org · 23287](https://www.nutleynj.org/news/post/23287/) | 545 |
-| 2025-09-16 | Res. 245-25 sick-day transfer (Berry Sr. to Jr.) | A | [evogov.s3.us-west-2.amazonaws.com · 35021.pdf](https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf) | 38 |
+| 2025-09-16 | Res. 245-25: sick days transferred from the Construction Official (Sr.) to a DPW employee (Jr.) | A | [evogov.s3.us-west-2.amazonaws.com · 35021.pdf](https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf) | 38 |
 | 2025-12-31 | Res. 389-25: $802k Commission Chambers contract ($502k ARPA) | A | [nutleynj.org · 2025.12.31 Contract Awarded Gargiulo.pdf](https://www.nutleynj.org/media/Public%20Notices/2025/2025.12.31%20Contract%20Awarded%20Gargiulo.pdf) | 130, 214 |
 | 2026 | 2026 budget: BOE lease $220,000; PVSC $5.06M; library tax $2.03M | A | [nutleynj.org · 2026-Introduced-Municipal-Budget.pdf](https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf) | 145, 139, 253 |
 | 2026-01-27 | Petracco and Evans endorse Brendan Gill for Congress | C | [insidernj.com · nutley-commissioners-alphonse-petracco-a](https://www.insidernj.com/press-release/nutley-commissioners-alphonse-petracco-and-thomas-j-evans-endorse-brendan-gill-for-congress-in-nj-11/) | 317 |
