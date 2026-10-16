@@ -1,6 +1,6 @@
 # Mapping Plan — Nutley Connection Network
 
-Status: **planning**. Nothing in this document has been built yet, except the correction to `nutley-connection-map.md` noted in §2.
+Status: **built** (Oct 16, 2026). All five decisions were approved as recommended. Phases 1–3 and 5 are done. Phase 4 (campaign finance) waits on NJ ELEC exports; see `campaign-finance-request.md`. The results are in `analysis/README.md`.
 
 ---
 
