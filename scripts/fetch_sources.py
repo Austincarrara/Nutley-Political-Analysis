@@ -21,7 +21,9 @@ import requests
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 MAX_BYTES = 80 * 1024 * 1024
-MAX_PDF_PAGES = 400  # longer PDFs (tax maps, full budgets) are cut off here
+# Longer PDFs (tax maps, full budgets) are cut off here; NUTLEY_MAX_PDF_PAGES
+# lowers it for bulk runs over plan sets, where only the cover pages matter.
+MAX_PDF_PAGES = int(os.environ.get("NUTLEY_MAX_PDF_PAGES", "400"))
 NOT_FOUND_PATTERNS = re.compile(
     r"page (?:not|cannot be) found|404 (?:error|not found)|file not found|"
     r"the requested url was not found|no longer available|access denied",
@@ -36,6 +38,24 @@ def html_to_text(raw):
 
 
 def pdf_to_text(raw):
+    """Extract page texts with poppler's pdftotext when installed (much faster
+    on large drawings), otherwise with pypdf."""
+    import shutil
+    import subprocess
+    import tempfile
+    if shutil.which("pdftotext") and shutil.which("pdfinfo"):
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as tmp:
+            tmp.write(raw)
+            tmp.flush()
+            info = subprocess.run(["pdfinfo", tmp.name], capture_output=True, text=True, timeout=60).stdout
+            m = re.search(r"Pages:\s+(\d+)", info)
+            if m:
+                out = subprocess.run(["pdftotext", "-l", str(MAX_PDF_PAGES), tmp.name, "-"],
+                                     capture_output=True, text=True, timeout=300).stdout
+                pages = [" ".join(p.split()) for p in out.split("\f")]
+                if pages and not pages[-1]:
+                    pages.pop()
+                return "\f".join(pages), int(m.group(1))
     from pypdf import PdfReader
     reader = PdfReader(io.BytesIO(raw))
     pages = []
