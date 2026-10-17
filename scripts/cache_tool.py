@@ -87,11 +87,34 @@ def keep(url, e, meta, a):
     return True
 
 
+def prefilter(work, idx, docs, pattern, ignore_case):
+    """Narrow `docs` to files ripgrep says contain the pattern (fast path).
+
+    Falls back to all `docs` when ripgrep is missing or can't parse the
+    pattern (e.g. look-arounds); Python's re then does the real matching."""
+    import shutil
+    import subprocess
+    if not shutil.which("rg") or not docs:
+        return docs
+    paths = {os.path.join(work, idx[u]["cache"], idx[u]["key"] + ".txt"): u for u in docs}
+    cmd = ["rg", "-l", "--no-messages"] + (["-i"] if ignore_case else []) + ["-e", pattern, "--"] + list(paths)
+    try:
+        out = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
+    except Exception:
+        return docs
+    if out.returncode not in (0, 1):
+        return docs
+    hit = set(out.stdout.split("\n"))
+    return [u for u in docs if os.path.join(work, idx[u]["cache"], idx[u]["key"] + ".txt") in hit]
+
+
 def cmd_grep(a):
     idx, meta = load_index(a.work, a.scope), meeting_meta(a.work)
     rx = re.compile(a.pattern, re.I if a.i else 0)
     docs = sorted((u for u, e in idx.items() if keep(u, e, meta, a)),
                   key=lambda u: (meta.get(u, {}).get("date", ""), u))
+    searched = len(docs)
+    docs = prefilter(a.work, idx, docs, a.pattern, a.i)
     hits = 0
     for url in docs:
         pages = doc_text(a.work, idx[url]).split("\f")
@@ -106,7 +129,7 @@ def cmd_grep(a):
                 if hits >= a.n:
                     print(f"(stopped at {a.n} hits; raise -n for more)")
                     return
-    print(f"({hits} hits in {len(docs)} documents searched)")
+    print(f"({hits} hits in {searched} documents searched)")
 
 
 def cmd_text(a):
