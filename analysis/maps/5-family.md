@@ -34,14 +34,14 @@ graph LR
     ZBA["Zoning Board of Adjustment"]
   end
   TUCCI -.-|"brother"| TTUCCIJR
-  TUCCI -.-|"brother"| GTUCCI
+  TUCCI ---|"brother"| GTUCCI
   BOC -->|"$9.8M purchase from LLC he co-owns (25%)"| GTUCCI
   TUCCI -->|"Res. 43-26: surplus Can-Am sold on $200 bid"| GTUCCI
-  SCARPELLI -.-|"son (name match)"| SSCARPELLI
+  SCARPELLI -.-|"son"| SSCARPELLI
   CTO -->|"IT office employs (Sr. Computer Service Technician)"| SSCARPELLI
   KELLY -->|"Library trustee 2025-2029"| SSCARPELLI
   EVANS ---|"late wife"| YEVANS
-  ZBA -->|"board counsel (date not stated)"| YEVANS
+  YEVANS ---|"counsel to ZBA (dates not stated)"| ZBA
   BOC -->|"Res. 245-25: 10 sick days transferred from Sr."| BERRYJR
   CONSTR -.-|"'Jr.' / 'Sr.' (implied)"| BERRYJR
   G0 ~~~ G1
@@ -55,13 +55,13 @@ graph LR
 | ID | From | To | What | Grade | Evidence | Records |
 |---|---|---|---|---|---|---|
 | R02 | Thomas Tucci Jr. | Comm. Mauro G. Tucci | The Observer (2015): 'brother of Nutley Township Councilman Dr. Mauro Tucci'. | C | [theobserver.com · nutleys-tucci-jr-to-chair-pvsc-board](https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/) | 139 |
-| F01 | Gerard Tucci | Comm. Mauro G. Tucci | Essex News Daily (Oct 2021) lists Thomas J. Tucci Sr.'s children as Tom Tucci, Michele Pucci, Cathie Soriano, Mauro Tucci and Gerard Tucci. | C | [essexnewsdaily.com · cedar-grove-playground-renamed-in-honor-](https://essexnewsdaily.com/news/cedar-grove/cedar-grove-playground-renamed-in-honor-of-nutley-mayors-father/) | 140, 143 |
-| F02 | Board of Commissioners | Gerard Tucci | Ord. 3575 / Res. 01-25 buy the property from 777 Nutley, LLC (Gerard Tucci 25%). The files say Comm. Tucci abstained; no vote record was found to confirm. *Abstention unverified.* | A | [ecode360.com · 753129268.pdf](https://ecode360.com/NU0665/document/753129268.pdf) | 140, 326, 345 |
+| F01 | Gerard Tucci | Comm. Mauro G. Tucci | Sept 16, 2025 Board minutes: Comm. Tucci states 'I have a brother who is part of an investment group who actually purchased that property' (777 Bloomfield Ave) and that he is 'one of the investors'. PB-25-00008 and the Aug 27, 2025 PB minutes list Gerard Tucci as the only Tucci among the four owners; Essex News Daily (Oct 2021) lists Mauro and Gerard Tucci among Thomas J. Tucci Sr.'s children. | A | [evogov.s3.us-west-2.amazonaws.com · 16058.pdf](https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf) | 140, 143 |
+| F02 | Board of Commissioners | Gerard Tucci | Ord. 3575 / Res. 01-25 (adopted Jan 7, 2025, 4 yes; Comm. Tucci abstained) buy the property from 777 Nutley, LLC (Gerard Tucci 25%) and 413 Nutley, LLC. Bill lists show $9,030,000 paid to 777 Nutley, LLC Jan 21-Sept 2, 2025, plus a $1,750 land-use fee refund (Res. 379-25, Dec 16, 2025). | A | [evogov.s3.us-west-2.amazonaws.com · 15461.pdf](https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf) | 140, 326, 345 |
 | F03 | Comm. Mauro G. Tucci | Gerard Tucci | Res. 43-26, listed in Comm. Tucci's own agenda section (Mar 3, 2026): award of surplus equipment bid, 2020 CAN-AM Defender, to Gerard Tucci; amount received $200.00. | A | [nutleynj.org · Contracts Awarded and Extended - 3-3-26.](https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf) | 143, 366 |
-| F04 | Salvatore Scarpelli | Comm. Joseph P. Scarpelli | Comm. Scarpelli's official bio lists three children: Salvatore, Arielle and Gianna; Township directories list Salvatore Scarpelli. The DPW employee the files call his son is not among them. | C | [nutleynj.org · commissioner-dr-joseph-p-scarpelli](https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli) | 25 |
+| F04 | Salvatore Scarpelli | Comm. Joseph P. Scarpelli | Comm. Scarpelli's official bio lists three children: Salvatore, Arielle and Gianna. The Nutley Music Boosters' bio of Salvatore Scarpelli (which says he works in the Township Office of Information Technology and is a library trustee) states he 'is the son of Commissioner Dr. Joseph Scarpelli'. The DPW employee the files call his son is not among the children listed. | C | [nutleymusicboosters.org · executive-board](https://www.nutleymusicboosters.org/executive-board/executive-board) | 25 |
 | F05 | Jason M. Kirk, Chief Technology Officer | Salvatore Scarpelli | IT directory: Salvatore Scarpelli, Senior Computer Service Technician, in the office headed by CTO Jason Kirk. | A | [nutleynj.org · office-of-information-technology-contact](https://www.nutleynj.org/departments/oit/office-of-information-technology-contact-information) | 25, 39 |
 | F06 | Mayor John V. Kelly III | Salvatore Scarpelli | Library roster: Salvatore Scarpelli, Trustee 1/1/2025-12/31/2029 (library trustees are mayoral appointments). | A | [nutleynj.org · library-board-of-trustees](https://www.nutleynj.org/library-board-of-trustees) | 25, 272 |
 | F07 | Yolanda Perrotta Evans (late) | Deputy Mayor Thomas J. Evans | Comm. Evans' official bio: his late wife Yolanda Perrotta Evans, an attorney, served as counsel to the Zoning Board of Adjustment. | A | [nutleynj.org · commissioner-thomas-j-evans](https://www.nutleynj.org/commissioner-thomas-j-evans) | 474 |
-| F08 | Zoning Board of Adjustment | Yolanda Perrotta Evans (late) | Same bio; the date and appointing vote are not stated. | A | [nutleynj.org · commissioner-thomas-j-evans](https://www.nutleynj.org/commissioner-thomas-j-evans) | 474 |
-| F09 | Board of Commissioners | DPW employee ("Jr." of the Construction Official) | Res. 245-25 (Sept 16, 2025 agenda): transfer of ten sick days from the Construction Official (listed as 'Sr.', Revenue & Finance) to a Public Works employee listed as 'Jr.'. | A | [evogov.s3.us-west-2.amazonaws.com · 35021.pdf](https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf) | 38 |
+| F08 | Yolanda Perrotta Evans (late) | Zoning Board of Adjustment | Comm. Evans' official bio: his late wife served as counsel to the Zoning Board of Adjustment. Dates and appointing authority are not stated; Nutley's reorganization resolution (Res. 127-24) assigns the Board of Adjustment Attorney portfolio to the Mayor. | A | [nutleynj.org · commissioner-thomas-j-evans](https://www.nutleynj.org/commissioner-thomas-j-evans) | 474 |
+| F09 | Board of Commissioners | DPW employee ("Jr." of the Construction Official) | Res. 245-25 (Comm. Evans' agenda section; adopted 5-0 Sept 16, 2025): transfer of ten sick days from 'David Berry, Sr., an employee of the Department of Revenue & Finance' to a Public Works employee listed as 'Jr.'. That the 'Sr.' is the Construction & Zoning Official (R&F Code Enforcement) is implied by name and department, not stated. A second transfer to the same employee from various DPW employees followed (Res. 256-25, Oct 7, 2025 agenda). | A | [evogov.s3.us-west-2.amazonaws.com · 35021.pdf](https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf) | 38 |
 | F10 | DPW employee ("Jr." of the Construction Official) | David B. Berry Sr., Construction & Zoning Official | Kinship is implied by the Sr./Jr. names in Res. 245-25; no document states it. | C | [evogov.s3.us-west-2.amazonaws.com · 35021.pdf](https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf) | 36, 38 |

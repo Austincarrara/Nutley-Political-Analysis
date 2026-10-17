@@ -894,13 +894,13 @@
    "target": "PPP",
    "rel_type": "reports_to",
    "label": "IT office",
-   "detail": "Heads the Office of Information Technology. The spreadsheet places IT under Parks & Public Property; the Township site lists it as a separate office.",
+   "detail": "Heads the Office of Information Technology. Res. 123-24 (May 21, 2024) assigns 'Information Technology' to the Department of Parks & Public Property; the Township site lists OIT as its own office.",
    "amount": "",
-   "date": "",
-   "authority": "",
+   "date": "2024-05-21",
+   "authority": "Res. 123-24",
    "records": "39",
-   "evidence_url": "https://www.nutleynj.org/departments/oit/office-of-information-technology-contact-information",
-   "grade": "B",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+   "grade": "A",
    "note": ""
   },
   {
@@ -973,11 +973,11 @@
    "source": "BOC",
    "target": "ZBA",
    "rel_type": "appoints",
-   "label": "appoints",
-   "detail": "Seven regular and three alternate members 'appointed by the governing body'.",
+   "label": "appoints (roster); ZBA in Mayor's portfolio",
+   "detail": "Roster: seven regular and three alternate members 'appointed by the governing body'. Res. 127-24 (May 21, 2024) assigns the Zoning Board of Adjustment and its attorney to the Mayor; in April 5, 2022 minutes Mayor Tucci said of a member, 'I appointed him to the Zoning Board'.",
    "amount": "",
    "date": "",
-   "authority": "",
+   "authority": "Res. 127-24",
    "records": "83-88",
    "evidence_url": "https://www.nutleynj.org/zoning-board-of-adjustment",
    "grade": "A",
@@ -1005,14 +1005,14 @@
    "source": "KELLY",
    "target": "RLB",
    "rel_type": "appoints",
-   "label": "appoints (per records)",
-   "detail": "Spreadsheet records say rent board members were appointed by the Mayor; the roster does not state who appoints.",
+   "label": "appoints",
+   "detail": "Roster: 'Members are appointed by the Mayor and serve for three-year terms.' Res. 127-24 (May 21, 2024) assigns the Rent Leveling Board and its attorney to the Mayor.",
    "amount": "",
    "date": "",
-   "authority": "",
+   "authority": "Res. 127-24",
    "records": "93;94",
    "evidence_url": "https://www.nutleynj.org/rent-leveling-board",
-   "grade": "B",
+   "grade": "A",
    "note": ""
   },
   {
@@ -1053,13 +1053,13 @@
    "source": "ONE",
    "target": "BOE",
    "rel_type": "shared_services",
-   "label": "shared-services agreement (2022)",
-   "detail": "One Nutley Committee established in 2022 through a Township-BOE shared-services agreement.",
+   "label": "shared-services/use agreement (2023)",
+   "detail": "Res. 138-23 (June 8, 2023) authorized the Township's ad-hoc subcommittee to work with the BOE subcommittee to 'establish and memorialize' a shared services/use agreement for school buildings, facilities and fields. The Sept. 2026 Township release dates the One Nutley Committee to 2022.",
    "amount": "",
-   "date": "2022",
-   "authority": "",
+   "date": "2023-06-08",
+   "authority": "Res. 138-23",
    "records": "453",
-   "evidence_url": "https://www.nutleynj.org/news/post/23287/",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/543.pdf",
    "grade": "A",
    "note": ""
   },
@@ -1070,10 +1070,10 @@
    "target": "INGLESINO",
    "rel_type": "contracts_with",
    "label": "special development counsel ≤$95k (2026)",
-   "detail": "Res. 361-25: special development counsel, 2026, not to exceed $95,000. Also Res. 300-25 (affordable housing, ≤$15,000) and change orders (Res. 246-25 $25,000; Res. 52-26 $17,799.58).",
+   "detail": "Res. 361-25 (Dec 16, 2025): special development counsel, 2026, not to exceed $95,000 (services since Oct 1, 2013). 2026 also: Res. 300-25 affordable housing ≤$15,000; Res. 301-25 OPRA/OPMA/general ≤$75,000. 2025 contracts raised by change orders: special development counsel (Res. 376-24, ≤$95,000) +$125,476.95 (Res. 377-25) +$7,375.05 (Res. 53-26); compliance/general (Res. 291-24, ≤$75,000) +$25,000 (Res. 246-25) +$65,000 (Res. 378-25) +$17,799.58 (Res. 52-26).",
    "amount": "95000",
-   "date": "2025-12-17",
-   "authority": "Res. 361-25; 300-25; 246-25; 52-26",
+   "date": "2025-12-16",
+   "authority": "Res. 361-25; 300-25; 301-25; 376-24; 377-25; 53-26; 291-24; 246-25; 378-25; 52-26",
    "records": "112-115",
    "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20December%2017th%20Contracts%20Awarded.pdf",
    "grade": "A",
@@ -1101,9 +1101,9 @@
    "source": "ON3",
    "target": "RF",
    "rel_type": "pays",
-   "label": "PILOTs: $2.91M billed (2025)",
-   "detail": "Official UFB-6 form: 2025 PILOT billings 100 Metro Blvd $1,246,447.72; 200 Metro Blvd $1,277,414.28; HMH Medical School $390,887.80. Under NJ's long-term tax exemption law PILOTs go to the municipality, not the school levy.",
-   "amount": "2914749.80",
+   "label": "PILOTs 100 & 200 Metro: $2.52M billed (2025)",
+   "detail": "Official UFB-6 (prior-year PILOT billings, long-term exemptions): 100 Metro Blvd $1,246,447.72 (agreement 3/5/2019-3/5/2054); 200 Metro Blvd $1,277,414.28 (12/4/2018-12/4/2053). The HMH Medical School PILOT on the same sheet ($390,887.80) is mapped separately as M14.",
+   "amount": "2523862.00",
    "date": "2025",
    "authority": "",
    "records": "151-154",
@@ -1213,11 +1213,11 @@
    "source": "PPP",
    "target": "DASSA",
    "rel_type": "contracts_with",
-   "label": "fire-station architecture ≥$58k",
-   "detail": "Non-fair-and-open architecture contracts: Res. 265-25 ($19,750, Fire HQ bunk area), Res. 54-26 ($10,900, Station 2; on Comm. Tucci's agenda section), Res. 123-26 ($27,700, 119 Chestnut St bathrooms/dormitory); plus extension Res. 131-26 and field-house award Res. 245-26.",
-   "amount": "58350",
+   "label": "fire-station architecture $47.5k (2025-26)",
+   "detail": "Non-fair-and-open architecture contracts on Comm. Tucci's agenda section: Res. 265-25 (Oct 7, 2025) $19,750, Fire HQ bunk area/new hallway; Res. 123-26 (May 19, 2026) $27,700, 119 Chestnut St (Station 2) bathrooms/dormitory, which replaced Res. 54-26 ($10,900, Mar 3, 2026; rescinded by Res. 122-26) and its $16,800 change order (Res. 107-26). Other Dassa-Haines awards: Res. 323-24 ($38,000, Municipal Chambers/Emergency Building; term extended by Res. 131-26), Res. 119-26 ($6,750, Health Dept), Res. 245-26 ($28,750, Owens field house).",
+   "amount": "47450",
    "date": "2025-2026",
-   "authority": "Res. 265-25; 54-26; 123-26; 131-26; 245-26",
+   "authority": "Res. 265-25; Res. 123-26 (replacing 54-26, rescinded by 122-26)",
    "records": "118-120;282",
    "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/contracts-awarded-and-extended---5-19-26.pdf",
    "grade": "A",
@@ -1292,9 +1292,9 @@
    "layers": "2|3",
    "source": "DSREI",
    "target": "RF",
-   "rel_type": "pays",
-   "label": "long-term PILOT (Ord. 3562)",
-   "detail": "Ord. 3562 (Sept 3, 2024) authorized a financial agreement (PILOT) with the Diamond Spring redeveloper; Ord. 3576 assigned it to SoHo Park Realty Urban Renewal, LLC.",
+   "rel_type": "transacts",
+   "label": "PILOT agreement (Ord. 3562), assigned to SoHo Park (Ord. 3576)",
+   "detail": "Ord. 3562 (introduced by Comm. Evans Aug 6, 2024; adopted Sept 3, 2024) authorized a financial agreement (PILOT) with Diamond Spring Real Estate Investment Urban Renewal, Inc. Ord. 3576 (adopted Jan 7, 2025) assigned it to SoHo Park Realty Urban Renewal, LLC after the Township was notified Dec 5, 2024 that the entity had sold the redevelopment area. No Diamond Spring/SoHo PILOT billing appears on the 2025 UFB-6 list.",
    "amount": "",
    "date": "2024-09-03",
    "authority": "Ord. 3562; Ord. 3576",
@@ -1390,9 +1390,9 @@
    "target": "P777",
    "rel_type": "owns",
    "label": "owner/seller",
-   "detail": "Ord. 3575: owners and collective seller of Block 2304, Lots 17-18.",
+   "detail": "Ord. 3575 names 777 Nutley, LLC and 413 Nutley, LLC as owners and collective seller of Block 2304, Lots 18 and 17. Lot 18 (777-789 Bloomfield Ave) was a six-unit condominium: 777 Nutley, LLC owned four units and the Oakley's owner two. The Planning Board (Aug 27, 2025) approved a subdivision putting the preschool on Lot 18.01 and the Oakley on 18.02.",
    "amount": "",
-   "date": "",
+   "date": "2025-01-07",
    "authority": "",
    "records": "140;326",
    "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf",
@@ -1453,8 +1453,8 @@
    "source": "DASSA",
    "target": "P777",
    "rel_type": "designs",
-   "label": "applicant's architect/planner",
-   "detail": "PB-25-00008 lists Joseph Haines, AIA, PP (Dassa-Haines) as the applicant's planning consultant; he testified Aug 27, 2025.",
+   "label": "applicant's planning consultant",
+   "detail": "PB-25-00008 lists Joseph Haines, AIA, PP (Dassa Haines Architectural Group LLC) as the applicant's planning consultant; he testified on the subdivision Aug 27, 2025. No document found shows the firm designed the renovation.",
    "amount": "",
    "date": "2025-08-27",
    "authority": "",
@@ -1470,12 +1470,12 @@
    "target": "P777",
    "rel_type": "occupies",
    "label": "BOE offices + Early Development Center (Sept 2025)",
-   "detail": "Township release: the building was gutted and rebuilt as BOE offices, 10 classrooms and the Early Development Center, opened Sept 2025.",
+   "detail": "Township releases: the building at 777 Bloomfield Ave was gutted and rebuilt as BOE offices, 10 classrooms and the Early Development Center, which opened Sept 2025 (posts 22824 and 23287).",
    "amount": "",
    "date": "2025-09",
    "authority": "",
    "records": "368;545",
-   "evidence_url": "https://www.nutleynj.org/news/post/23287/",
+   "evidence_url": "https://www.nutleynj.org/news/post/22824/",
    "grade": "A",
    "note": ""
   },
@@ -1486,7 +1486,7 @@
    "target": "DSREI",
    "rel_type": "owns",
    "label": "75%",
-   "detail": "Planning Board application PB-23-00005 (filed Nov 16, 2023): Robert Grogan 75%.",
+   "detail": "Planning Board application PB-23-00005 (filed Nov 16, 2023; applicant Diamond Springs Real Estate Investment, LLC): Robert Grogan 75%. The Township's redevelopment and PILOT agreements were with Diamond Spring Real Estate Investment Urban Renewal, Inc.; Ord. 3576 records that the entity sold the site to SoHo Park Realty Urban Renewal, LLC (notice Dec 5, 2024).",
    "amount": "",
    "date": "2023-11-16",
    "authority": "",
@@ -1502,13 +1502,13 @@
    "target": "DSREI",
    "rel_type": "owns",
    "label": "25%",
-   "detail": "PB-23-00005: John 'Canolla' 25% (same P.O. Box 295, Florham Park, as 777 Nutley's disclosure).",
+   "detail": "PB-23-00005 (filed Nov 16, 2023): 'John Canolla' 25%, P.O. Box 295, Florham Park (the address used by 777 Nutley's application and by co-owner Robert Grogan). Identity with John Canella of 777 Nutley, LLC is implied by the name, address and co-owner, not stated.",
    "amount": "",
    "date": "2023-11-16",
    "authority": "",
    "records": "541;495",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf",
-   "grade": "A",
+   "grade": "C",
    "note": ""
   },
   {
@@ -1518,10 +1518,10 @@
    "target": "P35E",
    "rel_type": "redevelops",
    "label": "applicant/redeveloper",
-   "detail": "PB-23-00005 for 35 Evergreen Ave (Block 7400, Lots 1 and 13); redevelopment agreement July 6, 2023.",
+   "detail": "PB-23-00005 for 35 Evergreen Ave (Block 7400, Lots 1 and 13; '116 Harrison Street' in Township ordinances). Designated redeveloper by Res. 149-23 (June 20, 2023); redevelopment agreement authorized by Res. 154-23 (July 6, 2023). Per Ord. 3576 the entity sold the site and its interests to SoHo Park Realty Urban Renewal, LLC (notice Dec 5, 2024).",
    "amount": "",
-   "date": "",
-   "authority": "",
+   "date": "2023-07-06",
+   "authority": "Res. 149-23; Res. 154-23",
    "records": "156;495",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf",
    "grade": "A",
@@ -1565,11 +1565,11 @@
    "source": "BOC",
    "target": "PRISM",
    "rel_type": "litigates_settles",
-   "label": "lawsuits, then settlement (2026)",
-   "detail": "Township FAQ (Sept 25, 2026): several rulings went against Nutley; a comprehensive settlement contemplates a data center or other uses on Kingsland Ave; no data center application filed.",
+   "label": "lawsuits, then global settlement (2025)",
+   "detail": "Res. 141-25 (June 3, 2025) authorized a global settlement agreement with Prism settling litigation over the ON3 campus; Res. 190-25 (July 15, 2025) re-authorized it with PB Nutclif Master, LLC after modifications. Township FAQ (Sept 25, 2026): several rulings went against Nutley; the settlement contemplates a data center or other uses on Kingsland Ave; no data center application has been filed.",
    "amount": "",
-   "date": "2026-09-25",
-   "authority": "",
+   "date": "2025-06-03",
+   "authority": "Res. 141-25; Res. 190-25",
    "records": "147;148;387;400",
    "evidence_url": "https://www.nutleynj.org/news/post/23273/",
    "grade": "A",
@@ -1582,12 +1582,12 @@
    "target": "ON3",
    "rel_type": "occupies",
    "label": "medical school",
-   "detail": "HMH Med School PILOT parcel at ON3 (UFB-6).",
+   "detail": "HMH Med School PILOT parcel (UFB-6, 9/29/2016-9/29/2046); the May 17, 2022 Board minutes list the School of Medicine among the tenants filling the former Roche buildings at ON3.",
    "amount": "",
    "date": "",
    "authority": "",
    "records": "153",
-   "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11020.pdf",
    "grade": "A",
    "note": ""
   },
@@ -1598,7 +1598,7 @@
    "target": "ON3",
    "rel_type": "sponsors",
    "label": "Ord. 3617 Roche Townhome plan",
-   "detail": "Ord. 3617 introduced by Mayor Kelly on behalf of the Board; adopted 2026.",
+   "detail": "Ord. 3617 (introduced by Mayor Kelly on behalf of the Board June 16, 2026; adopted 5-0 July 7, 2026) adopts the Roche Townhome Redevelopment Plan for Block 102, Lot 9 (300 Kingsland St), the former Roche campus day-care building (FAR Planning study, Feb 2026). The lot was excluded from the 2015 Roche condemnation redevelopment area; the ordinance does not name the owner.",
    "amount": "",
    "date": "2026-07-07",
    "authority": "Ord. 3617",
@@ -1613,14 +1613,14 @@
    "source": "TTUCCIJR",
    "target": "PVSC",
    "rel_type": "chairs",
-   "label": "chairman (since 2015)",
-   "detail": "Elected PVSC chairman Nov 2015 (Observer); re-elected chair May 2024 (Patch).",
+   "label": "chairman 2015–May 2025 (former)",
+   "detail": "Elected PVSC chairman Nov 2015 (Observer); PVSC agenda of Apr 17, 2025 lists him as Chairman; from the May 6, 2025 reorganization Brendan Murphy is Chairman (May 15, 2025 agenda), and he is no longer listed as a commissioner by June 12, 2025.",
    "amount": "",
-   "date": "2015-2024",
+   "date": "2015-11/2025-05-06",
    "authority": "",
    "records": "139;384",
-   "evidence_url": "https://patch.com/new-jersey/newarknj/sewerage-commission-re-elects-tucci-quintana-annual-meeting",
-   "grade": "C",
+   "evidence_url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20250515.pdf",
+   "grade": "A",
    "note": ""
   },
   {
@@ -1694,7 +1694,7 @@
    "target": "HMH",
    "rel_type": "serves",
    "label": "HUMC Foundation Board; HMH cancer center advisory board",
-   "detail": "Official bio: current member of the Hackensack University Medical Center Foundation Board and the HMH John Theurer Cancer Center advisory board. HMH pays a PILOT for its ON3 medical school (M14).",
+   "detail": "Official bio: current member of the Hackensack University Medical Center Foundation Board and the HMH John Theurer Cancer Center advisory board. The 2026 budget lists a PILOT for the 'Hackensack Meridian Med School' project at ON3 (9/29/2016-9/29/2046); the financial agreement (Ord. 3346) is with Kingsland Street Urban Renewal, LLC.",
    "amount": "",
    "date": "",
    "authority": "",
@@ -1710,13 +1710,13 @@
    "target": "BOE",
    "rel_type": "member_of",
    "label": "BOE President",
-   "detail": "School district site lists Salvatore Ferraro as Board of Education President; he is also Assistant Director of Public Works.",
+   "detail": "School district site lists Salvatore Ferraro as Board of Education President; the Township DPW directory lists a Salvatore Ferraro as Assistant Director of Public Works. No document found states they are the same person (name match).",
    "amount": "",
    "date": "",
    "authority": "",
    "records": "14;417",
    "evidence_url": "https://www.nutleyschools.org/district/boe/members",
-   "grade": "A",
+   "grade": "C",
    "note": ""
   },
   {
@@ -1806,13 +1806,13 @@
    "target": "TUCCI",
    "rel_type": "related_to",
    "label": "brother",
-   "detail": "Essex News Daily (Oct 2021) lists Thomas J. Tucci Sr.'s children as Tom Tucci, Michele Pucci, Cathie Soriano, Mauro Tucci and Gerard Tucci.",
+   "detail": "Sept 16, 2025 Board minutes: Comm. Tucci states 'I have a brother who is part of an investment group who actually purchased that property' (777 Bloomfield Ave) and that he is 'one of the investors'. PB-25-00008 and the Aug 27, 2025 PB minutes list Gerard Tucci as the only Tucci among the four owners; Essex News Daily (Oct 2021) lists Mauro and Gerard Tucci among Thomas J. Tucci Sr.'s children.",
    "amount": "",
    "date": "",
    "authority": "",
    "records": "140;143",
-   "evidence_url": "https://essexnewsdaily.com/news/cedar-grove/cedar-grove-playground-renamed-in-honor-of-nutley-mayors-father/",
-   "grade": "C",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
+   "grade": "A",
    "note": ""
   },
   {
@@ -1822,14 +1822,14 @@
    "target": "GTUCCI",
    "rel_type": "decision_benefits",
    "label": "$9.8M purchase from LLC he co-owns (25%)",
-   "detail": "Ord. 3575 / Res. 01-25 buy the property from 777 Nutley, LLC (Gerard Tucci 25%). The files say Comm. Tucci abstained; no vote record was found to confirm.",
+   "detail": "Ord. 3575 / Res. 01-25 (adopted Jan 7, 2025, 4 yes; Comm. Tucci abstained) buy the property from 777 Nutley, LLC (Gerard Tucci 25%) and 413 Nutley, LLC. Bill lists show $9,030,000 paid to 777 Nutley, LLC Jan 21-Sept 2, 2025, plus a $1,750 land-use fee refund (Res. 379-25, Dec 16, 2025).",
    "amount": "9800000",
    "date": "2025-01-07",
-   "authority": "",
+   "authority": "Ord. 3575; Res. 01-25",
    "records": "140;326;345",
-   "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf",
    "grade": "A",
-   "note": "Abstention unverified."
+   "note": ""
   },
   {
    "rel_id": "F03",
@@ -1853,13 +1853,13 @@
    "source": "SSCARPELLI",
    "target": "SCARPELLI",
    "rel_type": "related_to",
-   "label": "son (name match)",
-   "detail": "Comm. Scarpelli's official bio lists three children: Salvatore, Arielle and Gianna; Township directories list Salvatore Scarpelli. The DPW employee the files call his son is not among them.",
+   "label": "son",
+   "detail": "Comm. Scarpelli's official bio lists three children: Salvatore, Arielle and Gianna. The Nutley Music Boosters' bio of Salvatore Scarpelli (which says he works in the Township Office of Information Technology and is a library trustee) states he 'is the son of Commissioner Dr. Joseph Scarpelli'. The DPW employee the files call his son is not among the children listed.",
    "amount": "",
    "date": "",
    "authority": "",
    "records": "25",
-   "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli",
+   "evidence_url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
    "grade": "C",
    "note": ""
   },
@@ -1914,11 +1914,11 @@
   {
    "rel_id": "F08",
    "layers": "5",
-   "source": "ZBA",
-   "target": "YEVANS",
-   "rel_type": "appoints",
-   "label": "board counsel (date not stated)",
-   "detail": "Same bio; the date and appointing vote are not stated.",
+   "source": "YEVANS",
+   "target": "ZBA",
+   "rel_type": "serves",
+   "label": "counsel to ZBA (dates not stated)",
+   "detail": "Comm. Evans' official bio: his late wife served as counsel to the Zoning Board of Adjustment. Dates and appointing authority are not stated; Nutley's reorganization resolution (Res. 127-24) assigns the Board of Adjustment Attorney portfolio to the Mayor.",
    "amount": "",
    "date": "",
    "authority": "",
@@ -1934,7 +1934,7 @@
    "target": "BERRYJR",
    "rel_type": "decision_benefits",
    "label": "Res. 245-25: 10 sick days transferred from Sr.",
-   "detail": "Res. 245-25 (Sept 16, 2025 agenda): transfer of ten sick days from the Construction Official (listed as 'Sr.', Revenue & Finance) to a Public Works employee listed as 'Jr.'.",
+   "detail": "Res. 245-25 (Comm. Evans' agenda section; adopted 5-0 Sept 16, 2025): transfer of ten sick days from 'David Berry, Sr., an employee of the Department of Revenue & Finance' to a Public Works employee listed as 'Jr.'. That the 'Sr.' is the Construction & Zoning Official (R&F Code Enforcement) is implied by name and department, not stated. A second transfer to the same employee from various DPW employees followed (Res. 256-25, Oct 7, 2025 agenda).",
    "amount": "",
    "date": "2025-09-16",
    "authority": "Res. 245-25",
@@ -1957,6 +1957,38 @@
    "records": "36;38",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf",
    "grade": "C",
+   "note": ""
+  },
+  {
+   "rel_id": "G35",
+   "layers": "1|6",
+   "source": "ATTY",
+   "target": "BRUNOFERRARO",
+   "rel_type": "member_of",
+   "label": "partner (firm bio)",
+   "detail": "The firm's own attorney page says Jonathan Bruno is a Partner at Bruno and Ferraro and serves as Town Attorney for Nutley. The Board awarded the firm outside litigation counsel contracts (Res. 283-25 and earlier years), each not to exceed $15,000.",
+   "amount": "",
+   "date": "",
+   "authority": "",
+   "records": "107;277",
+   "evidence_url": "https://brunoferraro.com/jonathan-bruno-esq/",
+   "grade": "C",
+   "note": ""
+  },
+  {
+   "rel_id": "M15",
+   "layers": "2|3",
+   "source": "BOC",
+   "target": "P777",
+   "rel_type": "approves",
+   "label": "Ord. 3574: $9.8M appropriated, $8M bonds",
+   "detail": "Ord. 3574 (introduced Dec 3, 2024; adopted Jan 7, 2025, Comm. Tucci abstaining) appropriates $9,800,000 for the acquisition of 777-789 Bloomfield Ave and 413 Kingsland St and authorizes $8,000,000 in bonds or notes.",
+   "amount": "9800000",
+   "date": "2025-01-07",
+   "authority": "Ord. 3574",
+   "records": "",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/364.pdf",
+   "grade": "A",
    "note": ""
   }
  ],
@@ -2186,25 +2218,28 @@
    "files_say": "Calls PVSC chairman Thomas Tucci Jr. the commissioner's son and builds 'father/uncle on PVSC payroll' claims on it.",
    "sources_show": "The Observer (2015) and Essex News Daily (2021) identify him as the commissioner's brother; spreadsheet #5 and #139 also say brother.",
    "status": "contradicted",
-   "evidence_url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/"
+   "evidence_url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C02",
    "claim": "Mayor Kelly is a PVSC Vice President ($155,000+)",
    "records": "261;316;358",
    "files_say": "Mayor Kelly draws a six-figure PVSC salary.",
-   "sources_show": "No source supports it. His Township bio and Norris McLaughlin profile describe an attorney in private practice and Army National Guard officer.",
+   "sources_show": "No source supports it. His Township bio and his Norris McLaughlin profile (listed as 'Member') describe an attorney in private practice and an Army National Guard officer. PVSC's Oct 6, 2022 agenda (https://www.nj.gov/pvsc/home/public/agenda/pdf/20221006.pdf) lists Chairman Thomas Tucci Jr., Vice Chairman Luis A. Quintana and 'JOSEPH F. KELLY Clerk' (items 'presented by J. Kelly'). That is a different Kelly and the likely source of the conflation.",
    "status": "unsupported",
-   "evidence_url": "https://www.nutleynj.org/Mayor-John-V-Kelly-III"
+   "evidence_url": "https://www.nutleynj.org/Mayor-John-V-Kelly-III",
+   "rechecked": "2026-10-17: unsupported → unsupported"
   },
   {
    "conflict_id": "C03",
    "claim": "Mayor Kelly is an Alamo Insurance VP and abstains on its contract",
    "records": "Word doc #61",
    "files_say": "Kelly is employed by the Township's insurance broker.",
-   "sources_show": "Not in the spreadsheet; both cited resolution links return 404; official bio and law-firm profile describe other employment.",
+   "sources_show": "No source supports it. The Township's insurance consultant and risk manager in 2021–2026 is C. Walter Searle Insurance Agency / World Insurance Associates (Res. 304-21, 324-22, 237-23, 276-24, 259-25). 'Alamo' appears in no Board agenda, resolution, minutes or bill list from 2019 to 2026. The cited resolution links return 404. Kelly's official bio and law-firm profile describe other employment.",
    "status": "unsupported",
-   "evidence_url": "https://norrismclaughlin.com/Attorneys/john-v-kelly-iii/"
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31339.pdf",
+   "rechecked": "2026-10-17: unsupported → unsupported"
   },
   {
    "conflict_id": "C04",
@@ -2213,25 +2248,28 @@
    "files_say": "Commissioner holds a PVSC executive salary.",
    "sources_show": "No cited source contains these figures; his official bio lists other career posts and no PVSC role.",
    "status": "unsupported",
-   "evidence_url": "https://www.nutleynj.org/commissioner-mauro-g-tucci"
+   "evidence_url": "https://www.nutleynj.org/commissioner-mauro-g-tucci",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C05",
    "claim": "Frank Tucci is Comm. Tucci's brother and ZBA Vice Chairman",
    "records": "303;345;367;Word doc #6",
    "files_say": "A third Tucci brother sits as Zoning Board vice chair.",
-   "sources_show": "The official ZBA roster lists Daniel Tolve as Vice-Chairman and no Tucci; the 2021 article listing Thomas Tucci Sr.'s children does not include a Frank.",
+   "sources_show": "The ZBA post is contradicted. The official roster lists Daniel Tolve as Vice-Chairman. ZBA reorganization minutes elected Joseph Battaglia (2020, 2021) and Daniel Tolve (2022–2024), and no Tucci appears in any ZBA agenda or minutes from 2019–2026. The brother part is unsupported: no source names a Frank Tucci. The 2021 caption naming Tucci Sr.'s children at the event (Tom, Michele, Cathie, Mauro, Gerard) is not stated to be a complete list.",
    "status": "contradicted",
-   "evidence_url": "https://www.nutleynj.org/zoning-board-of-adjustment"
+   "evidence_url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+   "rechecked": "2026-10-17: contradicted → contradicted"
   },
   {
    "conflict_id": "C06",
    "claim": "The 777 Bloomfield sellers were 777 Partners LLC (Frank & Rossa Tucci)",
    "records": "219;303;345;367",
    "files_say": "Names 777 Partners LLC (or calls it Gerard Tucci's LLC).",
-   "sources_show": "Ord. 3575 names 777 Nutley, LLC and 413 Nutley, LLC as owners and collective seller.",
+   "sources_show": "Ord. 3575 names '777 Nutley, LLC and 413 Nutley, LLC' as owners and collective seller. The Aug 2025 Planning Board subdivision applicants were '777 Nutley, LLC and 789 Bloomfield C95, LLC' (PB agendas Aug 20 and 27, 2025). No document names '777 Partners LLC', Frank Tucci or Rossa Tucci. Gerard Tucci appeared as 'the representative for the owners' and is listed among the condo owners (PB minutes, Aug 27, 2025). Comm. Tucci said a brother is 'one of the investors' (BOC minutes, Sept 16, 2025).",
    "status": "contradicted",
-   "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf"
+   "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf",
+   "rechecked": "2026-10-17: contradicted → contradicted"
   },
   {
    "conflict_id": "C07",
@@ -2240,34 +2278,38 @@
    "files_say": "A second, separate award to Gerard Tucci.",
    "sources_show": "Res. 52-26 is Inglesino Taylor's Change Order No. 3; the only Gerard Tucci item is Res. 43-26 (surplus vehicle, $200).",
    "status": "misread",
-   "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf"
+   "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C08",
    "claim": "Comm. Scarpelli employs his son in DPW water operations",
    "records": "4;26;Word doc #25",
    "files_say": "Intra-department hiring of the commissioner's son.",
-   "sources_show": "The commissioner's official bio lists three children (Salvatore, Arielle and Gianna); the DPW employee the files name is not among them.",
+   "sources_show": "His official bio says he has 'three grown children: Salvatore, Arielle, and Gianna'. At his May 17, 2022 reorganization he named the same three: 'My son Sal' and 'My two girls, Arielle and Gianna'. The DPW water-operations employee the files name is not among them, and no record calls that employee his son.",
    "status": "contradicted",
-   "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli"
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11020.pdf",
+   "rechecked": "2026-10-17: contradicted → contradicted"
   },
   {
    "conflict_id": "C09",
    "claim": "Comm. Scarpelli holds a $75,551 Essex County DPW job",
    "records": "318;358",
    "files_say": "County payroll job tied to a county grant.",
-   "sources_show": "The cited sources do not show it; his bio lists other county roles (former freeholder; mental health advisory board).",
+   "sources_show": "No source shows an Essex County DPW job or the $75,551 figure. His official bio lists past service as an Essex County freeholder. It also says he 'currently serves as Executive Secretary to the Essex County Mental Health Advisory Board', without naming an employer or pay.",
    "status": "unsupported",
-   "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli"
+   "evidence_url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli",
+   "rechecked": "2026-10-17: unsupported → unsupported"
   },
   {
    "conflict_id": "C10",
    "claim": "Comm. Evans is Belleville BOE Business Administrator ($191,920)",
    "records": "260;358;385;532;538",
    "files_say": "Outside public payroll job.",
-   "sources_show": "His official bio: full-time commissioner, retired senior partner at PricewaterhouseCoopers. No source supports the Belleville post.",
-   "status": "unsupported",
-   "evidence_url": "https://www.nutleynj.org/commissioner-thomas-j-evans"
+   "sources_show": "Belleville Public School District's state audit management report (FY ended June 30, 2025) lists Matthew Paladino as School Business Administrator/Board Secretary. Evans's official bio describes him as a full-time commissioner and retired senior partner and Chief Learning Officer at PricewaterhouseCoopers. No source places Evans in any Belleville BOE post.",
+   "status": "contradicted",
+   "evidence_url": "https://www.nj.gov/education/finance/fp/acfr/search/25/amr/0250.pdf",
+   "rechecked": "2026-10-17: unsupported → contradicted"
   },
   {
    "conflict_id": "C11",
@@ -2276,7 +2318,8 @@
    "files_say": "Township keeps $14.81M/yr in ON3 PILOTs.",
    "sources_show": "The official user-friendly budget (UFB-6) shows $2,962,017 in total 2025 PILOT billings ($2.91M from ON3-related projects); no cached source contains $14.8M and its citation is a dead link.",
    "status": "contradicted",
-   "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf"
+   "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C12",
@@ -2285,7 +2328,8 @@
    "files_say": "Annual PVSC charge of $2.68M.",
    "sources_show": "2026 budget: Passaic Valley Sewer Commission $5,064,992.90 (2025: $4,723,463.54).",
    "status": "contradicted",
-   "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf"
+   "evidence_url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C13",
@@ -2294,25 +2338,28 @@
    "files_say": "Both voted to approve.",
    "sources_show": "Minutes of the Aug 27, 2025 special meeting: both were excused; an alternate sat in for Ms. Rempusheski.",
    "status": "contradicted",
-   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf"
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C14",
    "claim": "A salaried Township purchasing agent holds a Class IV Planning Board seat 'unlawfully'",
    "records": "31;349",
    "files_say": "Violation of N.J.S.A. 40:55D-23.",
-   "sources_show": "The Planning Board roster confirms the Class IV alternate seat, but the Purchasing Department directory does not list her; her Township employment is unconfirmed, so no violation can be shown.",
-   "status": "unsupported",
-   "evidence_url": "https://www.nutleynj.org/revenue-and-finance-contact-information"
+   "sources_show": "Her Township employment is confirmed. On June 17, 2025 Comm. Evans called her 'our qualified purchasing agent' who 'will be retiring this summer'. Res. 208-25 (Aug 19, 2025) replaces her 'due to the retirement of Kathy Rempusheski'. While employed she held the Class II seat: the PB minutes of Jan 8, 2025 record 'Kathleen Rempusheski – Class II Member'. Her Class IV Alternate #2 term begins 1/1/2026, after she retired (sworn in Jan 7, 2026). No record shows a salaried employee in a Class IV seat.",
+   "status": "contradicted",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1232.pdf",
+   "rechecked": "2026-10-17: unsupported → contradicted"
   },
   {
    "conflict_id": "C15",
    "claim": "Comm. Tucci abstained on the $9.8M purchase",
    "records": "140;326;345",
    "files_say": "Recorded abstention.",
-   "sources_show": "No vote record was located; Ord. 3575's text does not record votes.",
-   "status": "unverified",
-   "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf"
+   "sources_show": "Confirmed. In the Jan 7, 2025 verbatim minutes Comm. Tucci answered 'Abstain' on adoption of Ord. 3574 (the $9.8M bond ordinance) and Ord. 3575 (the acquisition), and on Res. 01-25 (installment purchase agreement). Ord. 3575's own Record of Vote marks Tucci 'Not Voting' and the other four 'Yes'. He also recorded 'Abstained' on the Jan 21, 2025 note resolution.",
+   "status": "confirmed",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf",
+   "rechecked": "2026-10-17: unverified → confirmed"
   },
   {
    "conflict_id": "C16",
@@ -2321,16 +2368,18 @@
    "files_say": "Bond financing used to dodge a vote on the purchase.",
    "sources_show": "The Township release refers to avoiding a proposed $70-80M middle-school referendum.",
    "status": "misread",
-   "evidence_url": "https://www.nutleynj.org/news/post/23287/"
+   "evidence_url": "https://www.nutleynj.org/news/post/23287/",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C17",
    "claim": "777-789 Bloomfield Ave is in Block 3100",
    "records": "326;367;533",
    "files_say": "Block 3100, Lots 103-104 / 29.",
-   "sources_show": "Ord. 3575 and PB-25-00008: Block 2304, Lots 17-18.",
+   "sources_show": "Ord. 3575 covers Block 2304, Lots 18 and 17 (777-789 Bloomfield Ave and 413 Kingsland St). Pennoni's review of application PB-25-0008 covers Block 2304, Lot 18 only. Block 3100 (Lots 26-32) is the Franklin Ave / Ciccolini redevelopment area in the Township's 2021 RFEI.",
    "status": "contradicted",
-   "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf"
+   "evidence_url": "https://ecode360.com/NU0665/document/753129268.pdf",
+   "rechecked": "2026-10-17: contradicted → contradicted"
   },
   {
    "conflict_id": "C18",
@@ -2339,16 +2388,18 @@
    "files_say": "Block 7100, Lot 1.",
    "sources_show": "PB-23-00005 and Ord. 3576: Block 7400, Lots 1 and 13.",
    "status": "contradicted",
-   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf"
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C19",
    "claim": "The $802k Gargiulo chambers contract was no-bid",
    "records": "130;214;263;361",
    "files_say": "No-bid award.",
-   "sources_show": "Contract notice: awarded fair-and-open under N.J.S.A. 19:44A-20.5.",
+   "sources_show": "Res. 389-25 (Dec 31, 2025) states that sealed bids for the Chambers improvements were received and opened Dec 17, 2025. It names Louis Gargiulo, Inc. the lowest responsible bidder, not to exceed $802,000 ($299,520.32 capital; $502,479.68 ARP). The contract notice labels it 'Fair-and-open pursuant to N.J.S.A 19:44A-20.5'.",
    "status": "contradicted",
-   "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025.12.31%20Contract%20Awarded%20Gargiulo.pdf"
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1431.pdf",
+   "rechecked": "2026-10-17: contradicted → contradicted"
   },
   {
    "conflict_id": "C20",
@@ -2357,7 +2408,8 @@
    "files_say": "Librizzi is assessor.",
    "sources_show": "Tax Assessor directory lists Edmund B. Brown, CTA; spreadsheet #60 calls Librizzi the former assessor.",
    "status": "contradicted",
-   "evidence_url": "https://www.nutleynj.org/departments/revenueandfinance/tax-assessors-office-contact-information"
+   "evidence_url": "https://www.nutleynj.org/departments/revenueandfinance/tax-assessors-office-contact-information",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C21",
@@ -2366,16 +2418,18 @@
    "files_say": "Current Cedar Grove manager.",
    "sources_show": "Cedar Grove council minutes of June 22, 2026 list 'Township Manager Zichelli'. He was manager in 2015 (Observer).",
    "status": "contradicted",
-   "evidence_url": "https://cedargrovenj.org/AgendaCenter/ViewFile/Minutes/_06222026-140"
+   "evidence_url": "https://cedargrovenj.org/AgendaCenter/ViewFile/Minutes/_06222026-140",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C22",
    "claim": "The ON3 settlement is a data center + 266-room hotel + 1,074 apartments",
    "records": "Word doc §13; 387",
    "files_say": "Specific approved package.",
-   "sources_show": "Township FAQ (Sept 25, 2026): settlement 'contemplates' a data center or other uses; no data center application has been filed.",
-   "status": "unsupported",
-   "evidence_url": "https://www.nutleynj.org/news/post/23273/"
+   "sources_show": "Three separate things are merged here. (1) Nutley's settlement with Prism 'contemplates the construction of a data center or other uses' at 275 Kingsland St; no data center application has been filed (Township FAQ, Sept 25, 2026). (2) The 266-room Marriott AC/Element hotel is on the Clifton portion of ON3 and was approved by Clifton in July 2021 (Patch, May 15, 2023). (3) The up-to-1,074 multifamily units are in Clifton's Phase IV plan (Prism release, Mann Report, July 9, 2025). None is an approved term of the Nutley settlement.",
+   "status": "misread",
+   "evidence_url": "https://www.nutleynj.org/news/post/23273/",
+   "rechecked": "2026-10-17: unsupported → misread"
   },
   {
    "conflict_id": "C23",
@@ -2384,7 +2438,8 @@
    "files_say": "Father-son chains of command.",
    "sources_show": "Neither son appears in any official directory; the only citation is the researcher's own Google Sheet.",
    "status": "unsupported",
-   "evidence_url": "https://www.nutleynj.org/departments/PublicSafety/fire-department-contact-information"
+   "evidence_url": "https://www.nutleynj.org/departments/PublicSafety/fire-department-contact-information",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C24",
@@ -2393,43 +2448,48 @@
    "files_say": "Kinship between employees/board members with the same surname.",
    "sources_show": "These records state no relationship; their sources are directories that show employment only. Not mapped.",
    "status": "unsupported",
-   "evidence_url": ""
+   "evidence_url": "",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C25",
    "claim": "A Shade Tree Committee member is the Planning Board attorney's wife",
    "records": "95;473",
    "files_say": "Shade Tree appointee is the PB attorney's spouse.",
-   "sources_show": "No cited source states the relationship.",
-   "status": "unsupported",
-   "evidence_url": "https://www.nutleynj.org/shade-tree-committee"
+   "sources_show": "Supported at grade C (name match): the Shade Tree member's own trustee bio names her husband, whose first name matches the Planning Board Attorney listed on the Township's Legal Department page. Not mapped: no Township decision involving the relative is documented, so it falls outside the family layer's rule.",
+   "status": "supported (C), not mapped",
+   "evidence_url": "https://www.nutleynj.org/shade-tree-committee",
+   "rechecked": "2026-10-17: unsupported → supported (C); re-checks split, resolved on the bio's wording"
   },
   {
    "conflict_id": "C26",
    "claim": "Township Attorney Jonathan Bruno's own firm got the $15k litigation contract",
    "records": "107;277",
    "files_say": "Firm of the salaried Township Attorney.",
-   "sources_show": "The contract to 'The Law Firm of Bruno and Ferraro' is confirmed; no source states that the Township Attorney is a member of that firm.",
-   "status": "unverified",
-   "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Contracts%20Awarded%20Reso%20277-25%20279-25%20280-25%20282-25%20283-25.pdf"
+   "sources_show": "Confirmed. Res. 283-25 (also Res. 300-24 and a 2023 award, all in Auriemma v. Township of Nutley) awards outside litigation counsel to 'The Law Firm of Bruno and Ferraro, Esqs., 301 Route 17 North, Suite 211, Rutherford', not to exceed $15,000. The firm's attorney page says 'Jonathan Bruno is a Partner at Bruno and Ferraro' and 'As Town Attorney for Nutley, he advises on municipal governance'. Township resolutions (Res. 131-24, 127-25) reappoint Jonathan Bruno, Esq. as Township Attorney, with pay set by the Salary Ordinance. The partnership link rests on the firm's self-description, not a Township record.",
+   "status": "confirmed",
+   "evidence_url": "https://brunoferraro.com/jonathan-bruno-esq/",
+   "rechecked": "2026-10-17: unverified → confirmed"
   },
   {
    "conflict_id": "C27",
    "claim": "A Township building inspector with the same surname is tied to Gabriele Roofing",
    "records": "46;215;347;542",
    "files_say": "Inspector's family firm received $395k emergency contract.",
-   "sources_show": "The contract is confirmed; no source links the inspector to the company.",
-   "status": "unverified",
-   "evidence_url": "https://www.nutleynj.org/code-enforcement-contact-information"
+   "sources_show": "The contract is confirmed: Res. 58-26 ($395,000 emergency DPW garage roof repair), plus roofing-services awards Res. 166-21, 194-22, 258-23, 56-25 and 292-25. No document in the cited sources or the 2019–2026 meeting files links the Code Enforcement building inspector who shares the surname to the company. A shared surname is not evidence.",
+   "status": "unsupported",
+   "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf",
+   "rechecked": "2026-10-17: unverified → unsupported"
   },
   {
    "conflict_id": "C28",
    "claim": "Ord. 3566 is a $9.8M bond ordinance",
    "records": "345;348;367",
    "files_say": "Bonding for the purchase.",
-   "sources_show": "The cited Ord. 3566 link returns 404 and no cached source describes it; Ord. 3575 describes an installment purchase agreement.",
-   "status": "unverified",
-   "evidence_url": ""
+   "sources_show": "Ord. 3566 (adopted Nov 7, 2024) amends the parking-meter-zone code. The purchase's bond ordinance is Ord. 3574 (introduced Dec 3, 2024; adopted Jan 7, 2025, Comm. Tucci abstaining). It appropriates $9,800,000, including a $1.8M down payment, and authorizes $8,000,000 in bonds or notes. Ord. 3575 separately authorized the acquisition. Bond financing is confirmed; the ordinance number is wrong, and the bonds authorized were $8.0M, not $9.8M.",
+   "status": "misread",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/364.pdf",
+   "rechecked": "2026-10-17: unverified → misread"
   },
   {
    "conflict_id": "C29",
@@ -2438,16 +2498,18 @@
    "files_say": "Lobbying registration.",
    "sources_show": "The cited ELEC 'PDF' is a 212-byte placeholder; the file path suggests a 2009 scan.",
    "status": "unverified",
-   "evidence_url": ""
+   "evidence_url": "",
+   "rechecked": "2026-10-17: upheld by both re-checks"
   },
   {
    "conflict_id": "C30",
    "claim": "The 777 approval was Aug 20, 2025",
    "records": "142;373;539",
    "files_say": "Aug 20, 2025 special meeting.",
-   "sources_show": "The minutes are for the special meeting of Wednesday, Aug 27, 2025.",
-   "status": "corrected",
-   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf"
+   "sources_show": "The Aug 20, 2025 PB agenda lists the 777-789 Bloomfield hearing as 'scheduled for a Special Meeting on August 27, 2025', and the Aug 20 minutes contain no 777 item. The approval votes are in the minutes of the special meeting of Wednesday, Aug 27, 2025 (15857.pdf).",
+   "status": "contradicted",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/34667.pdf",
+   "rechecked": "2026-10-17: corrected → contradicted"
   }
  ],
  "layers": [
