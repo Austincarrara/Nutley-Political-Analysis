@@ -35,9 +35,9 @@ Category labels in `actions.csv` are keyword guesses. Titles and amounts are the
 Sweeps done so far, and where their verification stands:
 - abstentions and recusals: verified
 - professional appointments and contracts: verified
-- vendor payments: verification running
-- Planning Board: verification running
-- redevelopment and PILOTs: verification running
+- vendor payments: verified
+- Planning Board: verified
+- redevelopment and PILOTs: verified
 - board appointments: not yet verified
 
 Rows marked `not verified` must be verified before they are used.
