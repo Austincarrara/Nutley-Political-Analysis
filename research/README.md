@@ -38,7 +38,7 @@ Sweeps done so far, and where their verification stands:
 - vendor payments: verified
 - Planning Board: verified
 - redevelopment and PILOTs: verified
-- board appointments: not yet verified
+- board appointments: verified
 
 Rows marked `not verified` must be verified before they are used.
 
