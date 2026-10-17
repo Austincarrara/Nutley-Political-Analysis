@@ -2,6 +2,8 @@
 
 Status: **built** (Oct 16, 2026). All five decisions were approved as recommended. Phases 1–3 and 5 are done. Phase 4 (campaign finance) waits on NJ ELEC exports; see `campaign-finance-request.md`. The results are in `analysis/README.md`.
 
+**Superseded for the next stage:** the plan for the finished site (branches map, filters, detail pages) is [site-plan.md](site-plan.md).
+
 ---
 
 ## 1. What the four source files are
