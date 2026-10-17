@@ -32,15 +32,17 @@ Category labels in `actions.csv` are keyword guesses. Titles and amounts are the
 
 `patterns.md` summarizes patterns and coverage gaps reported by each sweep, with links to the documents.
 
-Sweeps done so far:
-- abstentions and recusals
-- professional appointments and contracts
+Sweeps done so far, and where their verification stands:
+- abstentions and recusals: verified
+- professional appointments and contracts: verified
+- vendor payments: verification running
+- Planning Board: verification running
+- redevelopment and PILOTs: verification running
+- board appointments: not yet verified
+
+Rows marked `not verified` must be verified before they are used.
 
 Still to run:
-- Planning Board
-- redevelopment and PILOTs
-- board appointments
-- vendor payments
 - regional bodies
 - Zoning Board
 - documented kinship
