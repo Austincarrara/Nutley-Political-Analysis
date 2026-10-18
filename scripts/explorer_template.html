@@ -215,7 +215,9 @@ td .linkish { font-family: var(--font-data); }
 .claims li { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; min-width: 0; }
 .claims .top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
 .claims .claim { font-weight: 600; }
-.claims p { margin: 0; font-size: var(--step--1); color: var(--ink-2); max-width: 90ch; }
+.claims p { margin: 0; font-size: var(--step--1); color: var(--ink-2); max-width: 90ch; overflow-wrap: anywhere; }
+.claims .top > * { min-width: 0; overflow-wrap: anywhere; }
+.tie-detail .box, .tie-detail .box p, .tie-detail blockquote { overflow-wrap: anywhere; min-width: 0; }
 .claims p b { color: var(--ink); font-weight: 600; }
 .pill {
   display: inline-flex; align-items: center; gap: 6px; font: 600 0.72rem var(--font-data); text-transform: uppercase;
@@ -226,7 +228,45 @@ td .linkish { font-family: var(--font-data); }
 .s-contradicted .ic { background: var(--st-critical); }
 .s-misread .ic, .s-unsupported .ic { background: var(--st-serious); }
 .s-unverified .ic { background: var(--st-warning); }
-.s-corrected .ic { background: var(--st-good); }
+.s-corrected .ic, .s-confirmed .ic, .s-supported .ic { background: var(--st-good); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 0 0 12px; }
+.filters .control-row { flex-wrap: wrap; }
+.tie-row td:first-child { width: 2.2rem; }
+.tie-row button.more {
+  font: 600 0.8rem var(--font-data); width: 1.8rem; height: 1.8rem; border-radius: 6px; cursor: pointer;
+  border: 1px solid var(--rule-strong); background: var(--surface); color: var(--ink);
+}
+.tie-row button.more[aria-expanded="true"] { background: var(--ink); color: var(--surface); }
+.tie-detail td { background: var(--band-b); }
+.tie-detail .box { display: grid; gap: 6px; max-width: 95ch; }
+.tie-detail .box p { margin: 0; color: var(--ink-2); }
+.tie-detail .box b { color: var(--ink); font-weight: 600; }
+.tie-detail blockquote { margin: 0; padding: 6px 10px; border-left: 3px solid var(--rule-strong); font-size: var(--step--1); color: var(--ink-2); background: var(--surface); }
+.check { font: 600 0.72rem var(--font-data); text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
+.check.fixed { color: var(--ink-2); }
+.topic { font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+.progress { display: flex; height: 14px; border-radius: 4px; overflow: hidden; background: var(--band-a); max-width: 720px; margin: 10px 0 6px; gap: 2px; }
+.progress span { display: block; height: 100%; }
+.progress .done { background: var(--ink-2); }
+.note { font-size: var(--step--1); color: var(--muted); max-width: 90ch; }
+.tie-row .when { font-family: var(--font-data); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink-2); }
+@media (max-width: 640px) {
+  #findings .table-wrap { overflow-x: visible; }
+  #findings table, #findings tbody, #findings tr, #findings td { display: block; width: auto; }
+  #findings thead { display: none; }
+  #findings tr.tie-row {
+    display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); column-gap: 10px; row-gap: 2px;
+    padding: 10px 10px 12px; border-bottom: 1px solid var(--rule);
+  }
+  #findings tr.tie-row td { border: 0; padding: 0; grid-column: 2; min-width: 0; }
+  #findings tr.tie-row td:first-child { grid-column: 1; grid-row: 1 / span 7; }
+  #findings tr.tie-row td[data-label]::before {
+    content: attr(data-label) " "; font: 600 0.7rem var(--font-data); text-transform: uppercase;
+    letter-spacing: .04em; color: var(--muted);
+  }
+  #findings tr.tie-row .when { white-space: normal; }
+  #findings tr.tie-detail td { padding: 10px; border-bottom: 1px solid var(--rule); }
+}
 .tl { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-left: 2px solid var(--rule-strong); }
 .tl li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: 4px 14px; padding: 8px 0 8px 14px; position: relative; font-size: var(--step--1); }
 .tl li::before { content: ""; position: absolute; left: -6px; top: 14px; width: 10px; height: 10px; border-radius: 50%; background: var(--surface); border: 2px solid var(--ink-2); }
@@ -298,10 +338,38 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
   </div>
 </section>
 
+<section class="ledger" id="findings">
+  <div class="wrap">
+    <h2>New ties from the full meeting record</h2>
+    <p>Found by searching every Township meeting file from 2019 to 2026: Board of Commissioners agendas, verbatim minutes, resolutions, ordinances and bill lists, and the Planning and Zoning Boards' files. A second reviewer checked each tie against its document. "Confirmed with a fix" means the tie holds but a detail was corrected; the fix is shown when you open the row. These ties are staged for the next version of the map and are not drawn on it yet.</p>
+    <div class="filters">
+      <div class="control-row" id="tie-topics" role="group" aria-label="Topic"></div>
+      <label class="search" for="tq"><span class="control-label" hidden>Find</span>
+        <input id="tq" type="search" placeholder="Find a name, number or firm" autocomplete="off">
+      </label>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th></th><th>Topic</th><th>From</th><th>Relationship</th><th>To</th><th>Date</th><th>Grade</th><th>Check</th></tr></thead>
+      <tbody id="tie-rows"></tbody>
+    </table></div>
+    <p class="note" id="tie-count"></p>
+  </div>
+</section>
+
+<section class="ledger" id="records">
+  <div class="wrap">
+    <h2>Checking the 550 research records</h2>
+    <p>Each spreadsheet record is being split into its factual claims, and each claim checked against official documents. This is in progress; the counts below cover the records checked so far.</p>
+    <div class="progress" id="record-bar" aria-hidden="true"></div>
+    <ul class="facts" id="record-facts"></ul>
+    <p class="note" id="record-note"></p>
+  </div>
+</section>
+
 <section class="ledger">
   <div class="wrap">
-    <h2>Claims that did not hold up</h2>
-    <p>These appear in the research files but are contradicted by, or missing from, the documents they cite. None of them is drawn on the map.</p>
+    <h2>Claims from the research files, re-checked</h2>
+    <p>These appear in the research files. Each was checked against the documents it cites, then re-checked against the full meeting record. Claims that are contradicted, unsupported or misread are not drawn on the map. Claims the re-check confirmed are now on the map.</p>
     <ol class="claims" id="claims"></ol>
   </div>
 </section>
@@ -316,7 +384,7 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
 
 <footer class="page">
   <div class="wrap">
-    <p>An independent analysis, not a publication of the Township of Nutley or any agency named here. Built from a 550-record research spreadsheet and the public documents it cites, checked October 16, 2026. Officials, board members, vendors and parties to Township deals are named; rank-and-file employees appear by job title.</p>
+    <p>An independent analysis, not a publication of the Township of Nutley or any agency named here. Built from a 550-record research spreadsheet, the public documents it cites, and every Township meeting file from 2019 to 2026. Checked October 16 and re-checked October 17–18, 2026. Officials, board members, vendors and parties to Township deals are named; rank-and-file employees appear by job title.</p>
     <p>Grades: A, confirmed in an official document. B, an official record exists but the specific point is not confirmed. C, a press report, or strongly implied by official records. Campaign donations from NJ ELEC are not yet included.</p>
   </div>
 </footer>
@@ -745,21 +813,27 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
     misread: "M8 3 L8 9 M8 12.5 L8 13",
     unsupported: "M5.5 5.5 Q5.5 3 8 3 Q10.5 3 10.5 5.5 Q10.5 7.5 8 8.5 L8 10 M8 12.5 L8 13",
     unverified: "M5.5 5.5 Q5.5 3 8 3 Q10.5 3 10.5 5.5 Q10.5 7.5 8 8.5 L8 10 M8 12.5 L8 13",
-    corrected: "M3 8.5 L6.5 12 L13 4"
+    corrected: "M3 8.5 L6.5 12 L13 4",
+    confirmed: "M3 8.5 L6.5 12 L13 4",
+    supported: "M3 8.5 L6.5 12 L13 4"
   };
+  function statusKey(st) { return st.split(" ")[0].replace(/[^a-z]/g, ""); }
   function renderClaims() {
-    var order = { contradicted: 0, misread: 1, unsupported: 2, unverified: 3, corrected: 4 };
+    var order = { contradicted: 0, misread: 1, unsupported: 2, unverified: 3, corrected: 4, supported: 5, confirmed: 6 };
     var list = document.getElementById("claims");
-    DATA.conflicts.slice().sort(function (a, b) { return (order[a.status] - order[b.status]) || a.conflict_id.localeCompare(b.conflict_id); })
-      .forEach(function (c) {
+    DATA.conflicts.slice().sort(function (a, b) {
+      return (order[statusKey(a.status)] - order[statusKey(b.status)]) || a.conflict_id.localeCompare(b.conflict_id);
+    }).forEach(function (c) {
+        var k = statusKey(c.status);
         var li = el("li", null, list), top = el("div", { "class": "top" }, li);
-        var pill = el("span", { "class": "pill s-" + c.status }, top);
+        var pill = el("span", { "class": "pill s-" + k }, top);
         var ic = el("span", { "class": "ic", "aria-hidden": "true" }, pill);
-        var s = el("svg", { viewBox: "0 0 16 16" }, ic, true); el("path", { d: ICONS[c.status] || ICONS.unverified }, s, true);
+        var s = el("svg", { viewBox: "0 0 16 16" }, ic, true); el("path", { d: ICONS[k] || ICONS.unverified }, s, true);
         el("span", { text: c.status }, pill);
         el("span", { "class": "claim", text: c.claim }, top);
         var p1 = el("p", null, li); el("b", { text: "The files say: " }, p1); p1.appendChild(document.createTextNode(c.files_say));
         var p2 = el("p", null, li); el("b", { text: "The sources show: " }, p2); p2.appendChild(document.createTextNode(c.sources_show));
+        if (c.rechecked) { var p4 = el("p", null, li); el("b", { text: "Re-check: " }, p4); p4.appendChild(document.createTextNode(c.rechecked.replace(/^2026-10-17: /, "Oct 17, 2026: "))); }
         var p3 = el("p", { "class": "host" }, li);
         p3.appendChild(document.createTextNode("Records: " + c.records.split(";").join(", ")));
         if (c.evidence_url) {
@@ -783,7 +857,8 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
     var facts = document.getElementById("facts");
     [[RELS.length, "relationships mapped"], [DATA.entities.length, "people, bodies, firms & sites"],
      [c.A, "confirmed in official documents (A)"], [c.B + c.C, "pending or press-based (B, C)"],
-     [DATA.conflicts.length, "claims that did not hold up"]].forEach(function (f) {
+     [DATA.conflicts.filter(function (c) { return ["confirmed", "supported"].indexOf(statusKey(c.status)) < 0; }).length, "claims that did not hold up"],
+     [(DATA.staged && DATA.staged.ties.length) || 0, "new ties from the meeting record"]].forEach(function (f) {
       var li = el("li", null, facts); el("strong", { text: String(f[0]) }, li); el("span", { text: f[1] }, li);
     });
   }
@@ -825,6 +900,89 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
     state.sel = { kind: "node", id: hit.entity_id }; applySelection(); renderPanel(visibleRels());
   });
 
+  /* ---------- staged findings ---------- */
+  var TOPIC = {
+    abstentions: "Votes & recusals", professionals: "Professional contracts", vendors: "Vendor payments",
+    appointments: "Appointments", planning: "Planning Board", redevelopment: "Redevelopment & PILOTs",
+    regional: "Regional bodies", zoning: "Zoning Board", kinship: "Documented family ties"
+  };
+  var tstate = { topic: "all", q: "" };
+  function renderTieTopics() {
+    var ties = (DATA.staged && DATA.staged.ties) || [];
+    var box = document.getElementById("tie-topics"); box.textContent = "";
+    var keys = ["all"].concat(Object.keys(TOPIC).filter(function (k) { return ties.some(function (t) { return t.sweep === k; }); }));
+    keys.forEach(function (k) {
+      var n = k === "all" ? ties.length : ties.filter(function (t) { return t.sweep === k; }).length;
+      var b = el("button", { type: "button", "class": "chip", "aria-pressed": String(tstate.topic === k) }, box);
+      b.appendChild(document.createTextNode(k === "all" ? "All topics" : TOPIC[k]));
+      el("span", { "class": "count", text: String(n) }, b);
+      b.addEventListener("click", function () { tstate.topic = k; renderTieTopics(); renderTies(); });
+    });
+  }
+  function renderTies() {
+    var ties = (DATA.staged && DATA.staged.ties) || [];
+    var body = document.getElementById("tie-rows"); body.textContent = "";
+    var q = tstate.q.trim().toLowerCase();
+    var shown = ties.filter(function (t) {
+      if (tstate.topic !== "all" && t.sweep !== tstate.topic) return false;
+      if (!q) return true;
+      return [t.source, t.target, t.label, t.detail, t.authority].join(" ").toLowerCase().indexOf(q) >= 0;
+    });
+    shown.forEach(function (t) {
+      var tr = el("tr", { "class": "tie-row" }, body);
+      var b = el("button", { type: "button", "class": "more", "aria-expanded": "false", "aria-label": "Show the evidence for " + t.tie_id, text: "+" }, el("td", null, tr));
+      el("span", { "class": "topic", text: TOPIC[t.sweep] || t.sweep }, el("td", null, tr));
+      el("td", { "data-label": "From", text: t.source }, tr);
+      el("td", { "data-label": "Relationship", text: t.label }, tr);
+      el("td", { "data-label": "To", text: t.target }, tr);
+      el("span", { "class": "when", text: t.date }, el("td", { "data-label": "Date" }, tr));
+      gradeChip(t.grade || "B", el("td", null, tr));
+      el("span", { "class": "check" + (t.verdict === "modified" ? " fixed" : ""), text: t.verdict === "modified" ? "Confirmed with a fix" : "Confirmed" }, el("td", null, tr));
+      var dr = el("tr", { "class": "tie-detail", hidden: "" }, body);
+      var box = el("div", { "class": "box" }, el("td", { colspan: "8" }, dr));
+      var p = el("p", null, box); p.appendChild(document.createTextNode(t.detail));
+      if (t.amount || t.authority) {
+        var p2 = el("p", null, box);
+        if (t.authority) { el("b", { text: "Authority: " }, p2); p2.appendChild(document.createTextNode(t.authority + (t.amount ? " · " : ""))); }
+        if (t.amount) { el("b", { text: "Amount: " }, p2); p2.appendChild(document.createTextNode(t.amount)); }
+      }
+      if (t.quote) el("blockquote", { text: "“" + t.quote + "”" }, box);
+      if (t.fixes) { var p3 = el("p", null, box); el("b", { text: "Reviewer's fix: " }, p3); p3.appendChild(document.createTextNode(t.fixes)); }
+      var p4 = el("p", { "class": "host" }, box);
+      p4.appendChild(document.createTextNode(t.tie_id + " · "));
+      if (t.evidence_url) el("a", { href: t.evidence_url, target: "_blank", rel: "noopener noreferrer", text: host(t.evidence_url) }, p4);
+      b.addEventListener("click", function () {
+        var open = b.getAttribute("aria-expanded") === "true";
+        b.setAttribute("aria-expanded", String(!open)); b.textContent = open ? "+" : "−"; dr.hidden = open;
+      });
+    });
+    document.getElementById("tie-count").textContent = shown.length + " of " + ties.length + " ties shown. Residential addresses are withheld; rank-and-file staff appear by job title.";
+  }
+  document.getElementById("tq").addEventListener("input", function (ev) { tstate.q = ev.target.value; renderTies(); });
+  function renderRecords() {
+    var recs = (DATA.staged && DATA.staged.records) || [];
+    var total = 550, V = [
+      ["verified", "verified as written"], ["verified_with_corrections", "hold with corrections"],
+      ["partly_verified", "partly verified"], ["unverified", "could not be verified"],
+      ["contradicted", "contradicted by a document"], ["not_a_factual_claim", "analysis or opinion only"]
+    ];
+    var bar = document.getElementById("record-bar");
+    el("span", { "class": "done", style: "width:" + (100 * recs.length / total).toFixed(1) + "%" }, bar);
+    var facts = document.getElementById("record-facts");
+    var li0 = el("li", null, facts); el("strong", { text: recs.length + " / " + total }, li0); el("span", { text: "records checked" }, li0);
+    V.forEach(function (v) {
+      var n = recs.filter(function (r) { return r.verdict === v[0]; }).length;
+      if (!n) return;
+      var li = el("li", null, facts); el("strong", { text: String(n) }, li); el("span", { text: v[1] }, li);
+    });
+    var claims = recs.reduce(function (a, r) { return a + Number(r.claims || 0); }, 0);
+    var sup = recs.reduce(function (a, r) { return a + Number(r.supported || 0) + Number(r.corrected || 0); }, 0);
+    var priv = recs.filter(function (r) { return r.privacy_flags; }).length;
+    document.getElementById("record-note").textContent = recs.length ? (claims + " claims checked so far; " + sup +
+      " hold as written or with a corrected value. " + priv + " of the checked records name rank-and-file staff or rest on shared surnames; those parts are not used.") : "";
+  }
+
   renderFacts(); renderControls(); render(); renderClaims(); renderTimeline();
+  renderTieTopics(); renderTies(); renderRecords();
 })();
 </script>

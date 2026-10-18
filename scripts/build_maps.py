@@ -206,6 +206,24 @@ def timeline(events, title):
     return "\n".join(lines)
 
 
+def staged_research(repo):
+    """Verified-but-unmapped findings from research/ for the explorer's staging sections."""
+    out = {"ties": [], "records": []}
+    path = os.path.join(repo, "research", "new-ties.csv")
+    if os.path.exists(path):
+        keep = ("tie_id", "sweep", "source", "rel_type", "target", "label", "detail", "amount", "date",
+                "authority", "evidence_url", "quote", "grade", "verdict", "fixes")
+        for r in csv.DictReader(open(path)):
+            if r["verdict"] in ("confirmed", "modified") and not r.get("privacy"):
+                out["ties"].append({k: r.get(k, "") for k in keep})
+    path = os.path.join(repo, "research", "record-verification.csv")
+    if os.path.exists(path):
+        keep = ("record", "verdict", "grade", "claims", "supported", "corrected", "contradicted",
+                "unsupported", "characterization", "privacy_flags")
+        out["records"] = [{k: r.get(k, "") for k in keep} for r in csv.DictReader(open(path))]
+    return out
+
+
 def main():
     repo = sys.argv[1]
     data = os.path.join(repo, "data")
@@ -264,7 +282,7 @@ def main():
         json.dump(network, f, indent=1, ensure_ascii=False)
     template = os.path.join(repo, "scripts", "explorer_template.html")
     if os.path.exists(template):  # the explorer carries its own copy of the data
-        payload = json.dumps(network, ensure_ascii=False).replace("</", "<\\/")
+        payload = json.dumps(dict(network, staged=staged_research(repo)), ensure_ascii=False).replace("</", "<\\/")
         page = open(template).read().replace("__NETWORK_JSON__", payload)
         # The template is written to be published as-is (the publisher adds the
         # document skeleton); the local copy gets a minimal standards-mode one.
