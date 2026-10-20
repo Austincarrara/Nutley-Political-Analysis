@@ -412,6 +412,7 @@ NODES = [
     N("CDBG", "Community Development Block Grant Committee", "committee", "PAH", "MAYOR_PORTFOLIO",
       "Represents Nutley in the federal block-grant program run through Essex County.", short="CDBG Committee",
       appointed_by="Board of Commissioners, each year (Res. 355-25 names Mayor Kelly and Salvatore Ferraro for 2026).",
+      members=[{"name": "John V. Kelly III", "seat": "Representative, 2026"}, {"name": "Salvatore Ferraro", "seat": "Representative, 2026 (since Sept 1, 2025)"}],
       grade="A", as_of="2025-12-16",
       notes="The 2026 budget document shows two block-grant appropriations added during 2025 ($200,000 and $295,735).",
       ev=[("act", "355-25"), ("assign", "MAYOR", "Community Development Block Grant Program")]),
@@ -480,7 +481,7 @@ NODES = [
       ev=[("page", BUDGET_INTRO, "Economic Redevelopment Project", 0, 30)]),
     N("ONE_NUTLEY", "One Nutley Committee", "committee", "RF", "DEPT_RF",
       "Joint Township–Board of Education committee that funds school capital projects through shared services.",
-      head_title="Led by", head_name="Comm. Thomas J. Evans", legal_basis="Shared-services agreement with the Board of Education (2022; Res. 138-23).",
+      head_title="Led by", head_name="Thomas J. Evans", legal_basis="Shared-services agreement with the Board of Education (2022; Res. 138-23).",
       grade="A", as_of="2026-09-28", records="453;368",
       ev=[("page", tp("news/post/23287/"), "The One Nutley Committee was established in 2022 through a shared-services agreement", 0, 90, "2026-09-28")]),
 
@@ -517,12 +518,29 @@ NODES = [
           ("assign", "PS", "Municipal Court Administrator"), ("res", "130-24", "Alan J. Genitempo be reappointed Municipal Judge for the Township of Nutley for a three (3) year term effective May 21, 2024 through May 20, 2027")]),
     N("OEM", "Office of Emergency Management", "office", "PS", "DEPT_PS",
       "Emergency planning, the emergency operations center and volunteer emergency teams.", short="Emergency Mgmt.",
+      head_title="Emergency Management Coordinator", head_name="Don Santangelo",
       budget=[(34, "Office of Emergency Management:", 2)], grade="A", as_of="2026-05-05",
-      ev=[("assign", "PS", "Emergency Management")]),
+      ev=[("assign", "PS", "Emergency Management"), ("page", "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf", "Don Santangelo Paul Cafone Emergency Management Coordinator", 0, 0, "2024-12-17")]),
     N("EMERGENCY_COUNCILS", "Emergency Management Council, Local Emergency Planning Council and Environmental Commission", "committee", "PS", "OEM",
       "Appointed together as one body of department heads and coordinators, for 2025 through 2027.", short="Emergency & environmental councils",
       appointed_by="Board of Commissioners (Res. 372-24, sponsored by Comm. Petracco; Res. 260-25 adds the QPA)", grade="A", as_of="2025-10-07",
-      ev=[("act", "372-24"), ("act", "260-25")]),
+      members=[{"name": "Don Santangelo", "seat": "Emergency Management Coordinator"},
+               {"name": "Paul Cafone", "seat": "Deputy Coordinator; Fire, Rescue & EMS"},
+               {"name": "Thomas J. Strumolo Jr.", "seat": "Law Enforcement Coordinator"},
+               {"name": "Michael Luzzi", "seat": "Public Works Coordinator"},
+               {"name": "Salvatore Ferraro", "seat": "Damage Assessment Coordinator"},
+               {"name": "David B. Berry Sr.", "seat": "Code Enforcement / Assessment Coordinator"},
+               {"name": "Michele O'Reilly", "seat": "Public Health Coordinator"},
+               {"name": "Jason M. Kirk", "seat": "IT, Cybersecurity, Alert & Warning Coordinator"},
+               {"name": "Kathy Rempusheski", "seat": "Purchasing Agent (at appointment)"},
+               {"name": "Stephanie Santana", "seat": "Chief Financial Officer (at appointment)"},
+               {"name": "Denise Cafone", "seat": "Qualified Purchasing Agent (added by Res. 260-25)"}],
+      members_by_title=["Deputy Coordinator / Radiological", "Hazardous Materials Coordinator", "Public Information Officer",
+                        "Evacuation Coordinator", "Civil Unrest Coordinator", "Terrorism Coordinator",
+                        "Emergency Operations Center / Deputy Alert & Warning Coordinator", "Disaster Recovery Coordinator",
+                        "Resource Management Coordinator", "Debris Management Coordinator", "Shelter, Reception & Care Coordinator",
+                        "Social Services Coordinator"],
+      ev=[("act", "372-24"), ("page", "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf", "Michael Luzzi Public Works Coordinator Salvatore Ferraro Damage Assessment Coordinator", 0, 0, "2024-12-17"), ("act", "260-25")]),
     N("CERT", "Community Emergency Response Team (CERT)", "division", "PS", "OEM",
       "Volunteer emergency response team.", short="CERT volunteers", grade="A", as_of="2025-07-21",
       ev=[("assign", "PS", "CERT")]),
@@ -574,7 +592,11 @@ NODES = [
           ("assign", "PW", "Municipal Engineer")]),
     N("GREENUTLEY", "Greenutley (Go Green Committee)", "committee", "PW", "DEPT_PW",
       "The Township's green committee: the Board, staff from all five departments and residents; runs the farmers market and garden plots.",
-      head_title="Under the auspices of", head_name="Comm. Joseph P. Scarpelli", grade="A", as_of="2026-10-06",
+      head_title="Under the auspices of", head_name="Joseph P. Scarpelli",
+      members=[{"name": "John V. Kelly III", "seat": "Mayor"}, {"name": "Thomas J. Evans", "seat": "Commissioner"},
+               {"name": "Alphonse Petracco", "seat": "Commissioner"}, {"name": "Joseph P. Scarpelli", "seat": "Commissioner"},
+               {"name": "Mauro G. Tucci", "seat": "Commissioner"}],
+      members_by_title=["Representatives of all five departments", "Community members"], grade="A", as_of="2026-10-06",
       ev=[("page", tp("greenutley"), "The committee is currently under the auspices of Commissioner Dr. Joseph P. Scarpelli", 0, 40),
           ("assign", "PW", "Go Green Initiative")]),
     N("ENV_CONSERVATION", "Nutley Environmental Conservation Committee", "committee", "PW", "DEPT_PW",
@@ -737,8 +759,16 @@ NODES = [
     # ---- outside bodies
     N("BOE", "Nutley Board of Education", "outside_body", "OUTSIDE", "", short="Board of Education", function=
       "The separately elected school board. It leases the Township's 777 Bloomfield Avenue building, and reimburses the Township for physician services, bulk waste removal and fiber-optic cable.",
-      grade="A", as_of="2026-05-05", records="14-23;144",
-      ev=[("page", BUDGET, "Nutley Board of Education - Physician Services", 0, 150)]),
+      head_title="President", head_name="Salvatore Ferraro",
+      members=[{"name": "Salvatore Ferraro", "seat": "President"}, {"name": "Salvatore Balsamo", "seat": "Vice President"},
+               {"name": "Thomas D'Elia", "seat": "Member"}, {"name": "Lisa Danchak-Martin", "seat": "Member"},
+               {"name": "Steffan R. Delpiano", "seat": "Member"}, {"name": "Daniel Fraginals", "seat": "Member"},
+               {"name": "Stephen Gilberti", "seat": "Member"}, {"name": "Teri Quirk", "seat": "Member"},
+               {"name": "Nicholas Scotti", "seat": "Member"}],
+      appointed_by="Elected by Nutley voters (nine members).",
+      grade="A", as_of="2026-10-17", records="14-23;144",
+      ev=[("page", "https://www.nutleyschools.org/district/boe/members", "Members of the Board of Education Mr. Salvatore Ferraro, President", 0, 40),
+          ("page", BUDGET, "Nutley Board of Education - Physician Services", 0, 150)]),
     N("NJDOE", "NJ Department of Education (State Monitor)", "outside_body", "OUTSIDE", "BOE",
       "Assigned a State Monitor with fiscal control over the school district from May 6, 2024.", short="NJ Dept. of Education",
       grade="A", as_of="2024-05-07", records="144;270",
@@ -863,6 +893,60 @@ LINKS = [
     ("DEPT_PW", "PVSC", "oversees", "PVSC matters assigned to PW", "Res. 124-24", [("assign", "PW", "Passaic Valley Sewer Commission")]),
 ]
 
+# Roles are grouped by name. Where no document itself links two roles held under
+# the same name, the person carries a note instead of an asserted identity.
+SAME_NAME = {
+    "salvatore ferraro": "The Board of Education presidency is matched to the Township's Assistant Director of Public Works by name only; no document read here states they are the same person.",
+    "jason m kirk": "The Rent Leveling Board alternate has the same name as the Chief Technology Officer; no document states they are the same person.",
+    "kathy rempusheski": "The Planning Board alternate has the same name as the former Qualified Purchasing Agent, who retired in 2025.",
+}
+FIRM = re.compile(r"\b(Associates|LLC|L\.L\.C|Inc|Group|LLP|P\.C|Company|Publishing|Planning|Consult)", re.I)
+HONOR = re.compile(r"\b(Mr|Mrs|Ms|Dr|Hon|Comm|Esq|JMC)\.?(?=\s|,|$)", re.I)
+
+
+def person_key(name):
+    n = HONOR.sub("", re.sub(r",\s*(Esq\.?|JMC)\b", "", name)).replace("’", "'")
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z ]", "", n.lower())).strip()
+
+
+def people_index(nodes, links):
+    people = {}
+
+    def add(name, nid, role, url, grade):
+        name = re.sub(r",\s*(Esq\.?|JMC)$", "", name.strip()).strip()
+        if not name or FIRM.search(name):
+            return
+        k = person_key(name)
+        p = people.setdefault(k, {"name": name, "roles": [], "note": SAME_NAME.get(k, "")})
+        if len(name) > len(p["name"]):
+            p["name"] = name
+        same = next((r for r in p["roles"] if r["id"] == nid), None)
+        if not same:
+            p["roles"].append({"id": nid, "role": role, "url": url, "grade": grade})
+        elif role.lower() in same["role"].lower():
+            pass
+        elif same["role"].lower() in role.lower():
+            same["role"] = role
+        else:
+            same["role"] = f"{same['role']} · {role}"
+
+    for n in nodes:
+        url = n["evidence"][0]["url"] if n["evidence"] else ""
+        if n.get("head_name") and n["kind"] not in ("commissioner",):
+            add(n["head_name"], n["id"], n.get("head_title") or "Head", url, n["grade"])
+        for m in n.get("members", []):
+            add(m["name"], n["id"], m.get("seat") or "Member", url, n["grade"])
+        for pr in n.get("professionals", []):
+            add(pr["name"].split(",")[0], n["id"], pr["role"], pr["url"], "A")
+    names = {n["id"]: n for n in nodes}
+    for l in links:
+        src = names[l["from"]]
+        if src["kind"] == "commissioner" and l["type"] in ("chairs", "member_of", "leads") and l["to"] != "BOC":
+            add(src["head_name"], l["to"], l["label"], l["evidence_url"], l["grade"])
+    out = sorted(people.values(), key=lambda p: (p["name"].replace(" Jr.", "").replace(" Sr.", "").replace(" III", "").split()[-1], p["name"]))
+    return out
+
+
 QUESTIONS = [
     "Deputy Mayor: the research files call Comm. Evans Deputy Mayor, but the 2026 agendas list him as Commissioner and no resolution naming a Deputy Mayor after May 2024 was found.",
     "Historic Preservation Committee: not listed in any 2024 portfolio resolution; placed with the Mayor because the Mayor appoints its members and its budget line follows the Mayors Office section.",
@@ -900,6 +984,7 @@ def build(repo, work):
         for k in ("short", "head_title", "head_name", "appointed_by", "legal_basis", "meets", "notes", "records"):
             n.setdefault(k, "")
         n.setdefault("members", [])
+        n.setdefault("members_by_title", [])
         out_nodes.append(n)
     for d in (n for n in out_nodes if n["kind"] == "department"):
         lines = [x for x in out_nodes if x["portfolio"] == d["portfolio"] and x.get("budget")]
@@ -938,14 +1023,20 @@ def build(repo, work):
         "lede": ("Nutley is run under the Walsh Act: voters elect five commissioners, who meet as the Board of Commissioners "
                  "and each direct one department. This web shows every current office, board, appointed professional and "
                  "outside body, attached to the commissioner or body that oversees or appoints it. Select any point to see who "
-                 "runs it, who appoints it, what it costs in the 2026 budget, and the document that places it there."),
+                 "runs it, who appoints it, what it costs in the 2026 budget, and the document that places it there. Below the web, "
+                 "every area is listed with its members, and every named person with all of their roles."),
         "footer": (f"An independent analysis, not a publication of the Township of Nutley. Placements come from the Board's "
                    f"portfolio resolutions of May 21, 2024 (Res. 116-24 to 127-24, still in force), Township web pages, 2025–26 "
                    f"resolutions and rosters, and the 2026 adopted budget. Every quote was matched word for word against its "
                    f"source on {CHECKED}."),
         "questions": QUESTIONS,
     }
-    return {"meta": meta, "nodes": out_nodes, "links": links}
+    people = people_index(out_nodes, links)
+    meta["people_note"] = ("Everyone named in an official role on this web: commissioners, department heads, board and committee "
+                           "members, the Board of Education, and board attorneys and planners. Staff below department-head level "
+                           "appear by job title only. Roles are grouped by name; where no document links two roles held under the "
+                           "same name, the entry says so.")
+    return {"meta": meta, "nodes": out_nodes, "links": links, "people": people}
 
 
 def main():
@@ -967,7 +1058,7 @@ def main():
     kinds = {}
     for n in data["nodes"]:
         kinds[n["kind"]] = kinds.get(n["kind"], 0) + 1
-    print(f"{len(data['nodes'])} nodes {kinds}; {len(data['links'])} links; all quotes matched")
+    print(f"{len(data['nodes'])} nodes {kinds}; {len(data['links'])} links; {len(data['people'])} people; all quotes matched")
 
 
 if __name__ == "__main__":

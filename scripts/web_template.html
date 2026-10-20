@@ -176,6 +176,39 @@ tbody tr:hover { background: var(--band-a); }
 td.kind { font-family: var(--font-data); font-size: .75rem; color: var(--ink-2); white-space: nowrap; }
 td .sub { display: block; color: var(--muted); font-size: .78rem; }
 td.indent .linkish { padding-left: 1.2em; }
+.jump { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: var(--step--1); }
+.jump a { color: var(--ink-2); }
+.section-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 12px; }
+.section-tools .search { max-width: 360px; }
+.section-tools .count { font-family: var(--font-data); font-size: var(--step--1); color: var(--muted); }
+.area-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 10px; padding: 12px 14px 14px; border-top: 1px solid var(--rule); }
+.area { background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; padding: 12px; display: grid; gap: 7px; align-content: start; min-width: 0; }
+.area.lead { grid-column: 1 / -1; background: var(--band-a); }
+.area.nested { border-left: 3px solid var(--rule-strong); }
+.area .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
+.area .kindtag { font: 500 .7rem var(--font-data); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+.area h4 { margin: 0; font: 700 var(--step-0)/1.3 var(--font-body); width: 100%; }
+.area h4 .linkish { text-decoration-thickness: 1px; }
+.area .fn { margin: 0; font-size: var(--step--1); color: var(--ink-2); }
+.area dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 2px 10px; margin: 0; font-size: var(--step--1); }
+.area dt { color: var(--muted); }
+.area dd { margin: 0; overflow-wrap: anywhere; }
+.area .mem { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-size: var(--step--1); }
+.area .mem li { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: baseline; }
+.area .seat { color: var(--muted); font: .74rem var(--font-data); }
+.area .bytitle { margin: 0; font-size: .78rem; color: var(--muted); }
+.area .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; align-items: center; font: .74rem var(--font-data); color: var(--muted); }
+.area .assigned { font-size: .78rem; color: var(--muted); font-style: italic; margin: 0; }
+.people { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 8px; }
+.person { background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px; display: grid; gap: 7px; min-width: 0; align-content: start; }
+.person .pname { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; align-items: baseline; }
+.person .pname b { font-weight: 700; }
+.person .roles { display: flex; flex-wrap: wrap; gap: 5px 6px; }
+.rolechip { display: inline-flex; align-items: center; gap: 6px; font: 500 .78rem/1.3 var(--font-body); border: 1px solid var(--rule-strong); background: var(--band-b); border-radius: 6px; padding: 3px 8px; cursor: pointer; color: var(--ink); text-align: left; }
+.rolechip:hover { border-color: var(--ink-2); }
+.rolechip .r { color: var(--ink-2); }
+.flag { margin: 0; font-size: .78rem; color: var(--ink-2); border-left: 3px dashed var(--rule-strong); padding-left: 8px; }
+.show-web { font: 500 .78rem var(--font-body); color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 footer.page { padding-block: 22px 40px; border-top: 1px solid var(--rule); color: var(--muted); font-size: var(--step--1); }
 footer.page p { max-width: 90ch; margin: 0 0 6px; }
 
@@ -204,10 +237,16 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
     <h1>Nutley Government Web</h1>
     <p class="lede" id="lede"></p>
     <ul class="facts" id="facts"></ul>
+    <ul class="jump" aria-label="On this page">
+      <li><a href="#web-top">The web</a></li>
+      <li><a href="#areas">Areas and members</a></li>
+      <li><a href="#people">People</a></li>
+      <li><a href="#open-questions">Open questions</a></li>
+    </ul>
   </div>
 </header>
 
-<div class="wrap">
+<div class="wrap" id="web-top">
   <div class="controls">
     <div class="control-row" role="group" aria-label="Show these kinds of area">
       <span class="control-label">Show</span>
@@ -241,11 +280,33 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
   </div>
 </div>
 
-<section class="ledger" id="list">
+<section class="ledger" id="areas">
   <div class="wrap">
-    <h2>Every area, by department</h2>
-    <p>The same structure as a list. Select a name to show it on the web. Each row names who runs it, who appoints it, and the document the placement comes from.</p>
+    <h2>Areas and members</h2>
+    <p>Every area of Nutley's government, in the order the Board divides the work: the Board itself, the five departments with the offices and boards under each, the professionals the Board appoints as a whole, and the outside bodies it deals with. Each card names who runs it, who sits on it, who appoints them, its 2026 budget line and its source. Select a name to show it on the web.</p>
+    <div class="section-tools">
+      <label class="search" for="aq"><span class="control-label" hidden>Find</span>
+        <input id="aq" type="search" placeholder="Find an area or a member" autocomplete="off">
+      </label>
+      <button class="chip" id="boards-only" type="button" aria-pressed="false">Only bodies with members</button>
+      <span class="count" id="area-count" aria-live="polite"></span>
+    </div>
     <div class="groups" id="groups"></div>
+  </div>
+</section>
+
+<section class="ledger" id="people">
+  <div class="wrap">
+    <h2>People</h2>
+    <p id="people-note"></p>
+    <div class="section-tools">
+      <label class="search" for="pq"><span class="control-label" hidden>Find</span>
+        <input id="pq" type="search" placeholder="Find a person or a role" autocomplete="off">
+      </label>
+      <button class="chip" id="multi-only" type="button" aria-pressed="false">Only people on more than one body</button>
+      <span class="count" id="people-count" aria-live="polite"></span>
+    </div>
+    <ul class="people" id="people-list"></ul>
   </div>
 </section>
 
@@ -532,7 +593,8 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
   }
 
   // ----- state -----
-  const state = { selected: null, kinds: new Set(KINDS.map((k) => k.id)), q: "", all: false };
+  const state = { selected: null, person: null, kinds: new Set(KINDS.map((k) => k.id)), q: "", all: false };
+  const people = DATA.people || [];
   const ancestors = (id) => { const out = []; let p = rparent[id]; while (p) { out.push(p); p = rparent[p]; } return out; };
   const tiesOf = (id) => {
     const ids = new Set([id]);
@@ -545,7 +607,9 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
     const q = state.q.trim().toLowerCase();
     let matches = 0;
     const sel = state.selected;
+    const per = state.person != null ? people[state.person] : null;
     const focus = new Set();
+    if (per) per.roles.forEach((r) => { focus.add(r.id); ancestors(r.id).forEach((x) => focus.add(x)); });
     if (sel) {
       focus.add(sel);
       ancestors(sel).forEach((x) => focus.add(x));
@@ -565,12 +629,12 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
       const m = q && hay.includes(q);
       if (m && on) matches++;
       e.classList.toggle("match", !!m);
-      const fade = (sel && !focus.has(n.id)) || (q && !m);
+      const fade = ((sel || per) && !focus.has(n.id)) || (q && !m);
       e.classList.toggle("faded", !!fade);
       if (spokeEls[n.id]) spokeEls[n.id].classList.toggle("faded", !!fade);
-      e.classList.toggle("selected", sel === n.id);
+      e.classList.toggle("selected", sel === n.id || !!(per && per.roles.some((r) => r.id === n.id)));
     });
-    Object.entries(nodeEls).forEach(([id, e]) => { if (HUBS.has(id) || id.startsWith("#")) e.classList.toggle("selected", sel === id); });
+    Object.entries(nodeEls).forEach(([id, e]) => { if (HUBS.has(id) || id.startsWith("#")) e.classList.toggle("selected", sel === id || !!(per && per.roles.some((r) => r.id === id))); });
     $("match-count").textContent = q ? `${matches} match${matches === 1 ? "" : "es"}` : "";
     if (sel) drawTies(crossTies.filter((l) => tiesOf(sel).includes(l)), false);
     else if (state.all) drawTies(crossTies.filter((l) => [l.from, l.to].every((id) => !nodeEls[id] || !nodeEls[id].classList.contains("off"))), true);
@@ -646,14 +710,31 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
       <button class="clear" type="button" data-clear>Clear selection</button>`;
   }
   function select(id) {
+    state.person = null;
     state.selected = state.selected === id ? null : id;
     panelFor(state.selected);
     apply();
   }
+  function panelPerson(i) {
+    const p = people[i];
+    $("panel").innerHTML = `<span class="where">Person · ${p.roles.length} role${p.roles.length === 1 ? "" : "s"}</span>
+      <h3>${esc(p.name)}</h3>
+      ${p.note ? `<p class="flag">${esc(p.note)}</p>` : ""}
+      <ul class="ties">${p.roles.map((r) => `<li><button type="button" data-pick="${esc(r.id)}"><span><span class="rel">${esc(r.role)}</span> ${esc(short(byId[r.id]))}</span><span class="grade ${esc(r.grade)}">${esc(r.grade)}</span></button></li>`).join("")}</ul>
+      <p class="hint">Highlighted on the web: every area where this name appears in an official role.</p>
+      <button class="clear" type="button" data-clear>Clear selection</button>`;
+  }
+  function selectPerson(i) {
+    state.selected = null;
+    state.person = i;
+    panelPerson(i);
+    apply();
+  }
+  const clearAll = () => { state.selected = null; state.person = null; panelFor(null); apply(); };
   $("panel").addEventListener("click", (ev) => {
     const b = ev.target.closest("[data-pick],[data-clear]");
     if (!b) return;
-    if (b.hasAttribute("data-clear")) { state.selected = null; panelFor(null); apply(); return; }
+    if (b.hasAttribute("data-clear")) { clearAll(); return; }
     state.selected = null;
     select(b.dataset.pick);
   });
@@ -663,7 +744,7 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
   const canvas = $("canvas");
   svg.addEventListener("click", (ev) => {
     const g = ev.target.closest(".node");
-    if (!g) { if (state.selected) { state.selected = null; panelFor(null); apply(); } return; }
+    if (!g) { if (state.selected || state.person != null) clearAll(); return; }
     select(g.dataset.id);
   });
   svg.addEventListener("keydown", (ev) => {
@@ -692,7 +773,7 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
     tip.style.top = y + "px";
   });
   svg.addEventListener("pointerleave", () => (tip.hidden = true));
-  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && state.selected) { state.selected = null; panelFor(null); apply(); } });
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && (state.selected || state.person != null)) clearAll(); });
 
   // ----- controls -----
   const countKind = (k) => members.filter((n) => (KIND_CLASS[n.kind] || "office") === k).length;
@@ -721,7 +802,7 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
   const nOffices = countKind("office"), nBoards = countKind("board"), nPros = countKind("professional"), nOut = countKind("outside");
   $("facts").innerHTML = [
     [members.length, "areas on the web"], [nOffices, "offices, divisions & programs"], [nBoards, "boards & committees"],
-    [nPros, "appointed professionals"], [nOut, "outside bodies"], [crossTies.length, "cross-ties between them"],
+    [nPros, "appointed professionals"], [nOut, "outside bodies"], [people.length, "people in official roles"], [crossTies.length, "cross-ties"],
   ].map(([v, t]) => `<li><strong>${v}</strong><span>${esc(t)}</span></li>`).join("");
   $("foot-checked").textContent = meta.footer || "";
 
@@ -731,18 +812,76 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
     walk(kids["#" + gid] || [], 0);
     return out;
   };
-  $("groups").innerHTML = GROUPS.map((g) => {
-    const rows = ordered(g.id);
-    const comm = byId[g.who];
-    const dept = byId[g.dept];
-    const head = dept ? `<tr><td data-label="Area"><button class="linkish" type="button" data-pick="${esc(dept.id)}">${esc(dept.name)}</button><span class="sub">${esc(comm ? comm.name + (comm.head_title ? " · " + comm.head_title : "") : "")}</span></td><td class="kind" data-label="Type">Department</td><td data-label="Head">${esc([dept.head_title, dept.head_name].filter(Boolean).join(" · "))}</td><td data-label="Appointed by">${esc(dept.appointed_by)}</td><td data-label="Grade"><span class="grade ${esc(dept.grade)}">${esc(dept.grade)}</span></td><td data-label="Source">${(dept.evidence || [])[0] ? `<a href="${esc(dept.evidence[0].url)}" target="_blank" rel="noopener">${esc(host(dept.evidence[0].url))}</a>` : ""}</td></tr>` : "";
-    return `<details class="group" open><summary><h3><span class="dot" style="background:${g.color}"></span>${esc(g.name)}</h3><span class="who">${esc(whoShort(g))}</span><span class="n">${rows.length} areas</span></summary>
-      <div class="table-wrap"><table class="areas"><thead><tr><th>Area</th><th>Type</th><th>Head</th><th>Appointed by</th><th>Grade</th><th>Source</th></tr></thead><tbody>${head}${rows.map(([id, depth]) => {
-        const n = byId[id];
-        const e = (n.evidence || [])[0];
-        return `<tr><td data-label="Area" class="${depth ? "indent" : ""}"><button class="linkish" type="button" data-pick="${esc(id)}">${esc(n.name)}</button>${n.status && n.status !== "active" ? `<span class="sub">Only in the May 2024 assignment</span>` : ""}</td><td class="kind" data-label="Type">${esc(KIND_WORD[n.kind] || n.kind)}</td><td data-label="Head">${esc([n.head_title, n.head_name].filter(Boolean).join(" · "))}</td><td data-label="Appointed by">${esc(n.appointed_by)}</td><td data-label="Grade"><span class="grade ${esc(n.grade)}">${esc(n.grade)}</span></td><td data-label="Source">${e && e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(host(e.url))}</a>` : ""}</td></tr>`;
-      }).join("")}</tbody></table></div></details>`;
+  const srcLink = (n) => { const e = (n.evidence || [])[0]; return e && e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(host(e.url))}</a>` : ""; };
+  const memList = (n) => {
+    const mem = n.members || [];
+    if (!mem.length) return "";
+    return `<ul class="mem">${mem.map((m) => `<li><span>${esc(m.name)}</span><span class="seat">${esc(m.seat || "")}${m.term_end ? " · term " + esc(m.term_end) : ""}</span></li>`).join("")}</ul>`;
+  };
+  function card(n, opts = {}) {
+    const rows = [];
+    const dd = (k, v) => v && rows.push(`<dt>${k}</dt><dd>${v}</dd>`);
+    const comm = opts.comm;
+    dd(opts.lead ? "Director" : "Head", esc(opts.lead ? n.head_name : [n.head_title, n.head_name].filter(Boolean).join(" · ")));
+    if (comm) dd("Commissioner", esc(comm.name + (comm.head_title ? " · " + comm.head_title : "")));
+    dd("Appointed by", esc(n.appointed_by));
+    if (n.meets) dd("Meets", esc(n.meets));
+    if (opts.lead && n.wedge_budget) dd("Budget lines", `<span class="mono">${esc(n.wedge_budget.label)}</span> across this department's areas`);
+    else if (n.budget) dd("2026 budget", `<span class="mono">${esc(n.budget.label)}</span>`);
+    if (rparent[n.id] && !opts.lead) dd("Part of", nameBtn(rparent[n.id]));
+    const pros = (n.professionals || []).map((p) => `<li><span>${esc(p.name)}</span><span class="seat">${esc(p.role)}</span></li>`).join("");
+    const mem = memList(n);
+    const hay = [n.name, n.short, n.head_name, n.head_title, n.appointed_by, ...(n.members || []).map((m) => m.name + " " + (m.seat || "")), ...(n.professionals || []).map((p) => p.name)].join(" ").toLowerCase();
+    return `<article class="area${opts.lead ? " lead" : ""}${opts.depth ? " nested" : ""}" data-hay="${esc(hay)}" data-members="${(n.members || []).length ? 1 : 0}">
+      <div class="top"><span class="kindtag">${esc(KIND_WORD[n.kind] || n.kind)}${(n.members || []).length ? ` · ${(n.members || []).length} members` : ""}</span>
+        <h4><button class="linkish" type="button" data-pick="${esc(n.id)}">${esc(n.name)}</button></h4></div>
+      ${n.function ? `<p class="fn">${esc(n.function)}</p>` : ""}
+      ${n.status && n.status !== "active" ? `<p class="assigned">${esc(n.status_note)}</p>` : ""}
+      ${rows.length ? `<dl>${rows.join("")}</dl>` : ""}
+      ${mem ? `<p class="section-title">Members</p>${mem}` : ""}
+      ${(n.members_by_title || []).length ? `<p class="bytitle">Also, by title: ${esc(n.members_by_title.join("; "))}</p>` : ""}
+      ${pros ? `<p class="section-title">Board professionals</p><ul class="mem">${pros}</ul>` : ""}
+      <div class="foot"><span>${srcLink(n)}${n.as_of ? " · " + esc(n.as_of) : ""}</span><span class="grade ${esc(n.grade)}">${esc(n.grade)}</span></div>
+    </article>`;
+  }
+  const LIST_ORDER = [
+    { key: "BOARD", name: "The Board of Commissioners", who: "Five elected commissioners", color: "var(--ink)" },
+    ...GROUPS.filter((g) => !["BOC", "OUTSIDE"].includes(g.id)),
+    { ...GROUP.BOC, name: "Appointed by the Board as a whole" },
+    GROUP.OUTSIDE,
+  ];
+  $("groups").innerHTML = LIST_ORDER.map((g) => {
+    let cards = [];
+    if (g.key === "BOARD") {
+      cards.push(card(byId.BOC, { lead: false }));
+      if (byId.VOTERS) cards.push(card(byId.VOTERS));
+    } else {
+      const dept = byId[g.dept];
+      if (dept) cards.push(card(dept, { lead: true, comm: byId[g.who] }));
+      cards = cards.concat(ordered(g.id).map(([id, depth]) => card(byId[id], { depth })));
+    }
+    const who = g.key === "BOARD" ? g.who : whoShort(g);
+    return `<details class="group" open data-group="${esc(g.key || g.id)}"><summary><h3><span class="dot" style="background:${g.color}"></span>${esc(g.name)}</h3><span class="who">${esc(who || "")}</span><span class="n">${cards.length} areas</span></summary>
+      <div class="area-grid">${cards.join("")}</div></details>`;
   }).join("");
+  const areaFilter = { q: "", boards: false };
+  function filterAreas() {
+    const q = areaFilter.q.trim().toLowerCase();
+    let shown = 0;
+    document.querySelectorAll("#groups details.group").forEach((d) => {
+      let n = 0;
+      d.querySelectorAll("article.area").forEach((a) => {
+        const ok = (!q || a.dataset.hay.includes(q)) && (!areaFilter.boards || a.dataset.members === "1");
+        a.hidden = !ok;
+        if (ok) n++;
+      });
+      d.hidden = n === 0;
+      shown += n;
+    });
+    $("area-count").textContent = q || areaFilter.boards ? `${shown} shown` : "";
+  }
+  $("aq").addEventListener("input", (ev) => { areaFilter.q = ev.target.value; filterAreas(); });
+  $("boards-only").addEventListener("click", (ev) => { areaFilter.boards = !areaFilter.boards; ev.currentTarget.setAttribute("aria-pressed", areaFilter.boards); filterAreas(); });
   $("groups").addEventListener("click", (ev) => {
     const b = ev.target.closest("[data-pick]");
     if (!b) return;
@@ -750,6 +889,38 @@ footer.page p { max-width: 90ch; margin: 0 0 6px; }
     select(b.dataset.pick);
     $("canvas").scrollIntoView({ behavior: "smooth", block: "start" });
   });
+
+  // ----- people -----
+  $("people-note").textContent = meta.people_note || "";
+  const groupColor = (id) => { const n = byId[id]; const g = n ? GROUP[groupOf(n)] : null; return g ? g.color : "var(--muted)"; };
+  const bodies = (p) => new Set(p.roles.map((r) => r.id)).size;
+  $("people-list").innerHTML = people.map((p, i) => `<li class="person" data-i="${i}" data-hay="${esc((p.name + " " + p.roles.map((r) => r.role + " " + short(byId[r.id])).join(" ")).toLowerCase())}" data-multi="${bodies(p) > 1 ? 1 : 0}">
+      <div class="pname"><b>${esc(p.name)}</b><button class="show-web" type="button" data-person="${i}">Show on web</button></div>
+      <div class="roles">${p.roles.map((r) => `<button class="rolechip" type="button" data-pick="${esc(r.id)}"><span class="dot" style="background:${groupColor(r.id)}"></span><span><span class="r">${esc(r.role)}</span> · ${esc(short(byId[r.id]))}</span></button>`).join("")}</div>
+      ${p.note ? `<p class="flag">${esc(p.note)}</p>` : ""}
+    </li>`).join("");
+  const peopleFilter = { q: "", multi: false };
+  function filterPeople() {
+    const q = peopleFilter.q.trim().toLowerCase();
+    let shown = 0;
+    document.querySelectorAll("#people-list .person").forEach((li) => {
+      const ok = (!q || li.dataset.hay.includes(q)) && (!peopleFilter.multi || li.dataset.multi === "1");
+      li.hidden = !ok;
+      if (ok) shown++;
+    });
+    $("people-count").textContent = `${shown} of ${people.length}`;
+  }
+  $("pq").addEventListener("input", (ev) => { peopleFilter.q = ev.target.value; filterPeople(); });
+  $("multi-only").addEventListener("click", (ev) => { peopleFilter.multi = !peopleFilter.multi; ev.currentTarget.setAttribute("aria-pressed", peopleFilter.multi); filterPeople(); });
+  $("people-list").addEventListener("click", (ev) => {
+    const sp = ev.target.closest("[data-person]");
+    const b = ev.target.closest("[data-pick]");
+    if (sp) selectPerson(Number(sp.dataset.person));
+    else if (b) { state.selected = null; select(b.dataset.pick); }
+    else return;
+    $("canvas").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  filterPeople();
   const qs = meta.questions || [];
   if (qs.length) { $("open-questions").hidden = false; $("questions").innerHTML = qs.map((q) => `<li>${esc(q)}</li>`).join(""); }
 

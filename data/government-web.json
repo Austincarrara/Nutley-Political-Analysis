@@ -3,7 +3,7 @@
   "checked": "October 20, 2026",
   "explorer_url": "https://claude.ai/artifact/Ff88z8rvG7vePukKHqBt5T",
   "voters_arc": "Nutley voters elect all five · every four years",
-  "lede": "Nutley is run under the Walsh Act: voters elect five commissioners, who meet as the Board of Commissioners and each direct one department. This web shows every current office, board, appointed professional and outside body, attached to the commissioner or body that oversees or appoints it. Select any point to see who runs it, who appoints it, what it costs in the 2026 budget, and the document that places it there.",
+  "lede": "Nutley is run under the Walsh Act: voters elect five commissioners, who meet as the Board of Commissioners and each direct one department. This web shows every current office, board, appointed professional and outside body, attached to the commissioner or body that oversees or appoints it. Select any point to see who runs it, who appoints it, what it costs in the 2026 budget, and the document that places it there. Below the web, every area is listed with its members, and every named person with all of their roles.",
   "footer": "An independent analysis, not a publication of the Township of Nutley. Placements come from the Board's portfolio resolutions of May 21, 2024 (Res. 116-24 to 127-24, still in force), Township web pages, 2025–26 resolutions and rosters, and the 2026 adopted budget. Every quote was matched word for word against its source on October 20, 2026.",
   "questions": [
    "Deputy Mayor: the research files call Comm. Evans Deputy Mayor, but the 2026 agendas list him as Commissioner and no resolution naming a Deputy Mayor after May 2024 was found.",
@@ -11,7 +11,8 @@
    "Shade Tree Committee: every term on the Township roster is shown as expired on May 1, 2023, although the committee still reports to the Board each month.",
    "Thirteen committees and programs appear only in the May 2024 portfolio assignment, with no activity in the 2025–26 meeting files (for example the Veterans' Council, Care Committee and Citizens Advisory Group). They are drawn in grey italics.",
    "Public Defender: Res. 127-24 assigns the office to the Mayor, while the 2026 budget carries its line under Public Safety."
-  ]
+  ],
+  "people_note": "Everyone named in an official role on this web: commissioners, department heads, board and committee members, the Board of Education, and board attorneys and planners. Staff below department-head level appear by job title only. Roles are grouped by name; where no document links two roles held under the same name, the entry says so."
  },
  "nodes": [
   {
@@ -49,7 +50,8 @@
    "legal_basis": "",
    "meets": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "BOC",
@@ -107,7 +109,8 @@
    "head_title": "",
    "head_name": "",
    "appointed_by": "",
-   "notes": ""
+   "notes": "",
+   "members_by_title": []
   },
   {
    "id": "KELLY",
@@ -144,7 +147,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "EVANS",
@@ -175,7 +179,8 @@
    "appointed_by": "",
    "legal_basis": "",
    "meets": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PETRACCO",
@@ -206,7 +211,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "SCARPELLI",
@@ -237,7 +243,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "TUCCI",
@@ -268,7 +275,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "DEPT_PAH",
@@ -308,6 +316,7 @@
    "notes": "",
    "records": "",
    "members": [],
+   "members_by_title": [],
    "wedge_budget": {
     "amount": 5682180.0,
     "label": "$5,682,180",
@@ -352,6 +361,7 @@
    "notes": "",
    "records": "",
    "members": [],
+   "members_by_title": [],
    "wedge_budget": {
     "amount": 2760866.97,
     "label": "$2,760,867",
@@ -396,6 +406,7 @@
    "notes": "",
    "records": "",
    "members": [],
+   "members_by_title": [],
    "wedge_budget": {
     "amount": 20513594.0,
     "label": "$20,513,594",
@@ -440,6 +451,7 @@
    "notes": "",
    "records": "",
    "members": [],
+   "members_by_title": [],
    "wedge_budget": {
     "amount": 15113021.2,
     "label": "$15,113,021",
@@ -484,6 +496,7 @@
    "notes": "",
    "records": "",
    "members": [],
+   "members_by_title": [],
    "wedge_budget": {
     "amount": 18306110.0,
     "label": "$18,306,110",
@@ -533,7 +546,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "REGISTRAR",
@@ -570,7 +584,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "HEALTH_RESERVE",
@@ -609,7 +624,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "CONSUMER",
@@ -646,7 +662,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "ANIMAL",
@@ -685,7 +702,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "GARBAGE",
@@ -724,7 +742,8 @@
    "legal_basis": "",
    "meets": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "VETERANS_BUREAU",
@@ -763,7 +782,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "NCIDC",
@@ -794,7 +814,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "CULTURAL_RECOGNITION",
@@ -833,7 +854,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "CIVIC_PRIDE",
@@ -864,7 +886,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "CARE_COMMITTEE",
@@ -895,7 +918,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "VETERANS_COUNCIL",
@@ -926,7 +950,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "WOMENS_INITIATIVE",
@@ -957,7 +982,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "WELLNESS",
@@ -996,7 +1022,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "MAYOR_PORTFOLIO",
@@ -1041,7 +1068,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PLANNING_BOARD",
@@ -1160,7 +1188,8 @@
    "status": "active",
    "status_note": "",
    "short": "",
-   "notes": ""
+   "notes": "",
+   "members_by_title": []
   },
   {
    "id": "ZBA",
@@ -1265,7 +1294,8 @@
    ],
    "status": "active",
    "status_note": "",
-   "notes": ""
+   "notes": "",
+   "members_by_title": []
   },
   {
    "id": "RENT_BOARD",
@@ -1350,7 +1380,8 @@
    ],
    "status": "active",
    "status_note": "",
-   "short": ""
+   "short": "",
+   "members_by_title": []
   },
   {
    "id": "HPC",
@@ -1433,7 +1464,8 @@
    "status": "active",
    "status_note": "",
    "short": "",
-   "records": ""
+   "records": "",
+   "members_by_title": []
   },
   {
    "id": "LIBRARY_BOARD",
@@ -1507,7 +1539,8 @@
    "budget_2026": "$2,033,161",
    "professionals": [],
    "status": "active",
-   "status_note": ""
+   "status_note": "",
+   "members_by_title": []
   },
   {
    "id": "CDBG",
@@ -1518,6 +1551,16 @@
    "function": "Represents Nutley in the federal block-grant program run through Essex County.",
    "short": "CDBG Committee",
    "appointed_by": "Board of Commissioners, each year (Res. 355-25 names Mayor Kelly and Salvatore Ferraro for 2026).",
+   "members": [
+    {
+     "name": "John V. Kelly III",
+     "seat": "Representative, 2026"
+    },
+    {
+     "name": "Salvatore Ferraro",
+     "seat": "Representative, 2026 (since Sept 1, 2025)"
+    }
+   ],
    "grade": "A",
    "as_of": "2025-12-16",
    "notes": "The 2026 budget document shows two block-grant appropriations added during 2025 ($200,000 and $295,735).",
@@ -1544,7 +1587,7 @@
    "legal_basis": "",
    "meets": "",
    "records": "",
-   "members": []
+   "members_by_title": []
   },
   {
    "id": "SENIOR_HOUSING",
@@ -1575,7 +1618,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "TREE_LIGHTING",
@@ -1606,7 +1650,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "CELEBRATIONS",
@@ -1637,7 +1682,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "CITIZENS_ADVISORY",
@@ -1668,7 +1714,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "CLERK",
@@ -1713,7 +1760,8 @@
    "status_note": "",
    "legal_basis": "",
    "meets": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "HOUSING_LIAISON",
@@ -1744,7 +1792,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "TREASURER",
@@ -1789,7 +1838,8 @@
    "short": "",
    "legal_basis": "",
    "meets": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "ASSESSOR",
@@ -1834,7 +1884,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "COLLECTOR",
@@ -1879,7 +1930,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "WATER_BILLING",
@@ -1910,7 +1962,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PURCHASING",
@@ -1947,7 +2000,8 @@
    "short": "",
    "legal_basis": "",
    "meets": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "CONSTRUCTION",
@@ -1992,7 +2046,8 @@
    "appointed_by": "",
    "legal_basis": "",
    "meets": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "CODE_ENFORCEMENT",
@@ -2037,7 +2092,8 @@
    "legal_basis": "",
    "meets": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "REDEVELOPMENT_LINE",
@@ -2076,7 +2132,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "ONE_NUTLEY",
@@ -2086,7 +2143,7 @@
    "parent": "DEPT_RF",
    "function": "Joint Township–Board of Education committee that funds school capital projects through shared services.",
    "head_title": "Led by",
-   "head_name": "Comm. Thomas J. Evans",
+   "head_name": "Thomas J. Evans",
    "legal_basis": "Shared-services agreement with the Board of Education (2022; Res. 138-23).",
    "grade": "A",
    "as_of": "2026-09-28",
@@ -2107,7 +2164,8 @@
    "appointed_by": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "POLICE",
@@ -2152,7 +2210,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "SLEO",
@@ -2189,7 +2248,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "POLICE_YOUTH",
@@ -2220,7 +2280,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "FIRE",
@@ -2265,7 +2326,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "FIRE_PREVENTION",
@@ -2304,7 +2366,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "HAZMAT",
@@ -2343,7 +2406,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "COURT",
@@ -2394,7 +2458,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "OEM",
@@ -2404,6 +2469,8 @@
    "parent": "DEPT_PS",
    "function": "Emergency planning, the emergency operations center and volunteer emergency teams.",
    "short": "Emergency Mgmt.",
+   "head_title": "Emergency Management Coordinator",
+   "head_name": "Don Santangelo",
    "grade": "A",
    "as_of": "2026-05-05",
    "evidence": [
@@ -2412,6 +2479,12 @@
      "quote": "…assigned to the PUBLIC SAFETY DEPARTMENT; namely … & Detective Sergeants Emergency Management Police Officers & Detectives CERT Special…",
      "date": "2024-05-21",
      "doc": "Res. 125-24"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf",
+     "quote": "Don Santangelo Paul Cafone Emergency Management Coordinator",
+     "date": "2024-12-17",
+     "doc": ""
     }
    ],
    "budget": {
@@ -2426,14 +2499,13 @@
    "professionals": [],
    "status": "active",
    "status_note": "",
-   "head_title": "",
-   "head_name": "",
    "appointed_by": "",
    "legal_basis": "",
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "EMERGENCY_COUNCILS",
@@ -2446,12 +2518,78 @@
    "appointed_by": "Board of Commissioners (Res. 372-24, sponsored by Comm. Petracco; Res. 260-25 adds the QPA)",
    "grade": "A",
    "as_of": "2025-10-07",
+   "members": [
+    {
+     "name": "Don Santangelo",
+     "seat": "Emergency Management Coordinator"
+    },
+    {
+     "name": "Paul Cafone",
+     "seat": "Deputy Coordinator; Fire, Rescue & EMS"
+    },
+    {
+     "name": "Thomas J. Strumolo Jr.",
+     "seat": "Law Enforcement Coordinator"
+    },
+    {
+     "name": "Michael Luzzi",
+     "seat": "Public Works Coordinator"
+    },
+    {
+     "name": "Salvatore Ferraro",
+     "seat": "Damage Assessment Coordinator"
+    },
+    {
+     "name": "David B. Berry Sr.",
+     "seat": "Code Enforcement / Assessment Coordinator"
+    },
+    {
+     "name": "Michele O'Reilly",
+     "seat": "Public Health Coordinator"
+    },
+    {
+     "name": "Jason M. Kirk",
+     "seat": "IT, Cybersecurity, Alert & Warning Coordinator"
+    },
+    {
+     "name": "Kathy Rempusheski",
+     "seat": "Purchasing Agent (at appointment)"
+    },
+    {
+     "name": "Stephanie Santana",
+     "seat": "Chief Financial Officer (at appointment)"
+    },
+    {
+     "name": "Denise Cafone",
+     "seat": "Qualified Purchasing Agent (added by Res. 260-25)"
+    }
+   ],
+   "members_by_title": [
+    "Deputy Coordinator / Radiological",
+    "Hazardous Materials Coordinator",
+    "Public Information Officer",
+    "Evacuation Coordinator",
+    "Civil Unrest Coordinator",
+    "Terrorism Coordinator",
+    "Emergency Operations Center / Deputy Alert & Warning Coordinator",
+    "Disaster Recovery Coordinator",
+    "Resource Management Coordinator",
+    "Debris Management Coordinator",
+    "Shelter, Reception & Care Coordinator",
+    "Social Services Coordinator"
+   ],
    "evidence": [
     {
      "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
      "quote": "No. 372-24 (Petracco): Appoint an Emergency Management Council, Local Emergency Planning Council and Environmental Commission on behalf of the Township of Nutley/ January 1, 2025 through December 31, 2027",
      "date": "2024-12-17",
      "doc": "Res. 372-24"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf",
+     "quote": "Michael Luzzi Public Works Coordinator Salvatore Ferraro Damage Assessment Coordinator",
+     "date": "2024-12-17",
+     "doc": ""
     },
     {
      "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35227.pdf",
@@ -2469,8 +2607,7 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "records": "",
-   "members": []
+   "records": ""
   },
   {
    "id": "CERT",
@@ -2501,7 +2638,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "EMS",
@@ -2540,7 +2678,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "ALLIANCE",
@@ -2577,7 +2716,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "WEIGHTS",
@@ -2608,7 +2748,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "MENTORING",
@@ -2639,7 +2780,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "DPW_OPS",
@@ -2676,7 +2818,8 @@
    "appointed_by": "",
    "legal_basis": "",
    "meets": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "ROADS",
@@ -2715,7 +2858,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "WATER_SEWER",
@@ -2760,7 +2904,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "RECYCLING",
@@ -2799,7 +2944,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PARKING",
@@ -2838,7 +2984,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "STREET_LIGHTING",
@@ -2877,7 +3024,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "ENGINEERING",
@@ -2922,7 +3070,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "GREENUTLEY",
@@ -2932,7 +3081,33 @@
    "parent": "DEPT_PW",
    "function": "The Township's green committee: the Board, staff from all five departments and residents; runs the farmers market and garden plots.",
    "head_title": "Under the auspices of",
-   "head_name": "Comm. Joseph P. Scarpelli",
+   "head_name": "Joseph P. Scarpelli",
+   "members": [
+    {
+     "name": "John V. Kelly III",
+     "seat": "Mayor"
+    },
+    {
+     "name": "Thomas J. Evans",
+     "seat": "Commissioner"
+    },
+    {
+     "name": "Alphonse Petracco",
+     "seat": "Commissioner"
+    },
+    {
+     "name": "Joseph P. Scarpelli",
+     "seat": "Commissioner"
+    },
+    {
+     "name": "Mauro G. Tucci",
+     "seat": "Commissioner"
+    }
+   ],
+   "members_by_title": [
+    "Representatives of all five departments",
+    "Community members"
+   ],
    "grade": "A",
    "as_of": "2026-10-06",
    "evidence": [
@@ -2958,8 +3133,7 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "records": "",
-   "members": []
+   "records": ""
   },
   {
    "id": "ENV_CONSERVATION",
@@ -2990,7 +3164,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "RECREATION",
@@ -3035,7 +3210,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PARKS",
@@ -3074,7 +3250,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "BUILDINGS",
@@ -3113,7 +3290,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "SHADE_TREE_DIV",
@@ -3152,7 +3330,8 @@
    "legal_basis": "",
    "meets": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "SHADE_TREE_COMMITTEE",
@@ -3211,7 +3390,8 @@
    "budget_2026": "",
    "professionals": [],
    "status": "active",
-   "status_note": ""
+   "status_note": "",
+   "members_by_title": []
   },
   {
    "id": "IT",
@@ -3256,7 +3436,8 @@
    "appointed_by": "",
    "legal_basis": "",
    "meets": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "SENIORS",
@@ -3301,7 +3482,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "ADULT_DAY",
@@ -3332,7 +3514,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "INSURANCE",
@@ -3371,7 +3554,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "HR",
@@ -3402,7 +3586,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "MEMORIAL_PARKWAY",
@@ -3433,7 +3618,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "TWP_ATTORNEY",
@@ -3478,7 +3664,8 @@
    "short": "",
    "legal_basis": "",
    "meets": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PROSECUTOR",
@@ -3517,7 +3704,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PUBLIC_DEFENDER",
@@ -3562,7 +3750,8 @@
    "legal_basis": "",
    "meets": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "AUDITOR",
@@ -3601,7 +3790,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "BOND_COUNSEL",
@@ -3632,7 +3822,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PENNONI",
@@ -3669,7 +3860,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "INGLESINO",
@@ -3718,7 +3910,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "FAR_PLANNING",
@@ -3755,7 +3948,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "OTOOLE",
@@ -3804,7 +3998,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "RICCI",
@@ -3853,7 +4048,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "MILLENNIUM",
@@ -3884,7 +4080,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "BANKER_GROUP",
@@ -3921,7 +4118,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "NW_FINANCIAL",
@@ -3958,7 +4156,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "APPRAISER",
@@ -3989,7 +4188,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "HOPLITE",
@@ -4020,7 +4220,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "KMC",
@@ -4051,7 +4252,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "GACCIONE",
@@ -4082,7 +4284,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "LABOR_COUNSEL",
@@ -4113,7 +4316,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "GRECO",
@@ -4150,7 +4354,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "HENDRICKS",
@@ -4181,7 +4386,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PRIMEPOINT",
@@ -4218,7 +4424,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "GTBM",
@@ -4255,7 +4462,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "BOWMAN",
@@ -4286,7 +4494,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "FRANZONE",
@@ -4317,7 +4526,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "DASSA",
@@ -4360,7 +4570,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "VIRIDIAN",
@@ -4391,7 +4602,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "BOE",
@@ -4401,10 +4613,57 @@
    "parent": "",
    "function": "The separately elected school board. It leases the Township's 777 Bloomfield Avenue building, and reimburses the Township for physician services, bulk waste removal and fiber-optic cable.",
    "short": "Board of Education",
+   "head_title": "President",
+   "head_name": "Salvatore Ferraro",
+   "members": [
+    {
+     "name": "Salvatore Ferraro",
+     "seat": "President"
+    },
+    {
+     "name": "Salvatore Balsamo",
+     "seat": "Vice President"
+    },
+    {
+     "name": "Thomas D'Elia",
+     "seat": "Member"
+    },
+    {
+     "name": "Lisa Danchak-Martin",
+     "seat": "Member"
+    },
+    {
+     "name": "Steffan R. Delpiano",
+     "seat": "Member"
+    },
+    {
+     "name": "Daniel Fraginals",
+     "seat": "Member"
+    },
+    {
+     "name": "Stephen Gilberti",
+     "seat": "Member"
+    },
+    {
+     "name": "Teri Quirk",
+     "seat": "Member"
+    },
+    {
+     "name": "Nicholas Scotti",
+     "seat": "Member"
+    }
+   ],
+   "appointed_by": "Elected by Nutley voters (nine members).",
    "grade": "A",
-   "as_of": "2026-05-05",
+   "as_of": "2026-10-17",
    "records": "14-23;144",
    "evidence": [
+    {
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "quote": "Members of the Board of Education Mr. Salvatore Ferraro, President Mr.",
+     "date": "2026-10-17",
+     "doc": ""
+    },
     {
      "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf",
      "quote": "Nutley Board of Education - Physician Services 11-119 15,408.00 15,408.00 15,408.00 Nutley Board of Education - Bulk/Solid Waste 11-120 39,900.00 39,900.00 39,900.00 Nutley Baord of Education -",
@@ -4416,13 +4675,10 @@
    "professionals": [],
    "status": "active",
    "status_note": "",
-   "head_title": "",
-   "head_name": "",
-   "appointed_by": "",
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members_by_title": []
   },
   {
    "id": "NJDOE",
@@ -4453,7 +4709,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "ESSEX",
@@ -4490,7 +4747,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PVSC",
@@ -4537,7 +4795,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "JIF",
@@ -4574,7 +4833,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "MEL",
@@ -4605,7 +4865,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "DCA",
@@ -4636,7 +4897,8 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "NJDOT",
@@ -4667,7 +4929,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "NJDEP",
@@ -4698,7 +4961,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "NJ_AG",
@@ -4729,7 +4993,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "NJDWSC",
@@ -4764,7 +5029,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "PVWC",
@@ -4799,7 +5065,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "ECUA",
@@ -4834,7 +5101,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "NJ_PENSIONS",
@@ -4879,7 +5147,8 @@
    "legal_basis": "",
    "meets": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "MENTAL_HEALTH",
@@ -4910,7 +5179,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "FAMILY_SERVICE",
@@ -4941,7 +5211,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   },
   {
    "id": "RESCUE_SQUAD",
@@ -4972,7 +5243,8 @@
    "meets": "",
    "notes": "",
    "records": "",
-   "members": []
+   "members": [],
+   "members_by_title": []
   }
  ],
  "links": [
@@ -6817,6 +7089,1160 @@
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
    "quote": "…assigned to the PUBLIC WORKS DEPARTMENT; namely … Equipment Operators Passaic Valley Sewer Commission Assistant Road Supervisor Traffic…",
    "grade": "A"
+  }
+ ],
+ "people": [
+  {
+   "name": "Mark Arcuti",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class IV, Chair",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Salvatore Balsamo",
+   "roles": [
+    {
+     "id": "BOE",
+     "role": "Vice President",
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Deyanira Bartlett",
+   "roles": [
+    {
+     "id": "TREASURER",
+     "role": "Chief Financial Officer",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36740.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "David B. Berry Sr.",
+   "roles": [
+    {
+     "id": "CONSTRUCTION",
+     "role": "Construction and Zoning Official",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "CODE_ENFORCEMENT",
+     "role": "Construction and Zoning Official",
+     "url": "https://www.nutleynj.org/revenue-and-finance-contact-information",
+     "grade": "A"
+    },
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Code Enforcement / Assessment Coordinator",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Rosemarie Berry",
+   "roles": [
+    {
+     "id": "COLLECTOR",
+     "role": "Tax Collector",
+     "url": "https://www.nutleynj.org/tax-collectors-office-contact-information",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Anthony Biondi, Jr.",
+   "roles": [
+    {
+     "id": "SHADE_TREE_COMMITTEE",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/shade-tree-committee",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Edmund B. Brown",
+   "roles": [
+    {
+     "id": "ASSESSOR",
+     "role": "Tax Assessor",
+     "url": "https://www.nutleynj.org/tax-assessors-office-contact-information",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Jonathan J. Bruno",
+   "roles": [
+    {
+     "id": "TWP_ATTORNEY",
+     "role": "Township Attorney",
+     "url": "https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Denise Cafone",
+   "roles": [
+    {
+     "id": "PURCHASING",
+     "role": "Qualified Purchasing Agent",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1272.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Qualified Purchasing Agent (added by Res. 260-25)",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "John Cafone",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Paul Cafone",
+   "roles": [
+    {
+     "id": "FIRE",
+     "role": "Fire Chief",
+     "url": "https://www.nutleynj.org/fire",
+     "grade": "A"
+    },
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Deputy Coordinator; Fire, Rescue & EMS",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Marc Calicchio",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Alternate #2",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Lorraine Castro",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Alternate #1",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Joseph Cocuzza",
+   "roles": [
+    {
+     "id": "SHADE_TREE_COMMITTEE",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/shade-tree-committee",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Frank Contella",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class IV alternate #1",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Sal Corvino",
+   "roles": [
+    {
+     "id": "HPC",
+     "role": "Class A",
+     "url": "https://www.nutleynj.org/historic-preservation-committee",
+     "grade": "B"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Thomas D'Elia",
+   "roles": [
+    {
+     "id": "BOE",
+     "role": "Member",
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Lisa Danchak-Martin",
+   "roles": [
+    {
+     "id": "BOE",
+     "role": "Member",
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Jerry DelTufo",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class IV",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Steffan R. Delpiano",
+   "roles": [
+    {
+     "id": "BOE",
+     "role": "Member",
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "John Demmer",
+   "roles": [
+    {
+     "id": "HPC",
+     "role": "Class C, Vice-Chairperson",
+     "url": "https://www.nutleynj.org/historic-preservation-committee",
+     "grade": "B"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Patricia Doherty",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Secretary",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Joseph Donatiello",
+   "roles": [
+    {
+     "id": "PUBLIC_DEFENDER",
+     "role": "Public Defender",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36740.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Thomas J. Evans",
+   "roles": [
+    {
+     "id": "BOC",
+     "role": "Director of Revenue & Finance",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "DEPT_RF",
+     "role": "Director",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "ONE_NUTLEY",
+     "role": "Led by · led the committee",
+     "url": "https://www.nutleynj.org/news/post/23287/",
+     "grade": "A"
+    },
+    {
+     "id": "GREENUTLEY",
+     "role": "Commissioner",
+     "url": "https://www.nutleynj.org/greenutley",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Salvatore Ferraro",
+   "roles": [
+    {
+     "id": "CDBG",
+     "role": "Representative, 2026 (since Sept 1, 2025)",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36268.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Damage Assessment Coordinator",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "BOE",
+     "role": "President",
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "grade": "A"
+    }
+   ],
+   "note": "The Board of Education presidency is matched to the Township's Assistant Director of Public Works by name only; no document read here states they are the same person."
+  },
+  {
+   "name": "Daniel Fraginals",
+   "roles": [
+    {
+     "id": "BOE",
+     "role": "Member",
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Alan J. Genitempo",
+   "roles": [
+    {
+     "id": "COURT",
+     "role": "Municipal Judge (Municipal Magistrate)",
+     "url": "https://www.nutleynj.org/municipal-court-contact-information",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Stephen Gilberti",
+   "roles": [
+    {
+     "id": "BOE",
+     "role": "Member",
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Michael Goitiandia",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class II (township official)",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Bradford Graves",
+   "roles": [
+    {
+     "id": "RENT_BOARD",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/rent-leveling-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Frank Graziano",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Chairman",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Wayne D. Greenfeder",
+   "roles": [
+    {
+     "id": "LIBRARY_BOARD",
+     "role": "President",
+     "url": "https://www.nutleynj.org/library-board-of-trustees",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Joseph Hannon",
+   "roles": [
+    {
+     "id": "RENT_BOARD",
+     "role": "Board attorney",
+     "url": "https://www.nutleynj.org/rent-leveling-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Anthony J. Iannarone",
+   "roles": [
+    {
+     "id": "LIBRARY_BOARD",
+     "role": "Trustee",
+     "url": "https://www.nutleynj.org/library-board-of-trustees",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Dante Intindola",
+   "roles": [
+    {
+     "id": "HPC",
+     "role": "Alternate #2 and Secretary",
+     "url": "https://www.nutleynj.org/historic-preservation-committee",
+     "grade": "B"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "John V. Kelly III",
+   "roles": [
+    {
+     "id": "BOC",
+     "role": "Mayor; Director of Public Affairs",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "DEPT_PAH",
+     "role": "Director",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "MAYOR_PORTFOLIO",
+     "role": "Mayor",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Mayor (Class III on the roster)",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    },
+    {
+     "id": "LIBRARY_BOARD",
+     "role": "Mayor, ex officio (by delegate)",
+     "url": "https://www.nutleynj.org/library-board-of-trustees",
+     "grade": "A"
+    },
+    {
+     "id": "CDBG",
+     "role": "Representative, 2026",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36268.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "GREENUTLEY",
+     "role": "Mayor",
+     "url": "https://www.nutleynj.org/greenutley",
+     "grade": "A"
+    },
+    {
+     "id": "ESSEX",
+     "role": "county Mayors' Conference",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Jason M. Kirk",
+   "roles": [
+    {
+     "id": "RENT_BOARD",
+     "role": "Alternate #2",
+     "url": "https://www.nutleynj.org/rent-leveling-board",
+     "grade": "A"
+    },
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "IT, Cybersecurity, Alert & Warning Coordinator",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "IT",
+     "role": "Chief Technology Officer",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": "The Rent Leveling Board alternate has the same name as the Chief Technology Officer; no document states they are the same person."
+  },
+  {
+   "name": "Michael Koribanick",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class I, Mayor's designee",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Barry Kozyra",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Board attorney",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Cheryl Kozyra",
+   "roles": [
+    {
+     "id": "SHADE_TREE_COMMITTEE",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/shade-tree-committee",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "James Kuchta",
+   "roles": [
+    {
+     "id": "RENT_BOARD",
+     "role": "Chairman",
+     "url": "https://www.nutleynj.org/rent-leveling-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Robin LePre",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Alternate #3",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "James Levendusky",
+   "roles": [
+    {
+     "id": "HPC",
+     "role": "Class B, Chairperson",
+     "url": "https://www.nutleynj.org/historic-preservation-committee",
+     "grade": "B"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Michael Luzzi",
+   "roles": [
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Public Works Coordinator",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "DPW_OPS",
+     "role": "Superintendent of Public Works",
+     "url": "https://www.nutleynj.org/public-works-contact-information",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Anthony Malfitano",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class IV",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Dr. Larry Marchese",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class IV",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Luke Michels",
+   "roles": [
+    {
+     "id": "HPC",
+     "role": "Alternate #1",
+     "url": "https://www.nutleynj.org/historic-preservation-committee",
+     "grade": "B"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Lori Monaco",
+   "roles": [
+    {
+     "id": "RENT_BOARD",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/rent-leveling-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Michele O'Reilly",
+   "roles": [
+    {
+     "id": "HEALTH",
+     "role": "Health Officer",
+     "url": "https://www.nutleynj.org/health",
+     "grade": "A"
+    },
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Public Health Coordinator",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Christina Osieja",
+   "roles": [
+    {
+     "id": "LIBRARY_BOARD",
+     "role": "Trustee",
+     "url": "https://www.nutleynj.org/library-board-of-trustees",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Greg Palma",
+   "roles": [
+    {
+     "id": "SHADE_TREE_COMMITTEE",
+     "role": "Chairman",
+     "url": "https://www.nutleynj.org/shade-tree-committee",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Dr. Gerard Parisi",
+   "roles": [
+    {
+     "id": "RENT_BOARD",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/rent-leveling-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Alphonse Petracco",
+   "roles": [
+    {
+     "id": "BOC",
+     "role": "Director of Public Safety",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "DEPT_PS",
+     "role": "Director",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "GREENUTLEY",
+     "role": "Commissioner",
+     "url": "https://www.nutleynj.org/greenutley",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Eleni Pettas",
+   "roles": [
+    {
+     "id": "CLERK",
+     "role": "Municipal Clerk",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Marilyn Del Plato",
+   "roles": [
+    {
+     "id": "RENT_BOARD",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/rent-leveling-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Diana Powell-McGovern",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Board attorney",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13504.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Teri Quirk",
+   "roles": [
+    {
+     "id": "BOE",
+     "role": "Member",
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Vicki Ray",
+   "roles": [
+    {
+     "id": "RENT_BOARD",
+     "role": "Member, sworn in Jan 8, 2026",
+     "url": "https://www.nutleynj.org/rent-leveling-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Raymond Reddin",
+   "roles": [
+    {
+     "id": "PROSECUTOR",
+     "role": "Municipal Prosecutor",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36740.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Kathy Rempusheski",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class IV alternate #2",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    },
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Purchasing Agent (at appointment)",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": "The Planning Board alternate has the same name as the former Qualified Purchasing Agent, who retired in 2025."
+  },
+  {
+   "name": "Paul Ricci",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Board planner",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16557.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "ZBA",
+     "role": "Planning expert for applications (Board of Commissioners contract, Res. 356-25)",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36268.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Patrick Ritacco",
+   "roles": [
+    {
+     "id": "LIBRARY_BOARD",
+     "role": "Vice-President",
+     "url": "https://www.nutleynj.org/library-board-of-trustees",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Stephanie Santana",
+   "roles": [
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Chief Financial Officer (at appointment)",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Don Santangelo",
+   "roles": [
+    {
+     "id": "OEM",
+     "role": "Emergency Management Coordinator",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Emergency Management Coordinator",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Joseph P. Scarpelli",
+   "roles": [
+    {
+     "id": "BOC",
+     "role": "Director of Public Works",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "DEPT_PW",
+     "role": "Director",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class III, Commissioner",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    },
+    {
+     "id": "GREENUTLEY",
+     "role": "Under the auspices of · Commissioner",
+     "url": "https://www.nutleynj.org/greenutley",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Salvatore Scarpelli",
+   "roles": [
+    {
+     "id": "LIBRARY_BOARD",
+     "role": "Trustee",
+     "url": "https://www.nutleynj.org/library-board-of-trustees",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Nicholas Scotti",
+   "roles": [
+    {
+     "id": "BOE",
+     "role": "Member",
+     "url": "https://www.nutleyschools.org/district/boe/members",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "John Simko",
+   "roles": [
+    {
+     "id": "HPC",
+     "role": "Class C",
+     "url": "https://www.nutleynj.org/historic-preservation-committee",
+     "grade": "B"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Walt Smith",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class IV",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Jeannie Van Steen",
+   "roles": [
+    {
+     "id": "HPC",
+     "role": "Class C",
+     "url": "https://www.nutleynj.org/historic-preservation-committee",
+     "grade": "B"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Thomas J. Strumolo Jr.",
+   "roles": [
+    {
+     "id": "POLICE",
+     "role": "Chief of Police",
+     "url": "https://www.nutleynj.org/police-department-directory",
+     "grade": "A"
+    },
+    {
+     "id": "EMERGENCY_COUNCILS",
+     "role": "Law Enforcement Coordinator",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31903.pdf",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Theresa Sullivan-Duva",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Carol Tangorra",
+   "roles": [
+    {
+     "id": "PLANNING_BOARD",
+     "role": "Class IV, Vice-Chair",
+     "url": "https://www.nutleynj.org/planning-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Stephen Tedesco",
+   "roles": [
+    {
+     "id": "RENT_BOARD",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/rent-leveling-board",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Daniel Tolve",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Vice-Chairman",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Gregory Tolve",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Mauro G. Tucci",
+   "roles": [
+    {
+     "id": "BOC",
+     "role": "Director of Parks & Public Property",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "DEPT_PPP",
+     "role": "Director",
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "grade": "A"
+    },
+    {
+     "id": "GREENUTLEY",
+     "role": "Commissioner",
+     "url": "https://www.nutleynj.org/greenutley",
+     "grade": "A"
+    },
+    {
+     "id": "JIF",
+     "role": "chairman (official bio)",
+     "url": "https://www.nutleynj.org/commissioner-mauro-g-tucci",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Frank Turano Jr.",
+   "roles": [
+    {
+     "id": "LIBRARY_BOARD",
+     "role": "Member at large",
+     "url": "https://www.nutleynj.org/library-board-of-trustees",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Yvette C. Wallace",
+   "roles": [
+    {
+     "id": "ZBA",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+     "grade": "A"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "Denis Williams",
+   "roles": [
+    {
+     "id": "SHADE_TREE_COMMITTEE",
+     "role": "Member",
+     "url": "https://www.nutleynj.org/shade-tree-committee",
+     "grade": "A"
+    }
+   ],
+   "note": ""
   }
  ]
 }
