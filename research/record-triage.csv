@@ -74,19 +74,19 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 73,Special Law Enforcement Officers (SLEO I & II),review,,2,1,8,3,0.38,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
 74,"Fire Command, OEM & HAZMAT Officers",light,,2,2,10,8,0.80,0,0,0,,,DEPT_PS;FIRE;OEM;PETRACCO
 75,Municipal Court Administration Staff,review,,2,2,9,5,0.56,0,0,0,,,COURT;DEPT_PS;PETRACCO
-76,Appointed Board — Planning Board (Class I Designee),review,,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
-77,Appointed Board — Planning Board (Class II Subordinate),review,,2,2,5,2,0.40,0,0,0,,yes,HEALTH;KELLY;PLANNING_BOARD
-78,Appointed Board — Planning Board (Chairperson),full,,2,1,4,1,0.25,0,0,0,,yes,KELLY;PLANNING_BOARD;TUCCI
-79,Appointed Board — Planning Board & Library Board Family Tie,review,,2,2,7,3,0.43,0,0,0,yes,yes,KELLY;LIBRARY_BOARD;PLANNING_BOARD
-80,Appointed Board — Planning Board (Secretary),review,,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
-81,Appointed Board — Planning Board (Class IV Member),review,,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
-82,Appointed Board — Planning Board (Class IV Alternate #1),review,,2,2,4,2,0.50,0,0,0,,yes,KELLY;PLANNING_BOARD
-83,Appointed Board — Zoning Board (Tolve Family Seat #1),review,,2,1,4,2,0.50,0,0,0,yes,yes,BOC;ZBA
-84,Appointed Board — Zoning Board (Tolve Family Seat #2),review,,2,1,4,2,0.50,0,0,0,yes,yes,BOC;ZBA
-85,Appointed Board — Zoning Board (Secretary),full,,2,1,4,1,0.25,0,0,0,,yes,BOC;ZBA
-86,Appointed Board — Zoning Board & Shade Tree Surname Tie,review,,2,2,7,4,0.57,0,0,0,,yes,BOC;ZBA
-87,Appointed Board — Zoning Board (Regular Member),review,,2,1,4,2,0.50,0,0,0,,yes,BOC;ZBA
-88,Appointed Board — Zoning Board (Alternates #2 & #3),review,,2,1,3,2,0.67,0,0,0,,,BOC;ZBA
+76,Appointed Board — Planning Board (Class I Designee),done,contradicted,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
+77,Appointed Board — Planning Board (Class II Subordinate),done,contradicted,2,2,5,2,0.40,0,0,0,,yes,HEALTH;KELLY;PLANNING_BOARD
+78,Appointed Board — Planning Board (Chairperson),done,verified_with_corrections,2,1,4,1,0.25,0,0,0,,yes,KELLY;PLANNING_BOARD;TUCCI
+79,Appointed Board — Planning Board & Library Board Family Tie,done,partly_verified,2,2,7,3,0.43,0,0,0,yes,yes,KELLY;LIBRARY_BOARD;PLANNING_BOARD
+80,Appointed Board — Planning Board (Secretary),done,verified_with_corrections,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
+81,Appointed Board — Planning Board (Class IV Member),done,contradicted,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
+82,Appointed Board — Planning Board (Class IV Alternate #1),done,verified_with_corrections,2,2,4,2,0.50,0,0,0,,yes,KELLY;PLANNING_BOARD
+83,Appointed Board — Zoning Board (Tolve Family Seat #1),done,partly_verified,2,1,4,2,0.50,0,0,0,yes,yes,BOC;ZBA
+84,Appointed Board — Zoning Board (Tolve Family Seat #2),done,partly_verified,2,1,4,2,0.50,0,0,0,yes,yes,BOC;ZBA
+85,Appointed Board — Zoning Board (Secretary),done,verified,2,1,4,1,0.25,0,0,0,,yes,BOC;ZBA
+86,Appointed Board — Zoning Board & Shade Tree Surname Tie,done,partly_verified,2,2,7,4,0.57,0,0,0,,yes,BOC;ZBA
+87,Appointed Board — Zoning Board (Regular Member),done,partly_verified,2,1,4,2,0.50,0,0,0,,yes,BOC;ZBA
+88,Appointed Board — Zoning Board (Alternates #2 & #3),done,verified,2,1,3,2,0.67,0,0,0,,,BOC;ZBA
 89,Appointed Board — Library Board President,review,,2,1,8,3,0.38,0,0,0,yes,yes,LIBRARY_BOARD;SCARPELLI
 90,Appointed Board — Library Board VP & Hall of Fame Chair,review,,2,2,8,3,0.38,0,0,0,,yes,LIBRARY_BOARD;PLANNING_BOARD;TUCCI
 91,Appointed Board — Library Board Treasurer & Trustees,light,,2,2,7,6,0.86,0,0,0,,,LIBRARY_BOARD;SCARPELLI;TUCCI
