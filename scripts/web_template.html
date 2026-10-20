@@ -1,0 +1,759 @@
+<title>Nutley Government Web</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..800&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap">
+<style>
+/* Layout: the same civic-records ledger as the connection explorer. A radial web
+   (the Board at the centre, one wedge per commissioner's department, the Board as
+   a whole and outside bodies as two more wedges) with a source panel beside it,
+   then the same structure as a list. Colour only tells departments apart. */
+:root {
+  --paper: #f3f5f6;
+  --surface: #fcfcfb;
+  --ink: #12161b;
+  --ink-2: #48505a;
+  --muted: #6f7782;
+  --rule: #d8dde2;
+  --rule-strong: #b9c0c8;
+  --band-a: #e9eef2;
+  --band-b: #f6f8f9;
+  --accent: #1d3b5c;
+  --accent-ink: #ffffff;
+  --focus: #2a78d6;
+  --halo: #fcfcfb;
+  --d-boc: #48505a;
+  --d-pah: #2a78d6;
+  --d-rf: #eb6834;
+  --d-ps: #1baf7a;
+  --d-pw: #eda100;
+  --d-ppp: #e87ba4;
+  --d-out: #8a9099;
+  --font-display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: clamp(1.9rem, 1.3rem + 2.4vw, 2.9rem);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0e1114; --surface: #1a1a19; --ink: #eef0f2; --ink-2: #c3c7cc; --muted: #959ca4;
+    --rule: #2c3136; --rule-strong: #454c54; --band-a: #161a1e; --band-b: #111417;
+    --accent: #a9c2e0; --accent-ink: #0e1114; --focus: #3987e5; --halo: #1a1a19;
+    --d-boc: #c3c7cc; --d-pah: #3987e5; --d-rf: #d95926; --d-ps: #199e70; --d-pw: #c98500; --d-ppp: #d55181; --d-out: #7d848c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0e1114; --surface: #1a1a19; --ink: #eef0f2; --ink-2: #c3c7cc; --muted: #959ca4;
+  --rule: #2c3136; --rule-strong: #454c54; --band-a: #161a1e; --band-b: #111417;
+  --accent: #a9c2e0; --accent-ink: #0e1114; --focus: #3987e5; --halo: #1a1a19;
+  --d-boc: #c3c7cc; --d-pah: #3987e5; --d-rf: #d95926; --d-ps: #199e70; --d-pw: #c98500; --d-ppp: #d55181; --d-out: #7d848c;
+  color-scheme: dark;
+}
+
+body { background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: var(--step-0); line-height: 1.55; }
+.wrap { max-width: 1400px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a { color: var(--ink); text-underline-offset: 3px; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; }
+
+header.page { padding-block: 28px 18px; border-bottom: 1px solid var(--rule); background: var(--surface); }
+.topline { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 18px; align-items: baseline; }
+.eyebrow { font-family: var(--font-data); font-size: var(--step--1); letter-spacing: 0.04em; color: var(--muted); text-transform: uppercase; }
+.sibling { font-size: var(--step--1); }
+header.page h1 { font-size: var(--step-3); font-weight: 800; font-stretch: 72%; line-height: 1.02; letter-spacing: -0.01em; margin-top: 6px; }
+.lede { max-width: 70ch; color: var(--ink-2); margin: 10px 0 0; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 16px 0 0; padding: 0; list-style: none; }
+.facts li { display: flex; align-items: baseline; gap: 7px; }
+.facts strong { font-family: var(--font-data); font-weight: 500; font-variant-numeric: tabular-nums; font-size: var(--step-1); }
+.facts span { color: var(--ink-2); font-size: var(--step--1); }
+
+.controls { padding-block: 14px; display: grid; gap: 10px; }
+.control-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.control-label { font-family: var(--font-data); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); min-width: 64px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; font: 500 var(--step--1)/1 var(--font-body); color: var(--ink); background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 999px; padding: 7px 12px; cursor: pointer; }
+.chip:hover { border-color: var(--ink-2); }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.chip[aria-pressed="true"] svg .mk { stroke: var(--accent-ink); }
+.chip[aria-pressed="true"] svg .mk.fill { fill: var(--accent-ink); }
+.chip .count { font-family: var(--font-data); opacity: .75; font-variant-numeric: tabular-nums; }
+.search { position: relative; flex: 1 1 220px; max-width: 340px; }
+.search input { width: 100%; box-sizing: border-box; font: inherit; font-size: var(--step--1); padding: 8px 12px; border-radius: 8px; border: 1px solid var(--rule-strong); background: var(--surface); color: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: var(--step--1); color: var(--ink-2); }
+.legend .key { display: inline-flex; align-items: center; gap: 7px; }
+.legend svg { flex: none; }
+.mk { stroke: var(--ink-2); stroke-width: 1.75; fill: var(--surface); }
+.mk.fill { fill: var(--ink-2); }
+
+.explore { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 16px; align-items: start; padding-bottom: 28px; }
+.canvas { position: relative; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; overflow-x: auto; min-width: 0; }
+.canvas svg { display: block; width: max(100%, 780px); height: auto; }
+.canvas-note { margin: 0; padding: 10px 14px 0; font-size: var(--step--1); color: var(--muted); }
+.hint-phone { display: none; }
+
+/* web marks */
+.spoke { fill: none; stroke-width: 1.3; stroke-opacity: .6; }
+.spoke.soft { stroke-dasharray: 4 3; }
+.trunk { fill: none; stroke-width: 3; stroke-linecap: round; }
+.voters-ring { fill: none; stroke: var(--muted); stroke-width: 1.25; stroke-dasharray: 2 4; }
+.voters-text, .group-text { font: 500 9.5px var(--font-data); letter-spacing: .08em; text-transform: uppercase; fill: var(--ink-2); paint-order: stroke; stroke: var(--halo); stroke-width: 4px; stroke-linejoin: round; }
+.center-disc { fill: var(--surface); stroke: var(--ink); stroke-width: 2; }
+.center-title { font: 700 12.5px var(--font-body); fill: var(--ink); text-anchor: middle; }
+.center-sub { font: 500 9.5px var(--font-data); fill: var(--muted); text-anchor: middle; letter-spacing: .04em; }
+.node { cursor: pointer; outline: none; }
+.node .lbl { font: 500 11.25px var(--font-body); fill: var(--ink); paint-order: stroke; stroke: var(--halo); stroke-width: 3.5px; stroke-linejoin: round; }
+.node.internal .lbl { font-size: 10.5px; fill: var(--ink-2); }
+.node.unclear .lbl { font-style: italic; fill: var(--muted); }
+.node .hit { fill: transparent; stroke: none; }
+.node:hover .lbl, .node:focus-visible .lbl { font-weight: 700; }
+.node:focus-visible .shape { stroke: var(--focus); stroke-width: 3; }
+.node.match .lbl { font-weight: 700; text-decoration: underline; }
+.node.selected .lbl { font-weight: 700; }
+.node.selected .shape { stroke-width: 3; }
+.hub .shape { stroke: var(--surface); stroke-width: 2.5; }
+.hub:focus-visible .shape, .hub.selected .shape { stroke: var(--ink); stroke-width: 3; }
+.faded { opacity: .16; }
+.tie { fill: none; stroke: var(--ink); stroke-width: 1.6; }
+.tie.soft { stroke-dasharray: 5 4; }
+.tie.all { stroke-opacity: .2; stroke-width: 1; }
+.tie-lbl { font: 500 10px var(--font-body); fill: var(--ink); paint-order: stroke; stroke: var(--halo); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+.arrowhead { fill: var(--ink); }
+.off { display: none; }
+@media (prefers-reduced-motion: no-preference) { .node, .spoke, .trunk { transition: opacity .18s ease; } }
+
+.tip { position: absolute; z-index: 3; pointer-events: none; max-width: 280px; background: var(--ink); color: var(--paper); border-radius: 6px; padding: 7px 9px; font-size: var(--step--1); line-height: 1.35; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.tip b { font-weight: 600; }
+
+aside.panel { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 16px; display: grid; gap: 12px; min-width: 0; max-height: calc(100vh - 32px); overflow: auto; }
+.panel h3 { font-size: var(--step-1); font-weight: 700; line-height: 1.25; }
+.panel p { margin: 0; color: var(--ink-2); font-size: var(--step--1); }
+.panel .hint { color: var(--muted); }
+.panel dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; margin: 0; font-size: var(--step--1); }
+.panel dt { color: var(--muted); }
+.panel dd { margin: 0; overflow-wrap: anywhere; }
+.panel dd .sub { display: block; color: var(--muted); font-size: .78rem; }
+.where { display: inline-flex; align-items: center; gap: 7px; font: 500 0.75rem var(--font-data); letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); }
+.dot { width: 10px; height: 10px; border-radius: 50%; flex: none; display: inline-block; }
+.section-title { font-size: var(--step--1); font-family: var(--font-data); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0; }
+.ties { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.ties button { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; font: inherit; font-size: var(--step--1); text-align: left; color: var(--ink); background: none; border: 0; border-radius: 6px; padding: 6px; cursor: pointer; }
+.ties button:hover { background: var(--band-a); }
+.ties .rel { color: var(--muted); }
+.ties .sub { display: block; color: var(--muted); font-size: .78rem; }
+.members { margin: 0; padding: 0; list-style: none; display: grid; gap: 3px; font-size: var(--step--1); }
+.members li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+.members .term { font-family: var(--font-data); color: var(--muted); font-size: .75rem; font-variant-numeric: tabular-nums; }
+.quote { margin: 0; padding: 8px 10px; border-left: 3px solid var(--rule-strong); background: var(--band-b); font-size: var(--step--1); color: var(--ink-2); overflow-wrap: anywhere; }
+.quote cite { display: block; margin-top: 4px; font-style: normal; font-family: var(--font-data); font-size: .72rem; color: var(--muted); }
+.grade { display: inline-flex; align-items: center; justify-content: center; min-width: 1.5em; height: 1.5em; font: 600 0.72rem var(--font-data); border-radius: 4px; padding: 0 4px; box-sizing: border-box; color: var(--ink); border: 1.5px solid var(--ink-2); }
+.grade.A { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.grade.C { border-style: dashed; }
+.linkish { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+.clear { justify-self: start; font: 500 var(--step--1) var(--font-body); color: var(--ink); background: var(--band-a); border: 1px solid var(--rule-strong); border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+
+section.ledger { padding-block: 26px; border-top: 1px solid var(--rule); }
+section.ledger > .wrap > h2 { font-size: var(--step-2); font-weight: 700; font-stretch: 80%; }
+section.ledger > .wrap > p { color: var(--ink-2); max-width: 72ch; margin: 6px 0 14px; }
+.groups { display: grid; gap: 12px; }
+details.group { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; min-width: 0; }
+details.group > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 12px 14px; }
+details.group > summary::-webkit-details-marker { display: none; }
+details.group > summary::before { content: "+"; font-family: var(--font-data); color: var(--muted); width: 1ch; }
+details.group[open] > summary::before { content: "–"; }
+details.group > summary h3 { font-size: var(--step-1); font-weight: 700; display: inline-flex; align-items: center; gap: 8px; }
+details.group > summary .who { color: var(--ink-2); font-size: var(--step--1); }
+details.group > summary .n { margin-left: auto; font-family: var(--font-data); color: var(--muted); font-size: var(--step--1); font-variant-numeric: tabular-nums; }
+.table-wrap { overflow-x: auto; border-top: 1px solid var(--rule); }
+table { border-collapse: collapse; width: 100%; font-size: var(--step--1); }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 600 0.72rem var(--font-data); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); background: var(--band-b); }
+tbody tr:hover { background: var(--band-a); }
+td.kind { font-family: var(--font-data); font-size: .75rem; color: var(--ink-2); white-space: nowrap; }
+td .sub { display: block; color: var(--muted); font-size: .78rem; }
+td.indent .linkish { padding-left: 1.2em; }
+footer.page { padding-block: 22px 40px; border-top: 1px solid var(--rule); color: var(--muted); font-size: var(--step--1); }
+footer.page p { max-width: 90ch; margin: 0 0 6px; }
+
+@media (max-width: 1000px) {
+  .explore { grid-template-columns: minmax(0, 1fr); }
+  aside.panel { position: static; max-height: none; }
+}
+@media (max-width: 640px) {
+  .control-label { min-width: 0; width: 100%; }
+  .hint-phone { display: block; }
+  table.areas thead { display: none; }
+  table.areas, table.areas tbody, table.areas tr, table.areas td { display: block; width: 100%; box-sizing: border-box; }
+  table.areas tr { padding: 8px 0; border-bottom: 1px solid var(--rule); }
+  table.areas td { border: 0; padding: 2px 12px; }
+  table.areas td[data-label]::before { content: attr(data-label) ": "; color: var(--muted); font-family: var(--font-data); font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; }
+  td.indent .linkish { padding-left: 0; }
+}
+</style>
+
+<header class="page">
+  <div class="wrap">
+    <div class="topline">
+      <div class="eyebrow">Independent research map · Nutley, Essex County, NJ · Not a Township publication</div>
+      <a class="sibling" id="explorer-link" href="#" target="_blank" rel="noopener">Open the connection explorer</a>
+    </div>
+    <h1>Nutley Government Web</h1>
+    <p class="lede" id="lede"></p>
+    <ul class="facts" id="facts"></ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="controls">
+    <div class="control-row" role="group" aria-label="Show these kinds of area">
+      <span class="control-label">Show</span>
+      <div class="control-row" id="kinds"></div>
+    </div>
+    <div class="control-row">
+      <span class="control-label">Ties</span>
+      <button class="chip" id="all-ties" type="button" aria-pressed="false">Draw every cross-tie</button>
+      <label class="search" for="q"><span class="control-label" hidden>Find</span>
+        <input id="q" type="search" placeholder="Find an office, board, person or firm" autocomplete="off">
+      </label>
+      <span class="control-label" id="match-count" aria-live="polite"></span>
+    </div>
+    <div class="legend" aria-label="How to read the web">
+      <span class="key"><svg width="14" height="14" aria-hidden="true"><circle class="mk fill" cx="7" cy="7" r="4.5"/></svg>Department, office or division</span>
+      <span class="key"><svg width="14" height="14" aria-hidden="true"><circle class="mk" cx="7" cy="7" r="4.5"/></svg>Board, commission or committee</span>
+      <span class="key"><svg width="14" height="14" aria-hidden="true"><rect class="mk fill" x="3" y="3" width="8" height="8" transform="rotate(45 7 7)"/></svg>Appointed professional</span>
+      <span class="key"><svg width="14" height="14" aria-hidden="true"><rect class="mk" x="2.5" y="2.5" width="9" height="9"/></svg>Outside body</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line x1="1" y1="5" x2="27" y2="5" stroke="currentColor" stroke-width="1.6"/></svg>Solid: placement confirmed (grade A)</span>
+      <span class="key"><svg width="28" height="10" aria-hidden="true"><line x1="1" y1="5" x2="27" y2="5" stroke="currentColor" stroke-width="1.6" stroke-dasharray="4 3"/></svg>Dashed: not fully confirmed (B or C)</span>
+    </div>
+  </div>
+
+  <div class="explore">
+    <div class="canvas" id="canvas">
+      <p class="canvas-note hint-phone">Scroll sideways to see the whole web, or use the list below.</p>
+      <div id="web"></div>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+</div>
+
+<section class="ledger" id="list">
+  <div class="wrap">
+    <h2>Every area, by department</h2>
+    <p>The same structure as a list. Select a name to show it on the web. Each row names who runs it, who appoints it, and the document the placement comes from.</p>
+    <div class="groups" id="groups"></div>
+  </div>
+</section>
+
+<section class="ledger" id="open-questions" hidden>
+  <div class="wrap">
+    <h2>Open questions</h2>
+    <p>Points the documents leave unsettled. They are drawn dashed on the web, or left off it.</p>
+    <ul id="questions"></ul>
+  </div>
+</section>
+
+<footer class="page">
+  <div class="wrap">
+    <p id="foot-checked"></p>
+    <p>Grades: A, an official document states the placement. B, an official record exists but this point is not confirmed in it. C, a press report or a strong implication. Rank-and-file employees appear by job title; officials, department heads, board members and appointed professionals are named.</p>
+  </div>
+</footer>
+
+<script id="web-data" type="application/json">__WEB_JSON__</script>
+<script>
+(() => {
+  const DATA = JSON.parse(document.getElementById("web-data").textContent);
+  const SVGNS = "http://www.w3.org/2000/svg";
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  const GROUPS = [
+    { id: "BOC", name: "The Board as a whole", arc: "Whole Board · all five", color: "var(--d-boc)" },
+    { id: "PAH", name: "Public Affairs & Health", dept: "DEPT_PAH", who: "KELLY", color: "var(--d-pah)" },
+    { id: "RF", name: "Revenue & Finance", dept: "DEPT_RF", who: "EVANS", color: "var(--d-rf)" },
+    { id: "PS", name: "Public Safety", dept: "DEPT_PS", who: "PETRACCO", color: "var(--d-ps)" },
+    { id: "PW", name: "Public Works", dept: "DEPT_PW", who: "SCARPELLI", color: "var(--d-pw)" },
+    { id: "PPP", name: "Parks & Public Property", dept: "DEPT_PPP", who: "TUCCI", color: "var(--d-ppp)" },
+    { id: "OUTSIDE", name: "Outside Nutley government", arc: "Outside bodies · formal ties", color: "var(--d-out)" },
+  ];
+  const GROUP = Object.fromEntries(GROUPS.map((g) => [g.id, g]));
+  const KINDS = [
+    { id: "office", label: "Offices & divisions", kinds: ["department", "division", "office", "court", "utility", "portfolio"] },
+    { id: "board", label: "Boards & committees", kinds: ["board", "commission", "committee"] },
+    { id: "professional", label: "Appointed professionals", kinds: ["professional"] },
+    { id: "outside", label: "Outside bodies", kinds: ["outside_body"] },
+  ];
+  const KIND_CLASS = {};
+  KINDS.forEach((k) => k.kinds.forEach((x) => (KIND_CLASS[x] = k.id)));
+  const KIND_WORD = { portfolio: "Portfolio", department: "Department", division: "Division", office: "Office", court: "Court", utility: "Utility", board: "Board", commission: "Commission", committee: "Committee", professional: "Appointed professional", outside_body: "Outside body", governing_body: "Governing body", commissioner: "Commissioner", electorate: "Voters" };
+
+  const nodes = DATA.nodes;
+  const byId = Object.fromEntries(nodes.map((n) => [n.id, n]));
+  const links = DATA.links.filter((l) => byId[l.from] && byId[l.to]);
+  const HUBS = new Set(["VOTERS", "BOC", ...GROUPS.flatMap((g) => [g.dept, g.who]).filter(Boolean)]);
+  const groupOf = (n) => {
+    if (n.kind === "outside_body") return "OUTSIDE";
+    if (n.id === "BOC" || n.id === "VOTERS") return "BOC";
+    const g = GROUPS.find((g) => g.dept === n.id || g.who === n.id);
+    if (g) return g.id;
+    return GROUP[n.portfolio] && n.portfolio !== "OUTSIDE" ? n.portfolio : "BOC";
+  };
+  const short = (n) => n.short || n.name;
+  const soft = (g) => g && g !== "A";
+
+  // ----- tree inside each wedge -----
+  const members = nodes.filter((n) => !HUBS.has(n.id));
+  const rparent = {};
+  members.forEach((n) => {
+    const p = byId[n.parent];
+    rparent[n.id] = p && !HUBS.has(p.id) && groupOf(p) === groupOf(n) && p.id !== n.id ? p.id : null;
+  });
+  // break any cycles
+  members.forEach((n) => {
+    const seen = new Set([n.id]);
+    let p = rparent[n.id];
+    while (p) {
+      if (seen.has(p)) { rparent[n.id] = null; break; }
+      seen.add(p);
+      p = rparent[p];
+    }
+  });
+  const kids = {};
+  members.forEach((n) => { const p = rparent[n.id] || "#" + groupOf(n); (kids[p] = kids[p] || []).push(n.id); });
+  const ORDER = { office: 0, board: 1, professional: 2, outside: 3 };
+  const sortIds = (ids) => ids.sort((a, b) => {
+    const A = byId[a], B = byId[b];
+    return (ORDER[KIND_CLASS[A.kind]] ?? 9) - (ORDER[KIND_CLASS[B.kind]] ?? 9) || short(A).localeCompare(short(B));
+  });
+  Object.values(kids).forEach(sortIds);
+  const leavesOf = (id) => (kids[id] && kids[id].length ? kids[id].flatMap(leavesOf) : [id]);
+  const depthOf = (id) => (rparent[id] ? 1 + depthOf(rparent[id]) : 1);
+
+  // ----- geometry (angles clockwise from 12 o'clock) -----
+  const STEP = 15, PAD = 2.2, R_CENTER = 50, R_VOTERS = 64, R_HUB = 122;
+  function whoShort(g) {
+    const c = byId[g.who];
+    if (!c) return "";
+    const last = (c.short || c.name).split(" ").filter((w) => /^[A-Z][a-z]/.test(w) && !/^(Jr|Sr)\.?$/.test(w)).pop();
+    const role = /deputy mayor/i.test(c.head_title || "") ? ", deputy mayor" : /mayor/i.test(c.head_title || "") ? ", mayor" : "";
+    return "Comm. " + last + role;
+  }
+  // Each leaf gets one slot of arc at the leaf ring; a wedge grows until its
+  // arc label fits. Two passes settle the ring radius.
+  const arcText = (g) => (g.arc || g.name + " · " + whoShort(g)).toUpperCase();
+  const sizes = GROUPS.map((g) => ({ slots: Math.max(3, (kids["#" + g.id] || []).flatMap(leavesOf).length) }));
+  let R_LEAF = 250, per = 0;
+  for (let pass = 0; pass < 3; pass++) {
+    const total = sizes.reduce((s, x) => s + x.slots, 0) + PAD * GROUPS.length;
+    R_LEAF = Math.max(250, (total * STEP) / (2 * Math.PI));
+    per = (2 * Math.PI) / total;
+    sizes.forEach((s, i) => { const need = (arcText(GROUPS[i]).length * 6.4 + 24) / (R_LEAF - 21); while (s.slots * per < need) s.slots += 1; });
+  }
+  const total = sizes.reduce((s, x) => s + x.slots, 0) + PAD * GROUPS.length;
+  per = (2 * Math.PI) / total;
+  R_LEAF = Math.max(250, (total * STEP) / (2 * Math.PI));
+
+  const pos = {};
+  const wedge = {};
+  let a = -(sizes[0].slots * per) / 2;
+  GROUPS.forEach((g, i) => {
+    const s = sizes[i];
+    const a0 = a, a1 = a + s.slots * per;
+    wedge[g.id] = { a0, a1, mid: (a0 + a1) / 2 };
+    const leaves = (kids["#" + g.id] || []).flatMap(leavesOf);
+    const start = a0 + ((s.slots - leaves.length) * per) / 2 + per / 2;
+    leaves.forEach((id, j) => (pos[id] = { a: start + j * per, r: R_LEAF }));
+    a = a1 + PAD * per;
+  });
+  const maxDepth = Math.max(1, ...members.map((n) => depthOf(n.id)));
+  const placeInternal = (id) => {
+    if (!kids[id] || !kids[id].length) return pos[id];
+    const ps = kids[id].map(placeInternal);
+    const d = depthOf(id);
+    pos[id] = { a: ps.reduce((s, p) => s + p.a, 0) / ps.length, r: R_HUB + ((R_LEAF - R_HUB) * 0.62 * d) / Math.max(1, maxDepth - 1) };
+    return pos[id];
+  };
+  GROUPS.forEach((g) => (kids["#" + g.id] || []).forEach(placeInternal));
+  GROUPS.forEach((g) => {
+    pos["#" + g.id] = { a: wedge[g.id].mid, r: R_HUB };
+    if (g.dept && byId[g.dept]) pos[g.dept] = pos["#" + g.id];
+    if (g.who && byId[g.who]) pos[g.who] = pos["#" + g.id];
+  });
+  pos.BOC = { a: 0, r: 0 };
+  pos.VOTERS = { a: 0, r: 0 };
+  const XY = (p) => [p.r * Math.sin(p.a), -p.r * Math.cos(p.a)];
+  const f = (v) => v.toFixed(1);
+
+  // ----- draw -----
+  const el = (tag, attrs = {}, parent) => {
+    const e = document.createElementNS(SVGNS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+  const svg = el("svg", { role: "group", "aria-label": "Web of Nutley government: the Board of Commissioners at the centre, one wedge for each commissioner's department, one for the Board as a whole and one for outside bodies." });
+  const defs = el("defs", {}, svg);
+  const mk = el("marker", { id: "arrow", viewBox: "0 0 10 10", refX: "9", refY: "5", markerWidth: "7", markerHeight: "7", orient: "auto-start-reverse" }, defs);
+  el("path", { d: "M0,0 L10,5 L0,10 z", class: "arrowhead" }, mk);
+  const root = el("g", {}, svg);
+  const gTrunks = el("g", {}, root), gSpokes = el("g", {}, root), gLabels = el("g", {}, root), gTies = el("g", {}, root), gNodes = el("g", {}, root), gTieLbl = el("g", {}, root);
+
+  const spokeEls = {};
+  const linkRadial = (p, c) => {
+    const [x0, y0] = XY(p), [x3, y3] = XY(c);
+    const rm = (p.r + c.r) / 2;
+    const [x1, y1] = XY({ a: p.a, r: rm }), [x2, y2] = XY({ a: c.a, r: rm });
+    return `M${f(x0)},${f(y0)} C${f(x1)},${f(y1)} ${f(x2)},${f(y2)} ${f(x3)},${f(y3)}`;
+  };
+  GROUPS.forEach((g) => {
+    const h = pos["#" + g.id];
+    const [x, y] = XY(h), [x0, y0] = XY({ a: h.a, r: R_VOTERS });
+    const t = el("path", { d: `M${f(x0)},${f(y0)} L${f(x)},${f(y)}`, class: "trunk" + (g.id === "OUTSIDE" ? " soft" : ""), stroke: g.color }, gTrunks);
+    if (g.id === "OUTSIDE") t.setAttribute("stroke-dasharray", "5 5");
+    t.dataset.group = g.id;
+    // wedge label along an arc just inside the leaf ring
+    const w = wedge[g.id];
+    const top = Math.cos(w.mid) > -0.05;
+    const r = top ? R_LEAF - 26 : R_LEAF - 17;
+    const span = w.a1 - w.a0;
+    const p0 = XY({ a: top ? w.a0 : w.a1, r }), p1 = XY({ a: top ? w.a1 : w.a0, r });
+    const id = "arc-" + g.id;
+    el("path", { id, d: `M${f(p0[0])},${f(p0[1])} A${f(r)},${f(r)} 0 ${span > Math.PI ? 1 : 0} ${top ? 1 : 0} ${f(p1[0])},${f(p1[1])}`, fill: "none" }, defs);
+    const tx = el("text", { class: "group-text" }, gLabels);
+    const tp = el("textPath", { href: "#" + id, startOffset: "50%", "text-anchor": "middle" }, tx);
+    tp.textContent = arcText(g);
+    tx.dataset.group = g.id;
+  });
+  members.forEach((n) => {
+    const p = rparent[n.id] ? pos[rparent[n.id]] : pos["#" + groupOf(n)];
+    const c = pos[n.id];
+    if (!p || !c) return;
+    const g = GROUP[groupOf(n)];
+    spokeEls[n.id] = el("path", { d: linkRadial(p, c), class: "spoke" + (soft(n.grade) ? " soft" : ""), stroke: g.color }, gSpokes);
+  });
+
+  // centre: the Board, ringed by the voters who elect it
+  const center = el("g", { class: "node hub-center", tabindex: "0", role: "button", "aria-label": "Board of Commissioners" }, gNodes);
+  center.dataset.id = "BOC";
+  el("circle", { class: "center-disc shape", r: R_CENTER }, center);
+  const t1 = el("text", { class: "center-title", y: "-4" }, center); t1.textContent = "Board of";
+  const t2 = el("text", { class: "center-title", y: "11" }, center); t2.textContent = "Commissioners";
+  const t3 = el("text", { class: "center-sub", y: "26" }, center); t3.textContent = "5 ELECTED";
+  const voters = el("g", { class: "node", tabindex: "0", role: "button", "aria-label": "Nutley voters" }, gNodes);
+  voters.dataset.id = "VOTERS";
+  el("circle", { class: "voters-ring", r: R_VOTERS }, voters);
+  el("circle", { class: "hit", r: R_VOTERS + 6, fill: "none", stroke: "transparent", "stroke-width": "10" }, voters);
+  const vr = R_VOTERS + 5;
+  el("path", { id: "arc-voters", d: `M${f(-vr * Math.sin(2.4))},${f(-vr * Math.cos(2.4))} A${vr},${vr} 0 1 1 ${f(vr * Math.sin(2.4))},${f(-vr * Math.cos(2.4))}`, fill: "none" }, defs);
+  const vt = el("text", { class: "voters-text" }, voters);
+  const vtp = el("textPath", { href: "#arc-voters", startOffset: "50%", "text-anchor": "middle" }, vt);
+  vtp.textContent = (DATA.meta && DATA.meta.voters_arc) || "Nutley voters elect all five";
+
+  const nodeEls = {};
+  GROUPS.forEach((g) => {
+    const id = g.dept && byId[g.dept] ? g.dept : g.id === "BOC" ? "BOC" : "#OUTSIDE";
+    const [x, y] = XY(pos["#" + g.id]);
+    const e = el("g", { class: "node hub", tabindex: "0", role: "button", transform: `translate(${f(x)},${f(y)})`, "aria-label": g.name + (whoShort(g) ? ", " + whoShort(g) : "") }, gNodes);
+    e.dataset.id = id;
+    e.dataset.group = g.id;
+    el("circle", { class: "shape", r: g.dept ? 12 : 9, fill: g.color }, e);
+    if (g.dept) nodeEls[g.dept] = e;
+    if (g.id === "OUTSIDE") nodeEls["#OUTSIDE"] = e;
+    if (g.id === "BOC") nodeEls["#BOC"] = e;
+  });
+  nodeEls.BOC = center;
+  nodeEls.VOTERS = voters;
+
+  members.forEach((n) => {
+    const p = pos[n.id];
+    if (!p) return;
+    const [x, y] = XY(p);
+    const g = GROUP[groupOf(n)];
+    const kc = KIND_CLASS[n.kind] || "office";
+    const internal = kids[n.id] && kids[n.id].length;
+    const e = el("g", { class: "node" + (internal ? " internal" : "") + (n.status && n.status !== "active" ? " unclear" : ""), tabindex: "0", role: "button", transform: `translate(${f(x)},${f(y)})`, "aria-label": `${n.name}, ${KIND_WORD[n.kind] || n.kind}, ${g.name}` }, gNodes);
+    e.dataset.id = n.id;
+    e.dataset.kind = kc;
+    const deg = (p.a * 180) / Math.PI;
+    const right = Math.sin(p.a) >= -0.0001;
+    const rot = right ? deg - 90 : deg + 90;
+    if (kc === "board") el("circle", { class: "shape", r: 4.8, fill: "var(--surface)", stroke: g.color, "stroke-width": 2 }, e);
+    else if (kc === "professional") el("rect", { class: "shape", x: -4, y: -4, width: 8, height: 8, fill: g.color, stroke: "var(--surface)", "stroke-width": 1, transform: "rotate(45)" }, e);
+    else if (kc === "outside") el("rect", { class: "shape", x: -4.5, y: -4.5, width: 9, height: 9, fill: "var(--surface)", stroke: g.color, "stroke-width": 2, transform: `rotate(${f(deg)})` }, e);
+    else el("circle", { class: "shape", r: internal ? 5.5 : 4.6, fill: g.color, stroke: "var(--surface)", "stroke-width": 1 }, e);
+    const lab = el("g", { transform: `rotate(${f(rot)})` }, e);
+    let txt = short(n);
+    if (internal) { const room = Math.max(6, Math.floor((p.r - R_HUB - 22) / 5.7)); if (txt.length > room) txt = txt.slice(0, room - 1) + "…"; }
+    else if (txt.length > 34) txt = txt.slice(0, 33) + "…";
+    const out = internal ? !right : right;   // leaves read outward, internal labels inward
+    const t = el("text", { class: "lbl", x: out ? 9 : -9, dy: "0.34em", "text-anchor": out ? "start" : "end" }, lab);
+    t.textContent = txt;
+    const w = txt.length * 6.2;
+    el("rect", { class: "hit", x: out ? -7 : -9 - w, y: -8, width: w + 16, height: 16 }, lab);
+    nodeEls[n.id] = e;
+  });
+  $("web").appendChild(svg);
+  const bb = root.getBBox();
+  svg.setAttribute("viewBox", `${f(bb.x - 14)} ${f(bb.y - 14)} ${f(bb.width + 28)} ${f(bb.height + 28)}`);
+
+  // ----- ties -----
+  const crossTies = links.filter((l) => !l.tree);
+  const anchor = (id) => {
+    if (id === "BOC" || id === "VOTERS") return { a: 0, r: R_CENTER };
+    const g = GROUPS.find((g) => g.dept === id || g.who === id);
+    if (g) return pos["#" + g.id];
+    return pos[id];
+  };
+  const tiePath = (l, sel) => {
+    const p = anchor(l.from), q = anchor(l.to);
+    if (!p || !q) return null;
+    const [x0, y0] = XY(p), [x1, y1] = XY(q);
+    const cx = (x0 + x1) * 0.18, cy = (y0 + y1) * 0.18;
+    const t = sel && l.from === sel ? 0.8 : 0.2;   // label sits near the other end
+    const at = (a, c, b) => (1 - t) * (1 - t) * a + 2 * (1 - t) * t * c + t * t * b;
+    return { d: `M${f(x0)},${f(y0)} Q${f(cx)},${f(cy)} ${f(x1)},${f(y1)}`, mx: at(x0, cx, x1), my: at(y0, cy, y1) - 6 };
+  };
+  function drawTies(list, all) {
+    gTies.textContent = "";
+    gTieLbl.textContent = "";
+    const sel = state.selected && state.selected.startsWith("DEPT_") ? GROUPS.find((g) => g.dept === state.selected) : null;
+    list.forEach((l) => {
+      const selId = sel && (l.from === sel.who || l.to === sel.who) ? sel.who : state.selected;
+      const t = tiePath(l, selId);
+      if (!t) return;
+      el("path", { d: t.d, class: "tie" + (soft(l.grade) ? " soft" : "") + (all ? " all" : ""), "marker-end": all ? "" : "url(#arrow)" }, gTies);
+      if (!all && list.length <= 14) { const tx = el("text", { class: "tie-lbl", x: f(t.mx), y: f(t.my), "text-anchor": "middle" }, gTieLbl); tx.textContent = l.label; }
+    });
+  }
+
+  // ----- state -----
+  const state = { selected: null, kinds: new Set(KINDS.map((k) => k.id)), q: "", all: false };
+  const ancestors = (id) => { const out = []; let p = rparent[id]; while (p) { out.push(p); p = rparent[p]; } return out; };
+  const tiesOf = (id) => {
+    const ids = new Set([id]);
+    const g = GROUPS.find((g) => g.dept === id);
+    if (g && g.who) ids.add(g.who);
+    if (id === "BOC") ids.add("VOTERS");
+    return links.filter((l) => ids.has(l.from) || ids.has(l.to));
+  };
+  function apply() {
+    const q = state.q.trim().toLowerCase();
+    let matches = 0;
+    const sel = state.selected;
+    const focus = new Set();
+    if (sel) {
+      focus.add(sel);
+      ancestors(sel).forEach((x) => focus.add(x));
+      tiesOf(sel).forEach((l) => { focus.add(l.from); focus.add(l.to); });
+      const g = GROUPS.find((g) => g.dept === sel);
+      if (g) members.filter((n) => groupOf(n) === g.id).forEach((n) => focus.add(n.id));
+      if (sel === "#OUTSIDE") members.filter((n) => groupOf(n) === "OUTSIDE").forEach((n) => focus.add(n.id));
+      if (sel === "#BOC") members.filter((n) => groupOf(n) === "BOC").forEach((n) => focus.add(n.id));
+    }
+    members.forEach((n) => {
+      const e = nodeEls[n.id];
+      if (!e) return;
+      const on = state.kinds.has(KIND_CLASS[n.kind] || "office");
+      e.classList.toggle("off", !on);
+      if (spokeEls[n.id]) spokeEls[n.id].classList.toggle("off", !on);
+      const hay = [n.name, n.short, n.head_name, n.head_title, n.function, n.appointed_by, ...(n.members || []).map((m) => m.name)].join(" ").toLowerCase();
+      const m = q && hay.includes(q);
+      if (m && on) matches++;
+      e.classList.toggle("match", !!m);
+      const fade = (sel && !focus.has(n.id)) || (q && !m);
+      e.classList.toggle("faded", !!fade);
+      if (spokeEls[n.id]) spokeEls[n.id].classList.toggle("faded", !!fade);
+      e.classList.toggle("selected", sel === n.id);
+    });
+    Object.entries(nodeEls).forEach(([id, e]) => { if (HUBS.has(id) || id.startsWith("#")) e.classList.toggle("selected", sel === id); });
+    $("match-count").textContent = q ? `${matches} match${matches === 1 ? "" : "es"}` : "";
+    if (sel) drawTies(crossTies.filter((l) => tiesOf(sel).includes(l)), false);
+    else if (state.all) drawTies(crossTies.filter((l) => [l.from, l.to].every((id) => !nodeEls[id] || !nodeEls[id].classList.contains("off"))), true);
+    else drawTies([], false);
+  }
+
+  // ----- panel -----
+  const GROUP_OF_HUB = (id) => GROUPS.find((g) => g.dept === id || "#" + g.id === id);
+  const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+  const where = (n) => { const g = GROUP[groupOf(n)]; return `<span class="where"><span class="dot" style="background:${g.color}"></span>${esc(g.name)}${whoShort(g) ? " · " + esc(whoShort(g)) : ""}</span>`; };
+  const nameBtn = (id) => { const n = byId[id]; const label = n ? short(n) : id; return `<button class="linkish" type="button" data-pick="${esc(id)}">${esc(label)}</button>`; };
+  const VERB = {
+    appoints: ["appoints", "appointed by"], funds: ["funds", "funded by"], pays: ["pays", "paid by"], serves: ["serves", "served by"],
+    regulates: ["oversees", "overseen by"], oversees: ["oversees", "overseen by"], shared_service: ["shares services with", "shares services with"],
+    member_of: ["member of", "includes"], chairs: ["chairs", "chaired by"], leads: ["leads", "led by"], part_of: ["includes", "part of"],
+    heads: ["directs", "directed by"], elects: ["elects", "elected by"],
+  };
+  function relText(l, id) {
+    const out = l.from === id;
+    const other = out ? l.to : l.from;
+    const v = (VERB[l.type] || [l.type, l.type])[out ? 0 : 1];
+    const detail = l.tree ? "" : `<span class="sub">${esc(l.label)}</span>`;
+    return `<li><button type="button" data-pick="${esc(other)}"><span><span class="rel">${esc(v)}</span> ${esc(short(byId[other]))}${detail}</span><span class="grade ${esc(l.grade)}">${esc(l.grade)}</span></button></li>`;
+  }
+  function panelFor(id) {
+    const P = $("panel");
+    if (!id) {
+      P.innerHTML = `<h3>Select any point on the web</h3>
+        <p>The centre is the Board of Commissioners. Each coloured wedge is one commissioner's department, with the offices inside it and the boards that commissioner appoints or oversees. The grey wedges hold what the Board does as a whole (its professionals and the boards it appoints together) and the outside bodies Nutley's government formally deals with.</p>
+        <p class="hint">Select a department dot to light up its wedge and its ties. Select an office or board to see who runs it, who appoints it and the document that shows it.</p>`;
+      return;
+    }
+    if (id === "#OUTSIDE" || id === "#BOC") {
+      const g = GROUP[id.slice(1)];
+      const list = members.filter((n) => groupOf(n) === g.id);
+      P.innerHTML = `<span class="where"><span class="dot" style="background:${g.color}"></span>${esc(g.name)}</span><h3>${esc(g.name)}</h3>
+        <p>${g.id === "OUTSIDE" ? "Bodies outside the Township's own government that it pays, shares services with, reports to or is overseen by." : "What the five commissioners do together: the professionals the Board appoints and the boards it fills as a whole."}</p>
+        <ul class="ties">${list.map((n) => `<li><button type="button" data-pick="${esc(n.id)}"><span>${esc(short(n))}</span><span class="grade ${esc(n.grade)}">${esc(n.grade)}</span></button></li>`).join("")}</ul>
+        <button class="clear" type="button" data-clear>Clear selection</button>`;
+      return;
+    }
+    const n = byId[id];
+    if (!n) return;
+    const hubG = GROUPS.find((g) => g.dept === id);
+    const comm = hubG ? byId[hubG.who] : null;
+    const rows = [];
+    const dd = (k, v) => v && rows.push(`<dt>${k}</dt><dd>${v}</dd>`);
+    dd(hubG ? "Department head" : "Head", esc([n.head_title, n.head_name].filter(Boolean).join(" · ")));
+    if (comm) dd("Directed by", esc(comm.name) + (comm.head_title ? ` (${esc(comm.head_title)})` : ""));
+    dd("Appointed by", esc(n.appointed_by));
+    dd("Legal basis", esc(n.legal_basis));
+    dd("Meets", esc(n.meets));
+    if (hubG && n.wedge_budget) dd("Budget lines in this wedge", `<span class="mono">${esc(n.wedge_budget.label)}</span><span class="sub">${esc(n.wedge_budget.note)}</span>`);
+    if (n.budget) dd(hubG ? "Director's own line" : "2026 budget", `<span class="mono">${esc(n.budget.label)}</span> <a href="${esc(n.budget.url)}" target="_blank" rel="noopener">${esc(n.budget.doc)}</a><span class="sub">${esc(n.budget.where)}</span>`);
+    if (rparent[id]) dd("Part of", nameBtn(rparent[id]));
+    dd("Status", esc(n.status_note || (n.status === "active" ? "Active" : n.status)) + (n.as_of ? `<span class="sub">Latest document: ${esc(n.as_of)}</span>` : ""));
+    dd("Grade", `<span class="grade ${esc(n.grade)}">${esc(n.grade)}</span>`);
+    if (n.records) dd("Records", esc("S# " + n.records.replace(/;/g, ", ")));
+    const ties = tiesOf(id);
+    const mem = n.members || [];
+    const ev = (n.evidence || []).concat(comm ? comm.evidence || [] : []).slice(0, 4);
+    const childIds = kids[id] || [];
+    P.innerHTML = `${where(n)}
+      <h3>${esc(n.name)}</h3>
+      <p>${esc(n.function)}</p>
+      <dl>${rows.join("")}</dl>
+      ${childIds.length ? `<p class="section-title">Inside it (${childIds.length})</p><ul class="ties">${childIds.map((c) => `<li><button type="button" data-pick="${esc(c)}"><span>${esc(short(byId[c]))}</span><span class="grade ${esc(byId[c].grade)}">${esc(byId[c].grade)}</span></button></li>`).join("")}</ul>` : ""}
+      ${(n.professionals || []).length ? `<p class="section-title">Board professionals</p><ul class="members">${n.professionals.map((p) => `<li><span>${esc(p.name)} <span class="term">${esc(p.role)}</span></span><a class="term" href="${esc(p.url)}" target="_blank" rel="noopener">source</a></li>`).join("")}</ul>` : ""}
+      ${mem.length ? `<p class="section-title">Members on the latest roster (${mem.length})</p><ul class="members">${mem.map((m) => `<li><span>${esc(m.name)}${m.seat ? ` <span class="term">${esc(m.seat)}</span>` : ""}</span><span class="term">${esc(m.term_end)}</span></li>`).join("")}</ul>` : ""}
+      ${ties.length ? `<p class="section-title">Ties (${ties.length})</p><ul class="ties">${ties.map((l) => relText(l, l.from === id || l.to === id ? id : comm ? comm.id : id)).join("")}</ul>` : ""}
+      ${ev.length ? `<p class="section-title">Evidence</p>${ev.map((e) => `<blockquote class="quote">“${esc(e.quote)}”<cite>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(host(e.url) || "source")}</a>` : ""}${e.date ? " · " + esc(e.date) : ""}</cite></blockquote>`).join("")}` : ""}
+      ${n.notes ? `<p class="section-title">Notes</p><p>${esc(n.notes)}</p>` : ""}
+      <button class="clear" type="button" data-clear>Clear selection</button>`;
+  }
+  function select(id) {
+    state.selected = state.selected === id ? null : id;
+    panelFor(state.selected);
+    apply();
+  }
+  $("panel").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-pick],[data-clear]");
+    if (!b) return;
+    if (b.hasAttribute("data-clear")) { state.selected = null; panelFor(null); apply(); return; }
+    state.selected = null;
+    select(b.dataset.pick);
+  });
+
+  // ----- events on the web -----
+  const tip = $("tip");
+  const canvas = $("canvas");
+  svg.addEventListener("click", (ev) => {
+    const g = ev.target.closest(".node");
+    if (!g) { if (state.selected) { state.selected = null; panelFor(null); apply(); } return; }
+    select(g.dataset.id);
+  });
+  svg.addEventListener("keydown", (ev) => {
+    if (ev.key !== "Enter" && ev.key !== " ") return;
+    const g = ev.target.closest(".node");
+    if (!g) return;
+    ev.preventDefault();
+    select(g.dataset.id);
+  });
+  svg.addEventListener("pointermove", (ev) => {
+    const g = ev.target.closest(".node");
+    if (!g) { tip.hidden = true; return; }
+    const id = g.dataset.id;
+    const n = byId[id];
+    const hg = GROUP_OF_HUB(id);
+    let html;
+    if (n) html = `<b>${esc(n.name)}</b><br>${esc(KIND_WORD[n.kind] || n.kind)}${n.head_name || n.head_title ? " · " + esc([n.head_title, n.head_name].filter(Boolean).join(" ")) : ""}`;
+    else if (hg) html = `<b>${esc(hg.name)}</b>`;
+    else return;
+    tip.innerHTML = html;
+    tip.hidden = false;
+    const r = canvas.getBoundingClientRect();
+    let x = ev.clientX - r.left + canvas.scrollLeft + 14, y = ev.clientY - r.top + 14;
+    if (x + 290 > canvas.scrollLeft + r.width) x -= 300;
+    tip.style.left = x + "px";
+    tip.style.top = y + "px";
+  });
+  svg.addEventListener("pointerleave", () => (tip.hidden = true));
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && state.selected) { state.selected = null; panelFor(null); apply(); } });
+
+  // ----- controls -----
+  const countKind = (k) => members.filter((n) => (KIND_CLASS[n.kind] || "office") === k).length;
+  const SHAPE = {
+    office: '<circle class="mk fill" cx="7" cy="7" r="4.5"/>',
+    board: '<circle class="mk" cx="7" cy="7" r="4.5"/>',
+    professional: '<rect class="mk fill" x="3" y="3" width="8" height="8" transform="rotate(45 7 7)"/>',
+    outside: '<rect class="mk" x="2.5" y="2.5" width="9" height="9"/>',
+  };
+  $("kinds").innerHTML = KINDS.map((k) => `<button class="chip" type="button" aria-pressed="true" data-kind="${k.id}"><svg width="14" height="14" aria-hidden="true">${SHAPE[k.id]}</svg>${esc(k.label)} <span class="count">${countKind(k.id)}</span></button>`).join("");
+  $("kinds").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-kind]");
+    if (!b) return;
+    const k = b.dataset.kind;
+    if (state.kinds.has(k)) state.kinds.delete(k); else state.kinds.add(k);
+    b.setAttribute("aria-pressed", state.kinds.has(k));
+    apply();
+  });
+  $("all-ties").addEventListener("click", (ev) => { state.all = !state.all; ev.currentTarget.setAttribute("aria-pressed", state.all); apply(); });
+  $("q").addEventListener("input", (ev) => { state.q = ev.target.value; apply(); });
+
+  // ----- header, list, footer -----
+  const meta = DATA.meta || {};
+  $("lede").textContent = meta.lede || "";
+  if (meta.explorer_url) $("explorer-link").href = meta.explorer_url; else $("explorer-link").hidden = true;
+  const nOffices = countKind("office"), nBoards = countKind("board"), nPros = countKind("professional"), nOut = countKind("outside");
+  $("facts").innerHTML = [
+    [members.length, "areas on the web"], [nOffices, "offices, divisions & programs"], [nBoards, "boards & committees"],
+    [nPros, "appointed professionals"], [nOut, "outside bodies"], [crossTies.length, "cross-ties between them"],
+  ].map(([v, t]) => `<li><strong>${v}</strong><span>${esc(t)}</span></li>`).join("");
+  $("foot-checked").textContent = meta.footer || "";
+
+  const ordered = (gid) => {
+    const out = [];
+    const walk = (ids, depth) => ids.forEach((id) => { out.push([id, depth]); walk(kids[id] || [], depth + 1); });
+    walk(kids["#" + gid] || [], 0);
+    return out;
+  };
+  $("groups").innerHTML = GROUPS.map((g) => {
+    const rows = ordered(g.id);
+    const comm = byId[g.who];
+    const dept = byId[g.dept];
+    const head = dept ? `<tr><td data-label="Area"><button class="linkish" type="button" data-pick="${esc(dept.id)}">${esc(dept.name)}</button><span class="sub">${esc(comm ? comm.name + (comm.head_title ? " · " + comm.head_title : "") : "")}</span></td><td class="kind" data-label="Type">Department</td><td data-label="Head">${esc([dept.head_title, dept.head_name].filter(Boolean).join(" · "))}</td><td data-label="Appointed by">${esc(dept.appointed_by)}</td><td data-label="Grade"><span class="grade ${esc(dept.grade)}">${esc(dept.grade)}</span></td><td data-label="Source">${(dept.evidence || [])[0] ? `<a href="${esc(dept.evidence[0].url)}" target="_blank" rel="noopener">${esc(host(dept.evidence[0].url))}</a>` : ""}</td></tr>` : "";
+    return `<details class="group" open><summary><h3><span class="dot" style="background:${g.color}"></span>${esc(g.name)}</h3><span class="who">${esc(whoShort(g))}</span><span class="n">${rows.length} areas</span></summary>
+      <div class="table-wrap"><table class="areas"><thead><tr><th>Area</th><th>Type</th><th>Head</th><th>Appointed by</th><th>Grade</th><th>Source</th></tr></thead><tbody>${head}${rows.map(([id, depth]) => {
+        const n = byId[id];
+        const e = (n.evidence || [])[0];
+        return `<tr><td data-label="Area" class="${depth ? "indent" : ""}"><button class="linkish" type="button" data-pick="${esc(id)}">${esc(n.name)}</button>${n.status && n.status !== "active" ? `<span class="sub">Only in the May 2024 assignment</span>` : ""}</td><td class="kind" data-label="Type">${esc(KIND_WORD[n.kind] || n.kind)}</td><td data-label="Head">${esc([n.head_title, n.head_name].filter(Boolean).join(" · "))}</td><td data-label="Appointed by">${esc(n.appointed_by)}</td><td data-label="Grade"><span class="grade ${esc(n.grade)}">${esc(n.grade)}</span></td><td data-label="Source">${e && e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(host(e.url))}</a>` : ""}</td></tr>`;
+      }).join("")}</tbody></table></div></details>`;
+  }).join("");
+  $("groups").addEventListener("click", (ev) => {
+    const b = ev.target.closest("[data-pick]");
+    if (!b) return;
+    state.selected = null;
+    select(b.dataset.pick);
+    $("canvas").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  const qs = meta.questions || [];
+  if (qs.length) { $("open-questions").hidden = false; $("questions").innerHTML = qs.map((q) => `<li>${esc(q)}</li>`).join(""); }
+
+  panelFor(null);
+  apply();
+})();
+</script>
