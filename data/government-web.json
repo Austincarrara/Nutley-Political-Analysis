@@ -3677,9 +3677,9 @@
    "kind": "professional",
    "portfolio": "BOC",
    "parent": "BOC",
-   "function": "Special development counsel for 2026, not to exceed $95,000, billed at $295 an hour.",
-   "short": "Development counsel · Inglesino Taylor",
-   "appointed_by": "Board of Commissioners (Res. 361-25 and 103-26; sponsored by Mayor Kelly)",
+   "function": "Three 2026 contracts, up to $185,000 in all: special development counsel (up to $95,000, billed at $295 an hour), compliance and OPRA/OPMA counsel (up to $75,000) and affordable-housing counsel (up to $15,000).",
+   "short": "Counsel · Inglesino Taylor",
+   "appointed_by": "Board of Commissioners (Res. 361-25 and 103-26, sponsored by Mayor Kelly; Res. 300-25 and 301-25, sponsored by Comm. Evans)",
    "grade": "A",
    "as_of": "2026-04-21",
    "records": "112-115",
@@ -3689,6 +3689,18 @@
      "quote": "No. 361-25 (Kelly): Award of Professional Services Contract to Inglesino & Taylor, LLC / Special Development Counsel / Not to exceed $95,000.00 / January 1, 2026 through December 31, 2026",
      "date": "2025-12-16",
      "doc": "Res. 361-25"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf",
+     "quote": "No. 301-25 (Evans): Award of a Professional Services Contract to Inglesino & Taylor, LLC / Legal counsel regarding compliance and procedural issues involving OPRA, OPMA and other general legal matters / Term: January 1, 2026 – December 31, 2026 / Not to exceed $75,000",
+     "date": "2025-11-05",
+     "doc": "Res. 301-25"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf",
+     "quote": "No. 300-25 (Evans): Award of a Professional Services Contract to Inglesino & Taylor, LLC / Legal services related to the Township’s Affordable Housing requirements / Term: January 1, 2026 – December 31, 2026 / Not to exceed $15,000",
+     "date": "2025-11-05",
+     "doc": "Res. 300-25"
     },
     {
      "url": "https://www.nutleynj.org/meetingfiles/98481/agendas/d1bbbc08c47e4aad98576e1f196e4010.pdf",
@@ -3751,23 +3763,35 @@
    "kind": "professional",
    "portfolio": "BOC",
    "parent": "BOC",
-   "function": "Outside counsel for the ON3 redevelopment area and land-use matters.",
-   "short": "ON3 counsel · O'Toole Scrivo",
-   "appointed_by": "Board of Commissioners (Res. 9-25 onward; Res. 28-26; sponsored by Comm. Evans)",
+   "function": "Four 2026 contracts, up to $112,000 in all: ON3 redevelopment counsel (up to $35,000), municipal tax counsel (up to $42,000), employment counsel (up to $25,000) and land-use counsel (up to $10,000).",
+   "short": "Counsel · O'Toole Scrivo",
+   "appointed_by": "Board of Commissioners (Res. 321-25, sponsored by Mayor Kelly; Res. 299-25, 320-25 and 28-26, sponsored by Comm. Evans)",
    "grade": "A",
    "as_of": "2026-06-04",
    "evidence": [
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35819.pdf",
+     "quote": "No. 321-25 (Kelly): Award a Professional Services contract to the Law Firm of O’Toole Scrivo/ Outside counsel concerning legal matters with respect to the On3 redevelopment area / Term: January 1, 2026 – December 31, 2026 / Not to exceed $35,000.00",
+     "date": "2025-11-17",
+     "doc": "Res. 321-25"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf",
+     "quote": "No. 299-25 (Evans): Award of Professional Services contract to Joseph McGlone, Esq., of the Law Firm of O’Toole Scrivo, LLC / Municipal Tax Counsel / Not to exceed $42,000 / Term: January 1, 2026 – December 31, 2026",
+     "date": "2025-11-05",
+     "doc": "Res. 299-25"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35819.pdf",
+     "quote": "No. 320-25 (Evans): Award a Professional Services contract to the Law Firm of O’Toole Scrivo/ Outside counsel to provide consultation services regarding employment matters / Term: January 1, 2026 – December 31, 2026 / Not to exceed $25,000.00",
+     "date": "2025-11-17",
+     "doc": "Res. 320-25"
+    },
     {
      "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36740.pdf",
      "quote": "No. 28-26 (Evans): Authorize the execution of a Professional Services Contract with the Law Firm of O’Toole Scrivo / Municipal Land Use Law / Not to exceed $10,000.00 / February 3, 2026 – December 31, 2026",
      "date": "2026-02-03",
      "doc": "Res. 28-26"
-    },
-    {
-     "url": "https://www.nutleynj.org/meetingfiles/98484/agendas/f833e1b77b354a1cb7766e9cb89328bd.pdf",
-     "quote": "No. 140-26 (Evans): Change Order No. 4 / O’Toole Scrivo, LLC for Legal Counsel / On3 Redevelopment Area / Total: $4,897.00",
-     "date": "2026-06-04",
-     "doc": "Res. 140-26"
     }
    ],
    "budget_2026": "",
@@ -3790,7 +3814,7 @@
    "parent": "BOC",
    "function": "Planning expert for Zoning Board applications (Board of Commissioners contract) and the Planning Board's planner.",
    "short": "Planner · Ricci Planning",
-   "appointed_by": "Board of Commissioners (Res. 356-25); Planning Board each January",
+   "appointed_by": "Board of Commissioners (Res. 356-25, sponsored by Mayor Kelly; Res. 318-25 and 319-25 for affordable-housing and zoning-ordinance work, sponsored by Comm. Evans); Planning Board each January",
    "grade": "A",
    "as_of": "2026-01-07",
    "evidence": [
@@ -3799,6 +3823,18 @@
      "quote": "No. 356-25 (Kelly): Award of Professional Services Contract to Paul Ricci, AICP, PP of Ricci Planning / Planning Expert for the Review of Zoning Board Applications / $1 50.00 per hour to be paid from applicant escrow accounts / January 1, 202 6 through December 31, 2026",
      "date": "2025-12-16",
      "doc": "Res. 356-25"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35819.pdf",
+     "quote": "No. 318-25 (Evans): Award a Professional Services contract to Ricci Planning / Professional planning and affordable housing consulting services / Term: January 1, 2026 – December 31, 2026 / Not to exceed $5,000.00",
+     "date": "2025-11-17",
+     "doc": "Res. 318-25"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35819.pdf",
+     "quote": "No. 319-25 (Evans): Award a Professional Services contract to Ricci Planning / Professional planning expert to assist with the preparation of Zoning Ordinance revisions / Term: January 1, 2026 – December 31, 2026 / Not to exceed $5,000.00",
+     "date": "2025-11-17",
+     "doc": "Res. 319-25"
     },
     {
      "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16557.pdf",
@@ -3858,10 +3894,16 @@
    "parent": "BOC",
    "function": "Financial-impact advisor on redevelopment, 2022–2026.",
    "short": "Financial impact · Banker Group",
-   "appointed_by": "Board of Commissioners (Res. 53-22, 51-23, 225-24, 89-25)",
+   "appointed_by": "Board of Commissioners (Res. 53-22, 51-23, 225-24, 89-25, 34-26; sponsored by Comm. Evans)",
    "grade": "A",
-   "as_of": "2025-04-01",
+   "as_of": "2026-03-03",
    "evidence": [
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf",
+     "quote": "No. 34-26 (Evans): Resolution authorizing a contract with The Banker Group, LLC for services relating to the review and preparation of the fiscal and financial impacts of various redevelopment projects within the Township / Not to exceed $35,000.00 / February 7, 2026 – February 6, 2027",
+     "date": "2026-03-03",
+     "doc": "Res. 34-26"
+    },
     {
      "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/33046.pdf",
      "quote": "Award of Professional Services Contract to The Banker Group / Financial impact analyses and related consulting services for various redevelopment projects within the Township / Term: February 7, 2025 through February 6, 2026 / Total: not to exceed $35,000.00",
@@ -4043,16 +4085,251 @@
    "members": []
   },
   {
+   "id": "LABOR_COUNSEL",
+   "name": "Antonelli, Kantor & Rivera (labor counsel)",
+   "kind": "professional",
+   "portfolio": "BOC",
+   "parent": "BOC",
+   "function": "Labor counsel for 2026, not to exceed $75,000.",
+   "short": "Labor counsel · Antonelli Kantor",
+   "appointed_by": "Board of Commissioners (Res. 322-25; sponsored by Comm. Petracco)",
+   "grade": "A",
+   "as_of": "2025-11-17",
+   "evidence": [
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35819.pdf",
+     "quote": "No. 322-25 (Petracco): Award a Professional Services contract to the Law Offices of Antonelli, Kantor & Rivera / Labor Counsel / Term: January 1, 2026 – December 31, 2026 / Not to exceed $75,000.00",
+     "date": "2025-11-17",
+     "doc": "Res. 322-25"
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "GRECO",
+   "name": "Thomas Greco Publishing, Inc. (public relations)",
+   "kind": "professional",
+   "portfolio": "BOC",
+   "parent": "BOC",
+   "function": "Up to $84,000, Nov 1, 2025 to Oct 31, 2026. The agenda calls it local public relations and media support; the contract notice describes consulting on government relations, mainly for the Hoffmann-La Roche site redevelopment.",
+   "short": "Consultant · Greco Publishing",
+   "appointed_by": "Board of Commissioners, without competitive bidding (Res. 282-25; sponsored by Mayor Kelly)",
+   "grade": "A",
+   "as_of": "2025-10-21",
+   "evidence": [
+    {
+     "url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Contracts%20Awarded%20Reso%20277-25%20279-25%20280-25%20282-25%20283-25.pdf",
+     "quote": "Consulting services in matters related to government relations and support primarily related to the ongoing redevelopments of the Hoffman-LaRoche site Amount of Contract: Not to",
+     "date": "2025-10-21",
+     "doc": ""
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35452.pdf",
+     "quote": "No. 282-25 (Kelly): Award of non-fair and open contract to Thomas Greco Publishing, Inc./ Local Public Relations and Proactive Media Support / Term: November 1, 202 5 through October 31, 2026 / Total: not to exceed $84,000",
+     "date": "2025-10-21",
+     "doc": "Res. 282-25"
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "HENDRICKS",
+   "name": "Hendricks Appraisal Company (tax appeals)",
+   "kind": "professional",
+   "portfolio": "BOC",
+   "parent": "BOC",
+   "function": "Real-estate appraisals, tax appeals and tax court appearances for 2026, not to exceed $25,000.",
+   "short": "Tax-appeal appraiser · Hendricks",
+   "appointed_by": "Board of Commissioners (Res. 298-25; sponsored by Comm. Evans)",
+   "grade": "A",
+   "as_of": "2025-11-05",
+   "evidence": [
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf",
+     "quote": "No. 298-25 (Evans): Award of Professional Services contract to Hendricks Appraisal Company, LLC / Real estate appraisals, tax appeals and tax court appearances / Term: January 1, 2026 – December 31, 2026 / Not to exceed $25,000",
+     "date": "2025-11-05",
+     "doc": "Res. 298-25"
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "PRIMEPOINT",
+   "name": "Primepoint, LLC (payroll and benefits compliance)",
+   "kind": "professional",
+   "portfolio": "BOC",
+   "parent": "BOC",
+   "function": "Payroll, benefits, pension and ACA compliance reporting, not to exceed $35,000.",
+   "short": "Payroll compliance · Primepoint",
+   "appointed_by": "Board of Commissioners, fair and open (Res. 219-26; sponsored by Comm. Evans)",
+   "grade": "A",
+   "as_of": "2026-09-01",
+   "evidence": [
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98490/agendas/bfc72d5c44774e8da4c34aff331eeb2c.pdf",
+     "quote": "No. 219-26 (Evans): Resolution awarding a Fair and Open Contract to Primepoint, LLC located at 2 Springside Road, Westampton, New Jersey 08060/ Payroll, Benefits, Pension ACA Compliance and other Finance Reporting Services/ October 9, 2026, and terminate on October 8, 2027/ Not exceed $35,000",
+     "date": "2026-09-01",
+     "doc": "Res. 219-26"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35227.pdf",
+     "quote": "No. 251-25 (Tucci): Award of contract to Primepoint, LLC / ACA Reporting Services for year 2025 / Total: $7,375.00",
+     "date": "2025-10-07",
+     "doc": "Res. 251-25"
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "GTBM",
+   "name": "GTBM, Inc. (court e-ticket program)",
+   "kind": "professional",
+   "portfolio": "BOC",
+   "parent": "BOC",
+   "function": "Municipal Court e-ticket program for 2026, not expected to exceed $45,000.",
+   "short": "Court e-tickets · GTBM",
+   "appointed_by": "Board of Commissioners, non-fair-and-open (Res. 336-25 and 97-26; sponsored by Comm. Petracco)",
+   "grade": "A",
+   "as_of": "2026-04-21",
+   "evidence": [
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98481/agendas/d1bbbc08c47e4aad98576e1f196e4010.pdf",
+     "quote": "No. 97-26 (Petracco): Award of non-fair and open Contract to GTBM, Inc for Municipal Court E-Ticket Program/ January 1, 2026 through December 31, 2026/ not expected to exceed $45,000.00",
+     "date": "2026-04-21",
+     "doc": "Res. 97-26"
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35993.pdf",
+     "quote": "No. 336-25 (Petracco): Award of non-fair and open contract to GTBM, Inc. / Municipal Court E-Ticket Program / Term: January 1, 2026 through December 31, 2026 / Total: not to exceed $45,000.00 Page I 3 Agenda - Tuesday, December 2, 2025",
+     "date": "2025-12-02",
+     "doc": "Res. 336-25"
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "BOWMAN",
+   "name": "Bowman Consulting Group (survey)",
+   "kind": "professional",
+   "portfolio": "BOC",
+   "parent": "BOC",
+   "function": "Topographic survey services, $7,850.",
+   "short": "Survey · Bowman",
+   "appointed_by": "Board of Commissioners (Res. 304-25; sponsored by Mayor Kelly)",
+   "grade": "A",
+   "as_of": "2025-11-05",
+   "evidence": [
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf",
+     "quote": "No. 304-25 (Kelly): Award of a Professional Services Contract to Bowman Consulting Group Ltd., located 6 Campus Dr. Parsipany New Jersey, 07054/ Professional topographic survey services/ Amount not to exceed $7,850.00/ November 5, 2025, and ending on April 30, 2026",
+     "date": "2025-11-05",
+     "doc": "Res. 304-25"
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "FRANZONE",
+   "name": "Franzone Consulting, LLC (construction closeout)",
+   "kind": "professional",
+   "portfolio": "BOC",
+   "parent": "BOC",
+   "function": "Consultant on closing out a construction project, $2,975.",
+   "short": "Closeout consultant · Franzone",
+   "appointed_by": "Board of Commissioners (Res. 146-26; sponsored by Comm. Petracco)",
+   "grade": "A",
+   "as_of": "2026-06-04",
+   "evidence": [
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98484/agendas/f833e1b77b354a1cb7766e9cb89328bd.pdf",
+     "quote": "No. 146-26 (Petracco): Award of Contract to Franzone Consulting, LLC located at 47 Center Street, Clinton, NJ 08809/ As consultant who specializes in construction closeout resolution related to the construction work done at 119 Chestnut/ Phase 1 total amount $2,975.00 / June 6, 2026, through Decembe",
+     "date": "2026-06-04",
+     "doc": "Res. 146-26"
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
    "id": "DASSA",
    "name": "Dassa-Haines Architectural Group (architect)",
    "kind": "professional",
    "portfolio": "BOC",
    "parent": "BOC",
-   "function": "Architectural services for Township building renovations, including the Health Department.",
+   "function": "Architectural services for Township building renovations: Fire headquarters and the Chestnut Street fire station, the Health Department, the Monsignor Owens field house.",
    "short": "Architect · Dassa-Haines",
-   "appointed_by": "Board of Commissioners (Res. 54-26, 119-26, 131-26; sponsored by Comm. Tucci)",
+   "appointed_by": "Board of Commissioners (Res. 265-25, 54-26, 119-26, 123-26, 131-26, 245-26; sponsored by Comm. Tucci)",
    "grade": "A",
-   "as_of": "2026-05-19",
+   "as_of": "2026-09-15",
    "records": "118-120",
    "evidence": [
     {
@@ -4060,6 +4337,18 @@
      "quote": "No. 119-26 (Tucci): Professional Services Contract Award to Dassa -Haines Architectural Group, LLC /Architectural services for renovations to Nutley Health Department / May 5, 2026 – May 4, 2027 / Not to exceed $6,750.00",
      "date": "2026-05-05",
      "doc": "Res. 119-26"
+    },
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98483/agendas/7813f55bf54c4250a437505b5e8dd343.pdf",
+     "quote": "No. 123-26 (Tucci): Award of non -fair and open contract to Dass a-Haines Architectural Group LLC. / Renovations to the Nutley Fire Station located at 119 Chestnut St./ May 19, 2026 through May 18, 2027 / Not to exceed $27,700.00",
+     "date": "2026-05-19",
+     "doc": "Res. 123-26"
+    },
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf",
+     "quote": "No. 245-26 (Tucci): Award of non-fair and open contract to Dassa-Haines Architectural Group LLC. / Renovations to the bathrooms at Monsignor Owens field house located at 75 Park Ave. / September 15, 2026 through September 14, 2027 / Not to exceed $28,750.00",
+     "date": "2026-09-15",
+     "doc": "Res. 245-26"
     }
    ],
    "budget_2026": "",
@@ -5606,8 +5895,8 @@
    "type": "part_of",
    "label": "appointed by the Board",
    "authority": "",
-   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36740.pdf",
-   "quote": "No. 28-26 (Evans): Authorize the execution of a Professional Services Contract with the Law Firm of O’Toole Scrivo / Municipal Land Use Law / Not to exceed $10,000.00 / February 3, 2026 – December 31, 2026",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35819.pdf",
+   "quote": "No. 321-25 (Kelly): Award a Professional Services contract to the Law Firm of O’Toole Scrivo/ Outside counsel concerning legal matters with respect to the On3 redevelopment area / Term: January 1, 2026 – December 31, 2026 / Not to exceed $35,000.00",
    "grade": "A",
    "tree": true
   },
@@ -5639,8 +5928,8 @@
    "type": "part_of",
    "label": "appointed by the Board",
    "authority": "",
-   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/33046.pdf",
-   "quote": "Award of Professional Services Contract to The Banker Group / Financial impact analyses and related consulting services for various redevelopment projects within the Township / Term: February 7, 2025 through February 6, 2026 / Total: not to exceed $35,000.00",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf",
+   "quote": "No. 34-26 (Evans): Resolution authorizing a contract with The Banker Group, LLC for services relating to the review and preparation of the fiscal and financial impacts of various redevelopment projects within the Township / Not to exceed $35,000.00 / February 7, 2026 – February 6, 2027",
    "grade": "A",
    "tree": true
   },
@@ -5696,6 +5985,83 @@
    "authority": "",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36268.pdf",
    "quote": "Outside Litigation Counsel to represent the Township",
+   "grade": "A",
+   "tree": true
+  },
+  {
+   "from": "BOC",
+   "to": "LABOR_COUNSEL",
+   "type": "part_of",
+   "label": "appointed by the Board",
+   "authority": "",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35819.pdf",
+   "quote": "No. 322-25 (Petracco): Award a Professional Services contract to the Law Offices of Antonelli, Kantor & Rivera / Labor Counsel / Term: January 1, 2026 – December 31, 2026 / Not to exceed $75,000.00",
+   "grade": "A",
+   "tree": true
+  },
+  {
+   "from": "BOC",
+   "to": "GRECO",
+   "type": "part_of",
+   "label": "appointed by the Board",
+   "authority": "",
+   "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Contracts%20Awarded%20Reso%20277-25%20279-25%20280-25%20282-25%20283-25.pdf",
+   "quote": "Consulting services in matters related to government relations and support primarily related to the ongoing redevelopments of the Hoffman-LaRoche site Amount of Contract: Not to",
+   "grade": "A",
+   "tree": true
+  },
+  {
+   "from": "BOC",
+   "to": "HENDRICKS",
+   "type": "part_of",
+   "label": "appointed by the Board",
+   "authority": "",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf",
+   "quote": "No. 298-25 (Evans): Award of Professional Services contract to Hendricks Appraisal Company, LLC / Real estate appraisals, tax appeals and tax court appearances / Term: January 1, 2026 – December 31, 2026 / Not to exceed $25,000",
+   "grade": "A",
+   "tree": true
+  },
+  {
+   "from": "BOC",
+   "to": "PRIMEPOINT",
+   "type": "part_of",
+   "label": "appointed by the Board",
+   "authority": "",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98490/agendas/bfc72d5c44774e8da4c34aff331eeb2c.pdf",
+   "quote": "No. 219-26 (Evans): Resolution awarding a Fair and Open Contract to Primepoint, LLC located at 2 Springside Road, Westampton, New Jersey 08060/ Payroll, Benefits, Pension ACA Compliance and other Finance Reporting Services/ October 9, 2026, and terminate on October 8, 2027/ Not exceed $35,000",
+   "grade": "A",
+   "tree": true
+  },
+  {
+   "from": "BOC",
+   "to": "GTBM",
+   "type": "part_of",
+   "label": "appointed by the Board",
+   "authority": "",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98481/agendas/d1bbbc08c47e4aad98576e1f196e4010.pdf",
+   "quote": "No. 97-26 (Petracco): Award of non-fair and open Contract to GTBM, Inc for Municipal Court E-Ticket Program/ January 1, 2026 through December 31, 2026/ not expected to exceed $45,000.00",
+   "grade": "A",
+   "tree": true
+  },
+  {
+   "from": "BOC",
+   "to": "BOWMAN",
+   "type": "part_of",
+   "label": "appointed by the Board",
+   "authority": "",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf",
+   "quote": "No. 304-25 (Kelly): Award of a Professional Services Contract to Bowman Consulting Group Ltd., located 6 Campus Dr. Parsipany New Jersey, 07054/ Professional topographic survey services/ Amount not to exceed $7,850.00/ November 5, 2025, and ending on April 30, 2026",
+   "grade": "A",
+   "tree": true
+  },
+  {
+   "from": "BOC",
+   "to": "FRANZONE",
+   "type": "part_of",
+   "label": "appointed by the Board",
+   "authority": "",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98484/agendas/f833e1b77b354a1cb7766e9cb89328bd.pdf",
+   "quote": "No. 146-26 (Petracco): Award of Contract to Franzone Consulting, LLC located at 47 Center Street, Clinton, NJ 08809/ As consultant who specializes in construction closeout resolution related to the construction work done at 119 Chestnut/ Phase 1 total amount $2,975.00 / June 6, 2026, through Decembe",
    "grade": "A",
    "tree": true
   },
@@ -6060,6 +6426,46 @@
    "authority": "Res. 277-25",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35452.pdf",
    "quote": "No. 277-25 (Evans): Professional Services contract award to Nisivoccia, LLC / Registered Municipal Accountant / Term: January 1, 2026 through December 31, 2026 / Total: not to exceed $178,500.00",
+   "grade": "A"
+  },
+  {
+   "from": "GTBM",
+   "to": "COURT",
+   "type": "serves",
+   "label": "e-ticket program",
+   "authority": "Res. 97-26",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98481/agendas/d1bbbc08c47e4aad98576e1f196e4010.pdf",
+   "quote": "No. 97-26 (Petracco): Award of non-fair and open Contract to GTBM, Inc for Municipal Court E-Ticket Program/ January 1, 2026 through December 31, 2026/ not expected to exceed $45,000.00",
+   "grade": "A"
+  },
+  {
+   "from": "HENDRICKS",
+   "to": "ASSESSOR",
+   "type": "serves",
+   "label": "tax-appeal appraisals",
+   "authority": "Res. 298-25",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf",
+   "quote": "No. 298-25 (Evans): Award of Professional Services contract to Hendricks Appraisal Company, LLC / Real estate appraisals, tax appeals and tax court appearances / Term: January 1, 2026 – December 31, 2026 / Not to exceed $25,000",
+   "grade": "A"
+  },
+  {
+   "from": "OTOOLE",
+   "to": "ASSESSOR",
+   "type": "serves",
+   "label": "municipal tax counsel",
+   "authority": "Res. 299-25",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf",
+   "quote": "No. 299-25 (Evans): Award of Professional Services contract to Joseph McGlone, Esq., of the Law Firm of O’Toole Scrivo, LLC / Municipal Tax Counsel / Not to exceed $42,000 / Term: January 1, 2026 – December 31, 2026",
+   "grade": "A"
+  },
+  {
+   "from": "PRIMEPOINT",
+   "to": "TREASURER",
+   "type": "serves",
+   "label": "payroll compliance",
+   "authority": "Res. 219-26",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98490/agendas/bfc72d5c44774e8da4c34aff331eeb2c.pdf",
+   "quote": "No. 219-26 (Evans): Resolution awarding a Fair and Open Contract to Primepoint, LLC located at 2 Springside Road, Westampton, New Jersey 08060/ Payroll, Benefits, Pension ACA Compliance and other Finance Reporting Services/ October 9, 2026, and terminate on October 8, 2027/ Not exceed $35,000",
    "grade": "A"
   },
   {

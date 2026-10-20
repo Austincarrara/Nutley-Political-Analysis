@@ -59,7 +59,7 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 58,Statutory Municipal Clerk,light,,2,2,10,8,0.80,3,3,0,,,BOC;CLERK
 59,OPRA & Affordable Housing Liaison,review,,2,1,10,4,0.40,3,3,3,,,BOC;CLERK;HOUSING_LIAISON
 60,Tax Assessor,light,,2,2,12,9,0.75,3,3,0,,,ASSESSOR;BOC;EVANS
-61,Treasurer's Office Staff,light,,2,2,11,11,1.00,3,3,0,,,EVANS;TREASURER
+61,Treasurer's Office Staff,light,,2,2,11,11,1.00,3,3,0,,,EVANS;PRIMEPOINT;TREASURER
 62,Purchasing & Tax Collector Staff,light,,2,2,10,7,0.70,2,2,0,,,EVANS
 63,Public Safety Executive Staff,full,,2,2,9,2,0.22,0,0,0,,yes,DEPT_PS;PETRACCO
 64,Parks & Recreation Executive Staff (Former BOE Member),review,,2,2,9,5,0.56,0,0,0,,yes,BOE;TUCCI
@@ -95,7 +95,7 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 94,Appointed Board — Rent Leveling Board Members & Secretary,review,,2,2,6,4,0.67,0,0,0,yes,,POLICE;RENT_BOARD;SCARPELLI
 95,Appointed Committee — Shade Tree Advisory Committee (Kozyra ,review,,2,2,10,4,0.40,1,1,0,yes,yes,PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
 96,Appointed Committee — Shade Tree Advisory Committee Chair & ,light,,2,2,9,7,0.78,0,0,0,,,SHADE_TREE_COMMITTEE;TUCCI
-97,Township Forester Contract & Change Order,review,,2,2,8,5,0.62,3,3,3,,,PLANNING_BOARD;TUCCI
+97,Township Forester Contract & Change Order,done,partly_verified,2,2,8,5,0.62,3,3,3,,,PLANNING_BOARD;TUCCI
 98,Appointed Committee — Historic Preservation Committee Admitt,review,,2,2,8,5,0.62,0,0,0,,yes,ESSEX;HPC;KELLY;PLANNING_BOARD
 99,Appointed Committee — Historic Preservation Committee Chair ,light,,2,2,7,6,0.86,0,0,0,,,HPC;KELLY
 100,Civic & Political Interlock — Nutley Hall of Fame Inductees ,light,,2,2,8,7,0.88,0,0,0,,yes,BOC
@@ -104,30 +104,30 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 103,Civic & Political Interlock — Columbus Day & Italian Heritag,review,,2,2,13,8,0.62,4,4,1,,,BOC;TUCCI
 104,Appointed Advisory Body — Nutley Cultural Inclusion & Divers,review,,2,1,7,3,0.43,0,0,0,,,BOC;KELLY;NCIDC
 105,Civic & Business Events — Women's Networking Group & Mamma V,review,,2,2,8,5,0.62,0,0,0,,,DEPT_PAH;KELLY
-106,Professional Vendor — Township Attorney Salary Cap Violation,review,,2,2,14,7,0.50,7,7,0,,yes,BOC;TWP_ATTORNEY
-107,Professional Vendor — Township Attorney's Private Law Firm C,review,,2,2,9,5,0.56,3,3,3,,yes,BOC;TWP_ATTORNEY
-108,Professional Vendor — Municipal Judge & Outside Law Firm Par,review,,2,1,8,4,0.50,3,3,0,,yes,COURT
-109,Professional Vendor — Planning Board Attorney & Redevelopmen,review,,2,2,13,4,0.31,3,3,0,yes,yes,BOC;PLANNING_BOARD;SHADE_TREE_COMMITTEE
-110,Professional Vendor — Backup Planning Board Outside Counsel,light,,2,2,7,5,0.71,4,4,4,,,DEPT_PS;PETRACCO;PLANNING_BOARD
-111,"Professional Vendor — Municipal Prosecutor, Public Defender ",light,,2,2,13,11,0.85,1,1,0,,,BOC;COURT;PROSECUTOR;PUBLIC_DEFENDER;RENT_BOARD
-112,Professional Vendor — Inglesino Taylor No-Bid Legal Contract,full,,2,1,6,1,0.17,4,2,0,,yes,BOC
-113,"Professional Vendor — Inglesino Taylor $100,000 Change Order",review,,2,2,7,3,0.43,4,4,4,,,BOC;INGLESINO
-114,Professional Vendor — Inglesino Taylor Nov-Dec 2025 No-Bid C,review,,2,1,10,5,0.50,8,8,8,,,BOC;INGLESINO
-115,Professional Vendor — Inglesino Taylor 2026 Change Orders (#,light,,2,2,10,7,0.70,2,2,2,,,EVANS;INGLESINO;KELLY
-116,Professional Vendor — O'Toole Scrivo Special Development Cou,full,,2,1,15,4,0.27,5,5,3,,yes,ESSEX;OTOOLE;REDEVELOPMENT_LINE
-117,"Professional Vendor — Scarinci & Hollenbeck, King Moench & C",full,,2,2,13,2,0.15,4,2,0,,,
-118,Professional Vendor — Dassa-Haines No-Bid Architecture Contr,review,,2,2,12,8,0.67,5,5,5,,yes,DASSA;PLANNING_BOARD;TUCCI
-119,Professional Vendor — Dassa-Haines No-Bid Architecture Contr,review,,2,2,16,5,0.31,4,4,4,,,DASSA;TUCCI
-120,Professional Vendor — Dassa-Haines No-Bid Architecture Contr,review,,2,2,11,7,0.64,3,3,3,,,DASSA;DEPT_PPP;TUCCI;ZBA
-121,"Professional Vendor — Publishing Company Hired as $84,000 'R",review,,2,2,7,4,0.57,3,3,3,,yes,BOC;RICCI
-122,Professional Vendor — The Banker Group No-Bid Financial Advi,light,,2,2,11,8,0.73,7,7,3,,,BANKER_GROUP
-123,Professional Vendor — Millennium Strategies No-Bid Grant Wri,review,,2,2,8,5,0.62,0,0,0,,,EVANS;MILLENNIUM
-124,Professional Vendor — Primepoint No-Bid Payroll & ACA Contra,full,,2,0,9,2,0.22,6,4,0,,,EVANS;TREASURER
-125,Professional Vendor — Hendricks Appraisal No-Bid Tax Appeal ,review,,2,1,5,3,0.60,6,6,3,,,ASSESSOR;EVANS
-126,Professional Vendor — TTI Environmental & Viridian Environme,review,,2,1,17,8,0.47,8,8,8,,,TUCCI;VIRIDIAN
-127,Professional Vendor — Pennoni Associates 19-Year Engineering,review,,2,2,11,4,0.36,4,2,2,,yes,DEPT_PW;PENNONI;PLANNING_BOARD
-128,Professional Vendor — Bowman Ltd. +191% Topographical Survey,full,,2,1,9,2,0.22,3,3,3,,,BOC
-129,"Professional Vendor — Overlapping Planning Consultants (DMR,",review,,2,2,17,9,0.53,4,4,2,,,BOC;PLANNING_BOARD;RICCI
+106,Professional Vendor — Township Attorney Salary Cap Violation,done,partly_verified,2,2,14,7,0.50,7,7,0,,yes,BOC;TWP_ATTORNEY
+107,Professional Vendor — Township Attorney's Private Law Firm C,done,partly_verified,2,2,9,5,0.56,3,3,3,,yes,BOC;TWP_ATTORNEY
+108,Professional Vendor — Municipal Judge & Outside Law Firm Par,done,partly_verified,2,1,8,4,0.50,3,3,0,,yes,COURT
+109,Professional Vendor — Planning Board Attorney & Redevelopmen,done,partly_verified,2,2,13,4,0.31,3,3,0,yes,yes,BOC;PLANNING_BOARD;SHADE_TREE_COMMITTEE
+110,Professional Vendor — Backup Planning Board Outside Counsel,done,contradicted,2,2,7,5,0.71,4,4,4,,,DEPT_PS;PETRACCO;PLANNING_BOARD
+111,"Professional Vendor — Municipal Prosecutor, Public Defender ",done,contradicted,2,2,13,11,0.85,1,1,0,,,BOC;COURT;PROSECUTOR;PUBLIC_DEFENDER;RENT_BOARD
+112,Professional Vendor — Inglesino Taylor No-Bid Legal Contract,done,partly_verified,2,1,6,1,0.17,4,2,0,,yes,BOC
+113,"Professional Vendor — Inglesino Taylor $100,000 Change Order",done,contradicted,2,2,7,3,0.43,4,4,4,,,BOC;INGLESINO
+114,Professional Vendor — Inglesino Taylor Nov-Dec 2025 No-Bid C,done,contradicted,2,1,10,5,0.50,8,8,8,,,BOC;INGLESINO
+115,Professional Vendor — Inglesino Taylor 2026 Change Orders (#,done,partly_verified,2,2,10,7,0.70,2,2,2,,,EVANS;INGLESINO;KELLY
+116,Professional Vendor — O'Toole Scrivo Special Development Cou,done,contradicted,2,1,15,4,0.27,5,5,3,,yes,ESSEX;OTOOLE;REDEVELOPMENT_LINE
+117,"Professional Vendor — Scarinci & Hollenbeck, King Moench & C",done,contradicted,2,2,13,2,0.15,4,2,0,,,
+118,Professional Vendor — Dassa-Haines No-Bid Architecture Contr,done,verified_with_corrections,2,2,12,8,0.67,5,5,5,,yes,DASSA;PLANNING_BOARD;TUCCI
+119,Professional Vendor — Dassa-Haines No-Bid Architecture Contr,done,contradicted,2,2,16,5,0.31,4,4,4,,,DASSA;TUCCI
+120,Professional Vendor — Dassa-Haines No-Bid Architecture Contr,done,partly_verified,2,2,11,7,0.64,3,3,3,,,DASSA;DEPT_PPP;TUCCI;ZBA
+121,"Professional Vendor — Publishing Company Hired as $84,000 'R",done,verified_with_corrections,2,2,7,4,0.57,3,3,3,,yes,BOC;RICCI
+122,Professional Vendor — The Banker Group No-Bid Financial Advi,done,partly_verified,2,2,11,8,0.73,7,7,3,,,BANKER_GROUP
+123,Professional Vendor — Millennium Strategies No-Bid Grant Wri,done,verified_with_corrections,2,2,8,5,0.62,0,0,0,,,EVANS;MILLENNIUM
+124,Professional Vendor — Primepoint No-Bid Payroll & ACA Contra,done,contradicted,2,0,9,2,0.22,6,4,0,,,EVANS;PRIMEPOINT;TREASURER
+125,Professional Vendor — Hendricks Appraisal No-Bid Tax Appeal ,done,contradicted,2,1,5,3,0.60,6,6,3,,,ASSESSOR;EVANS;HENDRICKS
+126,Professional Vendor — TTI Environmental & Viridian Environme,done,verified_with_corrections,2,1,17,8,0.47,8,8,8,,,TUCCI;VIRIDIAN
+127,Professional Vendor — Pennoni Associates 19-Year Engineering,done,partly_verified,2,2,11,4,0.36,4,2,2,,yes,DEPT_PW;PENNONI;PLANNING_BOARD
+128,Professional Vendor — Bowman Ltd. +191% Topographical Survey,done,partly_verified,2,1,9,2,0.22,3,3,3,,,BOC
+129,"Professional Vendor — Overlapping Planning Consultants (DMR,",done,contradicted,2,2,17,9,0.53,4,4,2,,,BOC;PLANNING_BOARD;RICCI
 130,"Capital Construction Vendor — Louis Gargiulo, Inc. ($802,000",review,,2,2,8,5,0.62,3,3,3,,,BOC;TUCCI
 131,Construction Dispute — MOLBA Construction Termination & Fran,review,,2,1,10,4,0.40,7,7,7,,,DEPT_PS
 132,Roadway Paving Vendors & Change Orders,review,,2,2,14,7,0.50,4,4,0,,,DEPT_PW
@@ -196,7 +196,7 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 195,2026 Municipal Budget — State Aid Breakdown ($2.60M CMPTRA &,done,contradicted,2,2,16,4,0.25,0,0,0,,,EVANS
 196,"2026 Municipal Budget — Reserve for Uncollected Taxes ($1,52",done,contradicted,2,2,11,3,0.27,0,0,0,,,EVANS
 197,2026 Municipal Budget — Accumulated Leave Compensation & Cel,done,contradicted,2,2,13,3,0.23,0,0,0,yes,,BOC;FAMILY_SERVICE;STREET_LIGHTING
-198,North Jersey District Water Supply Commission & Passaic Vall,done,partly_verified,2,2,15,3,0.20,0,0,0,,,SCARPELLI;WATER_SEWER
+198,North Jersey District Water Supply Commission & Passaic Vall,done,partly_verified,2,2,15,3,0.20,0,0,0,,,NJDWSC;PVWC;SCARPELLI;WATER_SEWER
 199,Essex County Democratic & Republican County Committee Primar,done,partly_verified,2,2,8,1,0.12,0,0,0,,,ESSEX
 200,Bipartisan Incumbent Cartel — How All 5 Commissioners Cross ,done,unverified,2,2,5,0,0.00,0,0,0,yes,yes,
 201,Public Comment Cut by 40% (5 Min to 3 Min) & Written Stateme,full,,2,2,5,1,0.20,0,0,0,,,BOC
@@ -249,7 +249,7 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 248,Washington Avenue / Nutley Park Redevelopment & Tax Abatemen,full,,2,1,7,1,0.14,0,0,0,yes,,BOC;EVANS;KELLY
 249,"2026 Municipal Debt Service Surge (+25.8% to $4,257,900) Dri",full,,2,1,16,3,0.19,3,3,0,yes,,BOC;EVANS;TUCCI
 250,"2026 Statutory Pension & Social Security Appropriation ($7,8",full,,2,1,15,2,0.13,1,1,1,,,BOC;EVANS;POLICE
-251,"2026 Water Utility Operating Budget ($5,585,000) & Passaic V",full,,2,1,14,1,0.07,0,0,0,,,DEPT_PW;SCARPELLI
+251,"2026 Water Utility Operating Budget ($5,585,000) & Passaic V",full,,2,1,14,1,0.07,0,0,0,,,DEPT_PW;NJDWSC;PVWC;SCARPELLI
 252,2026 Passaic Valley Sewerage Commission (PVSC) Contractual C,full,,2,1,13,1,0.08,0,0,0,,,DEPT_PW;KELLY;PVSC;SCARPELLI
 253,"Nutley Free Public Library Mandatory Tax Appropriation ($1,9",full,,2,1,13,1,0.08,0,0,0,,,BOC;KELLY;LIBRARY_BOARD
 254,"Reserve for Uncollected Taxes ($2,250,000) Padding the Munic",full,,2,1,6,0,0.00,0,0,0,,,BOC;EVANS
@@ -276,10 +276,10 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 275,Shade Tree Advisory Committee Appointments & Kozyra Family O,full,,2,2,8,2,0.25,0,0,0,yes,,BOC;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
 276,Second Concurrent No-Bid Grant Writing Retainer: Millennium ,full,,2,2,12,3,0.25,0,0,0,,,BOC;EVANS;MILLENNIUM;TUCCI
 277,"The Law Firm of Bruno and Ferraro, Esqs. — Non-Fair-and-Open",review,,2,2,9,3,0.33,5,5,5,,,BOC;BOE;TWP_ATTORNEY
-278,"Primepoint, LLC — Non-Fair-and-Open Outsourced Payroll Proce",full,,2,2,8,2,0.25,10,10,5,,,BOC;EVANS;HR;TREASURER
+278,"Primepoint, LLC — Non-Fair-and-Open Outsourced Payroll Proce",full,,2,2,8,2,0.25,10,10,5,,,BOC;EVANS;HR;PRIMEPOINT;TREASURER
 279,"Visual Computer Solutions (VCS), Inc. d/b/a Jobs4Blue — Non-",full,,2,2,8,2,0.25,5,5,5,,,BOC;EVANS;PETRACCO;POLICE
 280,Extra Duty Solutions (Hart Halsey LLC) — 2026–2027 Non-Fair-,review,,2,2,8,3,0.38,4,4,4,,,BOC;PETRACCO;POLICE
-281,Bowman Consulting Group Ltd. — Non-Fair-and-Open Topographic,full,,2,1,7,1,0.14,4,4,4,,,BOC;PENNONI
+281,Bowman Consulting Group Ltd. — Non-Fair-and-Open Topographic,full,,2,1,7,1,0.14,4,4,4,,,BOC;BOWMAN;PENNONI
 282,"Dassa-Haines Architectural Group, LLC (74 E. Passaic Ave, Nu",review,,2,1,9,3,0.33,5,5,5,,,BOC;DASSA;TUCCI
 283,"Cifelli & Son General Contracting, Inc. — $74,550.00 Contrac",review,,2,2,10,5,0.50,5,5,5,yes,,BOC;TUCCI
 284,"D&L Paving Contractors, Inc. (675 Franklin Ave, Nutley) — Ad",review,,2,2,9,5,0.56,5,5,5,,,BOC;DEPT_PW;SCARPELLI
@@ -453,7 +453,7 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 452,"Chamber of Commerce, Public Affairs & Local Restaurant Inter",review,,2,2,7,3,0.43,0,0,0,,,DEPT_PAH;KELLY
 453,One Nutley Shared-Services Committee & 777 Bloomfield Ave Ea,full,,2,1,10,1,0.10,0,0,0,yes,,BOC;BOE;KELLY;ONE_NUTLEY
 454,Ciccolini Brothers Downtown Redevelopment Agreement & Scarpe,full,,2,2,7,2,0.29,0,0,0,,,BOC;KELLY;SCARPELLI;TWP_ATTORNEY
-455,Commissioner Mauro G. Tucci's 11-Organization Civic & Insura,light,,2,2,9,7,0.78,0,0,0,,yes,BOC;ESSEX;JIF;TUCCI
+455,Commissioner Mauro G. Tucci's 11-Organization Civic & Insura,light,,2,2,9,7,0.78,0,0,0,,yes,BOC;ECUA;ESSEX;JIF;TUCCI
 456,Commissioner Dr. Joseph P. Scarpelli's County Mental Health ,review,,2,1,9,6,0.67,0,0,0,,,ESSEX;SCARPELLI
 457,Library Board President & Statewide Library / Bar Associatio,review,,2,2,8,5,0.62,0,0,0,,,BOC;LIBRARY_BOARD
 458,Nutley-Belleville Columbus Day Parade Committee & Town Hall ,full,,2,0,8,0,0.00,0,0,0,,,BOC;COURT;POLICE;PUBLIC_DEFENDER
