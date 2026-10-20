@@ -7,7 +7,6 @@
   "footer": "An independent analysis, not a publication of the Township of Nutley. Placements come from the Board's portfolio resolutions of May 21, 2024 (Res. 116-24 to 127-24, still in force), Township web pages, 2025–26 resolutions and rosters, and the 2026 adopted budget. Every quote was matched word for word against its source on October 20, 2026.",
   "questions": [
    "Deputy Mayor: the research files call Comm. Evans Deputy Mayor, but the 2026 agendas list him as Commissioner and no resolution naming a Deputy Mayor after May 2024 was found.",
-   "Municipal Judge: the latest appointment found is Res. 61-22, for an unexpired term; the Township page still lists the same judge in 2026.",
    "Historic Preservation Committee: not listed in any 2024 portfolio resolution; placed with the Mayor because the Mayor appoints its members and its budget line follows the Mayors Office section.",
    "Shade Tree Committee: every term on the Township roster is shown as expired on May 1, 2023, although the committee still reports to the Board each month.",
    "Thirteen committees and programs appear only in the May 2024 portfolio assignment, with no activity in the 2025–26 meeting files (for example the Veterans' Council, Care Committee and Citizens Advisory Group). They are drawn in grey italics.",
@@ -1846,7 +1845,7 @@
    "function": "Bills and collects property taxes and PILOT payments.",
    "head_title": "Tax Collector",
    "head_name": "Rosemarie Berry",
-   "appointed_by": "Board of Commissioners (Res. 27-23, term to 2026)",
+   "appointed_by": "Board of Commissioners (Res. 27-23: term Jan 1, 2023 to Dec 31, 2026, during which she gains tenure)",
    "grade": "A",
    "as_of": "2026-10-17",
    "records": "37",
@@ -2355,10 +2354,9 @@
    "function": "Hears traffic, parking and minor criminal and ordinance cases.",
    "head_title": "Municipal Judge (Municipal Magistrate)",
    "head_name": "Alan J. Genitempo, JMC",
-   "appointed_by": "Board of Commissioners appoints the judge (Res. 61-22); the Court Administrator runs the office.",
+   "appointed_by": "Board of Commissioners: Res. 130-24 reappointed the judge for three years, May 21, 2024 to May 20, 2027 (first appointed by Res. 61-22, 2022). The Court Administrator runs the office.",
    "grade": "A",
    "as_of": "2026-10-17",
-   "notes": "No reappointment resolution after the 2022 appointment (to finish an unexpired term) was found; the Township page still lists him.",
    "evidence": [
     {
      "url": "https://www.nutleynj.org/municipal-court-contact-information",
@@ -2373,10 +2371,10 @@
      "doc": "Res. 125-24"
     },
     {
-     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/349.pdf",
-     "quote": "Alan Genitempo, Esquire is hereby appointed to fill the unexpired term of Judge Joanne Cocchiola from February 15, 2022 through May 15, 2024.",
-     "date": "2022-02-15",
-     "doc": "Res. 59-22, 60-22, 61-22"
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+     "quote": "that Alan J. Genitempo be reappointed Municipal Judge for the Township of Nutley for a three (3) year term effective May 21, 2024 through May 20, 2027. . . . I",
+     "date": "2024-05-21",
+     "doc": "Res. 130-24"
     }
    ],
    "budget": {
@@ -2394,6 +2392,7 @@
    "short": "",
    "legal_basis": "",
    "meets": "",
+   "notes": "",
    "records": "",
    "members": []
   },
@@ -4227,6 +4226,16 @@
      "quote": "Passaic Valley SewerCommission 55-502 5,064,992.90 4,723,463.54",
      "date": "2026-10-17",
      "doc": ""
+    },
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98492/bill_list/781ebbe2b067407382ec873d07d87228.pdf",
+     "quote": "PASSAIC VALLEY SEWERAGE COMM. 90.00 90.00",
+     "date": "2026-10-06",
+     "doc": "Bill list, 2026-10-06",
+     "total": 17499957.36,
+     "total_label": "$17.50M",
+     "span": "2021–2026",
+     "lines": 26
     }
    ],
    "budget_2026": "",
@@ -4430,6 +4439,156 @@
    "legal_basis": "",
    "meets": "",
    "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "NJDWSC",
+   "name": "North Jersey District Water Supply Commission",
+   "kind": "outside_body",
+   "portfolio": "OUTSIDE",
+   "parent": "",
+   "function": "Regional wholesale water supplier; the water utility buys water from it.",
+   "short": "North Jersey Water Supply Comm.",
+   "grade": "A",
+   "as_of": "2026-06-16",
+   "evidence": [
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98485/bill_list/859208104d934530afb12e168206dd8d.pdf",
+     "quote": "NORTH JERSEY DIST. WATER SUPP. 352,216.50 352,216.50",
+     "date": "2026-06-16",
+     "doc": "Bill list, 2026-06-16",
+     "total": 7196656.5,
+     "total_label": "$7.20M",
+     "span": "2021–2026",
+     "lines": 23
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "appointed_by": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "PVWC",
+   "name": "Passaic Valley Water Commission",
+   "kind": "outside_body",
+   "portfolio": "OUTSIDE",
+   "parent": "",
+   "function": "Regional water supplier paid by the water utility.",
+   "short": "Passaic Valley Water Comm.",
+   "grade": "A",
+   "as_of": "2026-10-06",
+   "evidence": [
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98492/bill_list/781ebbe2b067407382ec873d07d87228.pdf",
+     "quote": "PASSAIC VALLEY WATER COMM 3,086.00 3,086.00",
+     "date": "2026-10-06",
+     "doc": "Bill list, 2026-10-06",
+     "total": 4377968.43,
+     "total_label": "$4.38M",
+     "span": "2021–2026",
+     "lines": 128
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "appointed_by": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "ECUA",
+   "name": "Essex County Utilities Authority",
+   "kind": "outside_body",
+   "portfolio": "OUTSIDE",
+   "parent": "",
+   "function": "County authority that takes the Township's solid waste for disposal; paid from the Public Affairs section of the bill lists.",
+   "short": "Essex County Utilities Authority",
+   "grade": "A",
+   "as_of": "2026-08-18",
+   "evidence": [
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98489/bill_list/e8f35ee587224a6fbae605322852ce73.pdf",
+     "quote": "ESSEX COUNTY UTILITIES AUTHOR 77,619.34 77,619.34",
+     "date": "2026-08-18",
+     "doc": "Bill list, 2026-08-18",
+     "total": 4924247.34,
+     "total_label": "$4.92M",
+     "span": "2021–2026",
+     "lines": 62
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "appointed_by": "",
+   "legal_basis": "",
+   "meets": "",
+   "notes": "",
+   "records": "",
+   "members": []
+  },
+  {
+   "id": "NJ_PENSIONS",
+   "name": "NJ Division of Pensions and Benefits",
+   "kind": "outside_body",
+   "portfolio": "OUTSIDE",
+   "parent": "",
+   "function": "State agency that runs the pension systems for Township employees (Police & Fire Retirement System, Public Employees' Retirement System) and the State Health Benefits Program.",
+   "short": "NJ Pensions & Benefits",
+   "grade": "A",
+   "as_of": "2026-10-06",
+   "notes": "Grouped as one body: the pension systems and the health-benefits program are all run by the Division.",
+   "evidence": [
+    {
+     "url": "https://www.nutleynj.org/meetingfiles/98492/bill_list/781ebbe2b067407382ec873d07d87228.pdf",
+     "quote": "NJSHBP-ACTIVE 734,128.50 41,577.20 775,705.70",
+     "date": "2026-10-06",
+     "doc": "Bill list, 2026-10-06",
+     "total": 51620287.37,
+     "total_label": "$51.62M",
+     "span": "2021–2026",
+     "lines": 204
+    },
+    {
+     "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/bill_list/248.pdf",
+     "quote": "POLICE & FIRE RETIRE. SYSTEM 721,172.35 721,172.35",
+     "date": "2026-04-07",
+     "doc": "Bill list, 2026-04-07",
+     "total": 28850293.35,
+     "total_label": "$28.85M",
+     "span": "2021–2026",
+     "lines": 17
+    }
+   ],
+   "budget_2026": "",
+   "professionals": [],
+   "status": "active",
+   "status_note": "",
+   "head_title": "",
+   "head_name": "",
+   "appointed_by": "",
+   "legal_basis": "",
+   "meets": "",
    "records": "",
    "members": []
   },
@@ -5688,7 +5847,7 @@
    "to": "BOC",
    "type": "elects",
    "label": "elect all five",
-   "authority": "",
+   "authority": "Township web page",
    "evidence_url": "https://www.nutleynj.org/Mayor-John-V-Kelly-III",
    "quote": "Elected in May 2020, he is the Director of Public Affairs. John V.",
    "grade": "A"
@@ -5728,7 +5887,7 @@
    "to": "RENT_BOARD",
    "type": "appoints",
    "label": "Mayor appoints members",
-   "authority": "",
+   "authority": "Township web page",
    "evidence_url": "https://www.nutleynj.org/rent-leveling-board",
    "quote": "Members are appointed by the Mayor",
    "grade": "A"
@@ -5778,7 +5937,7 @@
    "to": "SLEO",
    "type": "appoints",
    "label": "sponsors annual appointments",
-   "authority": "",
+   "authority": "Res. 244-21 to 381-25",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/24667.pdf",
    "quote": "Authorized the Nutley Police Department to appoint",
    "grade": "A"
@@ -5788,7 +5947,7 @@
    "to": "ONE_NUTLEY",
    "type": "leads",
    "label": "led the committee",
-   "authority": "",
+   "authority": "Township web page",
    "evidence_url": "https://www.nutleynj.org/news/post/23287/",
    "quote": "Commissioner Tom Evans, moved to break that cycle, utilizing the established One Nutley Committee to make strategic capital investments in Nutley's schools",
    "grade": "A"
@@ -5817,10 +5976,10 @@
    "from": "BOC",
    "to": "COURT",
    "type": "appoints",
-   "label": "appoints the judge",
-   "authority": "Res. 61-22",
-   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/349.pdf",
-   "quote": "Alan Genitempo, Esquire is hereby appointed to fill the unexpired term of Judge Joanne Cocchiola from February 15, 2022 through May 15, 2024.",
+   "label": "appoints the judge (term to May 2027)",
+   "authority": "Res. 130-24",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
+   "quote": "that Alan J. Genitempo be reappointed Municipal Judge for the Township of Nutley for a three",
    "grade": "A"
   },
   {
@@ -5828,7 +5987,7 @@
    "to": "COURT",
    "type": "serves",
    "label": "prosecutes cases",
-   "authority": "",
+   "authority": "Res. 22-26",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36740.pdf",
    "quote": "No. 22-26 (Kelly): Raymond Reddin / Appointment of Township Prosecutor",
    "grade": "A"
@@ -5838,7 +5997,7 @@
    "to": "COURT",
    "type": "serves",
    "label": "defends cases",
-   "authority": "",
+   "authority": "Res. 23-26",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36740.pdf",
    "quote": "No. 23-26 (Kelly): Joseph Donatiello / Appointment of Township Public Defender",
    "grade": "A"
@@ -5918,7 +6077,7 @@
    "to": "REDEVELOPMENT_LINE",
    "type": "serves",
    "label": "development counsel",
-   "authority": "",
+   "authority": "Res. 361-25",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36268.pdf",
    "quote": "No. 361-25 (Kelly): Award of Professional Services Contract to Inglesino & Taylor, LLC / Special Development Counsel / Not to exceed $95,000.00 / January 1, 2026 through December 31, 2026",
    "grade": "A"
@@ -5928,7 +6087,7 @@
    "to": "REDEVELOPMENT_LINE",
    "type": "serves",
    "label": "redevelopment planner",
-   "authority": "",
+   "authority": "Res. 360-25",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36268.pdf",
    "quote": "No. 360-25 (Kelly): Award of a Professional Services Contract to FAR Planning LLC / architectural planning and architectural consulting services related to the ongoing redevelopment of the Hoffmann -LaRoche/ON 3 campus / Term: January 1, 2026, through December 31, 2026 / Total: not to exceed $75,000",
    "grade": "A"
@@ -5938,7 +6097,7 @@
    "to": "REDEVELOPMENT_LINE",
    "type": "serves",
    "label": "ON3 counsel",
-   "authority": "",
+   "authority": "Res. 140-26",
    "evidence_url": "https://www.nutleynj.org/meetingfiles/98484/agendas/f833e1b77b354a1cb7766e9cb89328bd.pdf",
    "quote": "No. 140-26 (Evans): Change Order No. 4 / O’Toole Scrivo, LLC for Legal Counsel / On3 Redevelopment Area / Total: $4,897.00",
    "grade": "A"
@@ -6078,9 +6237,99 @@
    "to": "JIF",
    "type": "chairs",
    "label": "chairman (official bio)",
-   "authority": "",
+   "authority": "Township web page",
    "evidence_url": "https://www.nutleynj.org/commissioner-mauro-g-tucci",
    "quote": "He has also been the Chairman of the Suburban Metro Joint Insurance Fund for the past 21 years which manages insurance and reduces costs for thirteen municipal bodies, including Nutley. When",
+   "grade": "A"
+  },
+  {
+   "from": "WATER_SEWER",
+   "to": "NJDWSC",
+   "type": "pays",
+   "label": "water purchases · $7.20M (2021–2026)",
+   "authority": "Bill list, 2026-06-16",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98485/bill_list/859208104d934530afb12e168206dd8d.pdf",
+   "quote": "NORTH JERSEY DIST. WATER SUPP. 352,216.50 352,216.50",
+   "grade": "A"
+  },
+  {
+   "from": "WATER_SEWER",
+   "to": "PVWC",
+   "type": "pays",
+   "label": "water purchases · $4.38M (2021–2026)",
+   "authority": "Bill list, 2026-10-06",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98492/bill_list/781ebbe2b067407382ec873d07d87228.pdf",
+   "quote": "PASSAIC VALLEY WATER COMM 3,086.00 3,086.00",
+   "grade": "A"
+  },
+  {
+   "from": "GARBAGE",
+   "to": "ECUA",
+   "type": "pays",
+   "label": "waste disposal · $4.92M (2021–2026)",
+   "authority": "Bill list, 2026-08-18",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98489/bill_list/e8f35ee587224a6fbae605322852ce73.pdf",
+   "quote": "ESSEX COUNTY UTILITIES AUTHOR 77,619.34 77,619.34",
+   "grade": "A"
+  },
+  {
+   "from": "INSURANCE",
+   "to": "NJ_PENSIONS",
+   "type": "pays",
+   "label": "employee health plan · $51.62M (2021–2026)",
+   "authority": "Bill list, 2026-10-06",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98492/bill_list/781ebbe2b067407382ec873d07d87228.pdf",
+   "quote": "NJSHBP-ACTIVE 734,128.50 41,577.20 775,705.70",
+   "grade": "A"
+  },
+  {
+   "from": "DEPT_RF",
+   "to": "NJ_PENSIONS",
+   "type": "pays",
+   "label": "pension contributions · $28.85M (2021–2026)",
+   "authority": "Bill list, 2026-04-07",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/bill_list/248.pdf",
+   "quote": "POLICE & FIRE RETIRE. SYSTEM 721,172.35 721,172.35",
+   "grade": "A"
+  },
+  {
+   "from": "INSURANCE",
+   "to": "JIF",
+   "type": "pays",
+   "label": "insurance pool · $8.74M (2021–2026)",
+   "authority": "Bill list, 2026-07-07",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98486/bill_list/8bdd792aa99b4ca8b08f37d0c4649959.pdf",
+   "quote": "SUBURBAN METRO JIF 282,697.00 189,600.00 472,297.00",
+   "grade": "A"
+  },
+  {
+   "from": "DEPT_RF",
+   "to": "ESSEX",
+   "type": "pays",
+   "label": "county taxes passed on · $106.02M (2021–2026)",
+   "authority": "Bill list, 2026-09-01",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98490/bill_list/c4187603bb2b4973ab2118c2cf699013.pdf",
+   "quote": "COUNTY OF ESSEX, NEW JERSEY 4,944,505.41 4,944,505.41",
+   "grade": "A"
+  },
+  {
+   "from": "DEPT_RF",
+   "to": "BOE",
+   "type": "pays",
+   "label": "school taxes passed on · $355.26M (2021–2026)",
+   "authority": "Bill list, 2026-09-01",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98490/bill_list/c4187603bb2b4973ab2118c2cf699013.pdf",
+   "quote": "TREASURER OF SCHOOL MONEY ACCT 6,318,802.00 6,318,802.00",
+   "grade": "A"
+  },
+  {
+   "from": "DEPT_PAH",
+   "to": "LIBRARY_BOARD",
+   "type": "pays",
+   "label": "library funding · $9.88M (2021–2026)",
+   "authority": "Bill list, 2026-09-01",
+   "evidence_url": "https://www.nutleynj.org/meetingfiles/98490/bill_list/c4187603bb2b4973ab2118c2cf699013.pdf",
+   "quote": "NUTLEY FREE PUBLIC LIBRARY 508,290.25 508,290.25",
    "grade": "A"
   },
   {

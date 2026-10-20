@@ -1,0 +1,551 @@
+record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_found,actions_cited,actions_in_catalog,action_year_matches,kinship_language,motive_language,web_areas
+1,Elected Officials — Board of Commissioners,done,verified_with_corrections,2,2,19,13,0.68,6,6,0,,,BOC;KELLY;PLANNING_BOARD
+2,Elected Officials — Board of Commissioners,done,verified_with_corrections,2,2,25,15,0.60,4,2,0,,,BOC;EVANS;ONE_NUTLEY
+3,Elected Officials — Board of Commissioners,done,verified_with_corrections,2,2,17,12,0.71,8,7,0,yes,,BOC;COURT;DEPT_PS;POLICE
+4,Elected Officials — Board of Commissioners,done,partly_verified,2,2,22,16,0.73,6,6,0,yes,,BOC;DEPT_PW;PLANNING_BOARD;SCARPELLI;WATER_SEWER
+5,Elected Officials — Board of Commissioners,done,verified_with_corrections,2,2,22,17,0.77,5,4,0,yes,,BOC;BUILDINGS;TUCCI
+6,Municipal Elections — Challenger,done,verified_with_corrections,2,1,5,0,0.00,0,0,0,,yes,BOC;ESSEX;EVANS;KELLY
+7,Municipal Elections — Challenger Co-Opted to PB,done,partly_verified,2,2,7,2,0.29,0,0,0,,yes,KELLY;PLANNING_BOARD
+8,Dynastic Political Continuity,done,partly_verified,2,2,7,2,0.29,0,0,0,yes,yes,BOC;DEPT_PW;SCARPELLI
+9,Dynastic Political Continuity,done,verified_with_corrections,2,2,6,0,0.00,0,0,0,,yes,BOC;ESSEX;KELLY
+10,Dynastic Political Continuity,done,verified_with_corrections,2,2,5,2,0.40,0,0,0,yes,yes,BOC
+11,Dynastic Political Continuity,done,partly_verified,2,2,6,2,0.33,0,0,0,yes,yes,BOC
+12,Dynastic Political Continuity & Current PB Seat,done,partly_verified,2,2,6,3,0.50,0,0,0,yes,,BOC;PLANNING_BOARD;SCARPELLI
+13,Historical Commissioners & Interlocks,done,verified_with_corrections,2,2,5,1,0.20,0,0,0,,,KELLY
+14,Elected Officials — Board of Education & DPW Manager,done,partly_verified,2,2,12,7,0.58,5,5,0,,,BOE;DEPT_PW;SCARPELLI
+15,Elected Officials — Board of Education,done,verified_with_corrections,2,2,6,2,0.33,0,0,0,,,BOE;POLICE
+16,Elected Officials — Board of Education,done,verified_with_corrections,2,2,5,2,0.40,0,0,0,,,BOE
+17,Elected Officials — Board of Education,done,verified_with_corrections,2,2,4,1,0.25,0,0,0,,,BOE
+18,Elected Officials — Board of Education,done,verified_with_corrections,2,2,5,1,0.20,0,0,0,,,BOE;PLANNING_BOARD
+19,Elected Officials — Board of Education,done,verified_with_corrections,2,2,3,1,0.33,0,0,0,,,BOE
+20,Elected Officials & ZBA Interlock,done,verified_with_corrections,2,1,4,1,0.25,0,0,0,,,BOC;BOE;ZBA
+21,Elected Officials — Board of Education,done,verified,2,2,2,0,0.00,0,0,0,,,BOE
+22,Elected Officials — Board of Education,done,verified,2,2,3,1,0.33,0,0,0,,,BOE
+23,Elected Officials — Board of Education,done,verified,2,2,3,1,0.33,0,0,0,,,BOE
+24,Former BOE President & Planning Board Interlock,done,unverified,2,1,3,0,0.00,0,0,0,,,BOE;PLANNING_BOARD
+25,Family Network #1 — Scarpelli Dynasty (Son #1),done,partly_verified,2,2,14,4,0.29,2,2,1,yes,yes,IT;LIBRARY_BOARD;SCARPELLI
+26,Family Network #1 — Scarpelli Dynasty (Son #2),done,contradicted,2,1,12,3,0.25,3,3,1,yes,yes,DEPT_PW;SCARPELLI;WATER_SEWER
+27,Family Network #2 — Cafone 4-Person Network (Fire Chief),done,partly_verified,2,1,8,5,0.62,2,2,2,yes,yes,DEPT_PS;FIRE;FIRE_PREVENTION;PETRACCO
+28,Family Network #2 — Cafone 4-Person Network (Firefighter),done,unverified,2,1,9,2,0.22,1,1,1,yes,yes,DEPT_PS;FIRE;PETRACCO
+29,Family Network #2 — Cafone 4-Person Network (Purchasing Agen,done,verified_with_corrections,2,2,14,5,0.36,9,9,4,yes,yes,BOC;PURCHASING
+30,Family Network #2 — Cafone 4-Person Network (Zoning Board),done,verified_with_corrections,2,2,8,1,0.12,0,0,0,yes,yes,BOC;ZBA
+31,Family Network #3 — Rempusheski 3-Person Network (Purchasing,done,contradicted,2,2,11,2,0.18,1,1,1,yes,yes,DEPT_RF;KELLY;PLANNING_BOARD;POLICE
+32,Family Network #3 — Rempusheski 3-Person Network (Police Det,done,partly_verified,2,1,9,1,0.11,1,1,1,yes,yes,DEPT_PS;PETRACCO;PLANNING_BOARD;POLICE
+33,Family Network #3 — Rempusheski 3-Person Network (Police Off,done,unverified,2,1,10,3,0.30,1,1,1,yes,yes,DEPT_PS;PETRACCO;PLANNING_BOARD;POLICE
+34,Family Network #4 — Luzzi DPW Father-Son Hierarchy (Superint,done,partly_verified,2,1,8,2,0.25,1,1,1,yes,yes,DEPT_PW;DPW_OPS;SCARPELLI
+35,Family Network #4 — Luzzi DPW Father-Son Hierarchy (Supervis,done,unverified,2,1,12,4,0.33,3,3,1,yes,yes,DEPT_PW;SCARPELLI;WATER_SEWER
+36,Family Network #5 — Berry 3-Person Network (Code & Zoning Of,done,partly_verified,2,1,15,3,0.20,6,6,0,yes,yes,CODE_ENFORCEMENT;EVANS
+37,Family Network #5 — Berry 3-Person Network (Tax Collector),done,verified_with_corrections,2,2,15,3,0.20,3,3,0,yes,yes,COLLECTOR;EVANS
+38,Family Network #5 — Berry 3-Person Network (DPW Road Laborer,done,partly_verified,2,1,10,2,0.20,6,6,6,yes,yes,BOC;CODE_ENFORCEMENT;DEPT_PW;SCARPELLI
+39,Family Network #6 — Kirk 4-Person Network (Chief Technology ,done,partly_verified,2,2,9,6,0.67,1,1,1,yes,yes,IT;KELLY;RENT_BOARD
+40,Family Network #6 — Kirk 4-Person Network (DPW Tree Speciali,done,unverified,2,1,10,1,0.10,1,1,1,yes,yes,DEPT_PW;SCARPELLI
+41,Family Network #6 — Kirk 4-Person Network (DPW Laborer),done,unverified,2,1,8,1,0.12,1,1,1,yes,yes,DEPT_PW;SCARPELLI
+42,Family Network #6 — Kirk 4-Person Network (Tax Assessor Cler,done,partly_verified,2,1,5,2,0.40,1,1,1,yes,yes,ASSESSOR;EVANS;RENT_BOARD
+43,Family Network #7 — Zitola 3-Person DPW Network (Admin Assis,done,partly_verified,2,1,8,5,0.62,2,2,1,yes,yes,DEPT_PW;SCARPELLI
+44,Family Network #7 — Zitola 3-Person DPW Network (Clerk Steno,done,partly_verified,2,1,10,4,0.40,2,2,1,yes,yes,DEPT_PW;DPW_OPS;SCARPELLI
+45,Family Network #7 — Zitola 3-Person DPW Network (Water/Parki,done,partly_verified,2,1,8,2,0.25,1,1,1,yes,yes,DEPT_PW;SCARPELLI
+46,Family Network #8 — Gabriele Code Enforcement & $485k Roofin,done,partly_verified,2,2,17,11,0.65,10,10,4,yes,yes,CODE_ENFORCEMENT
+47,Family Network #9 — Gaccione Engineering Staff & No-Bid Lega,done,partly_verified,2,2,7,6,0.86,4,4,4,yes,yes,ENGINEERING
+48,Family Network #10 — Santasieri DPW Mechanic & Planning Boar,done,partly_verified,2,2,9,5,0.56,3,3,3,yes,yes,DEPT_PW;PLANNING_BOARD
+49,Family Network #11 — Kelly Surname Public Safety Payroll Net,done,partly_verified,2,2,8,5,0.62,0,0,0,yes,yes,BOC;DEPT_PS;FIRE;FIRE_PREVENTION;KELLY;PETRACCO;POLICE
+50,Family Network #12 — Evans Surname Fire Prevention Payroll T,done,partly_verified,2,2,5,3,0.60,0,0,0,yes,yes,DEPT_PS;EVANS;FIRE;FIRE_PREVENTION;PETRACCO
+51,Family Network #13 — Graziano Police Command & Zoning Board ,review,,2,2,7,3,0.43,0,0,0,yes,yes,BOC;POLICE;ZBA
+52,Family Network #14 — Vicidomini Dual Police Command Pair,review,,2,2,8,5,0.62,0,0,0,yes,yes,DEPT_PS;PETRACCO;POLICE
+53,Family Network #15 — Castro Police & Zoning/Planning Board I,review,,2,2,5,2,0.40,0,0,0,yes,yes,BOC;PLANNING_BOARD;POLICE;ZBA
+54,Family Network #16 — Tedesco Police & Rent Leveling Board In,review,,2,2,6,3,0.50,0,0,0,yes,yes,POLICE;RENT_BOARD
+55,Family Network #17 — Blank Public Affairs Registrar & Parade,review,,2,2,10,6,0.60,5,5,3,yes,yes,BOC
+56,Executive Finance Officer (CFO),review,,2,2,10,3,0.30,3,3,0,,,BOC;EVANS;TREASURER
+57,Former Executive Finance Officer,full,,2,1,4,1,0.25,1,1,0,,,BOC;EVANS;TREASURER
+58,Statutory Municipal Clerk,light,,2,2,10,8,0.80,3,3,0,,,BOC;CLERK
+59,OPRA & Affordable Housing Liaison,review,,2,1,10,4,0.40,3,3,3,,,BOC;CLERK;HOUSING_LIAISON
+60,Tax Assessor,light,,2,2,12,9,0.75,3,3,0,,,ASSESSOR;BOC;EVANS
+61,Treasurer's Office Staff,light,,2,2,11,11,1.00,3,3,0,,,EVANS;TREASURER
+62,Purchasing & Tax Collector Staff,light,,2,2,10,7,0.70,2,2,0,,,EVANS
+63,Public Safety Executive Staff,full,,2,2,9,2,0.22,0,0,0,,yes,DEPT_PS;PETRACCO
+64,Parks & Recreation Executive Staff (Former BOE Member),review,,2,2,9,5,0.56,0,0,0,,yes,BOE;TUCCI
+65,Parks & Public Property Insurance & Recreation Staff,review,,2,2,12,8,0.67,0,0,0,,,TUCCI
+66,Public Works Road & Water Supervisors,light,,2,2,14,11,0.79,2,2,0,,,DEPT_PW;SCARPELLI;WATER_SEWER
+67,Code Enforcement Inspectors & Technical Staff,light,,2,2,10,8,0.80,0,0,0,,,CODE_ENFORCEMENT;EVANS;ZBA
+68,Public Affairs & Health Department Staff,light,,2,2,14,10,0.71,2,2,0,,,HEALTH;KELLY
+69,"Public Health Nurses, Township Physicians & Veterans Directo",full,,2,1,12,3,0.25,3,3,3,,,BOC;BOE;KELLY
+70,Police Command Hierarchy (Chief & Deputy Chief),review,,2,2,10,4,0.40,6,6,3,,,DEPT_PS;PETRACCO;POLICE
+71,"Police Captains, Lieutenants & Sergeants",light,,2,2,9,8,0.89,0,0,0,,,DEPT_PS;PETRACCO;POLICE
+72,"Police Detectives, Traffic, Records & Motor Pool Staff",light,,2,2,11,11,1.00,2,2,0,,,DEPT_PS;PETRACCO;POLICE
+73,Special Law Enforcement Officers (SLEO I & II),review,,2,1,8,3,0.38,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
+74,"Fire Command, OEM & HAZMAT Officers",light,,2,2,10,8,0.80,0,0,0,,,DEPT_PS;FIRE;OEM;PETRACCO
+75,Municipal Court Administration Staff,review,,2,2,9,5,0.56,0,0,0,,,COURT;DEPT_PS;PETRACCO
+76,Appointed Board — Planning Board (Class I Designee),review,,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
+77,Appointed Board — Planning Board (Class II Subordinate),review,,2,2,5,2,0.40,0,0,0,,yes,HEALTH;KELLY;PLANNING_BOARD
+78,Appointed Board — Planning Board (Chairperson),full,,2,1,4,1,0.25,0,0,0,,yes,KELLY;PLANNING_BOARD;TUCCI
+79,Appointed Board — Planning Board & Library Board Family Tie,review,,2,2,7,3,0.43,0,0,0,yes,yes,KELLY;LIBRARY_BOARD;PLANNING_BOARD
+80,Appointed Board — Planning Board (Secretary),review,,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
+81,Appointed Board — Planning Board (Class IV Member),review,,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
+82,Appointed Board — Planning Board (Class IV Alternate #1),review,,2,2,4,2,0.50,0,0,0,,yes,KELLY;PLANNING_BOARD
+83,Appointed Board — Zoning Board (Tolve Family Seat #1),review,,2,1,4,2,0.50,0,0,0,yes,yes,BOC;ZBA
+84,Appointed Board — Zoning Board (Tolve Family Seat #2),review,,2,1,4,2,0.50,0,0,0,yes,yes,BOC;ZBA
+85,Appointed Board — Zoning Board (Secretary),full,,2,1,4,1,0.25,0,0,0,,yes,BOC;ZBA
+86,Appointed Board — Zoning Board & Shade Tree Surname Tie,review,,2,2,7,4,0.57,0,0,0,,yes,BOC;ZBA
+87,Appointed Board — Zoning Board (Regular Member),review,,2,1,4,2,0.50,0,0,0,,yes,BOC;ZBA
+88,Appointed Board — Zoning Board (Alternates #2 & #3),review,,2,1,3,2,0.67,0,0,0,,,BOC;ZBA
+89,Appointed Board — Library Board President,review,,2,1,8,3,0.38,0,0,0,yes,yes,LIBRARY_BOARD;SCARPELLI
+90,Appointed Board — Library Board VP & Hall of Fame Chair,review,,2,2,8,3,0.38,0,0,0,,yes,LIBRARY_BOARD;PLANNING_BOARD;TUCCI
+91,Appointed Board — Library Board Treasurer & Trustees,light,,2,2,7,6,0.86,0,0,0,,,LIBRARY_BOARD;SCARPELLI;TUCCI
+92,Appointed Board — Library Board Ex-Officio Delegates & Direc,review,,2,2,8,5,0.62,0,0,0,,,KELLY;LIBRARY_BOARD
+93,Appointed Board — Rent Leveling Board Chairman & Members,review,,2,2,8,4,0.50,0,0,0,,,RENT_BOARD;SCARPELLI
+94,Appointed Board — Rent Leveling Board Members & Secretary,review,,2,2,6,4,0.67,0,0,0,yes,,POLICE;RENT_BOARD;SCARPELLI
+95,Appointed Committee — Shade Tree Advisory Committee (Kozyra ,review,,2,2,10,4,0.40,1,1,0,yes,yes,PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
+96,Appointed Committee — Shade Tree Advisory Committee Chair & ,light,,2,2,9,7,0.78,0,0,0,,,SHADE_TREE_COMMITTEE;TUCCI
+97,Township Forester Contract & Change Order,review,,2,2,8,5,0.62,3,3,3,,,PLANNING_BOARD;TUCCI
+98,Appointed Committee — Historic Preservation Committee Admitt,review,,2,2,8,5,0.62,0,0,0,,yes,ESSEX;HPC;KELLY;PLANNING_BOARD
+99,Appointed Committee — Historic Preservation Committee Chair ,light,,2,2,7,6,0.86,0,0,0,,,HPC;KELLY
+100,Civic & Political Interlock — Nutley Hall of Fame Inductees ,light,,2,2,8,7,0.88,0,0,0,,yes,BOC
+101,Civic & Political Interlock — Greater Nutley Cancer Foundati,review,,2,2,10,5,0.50,0,0,0,yes,yes,TUCCI
+102,Civic & Political Interlock — Nutley Irish American Alliance,light,,2,2,13,12,0.92,3,3,3,yes,,BOC;TUCCI
+103,Civic & Political Interlock — Columbus Day & Italian Heritag,review,,2,2,13,8,0.62,4,4,1,,,BOC;TUCCI
+104,Appointed Advisory Body — Nutley Cultural Inclusion & Divers,review,,2,1,7,3,0.43,0,0,0,,,BOC;KELLY;NCIDC
+105,Civic & Business Events — Women's Networking Group & Mamma V,review,,2,2,8,5,0.62,0,0,0,,,DEPT_PAH;KELLY
+106,Professional Vendor — Township Attorney Salary Cap Violation,review,,2,2,14,7,0.50,7,7,0,,yes,BOC;TWP_ATTORNEY
+107,Professional Vendor — Township Attorney's Private Law Firm C,review,,2,2,9,5,0.56,3,3,3,,yes,BOC;TWP_ATTORNEY
+108,Professional Vendor — Municipal Judge & Outside Law Firm Par,review,,2,1,8,4,0.50,3,3,0,,yes,COURT
+109,Professional Vendor — Planning Board Attorney & Redevelopmen,review,,2,2,13,4,0.31,3,3,0,yes,yes,BOC;PLANNING_BOARD;SHADE_TREE_COMMITTEE
+110,Professional Vendor — Backup Planning Board Outside Counsel,light,,2,2,7,5,0.71,4,4,4,,,DEPT_PS;PETRACCO;PLANNING_BOARD
+111,"Professional Vendor — Municipal Prosecutor, Public Defender ",light,,2,2,13,11,0.85,1,1,0,,,BOC;COURT;PROSECUTOR;PUBLIC_DEFENDER;RENT_BOARD
+112,Professional Vendor — Inglesino Taylor No-Bid Legal Contract,full,,2,1,6,1,0.17,4,2,0,,yes,BOC
+113,"Professional Vendor — Inglesino Taylor $100,000 Change Order",review,,2,2,7,3,0.43,4,4,4,,,BOC;INGLESINO
+114,Professional Vendor — Inglesino Taylor Nov-Dec 2025 No-Bid C,review,,2,1,10,5,0.50,8,8,8,,,BOC;INGLESINO
+115,Professional Vendor — Inglesino Taylor 2026 Change Orders (#,light,,2,2,10,7,0.70,2,2,2,,,EVANS;INGLESINO;KELLY
+116,Professional Vendor — O'Toole Scrivo Special Development Cou,full,,2,1,15,4,0.27,5,5,3,,yes,ESSEX;OTOOLE;REDEVELOPMENT_LINE
+117,"Professional Vendor — Scarinci & Hollenbeck, King Moench & C",full,,2,2,13,2,0.15,4,2,0,,,
+118,Professional Vendor — Dassa-Haines No-Bid Architecture Contr,review,,2,2,12,8,0.67,5,5,5,,yes,DASSA;PLANNING_BOARD;TUCCI
+119,Professional Vendor — Dassa-Haines No-Bid Architecture Contr,review,,2,2,16,5,0.31,4,4,4,,,DASSA;TUCCI
+120,Professional Vendor — Dassa-Haines No-Bid Architecture Contr,review,,2,2,11,7,0.64,3,3,3,,,DASSA;DEPT_PPP;TUCCI;ZBA
+121,"Professional Vendor — Publishing Company Hired as $84,000 'R",review,,2,2,7,4,0.57,3,3,3,,yes,BOC;RICCI
+122,Professional Vendor — The Banker Group No-Bid Financial Advi,light,,2,2,11,8,0.73,7,7,3,,,BANKER_GROUP
+123,Professional Vendor — Millennium Strategies No-Bid Grant Wri,review,,2,2,8,5,0.62,0,0,0,,,EVANS;MILLENNIUM
+124,Professional Vendor — Primepoint No-Bid Payroll & ACA Contra,full,,2,0,9,2,0.22,6,4,0,,,EVANS;TREASURER
+125,Professional Vendor — Hendricks Appraisal No-Bid Tax Appeal ,review,,2,1,5,3,0.60,6,6,3,,,ASSESSOR;EVANS
+126,Professional Vendor — TTI Environmental & Viridian Environme,review,,2,1,17,8,0.47,8,8,8,,,TUCCI;VIRIDIAN
+127,Professional Vendor — Pennoni Associates 19-Year Engineering,review,,2,2,11,4,0.36,4,2,2,,yes,DEPT_PW;PENNONI;PLANNING_BOARD
+128,Professional Vendor — Bowman Ltd. +191% Topographical Survey,full,,2,1,9,2,0.22,3,3,3,,,BOC
+129,"Professional Vendor — Overlapping Planning Consultants (DMR,",review,,2,2,17,9,0.53,4,4,2,,,BOC;PLANNING_BOARD;RICCI
+130,"Capital Construction Vendor — Louis Gargiulo, Inc. ($802,000",review,,2,2,8,5,0.62,3,3,3,,,BOC;TUCCI
+131,Construction Dispute — MOLBA Construction Termination & Fran,review,,2,1,10,4,0.40,7,7,7,,,DEPT_PS
+132,Roadway Paving Vendors & Change Orders,review,,2,2,14,7,0.50,4,4,0,,,DEPT_PW
+133,Park Contracting & Athletic Lighting Vendors,review,,2,2,10,6,0.60,8,6,3,yes,,TUCCI
+134,"IT & Telecom Vendors (Eleven-Eleven, CDW-G, Ocean Computer &",review,,2,2,18,12,0.67,9,9,9,,,IT;TUCCI
+135,"Police Uniform, Off-Duty Detail, Towing & Parking Vendors",review,,2,2,16,9,0.56,5,5,5,,,POLICE
+136,"Facilities HVAC, Plumbing & Tree Vendors",light,,2,2,15,13,0.87,7,7,5,,,DEPT_PPP;ESSEX;TUCCI
+137,Private Gated Condo Reimbursements & Event Permits,review,,2,1,12,5,0.42,5,5,5,,,BOC
+138,Township Auditor & Unaudited Fixed Assets Finding,review,,2,2,9,5,0.56,3,3,0,,,AUDITOR
+139,Regional Utility Interlock — Passaic Valley Sewerage Commiss,full,,2,2,15,4,0.27,1,1,0,yes,yes,PVSC;TUCCI;WATER_SEWER
+140,Real Estate & Fraternal Interlock — $9.8M Buyout of 777 Bloo,full,,2,1,13,2,0.15,6,3,3,yes,yes,BOE;PLANNING_BOARD;TUCCI
+141,"Real Estate & Fraternal Interlock — Feb 21, 2024 PB Redevelo",full,,2,0,9,0,0.00,0,0,0,,yes,PLANNING_BOARD
+142,"Real Estate & Fraternal Interlock — Aug 20, 2025 Special PB ",review,,2,2,9,4,0.44,0,0,0,,yes,PLANNING_BOARD
+143,Fraternal Surplus Equipment Award — $200 CAN-AM Defender UTV,review,,2,2,9,5,0.56,2,2,2,yes,yes,TUCCI
+144,BOE Fiscal Crisis — ~$7M School Budget Deficit & NJDOE State,full,,2,2,8,1,0.12,0,0,0,,,BOE;EVANS;NJDOE
+145,"BOE Fiscal Clawback — $220,000/yr 'BOE Lease Payment - 777 B",full,,2,2,11,3,0.27,0,0,0,,,BOE;EVANS;KELLY
+146,"BOE Shared Services — $62,808/yr BOE Payments to Township fo",full,,2,2,16,4,0.25,5,5,3,,,BOE;ONE_NUTLEY
+147,ON3 Campus Litigation — Prism 2021 Developer Escrow Misuse L,review,,2,2,6,3,0.50,0,0,0,,,BOC;REDEVELOPMENT_LINE
+148,"ON3 Campus Settlement — Feb 4, 2025 Court Loss & June 17, 20",review,,2,1,14,8,0.57,8,8,7,,,BOC;PLANNING_BOARD
+149,"ON3 Residential Expansion — July 1, 2026 Roche Campus Townho",review,,2,2,6,2,0.33,2,2,2,,,KELLY;PLANNING_BOARD
+150,ON3 275 Kingsland Data Center & 21-Day AI Deregulation Flip-,review,,2,1,11,7,0.64,8,8,7,,,EVANS;KELLY
+151,ON3 30-Year PILOT Tax Exemption #1 — PB 100 Metro Urban Rene,done,verified_with_corrections,2,2,10,2,0.20,0,0,0,,,
+152,ON3 30-Year PILOT Tax Exemption #2 — PB 200 Metro Urban Rene,done,verified_with_corrections,2,2,10,2,0.20,2,0,0,,,
+153,ON3 30-Year PILOT Tax Exemption #3 — Seton Hall Medical Scho,done,partly_verified,2,1,13,2,0.15,3,3,3,,,
+154,PILOT Reserve Liquidation ($1.774M in 2025 -> $250k in 2026),done,partly_verified,2,2,14,6,0.43,0,0,0,,,EVANS
+155,Ciccolini Brothers Condemnation Redevelopment & Missing $4.5,done,contradicted,2,1,14,4,0.29,4,2,0,,,KELLY;TUCCI
+156,Diamond Spring Pool Club Redevelopment (82 Apartments Approv,done,verified_with_corrections,2,1,5,3,0.60,2,2,2,,,BOC;PLANNING_BOARD
+157,Speculative Warehouse Without Traffic Study (536-544 Washing,done,verified_with_corrections,2,2,8,6,0.75,0,0,0,,,PENNONI;PLANNING_BOARD
+158,Affordable Housing Trust Fund — 100% Spent on Administration,done,verified_with_corrections,2,2,15,10,0.67,0,0,0,,,
+159,2026 Municipal Budget — +7.17% Local Tax Levy Hike ($47.02M),done,verified_with_corrections,2,2,16,3,0.19,4,1,1,,,BOC;EVANS
+160,2026 Municipal Budget — +28.83% Surge in Municipal Debt Serv,done,verified_with_corrections,2,2,16,4,0.25,0,0,0,,,EVANS
+161,"2026 Municipal Budget — $15,350,000 Group Health Insurance &",done,partly_verified,2,2,12,2,0.17,0,0,0,yes,,EVANS;TUCCI
+162,"2026 Municipal Budget — Statutory Pension Spike ($6,563,914 ",done,contradicted,2,2,14,3,0.21,0,0,0,,,EVANS;POLICE
+163,2026 Municipal Budget — Department of Public Safety Appropri,done,partly_verified,2,2,12,1,0.08,0,0,0,yes,,DEPT_PS;PETRACCO;POLICE
+164,2026 Municipal Budget — Department of Revenue & Finance Appr,done,verified_with_corrections,2,2,15,3,0.20,0,0,0,,,DEPT_RF;EVANS;REDEVELOPMENT_LINE
+165,2026 Municipal Budget — Department of Public Works Appropria,done,partly_verified,2,2,15,4,0.27,0,0,0,,,DEPT_PW;SCARPELLI;WATER_SEWER
+166,2026 Municipal Budget — Department of Parks & Public Propert,done,partly_verified,2,2,15,5,0.33,0,0,0,,,BUILDINGS;DEPT_PPP;TUCCI
+167,2026 Municipal Budget — Department of Public Affairs & Healt,done,contradicted,2,2,16,4,0.25,0,0,0,yes,,DEPT_PAH;FAMILY_SERVICE;KELLY
+168,Dedicated Water & Sewer Utility Budget ($11.78M) & 2025-2026,done,partly_verified,2,2,19,7,0.37,5,5,3,,,EVANS;SCARPELLI;WATER_SEWER
+169,"6-Year Capital Program ($12.47M, 2026-2031) & June 4, 2026 B",done,verified_with_corrections,2,2,18,4,0.22,4,4,4,,,EVANS
+170,Ordinance Repealing Local Pay-to-Play Law (Ord. #3539),done,verified_with_corrections,2,2,4,1,0.25,1,1,1,,,BOC;EVANS
+171,Ordinance Vesting Sole Shade Tree Appointment Power in Commi,done,verified_with_corrections,2,2,6,4,0.67,1,1,1,,,SHADE_TREE_COMMITTEE;TUCCI
+172,Ordinances Granting Non-Union Police Chief Union Longevity &,done,partly_verified,2,2,9,4,0.44,4,4,2,,,PETRACCO;POLICE
+173,Ordinance & MOA for IBEW 1158 Dispatchers & FMBA 44/44A Fire,done,partly_verified,2,2,8,2,0.25,5,5,2,,,FIRE;PETRACCO
+174,Comprehensive Non-Union Salary Ordinances (Ord. #3561 in 202,done,verified_with_corrections,2,2,17,12,0.71,7,7,3,yes,yes,BOC;KELLY;TWP_ATTORNEY
+175,Commercial Solid Waste Privatization & $1.08M Garbage Cart M,done,contradicted,2,1,7,1,0.14,2,2,2,,,EVANS;KELLY
+176,Targeted Chapter 700 Zoning Amendments — B-1 Mezzanines (Ord,done,partly_verified,2,2,4,2,0.50,8,8,4,,,EVANS
+177,Stormwater Control & Public Transportation Entity Ordinance ,done,verified_with_corrections,2,2,3,3,1.00,1,1,1,,,DEPT_PW;SCARPELLI
+178,"2025-2026 Capital & Traffic Ordinances (#3579, #3582, #3587,",done,verified_with_corrections,2,2,16,15,0.94,1,1,0,,,BOC
+179,"Tax Court Judgment Refunds (261 Franklin Ave & Aug 4, 2026 J",done,verified_with_corrections,2,2,13,9,0.69,6,6,6,,,EVANS
+180,"2026 Budget Appropriation Reserve Transfers & $176,320.28 Ex",done,verified_with_corrections,2,2,14,13,0.93,8,8,8,,,EVANS
+181,"Essex County CDBG Change Order & NJDOH $119,372 Public Healt",done,verified_with_corrections,2,1,9,3,0.33,0,0,0,,,BOC;DEPT_PAH;ESSEX;HEALTH;KELLY
+182,"Liquor License Transfer, Lease Agreement & Railroad Settleme",done,verified_with_corrections,2,2,8,6,0.75,3,3,3,,,KELLY;PETRACCO
+183,Office of Information Technology — Computer Service Technici,done,verified_with_corrections,2,2,14,11,0.79,3,3,0,yes,,IT;RENT_BOARD;TUCCI
+184,Hall of Fame Inductee & Township Employee / Firefighter,done,verified_with_corrections,2,2,8,3,0.38,0,0,0,,yes,
+185,Disabled Veteran Property Tax Exemption Resolutions (2026 Se,done,verified_with_corrections,2,2,8,6,0.75,6,6,6,,,EVANS
+186,Catering & Bio-Retreat Permits on ON3 Campus (111 Ideation W,done,partly_verified,2,2,6,5,0.83,0,0,0,,,BOC;CLERK
+187,2021 Tax Sale & Statement of Proceedings,done,partly_verified,2,2,5,1,0.20,0,0,0,,,DEPT_RF;EVANS
+188,"Sept 3, 2024 & Nov 21, 2024 Board of Commissioners Agendas &",done,verified_with_corrections,2,2,3,3,1.00,3,3,3,,,BOC;PETRACCO;SCARPELLI
+189,"Jan 16, 2024 & March 5, 2024 Board of Commissioners Agendas ",done,verified,2,2,3,0,0.00,2,0,0,,,BOC;PETRACCO
+190,"July 7, 2026 BoC Agenda — Roadway, Engineering & Police Reso",done,partly_verified,2,2,22,15,0.68,8,8,8,yes,,POLICE;TWP_ATTORNEY
+191,"Sept 1, 2026 BoC Agenda — Housing Liaison, Primepoint & MOLB",done,contradicted,2,1,10,3,0.30,6,6,6,,,BOC;HOUSING_LIAISON
+192,"Oct 6, 2026 BoC Agenda — Soil Remediation, Paving CO, Extra ",done,verified_with_corrections,2,1,20,17,0.85,9,9,9,,,BOC;POLICE
+193,"2026 Municipal Budget — Court Fines, Construction Permits & ",done,contradicted,2,2,16,2,0.12,0,0,0,,,COURT;EVANS
+194,2026 Municipal Budget — Interest on Investments & Deposits D,done,contradicted,2,2,4,1,0.25,0,0,0,,,EVANS
+195,2026 Municipal Budget — State Aid Breakdown ($2.60M CMPTRA &,done,contradicted,2,2,16,4,0.25,0,0,0,,,EVANS
+196,"2026 Municipal Budget — Reserve for Uncollected Taxes ($1,52",done,contradicted,2,2,11,3,0.27,0,0,0,,,EVANS
+197,2026 Municipal Budget — Accumulated Leave Compensation & Cel,done,contradicted,2,2,13,3,0.23,0,0,0,yes,,BOC;FAMILY_SERVICE;STREET_LIGHTING
+198,North Jersey District Water Supply Commission & Passaic Vall,done,partly_verified,2,2,15,3,0.20,0,0,0,,,SCARPELLI;WATER_SEWER
+199,Essex County Democratic & Republican County Committee Primar,done,partly_verified,2,2,8,1,0.12,0,0,0,,,ESSEX
+200,Bipartisan Incumbent Cartel — How All 5 Commissioners Cross ,done,unverified,2,2,5,0,0.00,0,0,0,yes,yes,
+201,Public Comment Cut by 40% (5 Min to 3 Min) & Written Stateme,full,,2,2,5,1,0.20,0,0,0,,,BOC
+202,Court Stenographer Transcripts & Verbatim Unanimous Roll Cal,review,,2,2,3,2,0.67,0,0,0,,,BOC;TWP_ATTORNEY
+203,Zoning Board Variance Approvals for Township Architect Josep,review,,2,2,10,3,0.30,0,0,0,,yes,ZBA
+204,Kingsland Manor Historic Trust & Van Riper House Municipal G,light,,2,2,7,6,0.86,0,0,0,,,DEPT_PPP;HPC
+205,Kingsland Avenue (De Jessa Memorial) Bridge Project & Essex ,full,,2,2,4,0,0.00,0,0,0,,,DEPT_PW;ESSEX;PENNONI
+206,2022 Master Plan Reexamination Report & Redevelopment Overla,review,,2,2,9,3,0.33,2,2,0,,,BOC;PLANNING_BOARD;RICCI
+207,"Nutley Family Service Bureau ($70,000/yr Budget Line & Menta",review,,2,2,4,2,0.50,0,0,0,yes,,FAMILY_SERVICE;KELLY
+208,Nutley Farmers Market & Greenutley Committee (Booth Drive),review,,2,2,3,2,0.67,0,0,0,,,GREENUTLEY
+209,"Recreation Fee Refund Resolutions (March, April, May, Aug & ",light,,2,2,6,6,1.00,5,5,5,,,DEPT_PPP;TUCCI
+210,Raffle & Bingo License Approvals (Municipal Clerk & Police D,review,,2,1,7,3,0.43,3,3,1,,,BOC;POLICE
+211,Whistleblower Lawsuit & Confidential Payout,full,,2,1,13,1,0.08,1,1,0,yes,,BOC;CLERK;ESSEX;EVANS;FIRE;PETRACCO;POLICE
+212,Whistleblower Retaliation & Promotion Bypass Lawsuit,full,,2,1,5,0,0.00,0,0,0,,,DEPT_PS;PETRACCO;POLICE
+213,Personal Injury Law Firm Suing Government Entities & Petillo,light,,2,2,8,6,0.75,0,0,0,yes,,BOC;PETRACCO
+214,Federal COVID-19 ARPA Funds Diverted to Commission Chambers ,review,,2,2,12,8,0.67,3,3,3,,,BOC;TUCCI
+215,"No-Bid 'Emergency' $395,000 Roofing Contract to Inspector Su",review,,2,2,13,9,0.69,4,4,4,,,BOC;CODE_ENFORCEMENT;SCARPELLI
+216,Municipal Parking Lot #7 (507 Franklin Ave) Redeveloper Desi,light,,2,2,8,6,0.75,0,0,0,,,BOC;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+217,"Downtown Ciccolini / Municipal Lot #9 Redevelopment, Ord. # ",review,,2,2,10,6,0.60,5,5,0,,,BOC;CODE_ENFORCEMENT;EVANS;KELLY
+218,"Unexplained +29.2% ($513,300) Animal Control Budget Spike vi",full,,2,1,8,0,0.00,0,0,0,,,KELLY
+219,Bypassing Voter Referendum via 'One Nutley' Municipal Debt &,review,,2,2,12,4,0.33,3,3,0,yes,,BOC;BOE;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+220,ON3 'Roche Innovation Center' Overlay (Ord. # 3590) for Unna,full,,2,2,9,2,0.22,4,4,4,,,BOC;EVANS;KELLY
+221,Commissioner Scarpelli On-the-Record Admission of Chiropract,full,,2,2,5,1,0.20,0,0,0,,,BOC;DEPT_PW;SCARPELLI
+222,Federal Civil Rights Lawsuit Against Township of Nutley (Clo,full,,2,1,3,0,0.00,0,0,0,,,BOC;DEPT_PS;POLICE
+223,Appellate Division Reversal Reinstating Teacher Retaliation ,full,,2,2,7,1,0.14,0,0,0,,,BOE
+224,Appellate Division Civil Service Suspension Dispute (Matter ,full,,2,2,4,0,0.00,0,0,0,,,BOC;DEPT_PW
+225,NJLAD Hostile Work Environment Suit Naming Commissioners Sca,full,,2,1,8,2,0.25,0,0,0,,,BOC;SCARPELLI;TUCCI
+226,Government Records Council (GRC) OPRA Enforcement Decisions ,review,,2,2,5,3,0.60,0,0,0,,,BOC
+227,Tax Assessor's Office Leadership & Property Tax Revaluation ,review,,2,1,15,5,0.33,1,1,0,,,ASSESSOR;EVANS
+228,Tax Collector's Office & Municipal Revenue Collection Roster,review,,2,1,10,4,0.40,1,1,0,,,COLLECTOR;EVANS
+229,"Public Safety Director's Executive Staff, Hall of Fame Commi",review,,2,1,12,6,0.50,1,1,0,,,DEPT_PS;PETRACCO
+230,Nutley Police Command Staff & Chief's Executive Office,review,,2,1,12,5,0.42,1,1,0,,,PETRACCO;POLICE
+231,Nutley Police Internal Affairs (Professional Standards Unit),review,,2,2,11,6,0.55,0,0,0,,,PETRACCO;POLICE
+232,"Nutley Police Support Services, Records & Melillo/Melilli Ro",review,,2,1,13,7,0.54,1,1,0,,,PETRACCO;POLICE
+233,Nutley Police Detective Bureau & Municipal Towing Vendor Adm,full,,2,2,8,2,0.25,0,0,0,,,PETRACCO;POLICE
+234,Nutley Police Detective Bureau & Retired Officer Firearms / ,review,,2,2,11,6,0.55,1,1,0,,,PETRACCO;POLICE
+235,Nutley Police Patrol Command & Public Safety Motor Pool Mech,review,,2,2,13,7,0.54,1,1,0,,,PETRACCO;POLICE
+236,"Nutley Fire Department Command, OEM, HAZMAT & EMS Roster",review,,2,1,12,6,0.50,1,1,0,,,EMS;FIRE;OEM;PETRACCO
+237,Nutley Fire Prevention Bureau & Inspection Roster,review,,2,1,12,7,0.58,1,1,0,,,FIRE;FIRE_PREVENTION;PETRACCO
+238,Parks & Public Property Group Health Insurance & Claims Admi,review,,2,1,15,6,0.40,1,1,0,,,TUCCI
+239,"Parks & Recreation Operations, Mechanics & Administrative Ro",review,,2,1,13,9,0.69,1,1,0,,,TUCCI
+240,"Public Affairs & Health Officer, Vital Statistics & Environm",review,,2,1,13,9,0.69,2,2,0,,,KELLY
+241,Dual Township Physician & Nutley BOE Shared Physician Appoin,review,,2,1,13,7,0.54,4,4,4,,,BOE;KELLY
+242,Code Enforcement Subcode Officials & Inspection Roster,light,,2,1,12,9,0.75,1,1,0,,,CODE_ENFORCEMENT;EVANS
+243,"Department of Public Works (DPW) Operations, Water/Sewer Ope",review,,2,2,12,8,0.67,3,3,0,,,DEPT_PW;SCARPELLI
+244,2026 Non-Fair-and-Open Software & Technology Contracts (Spat,full,,2,2,11,2,0.18,9,9,9,,,BOC;CODE_ENFORCEMENT;EVANS;SCARPELLI
+245,2026 Non-Fair-and-Open Grant Consultants & Specialized Legal,full,,2,2,10,0,0.00,0,0,0,,,BOC;EVANS;SCARPELLI;TUCCI
+246,Non-Fair-and-Open Electrical & Elevator Maintenance Contract,full,,2,2,9,1,0.11,0,0,0,,,BOC;SCARPELLI;TUCCI
+247,Diamond Spring Pool Club Redevelopment Area ($200k+ Consulti,full,,2,1,9,0,0.00,0,0,0,,,BOC;PLANNING_BOARD
+248,Washington Avenue / Nutley Park Redevelopment & Tax Abatemen,full,,2,1,7,1,0.14,0,0,0,yes,,BOC;EVANS;KELLY
+249,"2026 Municipal Debt Service Surge (+25.8% to $4,257,900) Dri",full,,2,1,16,3,0.19,3,3,0,yes,,BOC;EVANS;TUCCI
+250,"2026 Statutory Pension & Social Security Appropriation ($7,8",full,,2,1,15,2,0.13,1,1,1,,,BOC;EVANS;POLICE
+251,"2026 Water Utility Operating Budget ($5,585,000) & Passaic V",full,,2,1,14,1,0.07,0,0,0,,,DEPT_PW;SCARPELLI
+252,2026 Passaic Valley Sewerage Commission (PVSC) Contractual C,full,,2,1,13,1,0.08,0,0,0,,,DEPT_PW;KELLY;PVSC;SCARPELLI
+253,"Nutley Free Public Library Mandatory Tax Appropriation ($1,9",full,,2,1,13,1,0.08,0,0,0,,,BOC;KELLY;LIBRARY_BOARD
+254,"Reserve for Uncollected Taxes ($2,250,000) Padding the Munic",full,,2,1,6,0,0.00,0,0,0,,,BOC;EVANS
+255,Accumulated Absence Liability & Terminal Leave Payouts ($300,full,,2,1,10,1,0.10,0,0,0,,,BOC;EVANS;POLICE
+256,"Nutley Municipal Court S&W ($395,000) vs. Declining Fines & ",full,,2,1,16,2,0.12,0,0,0,,,BOC;COURT;PETRACCO;PUBLIC_DEFENDER
+257,"Zoning Board of Adjustment Attorney Diana Powell McGovern, E",full,,2,2,11,1,0.09,0,0,0,,,PLANNING_BOARD;ZBA
+258,Historic Preservation Commission & Township Historian Appoin,full,,2,0,8,0,0.00,0,0,0,,,BOC
+259,Rent Leveling Board & Tenant/Landlord Regulatory Appointment,full,,2,0,9,0,0.00,0,0,0,yes,,BOC;RENT_BOARD
+260,Master Synthesis of the 260-Record Investigation: Structural,review,,2,1,16,6,0.38,2,2,0,yes,,CODE_ENFORCEMENT;ESSEX;EVANS;KELLY;PETRACCO;POLICE;SCARPELLI;TUCCI
+261,Regional Authority Patronage & Nepotism Interlock (PVSC Chai,full,,2,2,14,4,0.29,0,0,0,yes,yes,BOC;KELLY;PVSC;TUCCI
+262,Campaign Finance Deregulation & Repeal of Local Pay-to-Play ,review,,2,1,7,4,0.57,3,3,3,,,BOC;EVANS
+263,Escalating Cost of Renovating the Commissioners' Own Chamber,review,,2,2,17,7,0.41,12,12,11,,,BOC;TUCCI
+264,No-Bid Architectural Design Contracts for 1 Kennedy Drive To,review,,2,2,12,6,0.50,12,12,4,,,BOC;TUCCI
+265,Reversing the 'No Residential Housing at ON3' Pledge: Adopti,review,,2,2,9,4,0.44,1,1,1,,,BOC;PLANNING_BOARD
+266,Independent Auditor's Formal Refusal to Audit Nutley's Gener,full,,2,2,9,2,0.22,0,0,0,,,BOC;EVANS
+267,"2026 Municipal Water Rate Hike ($49.62/1,000 Cu. Ft.) & Mand",review,,2,1,13,6,0.46,1,1,1,yes,,BOC;EVANS;SCARPELLI
+268,"May 14, 2024 Municipal Election Official Vote Totals: Commis",full,,2,1,9,2,0.22,1,1,1,yes,,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+269,Nutley Public Schools $7 Million Budget Deficit Forensic Aud,full,,2,2,11,3,0.27,0,0,0,,,BOC;BOE
+270,NJDOE Appointment of State Fiscal Monitor Jeanette Makus (Ma,review,,2,2,9,5,0.56,4,4,4,,,BOC;BOE;NJDOE
+271,Inglesino Taylor's Dual Legal Representation of BOTH the Tow,full,,2,2,12,3,0.25,2,2,0,,,BOC;BOE
+272,Scarpelli & Tangorra Family Seats on the Nutley Public Libra,full,,2,1,11,3,0.27,0,0,0,yes,,BOC;CODE_ENFORCEMENT;LIBRARY_BOARD;SCARPELLI
+273,"Nutley Public Library Board Officers (Wayne D. Greenfeder, E",light,,2,2,10,7,0.70,0,0,0,yes,,BOC;EVANS;KELLY
+274,"Genova Burns LLC's 3rd Municipal Legal Role: Joseph Hannon, ",light,,2,2,11,8,0.73,2,2,0,yes,,BOC;POLICE;RENT_BOARD
+275,Shade Tree Advisory Committee Appointments & Kozyra Family O,full,,2,2,8,2,0.25,0,0,0,yes,,BOC;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
+276,Second Concurrent No-Bid Grant Writing Retainer: Millennium ,full,,2,2,12,3,0.25,0,0,0,,,BOC;EVANS;MILLENNIUM;TUCCI
+277,"The Law Firm of Bruno and Ferraro, Esqs. — Non-Fair-and-Open",review,,2,2,9,3,0.33,5,5,5,,,BOC;BOE;TWP_ATTORNEY
+278,"Primepoint, LLC — Non-Fair-and-Open Outsourced Payroll Proce",full,,2,2,8,2,0.25,10,10,5,,,BOC;EVANS;HR;TREASURER
+279,"Visual Computer Solutions (VCS), Inc. d/b/a Jobs4Blue — Non-",full,,2,2,8,2,0.25,5,5,5,,,BOC;EVANS;PETRACCO;POLICE
+280,Extra Duty Solutions (Hart Halsey LLC) — 2026–2027 Non-Fair-,review,,2,2,8,3,0.38,4,4,4,,,BOC;PETRACCO;POLICE
+281,Bowman Consulting Group Ltd. — Non-Fair-and-Open Topographic,full,,2,1,7,1,0.14,4,4,4,,,BOC;PENNONI
+282,"Dassa-Haines Architectural Group, LLC (74 E. Passaic Ave, Nu",review,,2,1,9,3,0.33,5,5,5,,,BOC;DASSA;TUCCI
+283,"Cifelli & Son General Contracting, Inc. — $74,550.00 Contrac",review,,2,2,10,5,0.50,5,5,5,yes,,BOC;TUCCI
+284,"D&L Paving Contractors, Inc. (675 Franklin Ave, Nutley) — Ad",review,,2,2,9,5,0.56,5,5,5,,,BOC;DEPT_PW;SCARPELLI
+285,"ROK Industries, Inc. d/b/a NJ Tax Lien Investors.com — Elect",full,,2,1,8,2,0.25,10,10,10,,,BOC;EVANS
+286,"Turnout Uniforms, Inc. — $168,500.00 Non-Fair-and-Open Polic",full,,2,2,11,3,0.27,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
+287,"TTI Environmental, Inc. — Municipal Soil Remediation & Envir",review,,2,2,7,3,0.43,5,5,5,,,BOC;TUCCI
+288,"Tree Plus, Inc. — Outside Municipal Tree Removal Services Co",full,,2,1,11,3,0.27,5,5,5,,,BOC;SHADE_TREE_DIV;TUCCI
+289,"CDW Government, LLC / Extreme Networks (Res. # 247-26) & Oce",full,,2,0,11,2,0.18,9,9,9,yes,,BOC;IT;TUCCI
+290,"Ordinance No. 3618 — Appropriating $150,000.00 from Capital ",full,,2,1,11,2,0.18,0,0,0,,,BOC;IT;TUCCI
+291,"GTBM, Inc. & PoliceApp.com — Police IT Software, Info-Cop E-",review,,2,2,9,4,0.44,5,5,5,,,BOC;PETRACCO;POLICE
+292,"Arbor Hills Condominium Association (1 River Road, Nutley) —",full,,2,2,8,2,0.25,5,5,5,,,BOC;SCARPELLI
+293,Diamond Spring Condemnation Redevelopment Plan (Ord. # 3497),review,,2,2,11,4,0.36,6,6,2,,,BOC;EVANS;TUCCI
+294,536–544 Washington Avenue Speculative Industrial/Warehouse D,review,,2,2,8,5,0.62,0,0,0,,,PENNONI;PLANNING_BOARD
+295,Nutley Fire Department Dormitory Renovations Capital Project,full,,2,1,10,2,0.20,0,0,0,yes,,BOC;FIRE;PETRACCO;TUCCI
+296,"Ordinance No. 3595 — $206,000.00 Bond Ordinance for Acquisit",review,,2,1,11,4,0.36,0,0,0,yes,,BOC;DEPT_PW;EVANS;SCARPELLI
+297,Ordinance No. 3578 — Amending Chapter 285 ('Development Fees,review,,2,1,7,3,0.43,0,0,0,,,BOC;EVANS
+298,Commissioner Thomas J. Evans's Official BoC Resolutions Atta,full,,2,0,8,2,0.25,9,9,9,yes,,BOC;EVANS
+299,Ordinance No. 3585 — 2025 Municipal CAP Bank Ordinance Raisi,full,,2,0,7,0,0.00,0,0,0,,,BOC;EVANS
+300,Ordinance No. 3611 — 2026 Municipal CAP Bank Ordinance (3.5%,full,,2,0,7,0,0.00,0,0,0,,,BOC;EVANS
+301,"Resolutions # 255-26 to # 260-26 (Oct 6, 2026) — Batch Retro",full,,2,1,11,2,0.18,7,2,2,,,BOC;EVANS
+302,"Resolution # 264-26 (Oct 6, 2026) — Municipal Water Utility ",review,,2,2,11,4,0.36,6,6,6,,,BOC;SCARPELLI
+303,Nutley Zoning Board of Adjustment Use-Variance Power: Chaire,full,,2,1,10,1,0.10,0,0,0,yes,,BOC;POLICE;TUCCI;ZBA
+304,Developer Escrow Trust Fund Loop: How Private Applicants Pay,full,,2,2,10,2,0.20,8,8,0,,,BOC;PENNONI;PLANNING_BOARD
+305,DPW Civic Branding Apparatus: Nutley Farmers Market & Greenu,full,,2,0,9,1,0.11,1,1,1,yes,,DEPT_PW;GREENUTLEY;SCARPELLI
+306,Mayor's Public Relations & Military/Veterans Affairs Apparat,full,,2,0,10,1,0.10,2,2,2,,,BOC;KELLY;PVSC
+307,Emergency Medical Services (EMS) Per-Diem & Public Safety Di,full,,2,1,11,3,0.27,5,5,3,,,BOC;DEPT_PS;EMS;PETRACCO;POLICE
+308,"Municipal Clerk Eleni Pettas, CMC — Simultaneous Control Ove",full,,2,1,9,1,0.11,2,2,0,,,BOC
+309,Complete 18-Family Cross-Departmental Patronage & Nepotism M,full,,2,0,7,0,0.00,0,0,0,yes,yes,
+310,Master Capstone Synthesis (310-Record Complete Investigation,review,,2,1,22,10,0.45,7,7,0,yes,,EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+311,NJELEC Pay-to-Play Analysis: Why Nutley Repealed Ord. # 3403,review,,2,2,15,5,0.33,6,6,6,,,BOC;EVANS
+312,The Non-Fair-and-Open 'Party Committee & PAC Wheel' Under P.,review,,2,2,13,5,0.38,2,2,2,,,BOC;ESSEX
+313,NJELEC Form L-2 & L1-A Lobbying Filings: Commissioner Joseph,full,,2,0,11,0,0.00,0,0,0,,,EVANS;MILLENNIUM;SCARPELLI
+314,NJELEC Lobbying & Form BE Registrations of Nutley's Core No-,full,,2,0,11,0,0.00,0,0,0,,,BOC;NW_FINANCIAL
+315,The Piro Zinna Political Origin Story: Founding Partner Jame,full,,2,2,10,1,0.10,1,1,1,yes,,BOC;ESSEX;PROSECUTOR;SCARPELLI;TWP_ATTORNEY
+316,Three-Generation John V. Kelly Political Dynasty: State Sena,full,,2,2,10,0,0.00,0,0,0,yes,yes,ESSEX;KELLY;PVSC
+317,Bipartisan Machine Alliance: Commissioners Alphonse Petracco,review,,2,2,8,4,0.50,0,0,0,,yes,ESSEX;EVANS;KELLY;PETRACCO
+318,"Essex County Executive Joseph DiVincenzo's $295,000 CDBG Gra",review,,2,1,12,4,0.33,0,0,0,,,ESSEX;SCARPELLI
+319,"May 12, 2020 vs. May 14, 2024 Election Vote-Shift Analysis: ",full,,2,1,8,1,0.12,0,0,0,,yes,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+320,NJELEC's '90-Day Rule' for Official Communications (N.J.A.C.,full,,2,2,8,2,0.25,0,0,0,,,BOC
+321,"August 31, 2026 BoC Resolution: $119,372.00 State Public Hea",review,,2,1,6,2,0.33,0,0,0,,,BOC;KELLY
+322,"August 4, 2026 BoC Resolution: $15,247.41 Commercial Propert",review,,2,1,13,5,0.38,0,0,0,,,BOC;EVANS
+323,"March 17, 2026 BoC Resolution: Appointment of Dr. Matthew Le",full,,2,0,6,0,0.00,0,0,0,,,BOC;HEALTH;KELLY
+324,"April 7, 2026 Glotzbach Park Ribbon-Cutting: Commissioner Ma",light,,2,2,12,9,0.75,3,3,3,yes,,TUCCI
+325,Complete 325-Record Master Synthesis (Phase 10 Campaign Fina,full,,2,1,16,4,0.25,3,3,0,yes,yes,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+326,The Second Tucci Brother in the $9.8M Preschool/Commercial D,full,,2,1,12,3,0.25,6,1,1,yes,,BOC;TUCCI
+327,"March 3, 2026 BoC Resolution # 52-26: Direct Municipal Bid/C",review,,2,2,8,3,0.38,6,1,0,yes,,BOC;TUCCI
+328,"Feb 21, 2024 Planning Board Minutes (13538.pdf): 777 Nutley ",full,,2,0,8,0,0.00,0,0,0,,,BOC;PLANNING_BOARD;SCARPELLI
+329,"Ordinance No. 3590 (Adopted July 1, 2025, 441.pdf): Adopting",full,,2,2,5,1,0.20,0,0,0,,,BOC;KELLY
+330,"Ordinance No. 3622 (Adopted Aug 2026, 66562578c74044a3ad2b10",full,,2,1,6,1,0.17,0,0,0,,,BOC;CODE_ENFORCEMENT
+331,"Ordinance No. 3551 (Adopted Aug 10, 2023, 750942419.pdf): Pr",full,,2,1,8,0,0.00,0,0,0,,,BOC;CODE_ENFORCEMENT
+332,"Ordinance No. 3606 (Adopted April 7, 2026, 538.pdf): Hidden ",review,,2,1,15,8,0.53,0,0,0,,,BOC;EVANS;SCARPELLI
+333,"Ordinance No. 3626 (Introduced Oct 6, 2026 by Commissioner J",review,,2,2,8,4,0.50,0,0,0,,,BOC;PENNONI;SCARPELLI
+334,"Ordinance No. 3588 (Adopted July 1, 2025, 442.pdf): IBEW Loc",review,,2,1,8,4,0.50,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
+335,"Ordinances No. 3474, 3490, 3517, 3563, 3582, 3614 & 3624 (20",review,,2,2,12,8,0.67,7,7,1,,,BOC;PETRACCO
+336,"Resolution # 260-26 (Oct 6, 2026): Joining 'The Interlocal P",review,,2,1,7,4,0.57,5,5,5,,,BOC;EVANS
+337,"Resolution # 267-26 (Oct 6, 2026): Rescinding Resolution # 6",review,,2,1,8,5,0.62,8,8,8,,,BOC;EVANS;PETRACCO;POLICE
+338,"2023–2026 Resolutions Packets (498.pdf, 503.pdf, 505.pdf, 39",full,,2,0,10,0,0.00,0,0,0,,,BOC
+339,Nutley Public Schools Paraprofessional Outsourcing & Teacher,full,,2,0,10,0,0.00,0,0,0,,,BOC;BOE
+340,Radcliffe Elementary School Employee Drug Arrest Scandal & I,full,,2,1,4,1,0.25,0,0,0,,,BOE
+341,Federal Fair Labor Standards Act (FLSA) & PERC Litigation by,full,,2,2,8,2,0.25,0,0,0,,,DEPT_PS;PETRACCO;POLICE
+342,Walsh Act Abuse-of-Power Mechanism #1 — Abolition of Separat,review,,2,1,6,3,0.50,0,0,0,,yes,BOC
+343,Walsh Act Abuse-of-Power Mechanism #2 — The '3-Vote Departme,full,,2,1,7,1,0.14,0,0,0,,yes,BOC;POLICE
+344,Walsh Act Abuse-of-Power Mechanism #3 — Cross-Departmental R,full,,2,1,14,0,0.00,0,0,0,yes,yes,POLICE
+345,Walsh Act Abuse-of-Power Mechanism #4 — The 'Recusal & 4-0 R,review,,2,1,14,5,0.36,8,6,6,yes,yes,TUCCI
+346,Walsh Act Abuse-of-Power Mechanism #5 — Fivefold Fragmentati,full,,2,2,13,2,0.15,1,1,0,,yes,
+347,Walsh Act Abuse-of-Power Mechanism #6 — Weaponizing 'Emergen,full,,2,0,16,3,0.19,11,11,9,yes,yes,CODE_ENFORCEMENT;EVANS;TUCCI
+348,Walsh Act Abuse-of-Power Mechanism #7 — Bypassing Voter Refe,full,,2,1,14,4,0.29,4,4,0,,yes,BOC;BOE;EVANS
+349,Walsh Act Abuse-of-Power Mechanism #8 — Stacking Quasi-Judic,full,,2,1,9,0,0.00,0,0,0,yes,yes,KELLY;PLANNING_BOARD;POLICE;SCARPELLI;ZBA
+350,Walsh Act Abuse-of-Power Mechanism #9 — 'Walking Quorums' (2,full,,2,1,8,0,0.00,0,0,0,,yes,TWP_ATTORNEY
+351,Walsh Act Abuse-of-Power Mechanism #10 — Off-Cycle May 'Non-,full,,2,1,8,0,0.00,0,0,0,yes,yes,ESSEX;EVANS;KELLY;POLICE
+352,Historical Walsh Act Machine Case Study #1 — The 40-Year Car,full,,2,2,8,2,0.25,0,0,0,yes,yes,BOC
+353,Historical Walsh Act Machine Case Study #2 — Federal Extorti,review,,2,2,8,3,0.38,0,0,0,,yes,ESSEX
+354,Historical Statewide Walsh Act Corruption Pattern — Why Jers,full,,2,1,8,2,0.25,0,0,0,,yes,
+355,The 2024 Municipal Audit Fixed-Asset Disclaimer (PKF O'Conno,review,,2,1,9,3,0.33,0,0,0,,,EVANS
+356,Dual Legal Representation Conflict Mechanism — How Retaining,full,,2,2,12,3,0.25,1,1,0,,,BOC;BOE
+357,Police & Fire Overtime / Off-Duty Detail Vendor Fee Loop in ,full,,2,2,18,3,0.17,6,6,0,yes,,DEPT_PS;PETRACCO;POLICE
+358,Regional Authority Double-Dipping Loop: How Walsh Act Commis,full,,2,2,16,0,0.00,0,0,0,yes,,ESSEX;KELLY;PVSC;SCARPELLI;TUCCI
+359,Weaponizing Municipal Code Enforcement & Zoning Inspections:,review,,2,1,14,5,0.36,7,7,0,yes,,CODE_ENFORCEMENT;EVANS
+360,Reversing Voter-Facing Redevelopment Pledges by Simple 5-0 O,review,,2,2,9,4,0.44,2,2,2,,,PLANNING_BOARD
+361,Diverting Federal Crisis Aid & Stacking Capital Ordinances f,review,,2,1,19,6,0.32,12,12,9,,,TUCCI
+362,Using OPRA / Litigation Defense Retainers ($250k+ Scarinci H,full,,2,1,14,2,0.14,2,2,0,,,BOC;POLICE
+363,Tax Assessment & Abatement Leverage in a Single Commissioner,full,,2,1,9,1,0.11,0,0,0,yes,,ASSESSOR;COLLECTOR;EVANS
+364,Statutory Charter Reform Remedy Under New Jersey Law: How Ci,review,,2,1,8,3,0.38,0,0,0,,yes,
+365,Complete 365-Record Master Synthesis (Phase 11 Exhaustive Ac,full,,2,1,16,4,0.25,3,1,0,yes,yes,BOC;ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+366,Track 1 ($9.8M Tucci Buyout & Surplus Equipment Audit) — Res,review,,2,2,11,6,0.55,7,6,6,yes,,BOC;TUCCI
+367,Track 1 ($9.8M Tucci Buyout Audit) — Parcel & Tax Assessment,review,,2,2,16,5,0.31,6,5,5,,,BOC
+368,"Track 1 ($9.8M Tucci Buyout Audit) — Sept 28, 2026 Township ",light,,2,2,10,7,0.70,0,0,0,,,BOC;BOE;EVANS;ONE_NUTLEY;PETRACCO;SCARPELLI
+369,Track 1 (School & Municipal Capital Ordinances) — Bond Ordin,light,,2,2,11,8,0.73,1,1,1,,,BOC;BOE;EVANS
+370,Track 1 (Town Hall Capital Stacking) — Ordinance No. 3599 (I,review,,2,2,15,10,0.67,5,5,5,,,BOC;EVANS;TUCCI
+371,Track 1 (Parks Capital Appropriations) — Ordinance No. 3593 ,review,,2,2,11,6,0.55,2,2,2,,,BOC;EVANS;TUCCI
+372,Track 1 (General Debt & Salary Ordinances) — Bond Ordinance ,review,,2,2,10,5,0.50,4,4,4,,,BOC;EVANS
+373,Track 1 (Planning Board Roll-Call Forensics on 777–789 Bloom,review,,2,1,8,3,0.38,0,0,0,yes,,KELLY;PLANNING_BOARD
+374,Track 2 (NJELEC & No-Bid Vendor Escalation Audit) — Millenni,review,,2,2,16,10,0.62,0,0,0,,,EVANS;MILLENNIUM;SCARPELLI
+375,Track 2 (No-Bid Vendor Audit) — Denise D. Cafone's Private C,review,,2,1,14,6,0.43,5,5,2,yes,,EVANS
+376,Track 2 (No-Bid Redevelopment Financial Consultants) — The B,review,,2,2,6,4,0.67,7,7,0,,,BANKER_GROUP;BOC;EVANS
+377,Track 2 (No-Bid Finance & Accounting Consultants) — Deyanira,review,,2,2,6,3,0.50,0,0,0,,,BOC;EVANS
+378,Track 2 (No-Bid Traffic & Environmental Consultants) — Klein,review,,2,2,11,7,0.64,18,18,12,,,KELLY;TUCCI;VIRIDIAN
+379,Track 2 (National Cooperative & Trade Vendor Contracts) — Mu,review,,2,2,13,10,0.77,6,5,2,,,ESSEX;EVANS;TUCCI
+380,Track 2 (Municipal Services Agreements Under N.J.S.A. 40:67-,review,,2,2,9,3,0.33,10,10,5,,,BOC;STREET_LIGHTING
+381,Track 3 (Cedar Grove Cross-Municipality Audit) — Commissione,full,,2,0,9,0,0.00,0,0,0,yes,,TUCCI
+382,"Track 3 (Cedar Grove Litigation Audit) — June 22, 2026 Cedar",review,,2,1,8,3,0.38,0,0,0,yes,,ESSEX;POLICE;TUCCI
+383,Track 3 (Cedar Grove / Essex County / Port Authority Nexus) ,review,,2,2,13,6,0.46,5,5,0,yes,,BOC;ESSEX;OTOOLE;TUCCI
+384,Track 3 (PVSC Official Agendas & Leadership Transition Audit,review,,2,2,9,6,0.67,0,0,0,yes,,BOC;KELLY;PVSC
+385,Track 3 (Belleville / Nutley Political Lineage) — Former Bel,full,,2,1,10,0,0.00,0,0,0,,,DEPT_PS;PETRACCO;POLICE
+386,Track 3 (Four-Firm Township/BOE Legal Overlap) — Appellate D,full,,2,1,9,1,0.11,0,0,0,,,BOC;BOE;OTOOLE
+387,Track 4 (ON3 Data Center & Prism Settlement Bombshell) — Sep,review,,2,2,8,4,0.50,0,0,0,,,BOC
+388,Track 4 (ON3 PILOT Forensics) — Ordinance No. 3600 (75319928,review,,2,2,7,4,0.57,1,1,1,,,BOC;EVANS
+389,Track 4 (ON3 PILOT Transfers & Escrow Refunds) — Ordinance 3,light,,2,2,8,6,0.75,6,6,0,,,BOC;EVANS
+390,Track 4 (ON3 PILOT & RAB Origin Architecture) — Ordinances N,review,,2,2,6,4,0.67,0,0,0,,,BOC;EVANS
+391,Track 4 (State Corporate Tax Subsidies Layered on Top of Nut,review,,2,2,11,6,0.55,0,0,0,,,BOC
+392,Track 4 (536–544 Washington Ave Speculative Warehouse Forens,review,,2,2,8,5,0.62,0,0,0,,,PLANNING_BOARD
+393,"Track 4 (April 14, 2021 Planning Board Confrontation, 8840.p",review,,2,2,8,3,0.38,0,0,0,,,PLANNING_BOARD
+394,Track 5 (Superior Court & Appellate Litigation Audit) — Jean,full,,2,0,8,0,0.00,0,0,0,,,BOE;ESSEX
+395,Track 5 (OPRA & Press Transparency Litigation Audit) — North,full,,2,0,8,0,0.00,0,0,0,,,ESSEX;POLICE
+396,Track 5 (Zoning Board Judicial Rebuke Audit) — Erik R. Hess ,full,,2,1,8,0,0.00,0,0,0,,,ZBA
+397,Track 5 (Police Civil Rights & Tort Litigation Audit) — Davi,full,,2,0,8,0,0.00,0,0,0,,,POLICE
+398,Track 5 (Historical Walsh Act Police Abuse Litigation) — Fra,full,,2,1,8,1,0.12,0,0,0,,yes,DEPT_PS;POLICE
+399,Track 5 (ON3 Environmental Contamination Class Action & Thir,full,,2,1,9,0,0.00,0,0,0,,,
+400,Track 5 (Costly Courtroom Defeats Against Prism Capital Part,full,,2,2,8,1,0.12,0,0,0,,yes,BOC
+401,Track 6 (Citizen Action & OPRA Request Playbook #1) — Target,full,,2,1,14,4,0.29,4,3,0,,,
+402,Track 6 (Citizen Action & OPRA Request Playbook #2) — Target,full,,2,2,11,3,0.27,6,5,0,yes,,TUCCI
+403,Track 6 (Citizen Action & OPRA Request Playbook #3) — Target,full,,2,2,8,1,0.12,0,0,0,,,BOC;TWP_ATTORNEY
+404,Track 6 (Citizen Action & OPRA Request Playbook #4) — Target,full,,2,1,9,2,0.22,0,0,0,,,BOE;ONE_NUTLEY;OTOOLE
+405,Track 6 (Citizen Action & OPRA Request Playbook #5) — Target,review,,2,1,22,9,0.41,13,13,0,,,
+406,Track 6 (State Ethics & Oversight Referral #1) — Local Finan,full,,2,1,12,2,0.17,3,3,0,yes,yes,PLANNING_BOARD
+407,Track 6 (State Fiscal & Audit Referral #2) — NJ Office of th,full,,2,2,13,2,0.15,1,1,0,yes,,
+408,Track 6 (Campaign Finance & 90-Day Rule Referral #3) — NJELE,review,,2,2,8,3,0.38,0,0,0,,,
+409,Track 6 (Faulkner Act Charter Reform Playbook — Step 1) — Pl,review,,2,2,8,3,0.38,0,0,0,,,
+410,Track 6 (Faulkner Act Charter Reform Playbook — Step 2) — Di,full,,2,1,8,1,0.12,0,0,0,,,
+411,Track 6 (Faulkner Act Charter Reform Playbook — Step 3) — St,review,,2,2,8,3,0.38,0,0,0,,yes,
+412,Track 6 (Walsh Act Immediate Ordinance Referendum & Initiati,full,,2,1,8,0,0.00,0,0,0,,,
+413,Track 6 (Electoral Math & Turnout Strategy for Breaking the ,full,,2,1,8,0,0.00,0,0,0,,yes,BOC;ESSEX;EVANS;KELLY
+414,"Track 6 (Master Financial Ledger of Questioned, Insider, No-",full,,2,1,22,6,0.27,11,11,0,yes,yes,
+415,Complete 415-Record Master Synthesis (Phase 12 Tracks 1–6 Ex,full,,2,1,13,3,0.23,3,3,1,yes,,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+416,Developer LLC & Municipal Buyout Interlock (Diamond Springs ,full,,2,0,14,4,0.29,9,9,0,yes,,BOC;PLANNING_BOARD
+417,"Board of Education, DPW & Nonprofit Triple Interlock",review,,2,2,9,3,0.33,0,0,0,,,BOE;DEPT_PW;SCARPELLI
+418,"Multi-Department, Multi-Board & Multi-Nonprofit Nexus",full,,2,2,12,3,0.25,0,0,0,yes,,IT;KELLY;SCARPELLI;TUCCI
+419,"No-Bid Municipal Architect, Private Developer Architect & No",review,,2,1,9,4,0.44,4,4,0,yes,,DASSA;FAMILY_SERVICE;TUCCI
+420,"Chamber of Commerce, Zoning Board & Police Command Family Tr",review,,2,2,8,3,0.38,0,0,0,yes,,BOC;PETRACCO;POLICE;ZBA
+421,Chamber of Commerce & DPW Commissioner's Office Spousal Inte,light,,2,2,8,6,0.75,0,0,0,,,DEPT_PW;GREENUTLEY;SCARPELLI
+422,"Chamber of Commerce, Municipal Court & Zoning Bar Triple Int",review,,2,2,8,3,0.38,0,0,0,,,COURT;PETRACCO;PUBLIC_DEFENDER;ZBA
+423,Chamber of Commerce & Nutley Family Service Bureau Dual Boar,light,,2,2,7,6,0.86,0,0,0,yes,,FAMILY_SERVICE
+424,"Rent Leveling Board, Board of Education & NFSB Triple Interl",review,,2,2,4,2,0.50,0,0,0,yes,,BOC;BOE;FAMILY_SERVICE;RENT_BOARD;SCARPELLI
+425,"Planning Board, Shade Tree Committee & NFSB Spousal Interloc",review,,2,2,7,3,0.43,0,0,0,yes,,FAMILY_SERVICE;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
+426,Police Detective Bureau & Nutley Family Service Bureau Presi,review,,2,2,7,3,0.43,0,0,0,yes,,DEPT_PS;FAMILY_SERVICE;PETRACCO;POLICE
+427,Board of Education & Nutley Family Service Bureau Interlock,review,,2,1,3,1,0.33,0,0,0,yes,,BOE;FAMILY_SERVICE
+428,Nutley Family Service Bureau & Nutley Hall of Fame Interlock,review,,2,2,8,5,0.62,0,0,0,yes,,FAMILY_SERVICE
+429,NFSB Board & Local Real Estate Developer / Contractor Interl,light,,2,2,8,6,0.75,0,0,0,yes,,FAMILY_SERVICE
+430,"Kucinski Family Triad Across BOE, Planning Board, NEF, UNICO",full,,2,2,8,1,0.12,0,0,0,yes,,BOE;FIRE;KELLY;PLANNING_BOARD
+431,Library Board of Trustees & Nutley Educational Foundation In,review,,2,2,6,3,0.50,0,0,0,,,BOC;LIBRARY_BOARD
+432,"Nutley Rotary Club, Nutley Educational Foundation & Scarpell",review,,2,2,7,4,0.57,0,0,0,yes,,
+433,Nutley Historical Society & Nutley Educational Foundation Du,light,,2,2,5,5,1.00,0,0,0,,,
+434,"Library Board, NIAA & Greater Nutley Cancer Foundation Triad",review,,2,2,10,5,0.50,2,2,0,,,LIBRARY_BOARD;TUCCI
+435,Parks & Recreation Staff & Greater Nutley Cancer Foundation ,review,,2,1,5,3,0.60,0,0,0,,,TUCCI
+436,"Planning Board, Board of Education & Nutley UNICO Triple Int",full,,2,1,8,2,0.25,0,0,0,yes,,BOE;KELLY;PLANNING_BOARD
+437,DPW Road Supervisor & Nutley UNICO Treasury Interlock,light,,2,2,7,5,0.71,0,0,0,,,DEPT_PW;PLANNING_BOARD;SCARPELLI
+438,Planning Board & Nutley UNICO Family Interlock (Arcuti Netwo,full,,2,1,8,1,0.12,0,0,0,yes,,KELLY;PLANNING_BOARD
+439,"Board of Education, Nutley UNICO Presidency & Nutley Rotary ",review,,2,2,7,3,0.43,0,0,0,,,BOE
+440,Zoning Board to Board of Education Rotating Door & Tangorra ,review,,2,1,6,2,0.33,0,0,0,yes,,BOC;BOE;PLANNING_BOARD;ZBA
+441,Tolve Family Dual Seating on the Nutley Zoning Board of Adju,review,,2,1,6,2,0.33,0,0,0,yes,,BOC;ZBA
+442,"Library Board, Hall of Fame Committee, Music Boosters & Loca",full,,2,2,9,2,0.22,0,0,0,yes,,BOC;LIBRARY_BOARD
+443,Hospitality & Political Venue Owners Inducted into Nutley Ha,review,,2,1,8,5,0.62,0,0,0,,,
+444,Major Real Estate/Auto Developer & Nutley UNICO / Hall of Fa,review,,2,1,8,3,0.38,0,0,0,,,
+445,"Historical Society Historian, Hall of Fame Inductee & Gabrie",light,,2,2,7,6,0.86,0,0,0,,,
+446,Shade Tree Committee & Local Funeral Home Owner Interlock,full,,2,2,7,1,0.14,0,0,0,yes,,PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
+447,Shade Tree Committee & Columbus Day Parade Honoree Family In,full,,2,1,7,2,0.29,0,0,0,yes,,SHADE_TREE_COMMITTEE;TUCCI
+448,Zoning Board of Adjustment & Historic Restoration Trust / Ki,light,,2,2,7,5,0.71,0,0,0,yes,,BOC;ZBA
+449,"Zoning Board of Adjustment, Mortgage Lending & Contracting F",review,,2,2,7,3,0.43,0,0,0,yes,,BOC;ZBA
+450,"Rent Leveling Board, Nutley Rotary Presidency & Orechio Chie",review,,2,2,8,5,0.62,0,0,0,yes,yes,BOC;RENT_BOARD
+451,Nutley Rotary Club Executive Board & Hall of Fame Interlock ,light,,2,2,8,6,0.75,0,0,0,,,
+452,"Chamber of Commerce, Public Affairs & Local Restaurant Inter",review,,2,2,7,3,0.43,0,0,0,,,DEPT_PAH;KELLY
+453,One Nutley Shared-Services Committee & 777 Bloomfield Ave Ea,full,,2,1,10,1,0.10,0,0,0,yes,,BOC;BOE;KELLY;ONE_NUTLEY
+454,Ciccolini Brothers Downtown Redevelopment Agreement & Scarpe,full,,2,2,7,2,0.29,0,0,0,,,BOC;KELLY;SCARPELLI;TWP_ATTORNEY
+455,Commissioner Mauro G. Tucci's 11-Organization Civic & Insura,light,,2,2,9,7,0.78,0,0,0,,yes,BOC;ESSEX;JIF;TUCCI
+456,Commissioner Dr. Joseph P. Scarpelli's County Mental Health ,review,,2,1,9,6,0.67,0,0,0,,,ESSEX;SCARPELLI
+457,Library Board President & Statewide Library / Bar Associatio,review,,2,2,8,5,0.62,0,0,0,,,BOC;LIBRARY_BOARD
+458,Nutley-Belleville Columbus Day Parade Committee & Town Hall ,full,,2,0,8,0,0.00,0,0,0,,,BOC;COURT;POLICE;PUBLIC_DEFENDER
+459,Board of Education & Nutley UNICO Family Interlock (Balsamo ,review,,2,2,8,5,0.62,0,0,0,yes,,BOE
+460,Youngest BOE Trustee & Essex County Young Democrats / Inside,review,,2,2,5,3,0.60,0,0,0,,,BOE;ESSEX
+461,"Nutley Educational Foundation, UNICO & Local Catering / Flor",light,,2,1,11,9,0.82,0,0,0,,,
+462,Historic Restoration Trust of Nutley (Kingsland Manor) & Van,light,,2,2,10,9,0.90,2,2,2,,,DEPT_PPP;TUCCI
+463,Nutley Historical Society Executive Board & Former Code Enfo,light,,2,2,8,8,1.00,0,0,0,yes,,CODE_ENFORCEMENT
+464,Rent Leveling Board Full Voting Roster & Landlord/Tenant Enf,light,,2,2,8,8,1.00,0,0,0,yes,,BOC;RENT_BOARD
+465,Chamber of Commerce Executive Board Local Business Owners (Z,light,,2,2,8,8,1.00,0,0,0,yes,,PUBLIC_DEFENDER
+466,Nutley Senior Citizens Housing Corp ($3.19M HUD Nonprofit) 1,full,,2,0,11,0,0.00,0,0,0,yes,,GREENUTLEY;POLICE;PUBLIC_DEFENDER;RENT_BOARD
+467,"Senior Housing Presidency, Franklin Bank, Economic Developme",review,,2,1,9,4,0.44,0,0,0,,,BOC
+468,Rent Leveling Board & Senior Citizens Housing Corp. Dual Int,full,,2,1,9,1,0.11,0,0,0,,,BOC;RENT_BOARD
+469,"Public Library Director, Hall of Fame Co-Administrator & Sen",full,,2,0,9,0,0.00,0,0,0,,,LIBRARY_BOARD
+470,"Health Dept / Greenutley Coordinator, Senior Housing Trustee",review,,2,1,10,4,0.40,3,3,0,yes,,GREENUTLEY;HEALTH;KELLY
+471,"Four-Board Civic & Nonprofit Power Broker (Rotary, NEF, Seni",full,,2,1,8,2,0.25,0,0,0,,yes,
+472,Real Estate Broker Leading Three Nonprofit Boards + Hall of ,review,,2,2,9,3,0.33,0,0,0,yes,,FAMILY_SERVICE
+473,Planning Board Chair's Wife Is a Salaried Nutley BOE Teacher,light,,2,2,8,6,0.75,0,0,0,yes,,BOE;FAMILY_SERVICE;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
+474,Commissioner Thomas J. Evans's Family Ties to Zoning Board C,full,,2,2,8,2,0.25,0,0,0,yes,,BOC;DEPT_RF;EVANS;ZBA
+475,"Historic Preservation Committee, Historical Society & Van Ri",light,,2,2,8,6,0.75,0,0,0,yes,,BOC;CODE_ENFORCEMENT;HPC
+476,Historic Preservation Committee to Board of Education & NFSB,light,,2,2,8,7,0.88,0,0,0,yes,,BOC;BOE;FAMILY_SERVICE;HPC
+477,"Van Riper House, Historical Society, NFSB & Friends of Libra",light,,2,2,8,7,0.88,0,0,0,yes,,FAMILY_SERVICE
+478,"Friends of the Nutley Public Library, Kingsland Manor, Histo",review,,2,2,8,5,0.62,0,0,0,,,
+479,"Greenutley (Go Green Committee), Chamber of Commerce, Kingsl",review,,2,2,8,5,0.62,0,0,0,yes,,DEPT_PW;GREENUTLEY;SCARPELLI
+480,"Proponent Federal Credit Union's $50,000 Grant Loop Across 8",light,,2,2,10,8,0.80,0,0,0,yes,,FAMILY_SERVICE
+481,2012 Nutley BOE Roll Call Proving the BOE-to-UNICO / DPW / R,review,,2,1,8,3,0.38,0,0,0,,,BOE;RENT_BOARD
+482,Piro Dynasty Expansion: Nutley High School Athletic Director,review,,2,2,10,4,0.40,4,4,2,yes,,BOE;DEPT_PPP;POLICE;TUCCI;TWP_ATTORNEY
+483,Nutley Volunteer Emergency & Rescue Squad (NVERS) Board & Co,light,,2,2,9,7,0.78,0,0,0,,,DEPT_PS;PETRACCO;RESCUE_SQUAD
+484,"Nutley PBA Local #33, PBA Civic Association & FMBA Local #44",full,,2,1,12,2,0.17,0,0,0,yes,,FIRE;PETRACCO;POLICE
+485,"Gaccione & Melillo Family Interlock Across Police Records, D",review,,2,2,8,5,0.62,0,0,0,yes,,DEPT_PW;PETRACCO;POLICE;SCARPELLI;TUCCI
+486,"Nutley Third Half Club, Nutley UNICO & Commissioner Tucci's ",review,,2,2,5,3,0.60,0,0,0,,,TUCCI
+487,"Nutley Elks Lodge #1290, Youth Sports Boosters & Commissione",light,,2,2,8,8,1.00,0,0,0,yes,,SHADE_TREE_COMMITTEE;TUCCI
+488,"Nutley Little Theatre Board, Elks Leadership & Proponent Gra",review,,2,2,9,4,0.44,0,0,0,,yes,
+489,"Nutley Thriving Survivors, Inc. (Breast Cancer Nonprofit) & ",review,,2,1,8,3,0.38,0,0,0,,,
+490,Nutley Family Service Bureau Executive Committee & Local Sma,light,,2,2,8,7,0.88,0,0,0,yes,,FAMILY_SERVICE;PLANNING_BOARD;RENT_BOARD
+491,NFSB Board & Regional Chamber / Banking / Legal Interlocks (,light,,2,2,8,7,0.88,0,0,0,yes,,FAMILY_SERVICE
+492,Nutley Cultural Inclusion and Diversity Council (NCIDC) Unde,light,,2,2,4,3,0.75,0,0,0,,,BOC;DEPT_PAH;KELLY;NCIDC;VETERANS_BUREAU
+493,"Nutley AMVETS Post #30, Nutley Community Garden & Frankie Tu",review,,2,2,8,3,0.38,0,0,0,yes,,FAMILY_SERVICE;GREENUTLEY;HEALTH
+494,Planning Board Approval Where Developer's Attorney Refused t,full,,2,1,8,1,0.12,0,0,0,,,KELLY;PLANNING_BOARD
+495,Diamond Springs 82-Unit Redevelopment Completion vs. Stalled,full,,2,1,9,1,0.11,2,2,0,yes,,BOC;PLANNING_BOARD
+496,Township Purchase & Demolition of Collapsed Ciccolini Brothe,review,,2,2,8,4,0.50,0,0,0,yes,,BOC
+497,"PB Nutcliff Master, LLC (Prism Capital Partners) & Sills Cum",full,,2,0,7,0,0.00,0,0,0,,,BOC;PLANNING_BOARD
+498,Roche Innovation Center Redevelopment Plan (Ord. #3590) & Re,review,,2,2,9,4,0.44,1,1,1,,,BOC;KELLY
+499,Planning Board Acoustical & Exhaust Fan Stipulations on Augu,full,,2,1,8,1,0.12,0,0,0,,,PLANNING_BOARD;SCARPELLI
+500,Pennoni Engineer Dipti Raja & Planning Board HOA / Runoff Re,review,,2,1,6,3,0.50,0,0,0,,,PENNONI;PLANNING_BOARD;SCARPELLI
+501,Township Engineer Todd Hay & Planner Paul Ricci's Warnings o,full,,2,1,7,0,0.00,0,0,0,,,PENNONI;ZBA
+502,"June 17, 2026 & Nov 12, 2025 Planning Board Multi-Family / M",full,,2,2,9,1,0.11,0,0,0,yes,,KELLY;PLANNING_BOARD;SCARPELLI
+503,Nutley Music Boosters Executive Board & Costa / Ritacco / Fr,light,,2,2,8,8,1.00,0,0,0,yes,,
+504,Nutley High School Boys Soccer & Raider Coaching / Rotary Co,light,,2,2,8,6,0.75,0,0,0,yes,,BOE
+505,"Former Assemblyman, Deputy Fire Chief, Town Construction Off",full,,2,2,8,2,0.25,0,0,0,,yes,BOE;CODE_ENFORCEMENT;FIRE
+506,"DPW Road, Sewer & Water Supervisory Roster Under Commissione",light,,2,2,9,8,0.89,0,0,0,yes,,DEPT_PW;PLANNING_BOARD;SCARPELLI
+507,Parks Staffer Sandra 'Sam' Carella's Dual Role Across Public,full,,2,1,4,1,0.25,0,0,0,,,DEPT_PPP;DEPT_PS;PETRACCO;TUCCI
+508,Tax Collector's Office & Former BOE President Moscaritola Fa,review,,2,2,6,3,0.50,0,0,0,yes,,BOE;COLLECTOR;DEPT_RF;EVANS
+509,Former Nutley Senior Citizens Housing Corp. President & Fede,review,,2,1,8,3,0.38,0,0,0,,,
+510,Nutley Historical Society Specialized Historians & Board Dir,light,,2,2,8,8,1.00,0,0,0,,,
+511,Nutley Educational Foundation (NEF) Ex-Officio School Admini,review,,2,1,8,4,0.50,0,0,0,,,BOE
+512,Nutley Board of Education Remaining Elected Trustees (D'Elia,review,,2,1,8,5,0.62,0,0,0,,,BOE
+513,Italian Tribune Publisher Buddy Fortunato & Nutley UNICO / C,review,,2,1,8,3,0.38,0,0,0,yes,,BOC;BOE
+514,"Master Matrix of 22 Interlocking Municipal Boards, Nonprofit",full,,2,1,8,0,0.00,0,0,0,yes,yes,FAMILY_SERVICE
+515,Complete 515-Record Master Synthesis (Phase 14 Exhaustive Ed,full,,2,1,8,0,0.00,0,0,0,yes,,ESSEX;POLICE;PUBLIC_DEFENDER
+516,Parcel & Block 3100 Redevelopment Chain — DMR Investigation ,full,,2,2,12,3,0.25,4,0,0,yes,,BOC;PLANNING_BOARD
+517,Parcel & Block 3100 Redevelopment Chain — Block 3100 RFEI (J,review,,2,2,8,5,0.62,0,0,0,,,BOC
+518,Parcel & Block 3100 Redevelopment Chain — Banker Group LLC C,light,,2,2,7,5,0.71,4,4,4,,,BOC
+519,Parcel & Block 3100 Redevelopment Chain — ORO NJ LLC Conditi,review,,2,2,5,3,0.60,0,0,0,,,BOC
+520,Parcel & Block 3100 Redevelopment Chain — 479 Franklin Ave &,full,,2,1,6,1,0.17,0,0,0,,,
+521,Commercial Property Tax Refunds & Adjustments — 420 Franklin,review,,2,1,11,7,0.64,0,0,0,,,EVANS
+522,ON3 Parcel & PILOT Architecture — Phase 1 Medical School & K,review,,2,2,3,2,0.67,0,0,0,,,BOC;EVANS
+523,ON3 Parcel & PILOT Architecture — Block 201 Lot 1 & Block 30,full,,2,2,4,1,0.25,4,0,0,,,BOC;EVANS
+524,ON3 Data Center Overlay Zones — Roche Southside Kingsland St,review,,2,2,7,4,0.57,2,2,2,,,BOC;KELLY
+525,ON3 Data Center Overlay Zones — Roche Innovation Center Plan,review,,2,2,6,3,0.50,2,2,2,,,BOC;KELLY
+526,ON3 Residential Reversal — Roche Townhome (Windsor Place) Re,review,,2,2,7,4,0.57,4,4,4,,,BOC;KELLY
+527,NJDCA / DLGS Municipal Financial Disclosures — 2026 Adopted ,light,,2,2,10,7,0.70,0,0,0,,,EVANS
+528,NJDCA / DLGS Municipal Financial Disclosures — 2024 & 2025 A,full,,2,2,9,2,0.22,0,0,0,,,EVANS
+529,NJDCA / DLGS Debt & Audit Oversight — 2024 & 2025 Annual Deb,review,,2,2,6,2,0.33,1,1,1,,,EVANS
+530,NJELEC Statewide Contractor Contribution Surge Post-P.L. 202,review,,2,2,11,6,0.55,2,2,0,,,
+531,Core Connection Map Node 1 — Municipal Leadership: The Walsh,review,,2,1,9,3,0.33,2,2,1,,yes,
+532,"Core Connection Map Node 2 — State, County & Regional Overla",review,,2,1,10,4,0.40,0,0,0,yes,,ESSEX;PVSC
+533,"Core Connection Map Node 3 — Commercial Zones, Parcels & Pri",full,,2,0,18,7,0.39,2,2,0,,,
+534,"Core Connection Map Node 4 — Political Donors, Lobbyists & N",full,,2,2,10,1,0.10,3,3,0,,,
+535,Core Connection Map Node 5 — Captured Land-Use Boards & 22 I,full,,2,1,6,0,0.00,0,0,0,yes,yes,PLANNING_BOARD;RENT_BOARD
+536,Structural Power Dynamic #1 — The Walsh Act 5-Silo 'Cross-Pl,full,,2,0,8,0,0.00,0,0,0,yes,yes,POLICE
+537,Structural Power Dynamic #2 — The 'Zero-School-Share PILOT &,review,,2,1,15,5,0.33,3,3,0,,yes,EVANS;TUCCI
+538,Structural Power Dynamic #3 — The 'Regional Payroll Anchor &,full,,2,2,11,1,0.09,3,3,0,yes,yes,ESSEX
+539,Parcel-to-Vendor Link — Dassa-Haines Architectural Group's D,review,,2,1,16,7,0.44,2,2,0,,,DASSA;PLANNING_BOARD;TUCCI
+540,Parcel-to-Vendor Link — DMR Architects & FAR Planning's Dual,full,,2,2,13,2,0.15,2,2,0,,,EVANS;KELLY;TUCCI
+541,Parcel-to-Partner Link — Robert Grogan & John Canella's Dual,full,,2,0,11,4,0.36,5,5,0,yes,,BOC;PLANNING_BOARD
+542,Parcel-to-Employee Link — 125 Kenzel Ave (Gabriele Roofing &,full,,2,0,14,3,0.21,8,8,3,,,CODE_ENFORCEMENT;EVANS;TUCCI
+543,Parcel-to-Nonprofit & Legal Hub — 609 Franklin Ave (Garruto ,full,,2,1,7,2,0.29,0,0,0,,,BOC;COURT;KELLY;PUBLIC_DEFENDER
+544,"Parcel-to-Senior Housing Hub — 176, 180 & 190 Park Ave (Nutl",full,,2,0,12,1,0.08,2,2,0,,,ESSEX;EVANS
+545,"Parcel-to-Preschool Expansion — Sept 28, 2026 'One Nutley' P",review,,2,1,10,6,0.60,2,2,0,yes,,BOC;EVANS;KELLY
+546,"ON3 Data Center Public Backlash — Sept 25, 2026 'Board of Co",review,,2,2,9,3,0.33,2,2,0,,,BOC;KELLY
+547,"ON3 Corporate Anchor — Reckitt 145,000-Sq-Ft R&D Facility An",review,,2,2,9,4,0.44,2,2,0,,,EVANS;KELLY
+548,NJDCA / DLGS Local Finance Board Certification Mandate — N.J,review,,2,1,9,4,0.44,1,1,0,,yes,BOC;EVANS
+549,Complete Mermaid.js Flowchart Architecture (`graph TD`) — 5-,full,,2,1,9,1,0.11,1,1,0,yes,,
+550,Complete 550-Record Master Synthesis (Phase 15 Exhaustive Ed,full,,2,2,10,1,0.10,0,0,0,yes,yes,BOC

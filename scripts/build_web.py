@@ -103,6 +103,7 @@ class Resolver:
             if r["kind"] == "resolution":
                 self.acts.setdefault(r["number"], r)
         self.used = set()
+        self.payments = [r for r in csv.DictReader(open(os.path.join(repo, "research", "payments.csv"))) if r["amount"]]
 
     def phrase(self, url, needle, before=40, after=140, page=None):
         texts = [self.docs.pages(url)[page - 1]] if page else [self.docs.text(url)]
@@ -149,6 +150,25 @@ class Resolver:
                 raise SystemExit(f"title of {spec[1]} not found in {url}")
             who = f" ({r['sponsor']})" if r["sponsor"] else ""
             return {"url": url, "quote": clean(f"No. {spec[1]}{who}: {r['title']}")[:300], "date": r["meeting_date"], "doc": f"Res. {spec[1]}"}
+        if kind == "bill":                          # ("bill", payee regex) — totals from research/payments.csv
+            rx = re.compile(spec[1], re.I)
+            lines = [r for r in self.payments if rx.search(r["vendor"])]
+            if not lines:
+                raise SystemExit(f"no bill-list lines for {spec[1]}")
+            total = sum(float(r["amount"]) for r in lines)
+            first, last = min(r["meeting_date"] for r in lines), max(r["meeting_date"] for r in lines)
+            for r in sorted(lines, key=lambda r: r["meeting_date"], reverse=True):
+                name = r["vendor"].split(",")[0].strip()
+                m = flex(name).search(self.docs.text(r["bill_list_url"])) if r["bill_list_url"] in self.docs.idx else None
+                if m:
+                    t = self.docs.text(r["bill_list_url"])
+                    q = window(t, m, 0, 90)
+                    q = re.split(r"\s\d{2}-\d{5}\s", q)[0]   # stop at the next line's PO number
+                    return {"url": r["bill_list_url"], "quote": clean(q), "date": r["meeting_date"],
+                            "doc": f"Bill list, {r['meeting_date']}", "total": total,
+                            "total_label": f"${total / 1e6:,.2f}M" if total >= 1e6 else f"${total:,.0f}",
+                            "span": f"{first[:4]}–{last[:4]}", "lines": len(lines)}
+            raise SystemExit(f"payee {spec[1]} not found in any cached bill list")
         raise SystemExit(f"unknown evidence kind {kind}")
 
 
@@ -431,7 +451,7 @@ NODES = [
       ev=[("tie", "T0138"), ("assign", "RF", "Tax Assessor")]),
     N("COLLECTOR", "Tax Collector's Office", "office", "RF", "DEPT_RF",
       "Bills and collects property taxes and PILOT payments.", head_title="Tax Collector", head_name="Rosemarie Berry",
-      appointed_by="Board of Commissioners (Res. 27-23, term to 2026)", budget=[(31, "Collection of Taxes:", 2)], grade="A", as_of="2026-10-17", records="37",
+      appointed_by="Board of Commissioners (Res. 27-23: term Jan 1, 2023 to Dec 31, 2026, during which she gains tenure)", budget=[(31, "Collection of Taxes:", 2)], grade="A", as_of="2026-10-17", records="37",
       ev=[("tie", "T0139"), ("assign", "RF", "Tax Collector")]),
     N("WATER_BILLING", "Water billing", "division", "RF", "DEPT_RF",
       "Bills residents for water and sewer use; part of Revenue & Finance although the utility itself sits in Public Works.",
@@ -491,11 +511,10 @@ NODES = [
     N("COURT", "Municipal Court", "court", "PS", "DEPT_PS",
       "Hears traffic, parking and minor criminal and ordinance cases.",
       head_title="Municipal Judge (Municipal Magistrate)", head_name="Alan J. Genitempo, JMC",
-      appointed_by="Board of Commissioners appoints the judge (Res. 61-22); the Court Administrator runs the office.",
+      appointed_by="Board of Commissioners: Res. 130-24 reappointed the judge for three years, May 21, 2024 to May 20, 2027 (first appointed by Res. 61-22, 2022). The Court Administrator runs the office.",
       budget=[(33, "Municipal Court:", 3)], grade="A", as_of="2026-10-17",
       ev=[("page", tp("municipal-court-contact-information"), "Alan J. Genitempo, JMC Municipal Magistrate", 0, 0),
-          ("assign", "PS", "Municipal Court Administrator"), ("tie", "T0129")],
-      notes="No reappointment resolution after the 2022 appointment (to finish an unexpired term) was found; the Township page still lists him."),
+          ("assign", "PS", "Municipal Court Administrator"), ("res", "130-24", "Alan J. Genitempo be reappointed Municipal Judge for the Township of Nutley for a three (3) year term effective May 21, 2024 through May 20, 2027")]),
     N("OEM", "Office of Emergency Management", "office", "PS", "DEPT_PS",
       "Emergency planning, the emergency operations center and volunteer emergency teams.", short="Emergency Mgmt.",
       budget=[(34, "Office of Emergency Management:", 2)], grade="A", as_of="2026-05-05",
@@ -710,7 +729,8 @@ NODES = [
     N("PVSC", "Passaic Valley Sewerage Commission", "outside_body", "OUTSIDE", "",
       "Regional sewer authority that treats Nutley's sewage; the water and sewer utility pays its annual charge.", short="Passaic Valley Sewerage Comm.",
       grade="A", as_of="2026-05-05", records="139;252;384",
-      ev=[("assign", "PW", "Passaic Valley Sewer Commission"), ("page", BUDGET_INTRO, "Passaic Valley Sewer Commission", 0, 40)]),
+      ev=[("assign", "PW", "Passaic Valley Sewer Commission"), ("page", BUDGET_INTRO, "Passaic Valley Sewer Commission", 0, 40),
+          ("bill", r"PASSAIC\s+VALLEY\s+SEW")]),
     N("JIF", "Suburban Metro Joint Insurance Fund", "outside_body", "OUTSIDE", "",
       "Insurance pool of 13 municipal bodies, Nutley among them; with the Municipal Excess Liability fund it covers the Township's liability and workers' compensation.",
       short="Suburban Metro JIF", grade="A", as_of="2025-06-03", records="455",
@@ -731,6 +751,20 @@ NODES = [
     N("NJ_AG", "NJ Attorney General's Office (Law & Public Safety)", "outside_body", "OUTSIDE", "",
       "Safe and Secure Communities grant for police, accepted Aug 18, 2026.", short="NJ Attorney General's Office",
       grade="A", as_of="2026-08-18", ev=[("act", "215-26")]),
+    N("NJDWSC", "North Jersey District Water Supply Commission", "outside_body", "OUTSIDE", "",
+      "Regional wholesale water supplier; the water utility buys water from it.", short="North Jersey Water Supply Comm.",
+      grade="A", as_of="2026-06-16", ev=[("bill", r"NORTH\s+JERSEY\s+DIST")]),
+    N("PVWC", "Passaic Valley Water Commission", "outside_body", "OUTSIDE", "",
+      "Regional water supplier paid by the water utility.", short="Passaic Valley Water Comm.",
+      grade="A", as_of="2026-10-06", ev=[("bill", r"PASSAIC\s+VALLEY\s+WATER")]),
+    N("ECUA", "Essex County Utilities Authority", "outside_body", "OUTSIDE", "",
+      "County authority that takes the Township's solid waste for disposal; paid from the Public Affairs section of the bill lists.", short="Essex County Utilities Authority",
+      grade="A", as_of="2026-08-18", ev=[("bill", r"ESSEX\s+(CTY\.?|COUNTY)\s+UTIL")]),
+    N("NJ_PENSIONS", "NJ Division of Pensions and Benefits", "outside_body", "OUTSIDE", "",
+      "State agency that runs the pension systems for Township employees (Police & Fire Retirement System, Public Employees' Retirement System) and the State Health Benefits Program.",
+      short="NJ Pensions & Benefits", grade="A", as_of="2026-10-06",
+      ev=[("bill", r"NJSHBP|STATE\s+HEALTH\s+BEN"), ("bill", r"POLICE\s*&\s*FIRE\s+RETIRE|PUBLIC\s+EMPLOYEES\s+RET")],
+      notes="Grouped as one body: the pension systems and the health-benefits program are all run by the Division."),
     N("MENTAL_HEALTH", "Community Mental Health Services of Belleville, Bloomfield & Nutley", "outside_body", "OUTSIDE", "",
       "Regional mental-health provider assigned to Public Affairs; the budget carries a $20,000 mental-health program contract.", short="Community Mental Health Services",
       grade="A", as_of="2025-12-02", ev=[("assign", "PAH", "Community Mental Health Services of Belleville")]),
@@ -757,7 +791,7 @@ LINKS = [
     ("EVANS", "ONE_NUTLEY", "leads", "led the committee", "", [("page", tp("news/post/23287/"), "Commissioner Tom Evans, moved to break that cycle, utilizing the established One Nutley Committee", 0, 60, "2026-09-28")]),
     ("EVANS", "HOUSING_LIAISON", "appoints", "sponsored appointment", "Res. 220-26", [("tie", "T0125")]),
     ("BOC", "CDBG", "appoints", "names representatives yearly", "Res. 355-25", [("act", "355-25")]),
-    ("BOC", "COURT", "appoints", "appoints the judge", "Res. 61-22", [("tie", "T0129")]),
+    ("BOC", "COURT", "appoints", "appoints the judge (term to May 2027)", "Res. 130-24", [("res", "130-24", "Alan J. Genitempo be reappointed Municipal Judge")]),
     ("PROSECUTOR", "COURT", "serves", "prosecutes cases", "", [("act", "22-26")]),
     ("PUBLIC_DEFENDER", "COURT", "serves", "defends cases", "", [("act", "23-26")]),
     ("PUBLIC_DEFENDER", "MAYOR_PORTFOLIO", "part_of", "assigned to the Mayor", "Res. 127-24", [("assign", "MAYOR", "Public Defender")]),
@@ -784,6 +818,15 @@ LINKS = [
     ("INSURANCE", "JIF", "member_of", "insured through the JIF", "Res. 123-24", [("assign", "PPP", "The Joint Insurance Fund")]),
     ("INSURANCE", "MEL", "member_of", "excess liability cover", "Res. 123-24", [("assign", "PPP", "The Municipal Excess Liability Fund")]),
     ("TUCCI", "JIF", "chairs", "chairman (official bio)", "", [("page", tp("commissioner-mauro-g-tucci"), "Joint Insurance Fund", 60, 120)]),
+    ("WATER_SEWER", "NJDWSC", "pays", "water purchases · {total} ({span})", "", [("bill", r"NORTH\s+JERSEY\s+DIST")]),
+    ("WATER_SEWER", "PVWC", "pays", "water purchases · {total} ({span})", "", [("bill", r"PASSAIC\s+VALLEY\s+WATER")]),
+    ("GARBAGE", "ECUA", "pays", "waste disposal · {total} ({span})", "", [("bill", r"ESSEX\s+(CTY\.?|COUNTY)\s+UTIL")]),
+    ("INSURANCE", "NJ_PENSIONS", "pays", "employee health plan · {total} ({span})", "", [("bill", r"NJSHBP|STATE\s+HEALTH\s+BEN")]),
+    ("DEPT_RF", "NJ_PENSIONS", "pays", "pension contributions · {total} ({span})", "", [("bill", r"POLICE\s*&\s*FIRE\s+RETIRE|PUBLIC\s+EMPLOYEES\s+RET")]),
+    ("INSURANCE", "JIF", "pays", "insurance pool · {total} ({span})", "", [("bill", r"SUBURBAN\s+METRO")]),
+    ("DEPT_RF", "ESSEX", "pays", "county taxes passed on · {total} ({span})", "", [("bill", r"^COUNTY\s+OF\s+ESSEX(,\s*NEW\s+JERSEY)?$")]),
+    ("DEPT_RF", "BOE", "pays", "school taxes passed on · {total} ({span})", "", [("bill", r"TREASURER\s+OF\s+SCHOOL")]),
+    ("DEPT_PAH", "LIBRARY_BOARD", "pays", "library funding · {total} ({span})", "", [("bill", r"NUTLEY\s+FREE\s+PUBLIC\s+LIB")]),
     ("NJDOT", "ROADS", "funds", "road grant · $422,179 (2025)", "", [("page", BUDGET_INTRO, "NJ DOT - Transportation Trust Fund", 0, 40)]),
     ("NJDEP", "PARKS", "funds", "playground grant · $403,000 (2025)", "", [("page", BUDGET_INTRO, "Father Glotzback Park Inclusive Playground", 0, 40)]),
     ("NJDEP", "RECYCLING", "funds", "recycling grants (2025)", "", [("page", BUDGET_INTRO, "Recycling Tonnage", 0, 30)]),
@@ -796,7 +839,6 @@ LINKS = [
 
 QUESTIONS = [
     "Deputy Mayor: the research files call Comm. Evans Deputy Mayor, but the 2026 agendas list him as Commissioner and no resolution naming a Deputy Mayor after May 2024 was found.",
-    "Municipal Judge: the latest appointment found is Res. 61-22, for an unexpired term; the Township page still lists the same judge in 2026.",
     "Historic Preservation Committee: not listed in any 2024 portfolio resolution; placed with the Mayor because the Mayor appoints its members and its budget line follows the Mayors Office section.",
     "Shade Tree Committee: every term on the Township roster is shown as expired on May 1, 2023, although the committee still reports to the Board each month.",
     "Thirteen committees and programs appear only in the May 2024 portfolio assignment, with no activity in the 2025–26 meeting files (for example the Veterans' Council, Care Committee and Citizens Advisory Group). They are drawn in grey italics.",
@@ -860,7 +902,9 @@ def build(repo, work):
         if src not in ids or dst not in ids:
             raise SystemExit(f"link {src}>{dst}: unknown node")
         e = rs.ev(specs[0])
-        links.append({"from": src, "to": dst, "type": typ, "label": label, "authority": auth, "evidence_url": e["url"], "quote": e["quote"], "grade": "A"})
+        if "{total}" in label:
+            label = label.format(total=e["total_label"], span=e["span"])
+        links.append({"from": src, "to": dst, "type": typ, "label": label, "authority": auth or e.get("doc", ""), "evidence_url": e["url"], "quote": e["quote"], "grade": "A"})
     meta = {
         "checked": CHECKED,
         "explorer_url": EXPLORER,
