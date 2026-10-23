@@ -435,12 +435,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 434,"Library Board, NIAA & Greater Nutley Cancer Foundation Triad",done,partly_verified,2,2,10,5,0.50,2,2,0,,,LIBRARY_BOARD;TUCCI
 435,Parks & Recreation Staff & Greater Nutley Cancer Foundation ,done,partly_verified,2,1,5,3,0.60,0,0,0,,,TUCCI
 436,"Planning Board, Board of Education & Nutley UNICO Triple Int",done,verified_with_corrections,2,1,8,2,0.25,0,0,0,yes,,BOE;KELLY;PLANNING_BOARD
-437,DPW Road Supervisor & Nutley UNICO Treasury Interlock,light,,2,2,7,5,0.71,0,0,0,,,DEPT_PW;PLANNING_BOARD;SCARPELLI
-438,Planning Board & Nutley UNICO Family Interlock (Arcuti Netwo,full,,2,1,8,1,0.12,0,0,0,yes,,KELLY;PLANNING_BOARD
-439,"Board of Education, Nutley UNICO Presidency & Nutley Rotary ",review,,2,2,7,3,0.43,0,0,0,,,BOE
-440,Zoning Board to Board of Education Rotating Door & Tangorra ,review,,2,1,6,2,0.33,0,0,0,yes,,BOC;BOE;PLANNING_BOARD;ZBA
-441,Tolve Family Dual Seating on the Nutley Zoning Board of Adju,review,,2,1,6,2,0.33,0,0,0,yes,,BOC;ZBA
-442,"Library Board, Hall of Fame Committee, Music Boosters & Loca",full,,2,2,9,2,0.22,0,0,0,yes,,BOC;LIBRARY_BOARD
+437,DPW Road Supervisor & Nutley UNICO Treasury Interlock,done,verified_with_corrections,2,2,7,5,0.71,0,0,0,,,DEPT_PW;PLANNING_BOARD;SCARPELLI
+438,Planning Board & Nutley UNICO Family Interlock (Arcuti Netwo,done,contradicted,2,1,8,1,0.12,0,0,0,yes,,KELLY;PLANNING_BOARD
+439,"Board of Education, Nutley UNICO Presidency & Nutley Rotary ",done,partly_verified,2,2,7,3,0.43,0,0,0,,,BOE
+440,Zoning Board to Board of Education Rotating Door & Tangorra ,done,partly_verified,2,1,6,2,0.33,0,0,0,yes,,BOC;BOE;PLANNING_BOARD;ZBA
+441,Tolve Family Dual Seating on the Nutley Zoning Board of Adju,done,verified_with_corrections,2,1,6,2,0.33,0,0,0,yes,,BOC;ZBA
+442,"Library Board, Hall of Fame Committee, Music Boosters & Loca",done,partly_verified,2,2,9,2,0.22,0,0,0,yes,,BOC;LIBRARY_BOARD
 443,Hospitality & Political Venue Owners Inducted into Nutley Ha,review,,2,1,8,5,0.62,0,0,0,,,
 444,Major Real Estate/Auto Developer & Nutley UNICO / Hall of Fa,review,,2,1,8,3,0.38,0,0,0,,,
 445,"Historical Society Historian, Hall of Fame Inductee & Gabrie",light,,2,2,7,6,0.86,0,0,0,,,
