@@ -459,12 +459,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 458,Nutley-Belleville Columbus Day Parade Committee & Town Hall ,done,unverified,2,0,8,0,0.00,0,0,0,,,BOC;COURT;POLICE;PUBLIC_DEFENDER
 459,Board of Education & Nutley UNICO Family Interlock (Balsamo ,done,partly_verified,2,2,8,5,0.62,0,0,0,yes,,BOE
 460,Youngest BOE Trustee & Essex County Young Democrats / Inside,done,partly_verified,2,2,5,3,0.60,0,0,0,,,BOE;ESSEX
-461,"Nutley Educational Foundation, UNICO & Local Catering / Flor",light,,2,1,11,9,0.82,0,0,0,,,
-462,Historic Restoration Trust of Nutley (Kingsland Manor) & Van,light,,2,2,10,9,0.90,2,2,2,,,DEPT_PPP;TUCCI
-463,Nutley Historical Society Executive Board & Former Code Enfo,light,,2,2,8,8,1.00,0,0,0,yes,,CODE_ENFORCEMENT
-464,Rent Leveling Board Full Voting Roster & Landlord/Tenant Enf,light,,2,2,8,8,1.00,0,0,0,yes,,BOC;RENT_BOARD
-465,Chamber of Commerce Executive Board Local Business Owners (Z,light,,2,2,8,8,1.00,0,0,0,yes,,PUBLIC_DEFENDER
-466,Nutley Senior Citizens Housing Corp ($3.19M HUD Nonprofit) 1,full,,2,0,11,0,0.00,0,0,0,yes,,GREENUTLEY;POLICE;PUBLIC_DEFENDER;RENT_BOARD
+461,"Nutley Educational Foundation, UNICO & Local Catering / Flor",done,partly_verified,2,1,11,9,0.82,0,0,0,,,
+462,Historic Restoration Trust of Nutley (Kingsland Manor) & Van,done,partly_verified,2,2,10,9,0.90,2,2,2,,,DEPT_PPP;TUCCI
+463,Nutley Historical Society Executive Board & Former Code Enfo,done,verified_with_corrections,2,2,8,8,1.00,0,0,0,yes,,CODE_ENFORCEMENT
+464,Rent Leveling Board Full Voting Roster & Landlord/Tenant Enf,done,verified_with_corrections,2,2,8,8,1.00,0,0,0,yes,,BOC;RENT_BOARD
+465,Chamber of Commerce Executive Board Local Business Owners (Z,done,verified_with_corrections,2,2,8,8,1.00,0,0,0,yes,,PUBLIC_DEFENDER
+466,Nutley Senior Citizens Housing Corp ($3.19M HUD Nonprofit) 1,done,verified_with_corrections,2,0,11,0,0.00,0,0,0,yes,,GREENUTLEY;POLICE;PUBLIC_DEFENDER;RENT_BOARD
 467,"Senior Housing Presidency, Franklin Bank, Economic Developme",review,,2,1,9,4,0.44,0,0,0,,,BOC
 468,Rent Leveling Board & Senior Citizens Housing Corp. Dual Int,full,,2,1,9,1,0.11,0,0,0,,,BOC;RENT_BOARD
 469,"Public Library Director, Hall of Fame Co-Administrator & Sen",full,,2,0,9,0,0.00,0,0,0,,,LIBRARY_BOARD
