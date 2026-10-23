@@ -246,7 +246,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 419,verified_with_corrections,B,7,3,1,0,1,2,,https://www.nutleyfamily.org/about-us/board-of-trustees/ https://www.nutleynj.org/meetingfiles/31212/minutes/3cea9e4d38c246a5a8723625819d77eb.pdf https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31534.pdf https://www.dassahaines.com/
 420,partly_verified,D,7,4,0,0,3,0,surname_only_kinship; rank_and_file_employee_named,https://nutleychamber.com/board/ https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16632.pdf https://www.nutleynj.org/police-department-directory https://projects.propublica.org/nonprofits/organizations/221483642
 421,partly_verified,D,4,2,0,0,2,0,rank_and_file_employee_named; surname_only_kinship,https://nutleychamber.com/board/ https://www.nutleynj.org/public-works-contact-information
-422,verified_with_corrections,B,6,1,2,0,3,0,,https://nutleychamber.com/board/ https://nutleychamber.com/contact/ https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1272.pdf
+422,verified_with_corrections,B,6,1,2,0,3,0,,https://projects.propublica.org/nonprofits/organizations/221483642 https://nutleychamber.com/contact/ https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1272.pdf
 423,verified,B,4,2,0,0,0,2,,https://nutleychamber.com/board/ https://www.nutleyfamily.org/about-us/board-of-trustees/
 424,partly_verified,B,5,2,1,0,2,0,,https://www.nutleynj.org/rent-leveling-board https://www.nutleyfamily.org/about-us/board-of-trustees/
 425,contradicted,C,7,2,1,1,2,1,spousal_link_not_directly_documented,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15914.pdf https://www.nutleynj.org/shade-tree-committee https://www.nutleyfamily.org/about-us/board-of-trustees/
@@ -273,3 +273,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 446,partly_verified,C,4,1,1,0,2,0,,https://www.nutleynj.org/shade-tree-committee https://www.nutleynj.org/planning-board
 447,contradicted,X,5,1,1,1,2,0,surname_only_kinship,https://www.nutleynj.org/shade-tree-committee https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1272.pdf https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf
 448,partly_verified,C,4,1,1,0,2,0,surname_only_kinship,https://www.nutleynj.org/zoning-board-of-adjustment https://www.kingslandmanornutley.org/board
+449,partly_verified,C,5,1,2,0,2,0,private_resident_family_detail,https://www.nutleynj.org/zoning-board-of-adjustment https://www.rate.com/loan-officers/marc-calicchio-78468
+450,partly_verified,D,6,3,0,0,3,0,surname_only_kinship,https://www.nutleynj.org/rent-leveling-board https://www.nutleyrotary.org/clubexecutives
+451,verified_with_corrections,B,6,3,0,0,2,1,surname_only_kinship,https://www.nutleyrotary.org/clubexecutives https://www.nutleynj.org/news/post/23275/
+452,verified_with_corrections,B,5,3,0,0,2,0,,https://projects.propublica.org/nonprofits/organizations/221483642 https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf
+453,partly_verified,B,6,3,2,0,1,0,,https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf https://www.nutleynj.org/news/post/22824/ https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+454,partly_verified,B,5,3,1,0,1,0,,https://www.nutleynj.org/news/post/17757/ https://www.nutleynj.org/news/post/22824/

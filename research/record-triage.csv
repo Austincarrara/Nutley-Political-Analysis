@@ -447,12 +447,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 446,Shade Tree Committee & Local Funeral Home Owner Interlock,done,partly_verified,2,2,7,1,0.14,0,0,0,yes,,PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
 447,Shade Tree Committee & Columbus Day Parade Honoree Family In,done,contradicted,2,1,7,2,0.29,0,0,0,yes,,SHADE_TREE_COMMITTEE;TUCCI
 448,Zoning Board of Adjustment & Historic Restoration Trust / Ki,done,partly_verified,2,2,7,5,0.71,0,0,0,yes,,BOC;ZBA
-449,"Zoning Board of Adjustment, Mortgage Lending & Contracting F",review,,2,2,7,3,0.43,0,0,0,yes,,BOC;ZBA
-450,"Rent Leveling Board, Nutley Rotary Presidency & Orechio Chie",review,,2,2,8,5,0.62,0,0,0,yes,yes,BOC;RENT_BOARD
-451,Nutley Rotary Club Executive Board & Hall of Fame Interlock ,light,,2,2,8,6,0.75,0,0,0,,,
-452,"Chamber of Commerce, Public Affairs & Local Restaurant Inter",review,,2,2,7,3,0.43,0,0,0,,,DEPT_PAH;KELLY
-453,One Nutley Shared-Services Committee & 777 Bloomfield Ave Ea,full,,2,1,10,1,0.10,0,0,0,yes,,BOC;BOE;KELLY;ONE_NUTLEY
-454,Ciccolini Brothers Downtown Redevelopment Agreement & Scarpe,full,,2,2,7,2,0.29,0,0,0,,,BOC;KELLY;SCARPELLI;TWP_ATTORNEY
+449,"Zoning Board of Adjustment, Mortgage Lending & Contracting F",done,partly_verified,2,2,7,3,0.43,0,0,0,yes,,BOC;ZBA
+450,"Rent Leveling Board, Nutley Rotary Presidency & Orechio Chie",done,partly_verified,2,2,8,5,0.62,0,0,0,yes,yes,BOC;RENT_BOARD
+451,Nutley Rotary Club Executive Board & Hall of Fame Interlock ,done,verified_with_corrections,2,2,8,6,0.75,0,0,0,,,
+452,"Chamber of Commerce, Public Affairs & Local Restaurant Inter",done,verified_with_corrections,2,2,7,3,0.43,0,0,0,,,DEPT_PAH;KELLY
+453,One Nutley Shared-Services Committee & 777 Bloomfield Ave Ea,done,partly_verified,2,1,10,1,0.10,0,0,0,yes,,BOC;BOE;KELLY;ONE_NUTLEY
+454,Ciccolini Brothers Downtown Redevelopment Agreement & Scarpe,done,partly_verified,2,2,7,2,0.29,0,0,0,,,BOC;KELLY;SCARPELLI;TWP_ATTORNEY
 455,Commissioner Mauro G. Tucci's 11-Organization Civic & Insura,light,,2,2,9,7,0.78,0,0,0,,yes,BOC;ECUA;ESSEX;JIF;TUCCI
 456,Commissioner Dr. Joseph P. Scarpelli's County Mental Health ,review,,2,1,9,6,0.67,0,0,0,,,ESSEX;SCARPELLI
 457,Library Board President & Statewide Library / Bar Associatio,review,,2,2,8,5,0.62,0,0,0,,,BOC;LIBRARY_BOARD
