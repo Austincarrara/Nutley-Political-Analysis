@@ -247,14 +247,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 246,Non-Fair-and-Open Electrical & Elevator Maintenance Contract,full,,2,2,9,1,0.11,0,0,0,,,BOC;SCARPELLI;TUCCI
 247,Diamond Spring Pool Club Redevelopment Area ($200k+ Consulti,full,,2,1,9,0,0.00,0,0,0,,,BOC;PLANNING_BOARD
 248,Washington Avenue / Nutley Park Redevelopment & Tax Abatemen,full,,2,1,7,1,0.14,0,0,0,yes,,BOC;EVANS;KELLY
-249,"2026 Municipal Debt Service Surge (+25.8% to $4,257,900) Dri",full,,2,1,16,3,0.19,3,3,0,yes,,BOC;EVANS;TUCCI
-250,"2026 Statutory Pension & Social Security Appropriation ($7,8",full,,2,1,15,2,0.13,1,1,1,,,BOC;EVANS;POLICE
-251,"2026 Water Utility Operating Budget ($5,585,000) & Passaic V",full,,2,1,14,1,0.07,0,0,0,,,DEPT_PW;NJDWSC;PVWC;SCARPELLI
-252,2026 Passaic Valley Sewerage Commission (PVSC) Contractual C,full,,2,1,13,1,0.08,0,0,0,,,DEPT_PW;KELLY;PVSC;SCARPELLI
-253,"Nutley Free Public Library Mandatory Tax Appropriation ($1,9",full,,2,1,13,1,0.08,0,0,0,,,BOC;KELLY;LIBRARY_BOARD
-254,"Reserve for Uncollected Taxes ($2,250,000) Padding the Munic",full,,2,1,6,0,0.00,0,0,0,,,BOC;EVANS
-255,Accumulated Absence Liability & Terminal Leave Payouts ($300,full,,2,1,10,1,0.10,0,0,0,,,BOC;EVANS;POLICE
-256,"Nutley Municipal Court S&W ($395,000) vs. Declining Fines & ",full,,2,1,16,2,0.12,0,0,0,,,BOC;COURT;PETRACCO;PUBLIC_DEFENDER
+249,"2026 Municipal Debt Service Surge (+25.8% to $4,257,900) Dri",done,contradicted,2,1,16,3,0.19,3,3,0,yes,,BOC;EVANS;TUCCI
+250,"2026 Statutory Pension & Social Security Appropriation ($7,8",done,contradicted,2,1,15,2,0.13,1,1,1,,,BOC;EVANS;POLICE
+251,"2026 Water Utility Operating Budget ($5,585,000) & Passaic V",done,contradicted,2,1,14,1,0.07,0,0,0,,,DEPT_PW;NJDWSC;PVWC;SCARPELLI
+252,2026 Passaic Valley Sewerage Commission (PVSC) Contractual C,done,contradicted,2,1,13,1,0.08,0,0,0,,,DEPT_PW;KELLY;PVSC;SCARPELLI
+253,"Nutley Free Public Library Mandatory Tax Appropriation ($1,9",done,contradicted,2,1,13,1,0.08,0,0,0,,,BOC;KELLY;LIBRARY_BOARD
+254,"Reserve for Uncollected Taxes ($2,250,000) Padding the Munic",done,contradicted,2,1,6,0,0.00,0,0,0,,,BOC;EVANS
+255,Accumulated Absence Liability & Terminal Leave Payouts ($300,done,unverified,2,1,10,1,0.10,0,0,0,,,BOC;EVANS;POLICE
+256,"Nutley Municipal Court S&W ($395,000) vs. Declining Fines & ",done,contradicted,2,1,16,2,0.12,0,0,0,,,BOC;COURT;PETRACCO;PUBLIC_DEFENDER
 257,"Zoning Board of Adjustment Attorney Diana Powell McGovern, E",full,,2,2,11,1,0.09,0,0,0,,,PLANNING_BOARD;ZBA
 258,Historic Preservation Commission & Township Historian Appoin,full,,2,0,8,0,0.00,0,0,0,,,BOC
 259,Rent Leveling Board & Tenant/Landlord Regulatory Appointment,full,,2,0,9,0,0.00,0,0,0,yes,,BOC;RENT_BOARD
