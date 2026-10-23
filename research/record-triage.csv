@@ -49,17 +49,17 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 48,Family Network #10 — Santasieri DPW Mechanic & Planning Boar,done,partly_verified,2,2,9,5,0.56,3,3,3,yes,yes,DEPT_PW;PLANNING_BOARD
 49,Family Network #11 — Kelly Surname Public Safety Payroll Net,done,partly_verified,2,2,8,5,0.62,0,0,0,yes,yes,BOC;DEPT_PS;FIRE;FIRE_PREVENTION;KELLY;PETRACCO;POLICE
 50,Family Network #12 — Evans Surname Fire Prevention Payroll T,done,partly_verified,2,2,5,3,0.60,0,0,0,yes,yes,DEPT_PS;EVANS;FIRE;FIRE_PREVENTION;PETRACCO
-51,Family Network #13 — Graziano Police Command & Zoning Board ,review,,2,2,7,3,0.43,0,0,0,yes,yes,BOC;POLICE;ZBA
-52,Family Network #14 — Vicidomini Dual Police Command Pair,review,,2,2,8,5,0.62,0,0,0,yes,yes,DEPT_PS;PETRACCO;POLICE
-53,Family Network #15 — Castro Police & Zoning/Planning Board I,review,,2,2,5,2,0.40,0,0,0,yes,yes,BOC;PLANNING_BOARD;POLICE;ZBA
-54,Family Network #16 — Tedesco Police & Rent Leveling Board In,review,,2,2,6,3,0.50,0,0,0,yes,yes,POLICE;RENT_BOARD
-55,Family Network #17 — Blank Public Affairs Registrar & Parade,review,,2,2,10,6,0.60,5,5,3,yes,yes,BOC
-56,Executive Finance Officer (CFO),review,,2,2,10,3,0.30,3,3,0,,,BOC;EVANS;TREASURER
-57,Former Executive Finance Officer,full,,2,1,4,1,0.25,1,1,0,,,BOC;EVANS;TREASURER
-58,Statutory Municipal Clerk,light,,2,2,10,8,0.80,3,3,0,,,BOC;CLERK
-59,OPRA & Affordable Housing Liaison,review,,2,1,10,4,0.40,3,3,3,,,BOC;CLERK;HOUSING_LIAISON
-60,Tax Assessor,light,,2,2,12,9,0.75,3,3,0,,,ASSESSOR;BOC;EVANS
-61,Treasurer's Office Staff,light,,2,2,11,11,1.00,3,3,0,,,EVANS;PRIMEPOINT;TREASURER
+51,Family Network #13 — Graziano Police Command & Zoning Board ,done,partly_verified,2,2,7,3,0.43,0,0,0,yes,yes,BOC;POLICE;ZBA
+52,Family Network #14 — Vicidomini Dual Police Command Pair,done,partly_verified,2,2,8,5,0.62,0,0,0,yes,yes,DEPT_PS;PETRACCO;POLICE
+53,Family Network #15 — Castro Police & Zoning/Planning Board I,done,partly_verified,2,2,5,2,0.40,0,0,0,yes,yes,BOC;PLANNING_BOARD;POLICE;ZBA
+54,Family Network #16 — Tedesco Police & Rent Leveling Board In,done,partly_verified,2,2,6,3,0.50,0,0,0,yes,yes,POLICE;RENT_BOARD
+55,Family Network #17 — Blank Public Affairs Registrar & Parade,done,partly_verified,2,2,10,6,0.60,5,5,3,yes,yes,BOC
+56,Executive Finance Officer (CFO),done,verified_with_corrections,2,2,10,3,0.30,3,3,0,,,BOC;EVANS;TREASURER
+57,Former Executive Finance Officer,done,partly_verified,2,1,4,1,0.25,1,1,0,,,BOC;EVANS;TREASURER
+58,Statutory Municipal Clerk,done,partly_verified,2,2,10,8,0.80,3,3,0,,,BOC;CLERK
+59,OPRA & Affordable Housing Liaison,done,partly_verified,2,1,10,4,0.40,3,3,3,,,BOC;CLERK;HOUSING_LIAISON
+60,Tax Assessor,done,partly_verified,2,2,12,9,0.75,3,3,0,,,ASSESSOR;BOC;EVANS
+61,Treasurer's Office Staff,done,verified_with_corrections,2,2,11,11,1.00,3,3,0,,,EVANS;PRIMEPOINT;TREASURER
 62,Purchasing & Tax Collector Staff,done,partly_verified,2,2,10,7,0.70,2,2,0,,,EVANS
 63,Public Safety Executive Staff,full,,2,2,9,2,0.22,0,0,0,,yes,DEPT_PS;PETRACCO
 64,Parks & Recreation Executive Staff (Former BOE Member),review,,2,2,9,5,0.56,0,0,0,,yes,BOE;TUCCI
