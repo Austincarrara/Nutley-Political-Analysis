@@ -315,14 +315,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 314,NJELEC Lobbying & Form BE Registrations of Nutley's Core No-,done,unverified,2,0,11,0,0.00,0,0,0,,,BOC;NW_FINANCIAL
 315,The Piro Zinna Political Origin Story: Founding Partner Jame,done,partly_verified,2,2,10,1,0.10,1,1,1,yes,,BOC;ESSEX;PROSECUTOR;SCARPELLI;TWP_ATTORNEY
 316,Three-Generation John V. Kelly Political Dynasty: State Sena,done,contradicted,2,2,10,0,0.00,0,0,0,yes,yes,ESSEX;KELLY;PVSC
-317,Bipartisan Machine Alliance: Commissioners Alphonse Petracco,review,,2,2,8,4,0.50,0,0,0,,yes,ESSEX;EVANS;KELLY;PETRACCO
-318,"Essex County Executive Joseph DiVincenzo's $295,000 CDBG Gra",review,,2,1,12,4,0.33,0,0,0,,,ESSEX;SCARPELLI
-319,"May 12, 2020 vs. May 14, 2024 Election Vote-Shift Analysis: ",full,,2,1,8,1,0.12,0,0,0,,yes,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
-320,NJELEC's '90-Day Rule' for Official Communications (N.J.A.C.,full,,2,2,8,2,0.25,0,0,0,,,BOC
-321,"August 31, 2026 BoC Resolution: $119,372.00 State Public Hea",review,,2,1,6,2,0.33,0,0,0,,,BOC;KELLY
-322,"August 4, 2026 BoC Resolution: $15,247.41 Commercial Propert",review,,2,1,13,5,0.38,0,0,0,,,BOC;EVANS
-323,"March 17, 2026 BoC Resolution: Appointment of Dr. Matthew Le",full,,2,0,6,0,0.00,0,0,0,,,BOC;HEALTH;KELLY
-324,"April 7, 2026 Glotzbach Park Ribbon-Cutting: Commissioner Ma",light,,2,2,12,9,0.75,3,3,3,yes,,TUCCI
+317,Bipartisan Machine Alliance: Commissioners Alphonse Petracco,done,partly_verified,2,2,8,4,0.50,0,0,0,,yes,ESSEX;EVANS;KELLY;PETRACCO
+318,"Essex County Executive Joseph DiVincenzo's $295,000 CDBG Gra",done,partly_verified,2,1,12,4,0.33,0,0,0,,,ESSEX;SCARPELLI
+319,"May 12, 2020 vs. May 14, 2024 Election Vote-Shift Analysis: ",done,verified_with_corrections,2,1,8,1,0.12,0,0,0,,yes,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+320,NJELEC's '90-Day Rule' for Official Communications (N.J.A.C.,done,partly_verified,2,2,8,2,0.25,0,0,0,,,BOC
+321,"August 31, 2026 BoC Resolution: $119,372.00 State Public Hea",done,verified_with_corrections,2,1,6,2,0.33,0,0,0,,,BOC;KELLY
+322,"August 4, 2026 BoC Resolution: $15,247.41 Commercial Propert",done,verified_with_corrections,2,1,13,5,0.38,0,0,0,,,BOC;EVANS
+323,"March 17, 2026 BoC Resolution: Appointment of Dr. Matthew Le",done,contradicted,2,0,6,0,0.00,0,0,0,,,BOC;HEALTH;KELLY
+324,"April 7, 2026 Glotzbach Park Ribbon-Cutting: Commissioner Ma",done,partly_verified,2,2,12,9,0.75,3,3,3,yes,,TUCCI
 325,Complete 325-Record Master Synthesis (Phase 10 Campaign Fina,full,,2,1,16,4,0.25,3,3,0,yes,yes,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
 326,The Second Tucci Brother in the $9.8M Preschool/Commercial D,full,,2,1,12,3,0.25,6,1,1,yes,,BOC;TUCCI
 327,"March 3, 2026 BoC Resolution # 52-26: Direct Municipal Bid/C",review,,2,2,8,3,0.38,6,1,0,yes,,BOC;TUCCI
