@@ -251,3 +251,8 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 424,partly_verified,B,5,2,1,0,2,0,,https://www.nutleynj.org/rent-leveling-board https://www.nutleyfamily.org/about-us/board-of-trustees/
 425,contradicted,C,7,2,1,1,2,1,spousal_link_not_directly_documented,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15914.pdf https://www.nutleynj.org/shade-tree-committee https://www.nutleyfamily.org/about-us/board-of-trustees/
 426,verified_with_corrections,B,5,1,2,0,2,0,rank_and_file_employee_named,https://www.nutleynj.org/police-department-directory https://www.nutleyfamily.org/nutley-family-service-bureau-introduces-new-board-leadership/
+427,partly_verified,B,5,1,1,0,3,0,,https://www.nutleyschools.org/district/boe/members https://www.nutleynj.org/police-department-directory
+428,verified_with_corrections,B,6,4,0,0,1,1,,https://www.nutleyfamily.org/about-us/board-of-trustees/ https://www.nutleyfamily.org/nutley-family-service-bureau-introduces-new-board-leadership/ https://www.nutleynj.org/news/post/23275/
+429,verified_with_corrections,B,4,3,0,0,0,1,,https://www.nutleyfamily.org/about-us/board-of-trustees/
+430,partly_verified,D,8,2,1,0,5,0,surname_only_kinship; home_address_in_public_comment_withheld,https://nutleyef.org/who/letter https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/8652.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf
+431,verified,A,5,4,0,0,0,1,,https://nutleypubliclibrary.org/board-of-trustees/ https://www.nutleynj.org/library-board-of-trustees https://www.nutleyschools.org/news/2026-06-15/nef-raises-17k-nutley-schools

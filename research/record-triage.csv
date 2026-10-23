@@ -425,11 +425,11 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 424,"Rent Leveling Board, Board of Education & NFSB Triple Interl",done,partly_verified,2,2,4,2,0.50,0,0,0,yes,,BOC;BOE;FAMILY_SERVICE;RENT_BOARD;SCARPELLI
 425,"Planning Board, Shade Tree Committee & NFSB Spousal Interloc",done,contradicted,2,2,7,3,0.43,0,0,0,yes,,FAMILY_SERVICE;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
 426,Police Detective Bureau & Nutley Family Service Bureau Presi,done,verified_with_corrections,2,2,7,3,0.43,0,0,0,yes,,DEPT_PS;FAMILY_SERVICE;PETRACCO;POLICE
-427,Board of Education & Nutley Family Service Bureau Interlock,review,,2,1,3,1,0.33,0,0,0,yes,,BOE;FAMILY_SERVICE
-428,Nutley Family Service Bureau & Nutley Hall of Fame Interlock,review,,2,2,8,5,0.62,0,0,0,yes,,FAMILY_SERVICE
-429,NFSB Board & Local Real Estate Developer / Contractor Interl,light,,2,2,8,6,0.75,0,0,0,yes,,FAMILY_SERVICE
-430,"Kucinski Family Triad Across BOE, Planning Board, NEF, UNICO",full,,2,2,8,1,0.12,0,0,0,yes,,BOE;FIRE;KELLY;PLANNING_BOARD
-431,Library Board of Trustees & Nutley Educational Foundation In,review,,2,2,6,3,0.50,0,0,0,,,BOC;LIBRARY_BOARD
+427,Board of Education & Nutley Family Service Bureau Interlock,done,partly_verified,2,1,3,1,0.33,0,0,0,yes,,BOE;FAMILY_SERVICE
+428,Nutley Family Service Bureau & Nutley Hall of Fame Interlock,done,verified_with_corrections,2,2,8,5,0.62,0,0,0,yes,,FAMILY_SERVICE
+429,NFSB Board & Local Real Estate Developer / Contractor Interl,done,verified_with_corrections,2,2,8,6,0.75,0,0,0,yes,,FAMILY_SERVICE
+430,"Kucinski Family Triad Across BOE, Planning Board, NEF, UNICO",done,partly_verified,2,2,8,1,0.12,0,0,0,yes,,BOE;FIRE;KELLY;PLANNING_BOARD
+431,Library Board of Trustees & Nutley Educational Foundation In,done,verified,2,2,6,3,0.50,0,0,0,,,BOC;LIBRARY_BOARD
 432,"Nutley Rotary Club, Nutley Educational Foundation & Scarpell",review,,2,2,7,4,0.57,0,0,0,yes,,
 433,Nutley Historical Society & Nutley Educational Foundation Du,light,,2,2,5,5,1.00,0,0,0,,,
 434,"Library Board, NIAA & Greater Nutley Cancer Foundation Triad",review,,2,2,10,5,0.50,2,2,0,,,LIBRARY_BOARD;TUCCI
