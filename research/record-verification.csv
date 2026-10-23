@@ -200,3 +200,10 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 289,partly_verified,A,4,1,2,0,1,0,rank_and_file_employee_named,https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf
 290,verified_with_corrections,A,3,1,1,0,1,0,,https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf
 291,partly_verified,A,3,2,1,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35993.pdf https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf
+292,partly_verified,A,4,1,2,1,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35819.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+293,partly_verified,A,5,2,0,2,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/124.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/20774.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/960.pdf
+294,verified_with_corrections,A,6,2,1,2,0,1,,https://www.nutleynj.org/meetingfiles/98510/attachments/96f5bd28024b445ba7094f001a84507f.pdf https://www.nutleynj.org/meetingfiles/98510/attachments/4eb26706912943cba4b3035c09e409d2.pdf
+295,partly_verified,A,3,1,0,1,1,0,rank_and_file_employee_named; surname_only_kinship,https://www.nutleynj.org/media/Public%20Notices/2026/bids/20260604-fire-department-dormitory-reno-bid.pdf https://www.nutleynj.org/meetingfiles/98490/resolutions/3c27b20860d942ed8081be75bb65e247.pdf
+296,verified_with_corrections,A,3,1,2,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/444.pdf
+297,verified_with_corrections,A,5,3,0,1,0,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/372.pdf
+298,contradicted,A,4,0,0,2,2,0,,https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf https://www.nutleynj.org/meetingfiles/98492/agendas/e65eee2cd43641df87cb30fe48378931.pdf

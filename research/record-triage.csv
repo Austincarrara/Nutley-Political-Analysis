@@ -290,13 +290,13 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 289,"CDW Government, LLC / Extreme Networks (Res. # 247-26) & Oce",done,partly_verified,2,0,11,2,0.18,9,9,9,yes,,BOC;IT;TUCCI
 290,"Ordinance No. 3618 — Appropriating $150,000.00 from Capital ",done,verified_with_corrections,2,1,11,2,0.18,0,0,0,,,BOC;IT;TUCCI
 291,"GTBM, Inc. & PoliceApp.com — Police IT Software, Info-Cop E-",done,partly_verified,2,2,9,4,0.44,5,5,5,,,BOC;PETRACCO;POLICE
-292,"Arbor Hills Condominium Association (1 River Road, Nutley) —",full,,2,2,8,2,0.25,5,5,5,,,BOC;SCARPELLI
-293,Diamond Spring Condemnation Redevelopment Plan (Ord. # 3497),review,,2,2,11,4,0.36,6,6,2,,,BOC;EVANS;TUCCI
-294,536–544 Washington Avenue Speculative Industrial/Warehouse D,review,,2,2,8,5,0.62,0,0,0,,,PENNONI;PLANNING_BOARD
-295,Nutley Fire Department Dormitory Renovations Capital Project,full,,2,1,10,2,0.20,0,0,0,yes,,BOC;FIRE;PETRACCO;TUCCI
-296,"Ordinance No. 3595 — $206,000.00 Bond Ordinance for Acquisit",review,,2,1,11,4,0.36,0,0,0,yes,,BOC;DEPT_PW;EVANS;SCARPELLI
-297,Ordinance No. 3578 — Amending Chapter 285 ('Development Fees,review,,2,1,7,3,0.43,0,0,0,,,BOC;EVANS
-298,Commissioner Thomas J. Evans's Official BoC Resolutions Atta,full,,2,0,8,2,0.25,9,9,9,yes,,BOC;EVANS
+292,"Arbor Hills Condominium Association (1 River Road, Nutley) —",done,partly_verified,2,2,8,2,0.25,5,5,5,,,BOC;SCARPELLI
+293,Diamond Spring Condemnation Redevelopment Plan (Ord. # 3497),done,partly_verified,2,2,11,4,0.36,6,6,2,,,BOC;EVANS;TUCCI
+294,536–544 Washington Avenue Speculative Industrial/Warehouse D,done,verified_with_corrections,2,2,8,5,0.62,0,0,0,,,PENNONI;PLANNING_BOARD
+295,Nutley Fire Department Dormitory Renovations Capital Project,done,partly_verified,2,1,10,2,0.20,0,0,0,yes,,BOC;FIRE;PETRACCO;TUCCI
+296,"Ordinance No. 3595 — $206,000.00 Bond Ordinance for Acquisit",done,verified_with_corrections,2,1,11,4,0.36,0,0,0,yes,,BOC;DEPT_PW;EVANS;SCARPELLI
+297,Ordinance No. 3578 — Amending Chapter 285 ('Development Fees,done,verified_with_corrections,2,1,7,3,0.43,0,0,0,,,BOC;EVANS
+298,Commissioner Thomas J. Evans's Official BoC Resolutions Atta,done,contradicted,2,0,8,2,0.25,9,9,9,yes,,BOC;EVANS
 299,Ordinance No. 3585 — 2025 Municipal CAP Bank Ordinance Raisi,full,,2,0,7,0,0.00,0,0,0,,,BOC;EVANS
 300,Ordinance No. 3611 — 2026 Municipal CAP Bank Ordinance (3.5%,full,,2,0,7,0,0.00,0,0,0,,,BOC;EVANS
 301,"Resolutions # 255-26 to # 260-26 (Oct 6, 2026) — Batch Retro",full,,2,1,11,2,0.18,7,2,2,,,BOC;EVANS
