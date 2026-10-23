@@ -421,10 +421,10 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 420,"Chamber of Commerce, Zoning Board & Police Command Family Tr",done,partly_verified,2,2,8,3,0.38,0,0,0,yes,,BOC;PETRACCO;POLICE;ZBA
 421,Chamber of Commerce & DPW Commissioner's Office Spousal Inte,done,partly_verified,2,2,8,6,0.75,0,0,0,,,DEPT_PW;GREENUTLEY;SCARPELLI
 422,"Chamber of Commerce, Municipal Court & Zoning Bar Triple Int",done,verified_with_corrections,2,2,8,3,0.38,0,0,0,,,COURT;PETRACCO;PUBLIC_DEFENDER;ZBA
-423,Chamber of Commerce & Nutley Family Service Bureau Dual Boar,light,,2,2,7,6,0.86,0,0,0,yes,,FAMILY_SERVICE
-424,"Rent Leveling Board, Board of Education & NFSB Triple Interl",review,,2,2,4,2,0.50,0,0,0,yes,,BOC;BOE;FAMILY_SERVICE;RENT_BOARD;SCARPELLI
-425,"Planning Board, Shade Tree Committee & NFSB Spousal Interloc",review,,2,2,7,3,0.43,0,0,0,yes,,FAMILY_SERVICE;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
-426,Police Detective Bureau & Nutley Family Service Bureau Presi,review,,2,2,7,3,0.43,0,0,0,yes,,DEPT_PS;FAMILY_SERVICE;PETRACCO;POLICE
+423,Chamber of Commerce & Nutley Family Service Bureau Dual Boar,done,verified,2,2,7,6,0.86,0,0,0,yes,,FAMILY_SERVICE
+424,"Rent Leveling Board, Board of Education & NFSB Triple Interl",done,partly_verified,2,2,4,2,0.50,0,0,0,yes,,BOC;BOE;FAMILY_SERVICE;RENT_BOARD;SCARPELLI
+425,"Planning Board, Shade Tree Committee & NFSB Spousal Interloc",done,contradicted,2,2,7,3,0.43,0,0,0,yes,,FAMILY_SERVICE;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
+426,Police Detective Bureau & Nutley Family Service Bureau Presi,done,verified_with_corrections,2,2,7,3,0.43,0,0,0,yes,,DEPT_PS;FAMILY_SERVICE;PETRACCO;POLICE
 427,Board of Education & Nutley Family Service Bureau Interlock,review,,2,1,3,1,0.33,0,0,0,yes,,BOE;FAMILY_SERVICE
 428,Nutley Family Service Bureau & Nutley Hall of Fame Interlock,review,,2,2,8,5,0.62,0,0,0,yes,,FAMILY_SERVICE
 429,NFSB Board & Local Real Estate Developer / Contractor Interl,light,,2,2,8,6,0.75,0,0,0,yes,,FAMILY_SERVICE

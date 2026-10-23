@@ -247,3 +247,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 420,partly_verified,D,7,4,0,0,3,0,surname_only_kinship; rank_and_file_employee_named,https://nutleychamber.com/board/ https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16632.pdf https://www.nutleynj.org/police-department-directory https://projects.propublica.org/nonprofits/organizations/221483642
 421,partly_verified,D,4,2,0,0,2,0,rank_and_file_employee_named; surname_only_kinship,https://nutleychamber.com/board/ https://www.nutleynj.org/public-works-contact-information
 422,verified_with_corrections,B,6,1,2,0,3,0,,https://nutleychamber.com/board/ https://nutleychamber.com/contact/ https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1272.pdf
+423,verified,B,4,2,0,0,0,2,,https://nutleychamber.com/board/ https://www.nutleyfamily.org/about-us/board-of-trustees/
+424,partly_verified,B,5,2,1,0,2,0,,https://www.nutleynj.org/rent-leveling-board https://www.nutleyfamily.org/about-us/board-of-trustees/
+425,contradicted,C,7,2,1,1,2,1,spousal_link_not_directly_documented,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15914.pdf https://www.nutleynj.org/shade-tree-committee https://www.nutleyfamily.org/about-us/board-of-trustees/
+426,verified_with_corrections,B,5,1,2,0,2,0,rank_and_file_employee_named,https://www.nutleynj.org/police-department-directory https://www.nutleyfamily.org/nutley-family-service-bureau-introduces-new-board-leadership/
