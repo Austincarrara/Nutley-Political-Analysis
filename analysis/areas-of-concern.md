@@ -12,7 +12,8 @@ Prepared October 23, 2026. Each item says what is documented (with a grade), wha
 | 6 | Medicare premium refunds, including to a commissioner | A | Settled on authority; open as a cost-policy question |
 | 7 | Finance staff turnover and use of reserves | A | Does the turnover explain the audit's reconciliation comments? |
 | 8 | Township and Board of Education entanglement | A/B | Who advised whom on the 777 lease? |
-| 9 | Checked, nothing found | | |
+| 9 | Large payees the Board's documents never name | A for the gap, nothing on the reason | By what authority were they chosen? |
+| 10 | Checked, nothing found | | |
 
 ## 1. The 777–789 Bloomfield Avenue purchase
 
@@ -37,7 +38,7 @@ The 2024 audit (Nisivoccia LLP, "Comments and Recommendations") says: the Townsh
 
 ## 4. Professional-services concentration and dual roles
 
-Seventeen professional and consulting firms named in this work were paid $6.6 million in the bill lists (Inglesino $1.75M, Pennoni $1.16M, Nisivoccia $1.04M, Casciano PMC $0.44M, Thomas Greco Publishing $0.36M, Millennium Strategies $0.31M, Antonelli Kantor $0.28M, O'Toole Scrivo $0.26M, DMR $0.19M and others). Most of their new engagements are no-bid professional awards, which is permitted for professional services; the no-bid resolutions I read recite a pay-to-play certification. What deserves attention is overlap of roles:
+Sixteen professional and consulting firms named in this work were paid $6.1 million in the bill lists (Inglesino $1.75M, Pennoni $1.16M, Nisivoccia $1.04M, Thomas Greco Publishing $0.36M, Millennium Strategies $0.31M, Antonelli Kantor $0.28M, O'Toole Scrivo $0.26M, DMR $0.19M, Viridian $0.14M, Banker Group $0.13M, Scarinci Hollenbeck $0.13M and five smaller). Most of their new engagements are no-bid professional awards, which is permitted for professional services; the no-bid resolutions I read recite a pay-to-play certification. What deserves attention is overlap of roles:
 
 - The Township's Municipal Engineer appears in Township and board records as an employee of Pennoni, which is also its largest engineering vendor, and Pennoni's report conditioned the Planning Board's approval of the 777–789 subdivision (O029).
 - Inglesino Taylor is paid by the Township ($1.75M, for legal work on redevelopment, affordable housing, ON3 and public safety, on items sponsored by Evans, Scarpelli and Kelly) and is also the Board of Education's counsel (S023). The Board of Education is the Township's tenant at 777 Bloomfield.
@@ -63,7 +64,11 @@ Four people have held the Chief Financial Officer post since 2022: John Ditinyak
 
 The Township is buying (closing is not documented in the posted files) a building it will rent to the Board of Education for $220,000 a year (S008, F018), against a $9.8 million price financed with up to $8 million in notes, and says the rent plus ON3 PILOT revenue will carry the debt (F017). A May 6, 2025 resident noted that PILOT revenue was flat while the purchase was said to depend on it (case file). The Township also "took on the cost of providing crossing guards" for the district (S025), and the district's business office lists a state monitor (S024). These facts are consistent with a district under financial supervision leaning on the Township. They are also why the 777 transaction's terms matter to both budgets.
 
-## 9. Checked, nothing found
+## 9. Large payees the Board's documents never name
+
+Fourteen payees that received $150,000 or more (together $3.87 million) are not named in any agenda, resolution, ordinance or set of minutes I could search, and East Coast Emergency Lighting ($345,000) appears only in minutes (`research/vendor-mentions.csv`). They include Advanced Enterprises Recycling ($674,000, paid monthly since 2021), Mobile Techtronics ($523,000), Philip M. Casciano / PMC Associates ($442,000), Coronis Health RCM ($294,000), Lombardy Overhead Doors ($266,000), Gabrielli Kenworth ($247,000), Setcon Industries ($238,000), Viola Brothers ($204,000), Bobcat of North Jersey ($203,000), Morton Salt ($162,000), Edmunds GovTech ($156,000), V.E. Ralph & Son ($156,000), Princeton Hosted Solutions ($155,000) and Kennedy Companies ($153,000). Many are likely purchases through cooperative or state contracts, which the Board authorizes in general terms without naming vendors (S028, S029), or contracts whose award resolutions spell the name differently; the bill lists cannot say which. This is not a finding of any violation. It means a resident cannot learn from the Board's own documents who these vendors are or how they were chosen. Ask the Clerk for the contract or purchase authority behind each (opra-requests.md, request C).
+
+## 10. Checked, nothing found
 
 - **Shared business addresses** among different vendors: none in the 47 addresses that award titles give (the sample is small).
 - **Payees sharing a commissioner's name:** payments to people named Evans, Petracco, Scarpelli and Tucci other than the Medicare refunds are small ($50 to $1,500) and cannot be tied to the commissioners.

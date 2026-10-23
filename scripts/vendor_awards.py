@@ -121,8 +121,9 @@ def main(actions, totals, out):
            if float(r["total"]) >= 5000 and not any(re.search(p, r["vendor"].upper()) for p, _ in PASS)]
     keys = []
     for r in pay:
+        explicit = {" ".join(match_tokens(k)) for k in ALIASES.get(r["vendor"], [])}
         for k in set(key_variants(r["vendor"])):
-            if len(k) >= 6:
+            if len(k) >= 6 or k in explicit:
                 keys.append((k, r["vendor"]))
     keys.sort(key=lambda x: -len(x[0]))
     rows = list(csv.DictReader(open(actions, encoding="utf-8")))

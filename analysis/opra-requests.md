@@ -48,6 +48,8 @@ For each contract below: the ownership disclosure statement (stockholders or par
 - Appraisal Systems (paid $428,828): R-74-23 (2023-03-21)
 - Thomas Greco Publishing (paid $359,000): R-299-24 (2024-10-15), R-282-25 (2025-10-21)
 
+For the fourteen payees of $150,000 or more that no Board agenda, resolution or minutes names (Advanced Enterprises Recycling, Mobile Techtronics, Philip M. Casciano / PMC Associates, Coronis Health RCM, Lombardy Overhead Doors, Gabrielli Kenworth of N.J., Setcon Industries, Viola Brothers, Bobcat of North Jersey, Morton Salt, Edmunds GovTech, V.E. Ralph & Son, Princeton Hosted Solutions, Kennedy Companies): the contract, quotation, bid or cooperative / state contract number that authorized the purchases, and the purchasing agent's award record.
+
 ## D. Redevelopment and abatement records
 
 1. The financial agreements (tax exemption and annual service charge terms) for Nutley Town Center Redevelopers Urban Renewal Entity, LLC (Ordinance 3571), Soho Park Realty Urban Renewal, LLC (assigned by Ordinance 3576) and the ON3 entities (including PB-200 Metro Urban Renewal and CF ON3 Lifesciences Urban Renewal), and the executed agreement for the senior citizen housing development the 2024 audit says the Township could not locate.
