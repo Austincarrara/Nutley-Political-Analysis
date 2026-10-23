@@ -465,12 +465,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 464,Rent Leveling Board Full Voting Roster & Landlord/Tenant Enf,done,verified_with_corrections,2,2,8,8,1.00,0,0,0,yes,,BOC;RENT_BOARD
 465,Chamber of Commerce Executive Board Local Business Owners (Z,done,verified_with_corrections,2,2,8,8,1.00,0,0,0,yes,,PUBLIC_DEFENDER
 466,Nutley Senior Citizens Housing Corp ($3.19M HUD Nonprofit) 1,done,verified_with_corrections,2,0,11,0,0.00,0,0,0,yes,,GREENUTLEY;POLICE;PUBLIC_DEFENDER;RENT_BOARD
-467,"Senior Housing Presidency, Franklin Bank, Economic Developme",review,,2,1,9,4,0.44,0,0,0,,,BOC
-468,Rent Leveling Board & Senior Citizens Housing Corp. Dual Int,full,,2,1,9,1,0.11,0,0,0,,,BOC;RENT_BOARD
-469,"Public Library Director, Hall of Fame Co-Administrator & Sen",full,,2,0,9,0,0.00,0,0,0,,,LIBRARY_BOARD
-470,"Health Dept / Greenutley Coordinator, Senior Housing Trustee",review,,2,1,10,4,0.40,3,3,0,yes,,GREENUTLEY;HEALTH;KELLY
-471,"Four-Board Civic & Nonprofit Power Broker (Rotary, NEF, Seni",full,,2,1,8,2,0.25,0,0,0,,yes,
-472,Real Estate Broker Leading Three Nonprofit Boards + Hall of ,review,,2,2,9,3,0.33,0,0,0,yes,,FAMILY_SERVICE
+467,"Senior Housing Presidency, Franklin Bank, Economic Developme",done,verified,2,1,9,4,0.44,0,0,0,,,BOC
+468,Rent Leveling Board & Senior Citizens Housing Corp. Dual Int,done,partly_verified,2,1,9,1,0.11,0,0,0,,,BOC;RENT_BOARD
+469,"Public Library Director, Hall of Fame Co-Administrator & Sen",done,partly_verified,2,0,9,0,0.00,0,0,0,,,LIBRARY_BOARD
+470,"Health Dept / Greenutley Coordinator, Senior Housing Trustee",done,partly_verified,2,1,10,4,0.40,3,3,0,yes,,GREENUTLEY;HEALTH;KELLY
+471,"Four-Board Civic & Nonprofit Power Broker (Rotary, NEF, Seni",done,partly_verified,2,1,8,2,0.25,0,0,0,,yes,
+472,Real Estate Broker Leading Three Nonprofit Boards + Hall of ,done,verified_with_corrections,2,2,9,3,0.33,0,0,0,yes,,FAMILY_SERVICE
 473,Planning Board Chair's Wife Is a Salaried Nutley BOE Teacher,light,,2,2,8,6,0.75,0,0,0,yes,,BOE;FAMILY_SERVICE;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
 474,Commissioner Thomas J. Evans's Family Ties to Zoning Board C,full,,2,2,8,2,0.25,0,0,0,yes,,BOC;DEPT_RF;EVANS;ZBA
 475,"Historic Preservation Committee, Historical Society & Van Ri",light,,2,2,8,6,0.75,0,0,0,yes,,BOC;CODE_ENFORCEMENT;HPC

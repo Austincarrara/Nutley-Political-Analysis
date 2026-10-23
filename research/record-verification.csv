@@ -291,3 +291,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 464,verified_with_corrections,A,7,3,1,0,3,0,surname_only_kinship,https://www.nutleynj.org/meetingfiles/98528/minutes/5a12b6cb2c6b419bb5fbe097de5046ab.pdf https://www.nutleynj.org/rent-leveling-board
 465,verified_with_corrections,A,6,4,0,0,2,0,surname_only_kinship,https://nutleychamber.com/board/
 466,verified_with_corrections,B,7,3,1,0,2,1,same_name_only_link,https://projects.propublica.org/nonprofits/organizations/222333522
+467,verified,B,5,3,0,0,2,0,,https://www.shu.edu/innovation-and-entrepreneurship/salvatore-cocco-jr.html https://projects.propublica.org/nonprofits/organizations/222333522
+468,partly_verified,C,5,3,0,0,2,0,surname_only_kinship,https://www.nutleynj.org/rent-leveling-board https://projects.propublica.org/nonprofits/organizations/222333522
+469,partly_verified,B,5,2,1,0,1,1,employee_email_withheld,https://nutleypubliclibrary.org/board-of-trustees/ https://projects.propublica.org/nonprofits/organizations/222333522 https://www.nutleynj.org/news/post/23275/
+470,partly_verified,C,5,3,1,0,1,0,rank_and_file_employee_named; employee_phone_email_withheld; surname_only_kinship,https://projects.propublica.org/nonprofits/organizations/222333522 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/33890.pdf https://www.nutleynj.org/greenutley https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf
+471,partly_verified,B,6,4,0,1,1,0,,https://www.nutleyrotary.org/clubexecutives https://www.nutleyschools.org/news/2026-06-15/nef-raises-17k-nutley-schools https://projects.propublica.org/nonprofits/organizations/222333522 https://www.vanriperhouse.org/who-we-are
+472,verified_with_corrections,B,5,3,0,0,1,1,surname_only_kinship,https://www.nutleyrotary.org/clubexecutives https://www.nutleyfamily.org/about-us/board-of-trustees/ https://projects.propublica.org/nonprofits/organizations/222333522 https://www.nutleynj.org/news/post/23275/
