@@ -346,14 +346,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 345,Walsh Act Abuse-of-Power Mechanism #4 — The 'Recusal & 4-0 R,done,partly_verified,2,1,14,5,0.36,8,6,6,yes,yes,TUCCI
 346,Walsh Act Abuse-of-Power Mechanism #5 — Fivefold Fragmentati,done,partly_verified,2,2,13,2,0.15,1,1,0,,yes,
 347,Walsh Act Abuse-of-Power Mechanism #6 — Weaponizing 'Emergen,done,partly_verified,2,0,16,3,0.19,11,11,9,yes,yes,CODE_ENFORCEMENT;EVANS;TUCCI
-348,Walsh Act Abuse-of-Power Mechanism #7 — Bypassing Voter Refe,full,,2,1,14,4,0.29,4,4,0,,yes,BOC;BOE;EVANS
-349,Walsh Act Abuse-of-Power Mechanism #8 — Stacking Quasi-Judic,full,,2,1,9,0,0.00,0,0,0,yes,yes,KELLY;PLANNING_BOARD;POLICE;SCARPELLI;ZBA
-350,Walsh Act Abuse-of-Power Mechanism #9 — 'Walking Quorums' (2,full,,2,1,8,0,0.00,0,0,0,,yes,TWP_ATTORNEY
-351,Walsh Act Abuse-of-Power Mechanism #10 — Off-Cycle May 'Non-,full,,2,1,8,0,0.00,0,0,0,yes,yes,ESSEX;EVANS;KELLY;POLICE
-352,Historical Walsh Act Machine Case Study #1 — The 40-Year Car,full,,2,2,8,2,0.25,0,0,0,yes,yes,BOC
-353,Historical Walsh Act Machine Case Study #2 — Federal Extorti,review,,2,2,8,3,0.38,0,0,0,,yes,ESSEX
-354,Historical Statewide Walsh Act Corruption Pattern — Why Jers,full,,2,1,8,2,0.25,0,0,0,,yes,
-355,The 2024 Municipal Audit Fixed-Asset Disclaimer (PKF O'Conno,review,,2,1,9,3,0.33,0,0,0,,,EVANS
+348,Walsh Act Abuse-of-Power Mechanism #7 — Bypassing Voter Refe,done,partly_verified,2,1,14,4,0.29,4,4,0,,yes,BOC;BOE;EVANS
+349,Walsh Act Abuse-of-Power Mechanism #8 — Stacking Quasi-Judic,done,contradicted,2,1,9,0,0.00,0,0,0,yes,yes,KELLY;PLANNING_BOARD;POLICE;SCARPELLI;ZBA
+350,Walsh Act Abuse-of-Power Mechanism #9 — 'Walking Quorums' (2,done,unverified,2,1,8,0,0.00,0,0,0,,yes,TWP_ATTORNEY
+351,Walsh Act Abuse-of-Power Mechanism #10 — Off-Cycle May 'Non-,done,unverified,2,1,8,0,0.00,0,0,0,yes,yes,ESSEX;EVANS;KELLY;POLICE
+352,Historical Walsh Act Machine Case Study #1 — The 40-Year Car,done,verified_with_corrections,2,2,8,2,0.25,0,0,0,yes,yes,BOC
+353,Historical Walsh Act Machine Case Study #2 — Federal Extorti,done,unverified,2,2,8,3,0.38,0,0,0,,yes,ESSEX
+354,Historical Statewide Walsh Act Corruption Pattern — Why Jers,done,unverified,2,1,8,2,0.25,0,0,0,,yes,
+355,The 2024 Municipal Audit Fixed-Asset Disclaimer (PKF O'Conno,done,partly_verified,2,1,9,3,0.33,0,0,0,,,EVANS
 356,Dual Legal Representation Conflict Mechanism — How Retaining,full,,2,2,12,3,0.25,1,1,0,,,BOC;BOE
 357,Police & Fire Overtime / Off-Duty Detail Vendor Fee Loop in ,full,,2,2,18,3,0.17,6,6,0,yes,,DEPT_PS;PETRACCO;POLICE
 358,Regional Authority Double-Dipping Loop: How Walsh Act Commis,full,,2,2,16,0,0.00,0,0,0,yes,,ESSEX;KELLY;PVSC;SCARPELLI;TUCCI

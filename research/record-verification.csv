@@ -255,6 +255,14 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 345,partly_verified,B,6,2,1,0,2,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf
 346,partly_verified,C,4,1,1,0,1,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32222.pdf
 347,partly_verified,B,4,2,1,0,1,0,rank_and_file_employee_named; surname_only_kinship,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/557.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32543.pdf
+348,partly_verified,C,5,2,1,0,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf https://www.nutleynj.org/news/post/23287/
+349,contradicted,X,6,2,1,1,2,0,,https://www.nutleynj.org/zoning-board-of-adjustment https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf
+350,unverified,D,3,0,0,0,2,1,,
+351,unverified,D,3,1,0,0,2,0,,https://www.nutleynj.org/board-of-commissioners
+352,verified_with_corrections,B,4,2,1,0,0,1,,https://observer.com/2008/01/the-power-of-nutley-and-the-old-orechio-machine/ https://observer.com/2009/12/nutley-usa/
+353,unverified,D,2,0,0,0,2,0,criminal_conviction_claim_unsourced,
+354,unverified,D,2,1,0,0,1,0,,https://www.nutleynj.org/board-of-commissioners
+355,partly_verified,B,4,1,0,0,2,1,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2024%20Audit.pdf
 417,partly_verified,D,8,3,2,1,2,0,same_name_only_link,https://www.nutleyschools.org/district/boe/members https://www.nutleynj.org/public-works-contact-information https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/614.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/17375.pdf https://boe.nutleyschools.org/sites/default/files/boeagendas/2024-04-17DistrictFinancesFAQs.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 418,verified_with_corrections,B,9,6,0,0,3,0,rank_and_file_employee_named,https://www.nutleymusicboosters.org/executive-board/executive-board https://www.nutleynj.org/library-board-of-trustees
 419,verified_with_corrections,B,7,3,1,0,1,2,,https://www.nutleyfamily.org/about-us/board-of-trustees/ https://www.nutleynj.org/meetingfiles/31212/minutes/3cea9e4d38c246a5a8723625819d77eb.pdf https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31534.pdf https://www.dassahaines.com/
