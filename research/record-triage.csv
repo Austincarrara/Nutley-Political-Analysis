@@ -61,19 +61,19 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 60,Tax Assessor,done,partly_verified,2,2,12,9,0.75,3,3,0,,,ASSESSOR;BOC;EVANS
 61,Treasurer's Office Staff,done,verified_with_corrections,2,2,11,11,1.00,3,3,0,,,EVANS;PRIMEPOINT;TREASURER
 62,Purchasing & Tax Collector Staff,done,partly_verified,2,2,10,7,0.70,2,2,0,,,EVANS
-63,Public Safety Executive Staff,full,,2,2,9,2,0.22,0,0,0,,yes,DEPT_PS;PETRACCO
-64,Parks & Recreation Executive Staff (Former BOE Member),review,,2,2,9,5,0.56,0,0,0,,yes,BOE;TUCCI
-65,Parks & Public Property Insurance & Recreation Staff,review,,2,2,12,8,0.67,0,0,0,,,TUCCI
-66,Public Works Road & Water Supervisors,light,,2,2,14,11,0.79,2,2,0,,,DEPT_PW;SCARPELLI;WATER_SEWER
-67,Code Enforcement Inspectors & Technical Staff,light,,2,2,10,8,0.80,0,0,0,,,CODE_ENFORCEMENT;EVANS;ZBA
-68,Public Affairs & Health Department Staff,light,,2,2,14,10,0.71,2,2,0,,,HEALTH;KELLY
-69,"Public Health Nurses, Township Physicians & Veterans Directo",full,,2,1,12,3,0.25,3,3,3,,,BOC;BOE;KELLY
-70,Police Command Hierarchy (Chief & Deputy Chief),review,,2,2,10,4,0.40,6,6,3,,,DEPT_PS;PETRACCO;POLICE
-71,"Police Captains, Lieutenants & Sergeants",light,,2,2,9,8,0.89,0,0,0,,,DEPT_PS;PETRACCO;POLICE
-72,"Police Detectives, Traffic, Records & Motor Pool Staff",light,,2,2,11,11,1.00,2,2,0,,,DEPT_PS;PETRACCO;POLICE
-73,Special Law Enforcement Officers (SLEO I & II),review,,2,1,8,3,0.38,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
-74,"Fire Command, OEM & HAZMAT Officers",light,,2,2,10,8,0.80,0,0,0,,,DEPT_PS;FIRE;OEM;PETRACCO
-75,Municipal Court Administration Staff,review,,2,2,9,5,0.56,0,0,0,,,COURT;DEPT_PS;PETRACCO
+63,Public Safety Executive Staff,done,partly_verified,2,2,9,2,0.22,0,0,0,,yes,DEPT_PS;PETRACCO
+64,Parks & Recreation Executive Staff (Former BOE Member),done,partly_verified,2,2,9,5,0.56,0,0,0,,yes,BOE;TUCCI
+65,Parks & Public Property Insurance & Recreation Staff,done,partly_verified,2,2,12,8,0.67,0,0,0,,,TUCCI
+66,Public Works Road & Water Supervisors,done,partly_verified,2,2,14,11,0.79,2,2,0,,,DEPT_PW;SCARPELLI;WATER_SEWER
+67,Code Enforcement Inspectors & Technical Staff,done,partly_verified,2,2,10,8,0.80,0,0,0,,,CODE_ENFORCEMENT;EVANS;ZBA
+68,Public Affairs & Health Department Staff,done,partly_verified,2,2,14,10,0.71,2,2,0,,,HEALTH;KELLY
+69,"Public Health Nurses, Township Physicians & Veterans Directo",done,partly_verified,2,1,12,3,0.25,3,3,3,,,BOC;BOE;KELLY
+70,Police Command Hierarchy (Chief & Deputy Chief),done,verified_with_corrections,2,2,10,4,0.40,6,6,3,,,DEPT_PS;PETRACCO;POLICE
+71,"Police Captains, Lieutenants & Sergeants",done,verified_with_corrections,2,2,9,8,0.89,0,0,0,,,DEPT_PS;PETRACCO;POLICE
+72,"Police Detectives, Traffic, Records & Motor Pool Staff",done,verified_with_corrections,2,2,11,11,1.00,2,2,0,,,DEPT_PS;PETRACCO;POLICE
+73,Special Law Enforcement Officers (SLEO I & II),done,verified_with_corrections,2,1,8,3,0.38,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
+74,"Fire Command, OEM & HAZMAT Officers",done,verified_with_corrections,2,2,10,8,0.80,0,0,0,,,DEPT_PS;FIRE;OEM;PETRACCO
+75,Municipal Court Administration Staff,done,partly_verified,2,2,9,5,0.56,0,0,0,,,COURT;DEPT_PS;PETRACCO
 76,Appointed Board — Planning Board (Class I Designee),done,contradicted,2,2,5,2,0.40,0,0,0,,yes,KELLY;PLANNING_BOARD
 77,Appointed Board — Planning Board (Class II Subordinate),done,contradicted,2,2,5,2,0.40,0,0,0,,yes,HEALTH;KELLY;PLANNING_BOARD
 78,Appointed Board — Planning Board (Chairperson),done,verified_with_corrections,2,1,4,1,0.25,0,0,0,,yes,KELLY;PLANNING_BOARD;TUCCI
