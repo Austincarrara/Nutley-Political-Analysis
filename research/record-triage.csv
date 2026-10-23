@@ -394,14 +394,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 393,"Track 4 (April 14, 2021 Planning Board Confrontation, 8840.p",done,verified_with_corrections,2,2,8,3,0.38,0,0,0,,,PLANNING_BOARD
 394,Track 5 (Superior Court & Appellate Litigation Audit) — Jean,done,unverified,2,0,8,0,0.00,0,0,0,,,BOE;ESSEX
 395,Track 5 (OPRA & Press Transparency Litigation Audit) — North,done,unverified,2,0,8,0,0.00,0,0,0,,,ESSEX;POLICE
-396,Track 5 (Zoning Board Judicial Rebuke Audit) — Erik R. Hess ,full,,2,1,8,0,0.00,0,0,0,,,ZBA
-397,Track 5 (Police Civil Rights & Tort Litigation Audit) — Davi,full,,2,0,8,0,0.00,0,0,0,,,POLICE
-398,Track 5 (Historical Walsh Act Police Abuse Litigation) — Fra,full,,2,1,8,1,0.12,0,0,0,,yes,DEPT_PS;POLICE
-399,Track 5 (ON3 Environmental Contamination Class Action & Thir,full,,2,1,9,0,0.00,0,0,0,,,
-400,Track 5 (Costly Courtroom Defeats Against Prism Capital Part,full,,2,2,8,1,0.12,0,0,0,,yes,BOC
-401,Track 6 (Citizen Action & OPRA Request Playbook #1) — Target,full,,2,1,14,4,0.29,4,3,0,,,
-402,Track 6 (Citizen Action & OPRA Request Playbook #2) — Target,full,,2,2,11,3,0.27,6,5,0,yes,,TUCCI
-403,Track 6 (Citizen Action & OPRA Request Playbook #3) — Target,full,,2,2,8,1,0.12,0,0,0,,,BOC;TWP_ATTORNEY
+396,Track 5 (Zoning Board Judicial Rebuke Audit) — Erik R. Hess ,done,unverified,2,1,8,0,0.00,0,0,0,,,ZBA
+397,Track 5 (Police Civil Rights & Tort Litigation Audit) — Davi,done,unverified,2,0,8,0,0.00,0,0,0,,,POLICE
+398,Track 5 (Historical Walsh Act Police Abuse Litigation) — Fra,done,partly_verified,2,1,8,1,0.12,0,0,0,,yes,DEPT_PS;POLICE
+399,Track 5 (ON3 Environmental Contamination Class Action & Thir,done,verified_with_corrections,2,1,9,0,0.00,0,0,0,,,
+400,Track 5 (Costly Courtroom Defeats Against Prism Capital Part,done,verified_with_corrections,2,2,8,1,0.12,0,0,0,,yes,BOC
+401,Track 6 (Citizen Action & OPRA Request Playbook #1) — Target,done,unverified,2,1,14,4,0.29,4,3,0,,,
+402,Track 6 (Citizen Action & OPRA Request Playbook #2) — Target,done,verified_with_corrections,2,2,11,3,0.27,6,5,0,yes,,TUCCI
+403,Track 6 (Citizen Action & OPRA Request Playbook #3) — Target,done,verified_with_corrections,2,2,8,1,0.12,0,0,0,,,BOC;TWP_ATTORNEY
 404,Track 6 (Citizen Action & OPRA Request Playbook #4) — Target,full,,2,1,9,2,0.22,0,0,0,,,BOE;ONE_NUTLEY;OTOOLE
 405,Track 6 (Citizen Action & OPRA Request Playbook #5) — Target,review,,2,1,22,9,0.41,13,13,0,,,
 406,Track 6 (State Ethics & Oversight Referral #1) — Local Finan,full,,2,1,12,2,0.17,3,3,0,yes,yes,PLANNING_BOARD
