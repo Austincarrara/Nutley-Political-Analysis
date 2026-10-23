@@ -6,6 +6,10 @@
 | [maps/](maps/) | One Mermaid diagram per layer (governance, money, property, regional, family, pay-to-play, timeline), each with a table of every relationship, its grade and its source. PNG previews are in `maps/png/`. |
 | [explorer.html](explorer.html) | Interactive version: filter by layer and evidence grade, click any line to see its source. Open in a browser. |
 | [government-web.html](government-web.html) | A web of every current area of Nutley government: the five departments and what sits in each, the Mayor's portfolio, boards, appointed professionals and outside bodies, with 2026 budget lines. Built by `scripts/build_web.py` from `data/government-web.json`; every quote is matched word for word against its cached source. |
+| [case-777-bloomfield.md](case-777-bloomfield.md) | Case file on the $9.8 million purchase of 777–789 Bloomfield Avenue and 413 Kingsland Street: price, financing, payments, the sellers, and the recorded votes. |
+| [vendors-and-owners.md](vendors-and-owners.md) | Where the supplier money goes by department and vendor, how work was awarded, who owns the businesses (what the record establishes and what it does not). |
+| [areas-of-concern.md](areas-of-concern.md) | Nine areas where the record is thin or inconsistent, each with grade, what is missing and what to ask. |
+| [opra-requests.md](opra-requests.md) | Ready-to-adapt public records requests that would settle the open questions. |
 | [verification-report.md](verification-report.md) | How the source links were checked, and the 30 claims that did not hold up. |
 | [campaign-finance-request.md](campaign-finance-request.md) | The NJ ELEC exports needed for donation data (ELEC blocks automated access). |
 | [mapping-plan.md](mapping-plan.md) | The plan this work followed. |

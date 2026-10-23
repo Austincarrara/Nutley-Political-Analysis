@@ -58,15 +58,30 @@ GENERIC = {"INC", "LLC", "CORP", "CO", "LLP", "PC", "THE", "NEW", "JERSEY", "NJ"
            "CITY", "STATE", "UNITED", "STATES", "PB", "US", "AND"}
 
 
+def match_tokens(s):
+    """compact() tokens with generic words removed and single-letter runs re-joined ('D & L' -> 'DL')."""
+    toks = [x for x in compact(s) if x not in GENERIC]
+    out, i = [], 0
+    while i < len(toks):
+        if len(toks[i]) == 1 and i + 1 < len(toks) and len(toks[i + 1]) == 1:
+            j = i
+            while j < len(toks) and len(toks[j]) == 1:
+                j += 1
+            out.append("".join(toks[i:j])); i = j
+        else:
+            out.append(toks[i]); i += 1
+    return out
+
+
 def key_variants(payee):
     ks = [k for k in ALIASES.get(payee, [])]
-    t = [x for x in compact(payee) if x not in GENERIC]
+    t = match_tokens(payee)
     if len(t) >= 2:
         ks.append(" ".join(t[:2]))
         ks.append(" ".join(t[:3]))
     elif len(t) == 1 and len(t[0]) >= 7 and t[0] not in STOP:
         ks.append(t[0])
-    return [" ".join(compact(k)) for k in ks if k]
+    return [" ".join(match_tokens(k)) for k in ks if k]
 
 
 def award_type(text):
@@ -82,6 +97,14 @@ def award_type(text):
     if re.search(r"shared service|interlocal|municipal service agreement|memorandum of", text, re.I): return "shared / interlocal / municipal service agreement"
     if re.search(r"professional services?", text, re.I): return "professional services (process unstated)"
     return "unstated"
+
+
+AWARD_START = re.compile(r"^\W*(amended\s+)?(award|awarded|awarding|contract\s+award|authorize(\s+the)?\s+(award|execution|renewal|extension|payment|agreement)|authorizing\s+(the\s+)?(award|execution)|resolution\s+authorizing\s+(the\s+)?(award|renewal|execution|extension)|renewal\s+of|extension\s+of|authorize\s+(an\s+)?(agreement|contract|a\s+contract)|change\s+order|authorize\s+change\s+order|by\s+the\s+board)", re.I)
+NOT_AWARD = re.compile(r"plenary|licen[cs]e|redevelop|developer|surplus|sale\s+of|salute|proclaim|rescind|\bgrant\b|liquor|raffle|honoree|body[\s-]*worn|executive session|closed session|temporary budget|appropriation|bond|ambulance transport", re.I)
+
+
+def is_award(t):
+    return bool(AWARD_START.search(t)) and not NOT_AWARD.search(t)
 
 
 def action_kind(t):
@@ -110,14 +133,14 @@ def main(actions, totals, out):
         t = a["title"]
         if not PAT.search(t) or SKIP.search(t):
             continue
-        ct = " ".join(compact(t))
+        ct = " ".join(match_tokens(t))
         hit = []
         for k, p in keys:
             if re.search(r"(?<![A-Z0-9])" + re.escape(k) + r"(?![A-Z0-9])", ct) and p not in hit:
                 hit.append(p)
         outrows.append({
             "action_id": a["action_id"], "meeting_date": a["meeting_date"], "year": a["year"], "number": a["number"],
-            "sponsor": a["sponsor"], "department": a["department"], "action_kind": action_kind(t),
+            "sponsor": a["sponsor"], "department": a["department"], "action_kind": action_kind(t), "is_award": "yes" if is_award(t) else "no",
             "award_type": award_type(t + " " + a["text_excerpt"][:600]) if a["category"] != "change order" else award_type(t),
             "amount": a["amount"], "ledger_payees": " | ".join(hit[:3]), "title": re.sub(r"\s+", " ", t)[:420],
             "agenda_url": a["agenda_url"], "document_url": a["document_url"]})

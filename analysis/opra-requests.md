@@ -1,0 +1,62 @@
+# Records requests (OPRA) that would settle the open questions
+
+Prepared October 23, 2026. These are ready-to-adapt requests to the Township's Municipal Clerk, 1 Kennedy Drive, Nutley, NJ 07110, under the Open Public Records Act (N.J.S.A. 47:1A-1 et seq.). OPRA asks for identifiable records, not explanations, so each item names a document. Use the Township's OPRA form or a written request; ask for electronic copies. As I understand the law, the custodian must respond within seven business days, and a denial can be challenged before the Government Records Council or in Superior Court (check the Council's current guidance for deadlines). Requests are neutral on purpose: they ask for records and make no accusation.
+
+## A. The 777–789 Bloomfield Avenue / 413 Kingsland Street purchase
+
+1. The executed Installment Purchase Agreement with 777 Nutley, LLC and 413 Nutley, LLC (Resolution 01-25; Ordinance 3575), all amendments, and the plans, specifications and payment-benchmark schedule attached to it.
+2. Every appraisal or valuation of Block 2304, Lots 17 and 18 obtained by the Township since January 1, 2024, including the appraisal described at the January 7, 2025 meeting ("the building is valued in the 2.2 range from our appraisal"), with the appraiser's engagement letter and invoice.
+3. For each of the eleven payments to 777 Nutley, LLC (purchase orders 25-00211 and 25-00890; bill lists of January 21, March 18, April 1, May 6, May 20, June 3, June 17, July 1, July 15, August 5 and September 2, 2025): the payment requisition, the benchmark certification, and the name of the Township professional who certified it.
+4. The list of contractors and subcontractors who performed the renovation, the certified payroll records filed for it, and the Township's prevailing-wage compliance records.
+5. The closing documents: deed, title commitment and policy, settlement statement, date of conveyance, and any lien, escrow or guarantee securing payments made before conveyance. A statement of what remains payable under the $9,800,000 price.
+6. The Township–Board of Education lease for the building, and the Board of Education's former Franklin Avenue lease (landlord and rent) referred to at the January 7, 2025 meeting.
+7. Ownership disclosure statements and Business Entity Disclosure Certifications filed by 777 Nutley, LLC, 413 Nutley, LLC and the renovation contractor(s).
+8. Any written recusal, conflict determination or ethics advice concerning Commissioner Tucci and this transaction, and any disclosure statement a Township official filed about it.
+9. The bid tabulation for Resolution 43-26 (surplus 2020 Can-Am Defender, March 3, 2026): number of bids received and amounts.
+
+## B. Clerk's vote records and missing minutes
+
+The Clerk's roll-call tally sheets for the Board of Commissioners meetings of December 3 and 17, 2024 and January 21, March 18, April 1, May 20, June 3, July 1, August 5 and September 2, 2025, and the approved minutes of December 3 and 17, 2024, March 18, 2025 and September 2, 2025, which are not among the posted files.
+
+## C. Ownership and disclosure records for the largest contractors
+
+For each contract below: the ownership disclosure statement (stockholders or partners owning 10% or more), the Business Entity Disclosure Certification, the business registration certificate, the executed contract, and (for public works) certified payrolls. Resolution numbers are those in the Board's agendas. [`research/owner-lookup-worklist.csv` has the full list of 60.]
+
+- F Basso Jr Rubbish Removal (paid $8,239,975): R-17-21 (2021-01-19), R-319-21 (2021-11-30), R-313-22 (2022-11-01)
+- Advanced Mechanical (paid $2,696,941): R-70-21 (2021-04-06), R-334-21 (2021-11-30), R-204-22 (2022-07-19)
+- Inglesino Webster Wyciskala (paid $1,754,574): R-75-21 (2021-04-06), R-232-21 (2021-09-21), R-297-21 (2021-11-04)
+- Cifelli & Son General Contract (paid $1,612,047): R-183-21 (2021-08-03), R-267-22 (2022-10-04), R-124-23 (2023-05-16)
+- D L S Contracting (paid $1,451,661): R-165-21 (2021-07-06), R-220-22 (2022-08-16), R-246-23 (2023-10-17)
+- D & L Paving Contractors (paid $1,223,871): R-223-22 (2022-08-16), R-202-23 (2023-09-05), R-193-24 (2024-07-16)
+- Athletic Fields Of America (paid $1,214,998): R-208-23 (2023-09-19), R-209-23 (2023-09-19), R-200-24 (2024-08-06)
+- Ocean Computer Group (paid $1,209,110): R-176-26 (2026-07-21), R-246-26 (2026-09-15)
+- Pennoni Associates (paid $1,156,512): R-350-21 (2021-12-07), R-28-22 (2022-01-18), R-341-22 (2022-12-06)
+- Nisivoccia (paid $1,041,270): R-359-21 (2021-12-07)
+- Montillo Electric (paid $929,057): R-321-23 (2023-12-19), R-136-24 (2024-05-21), R-278-24 (2024-10-15)
+- Montana Construction (paid $891,931): R-324-24 (2024-11-07), R-372-25 (2025-12-16)
+- Tilcon New York (paid $854,704): R-236-22 (2022-09-06), R-242-22 (2022-09-20), R-268-22 (2022-10-04)
+- American Athletic Courts (paid $841,438): R-270-21 (2021-10-19)
+- Keystone Sports Construction (paid $789,791): R-77-26 (2026-04-07)
+- Joseph M Sanzari (paid $766,131): R-326-22 (2022-11-14), R-339-24 (2024-11-21)
+- Louis Gargiulo (paid $765,004): R-389-25 (2025-12-31)
+- Gabriele Roofing & Siding (paid $755,800): R-166-21 (2021-07-06), R-194-22 (2022-07-05), R-56-25 (2025-02-18)
+- Zuccaro (paid $544,958): R-78-24 (2024-04-02)
+- S Rotondi & Sons (paid $521,851): R-320-21 (2021-11-30), R-55-22 (2022-02-15), R-316-22 (2022-11-01)
+- Ips Group (paid $515,274): R-6-22 (2022-01-04)
+- Musco Sports Lighting (paid $465,431): R-158-25 (2025-06-17)
+- Cdw Government (paid $461,654): R-247-26 (2026-09-15)
+- Appraisal Systems (paid $428,828): R-74-23 (2023-03-21)
+- Thomas Greco Publishing (paid $359,000): R-299-24 (2024-10-15), R-282-25 (2025-10-21)
+
+## D. Redevelopment and abatement records
+
+1. The financial agreements (tax exemption and annual service charge terms) for Nutley Town Center Redevelopers Urban Renewal Entity, LLC (Ordinance 3571), Soho Park Realty Urban Renewal, LLC (assigned by Ordinance 3576) and the ON3 entities (including PB-200 Metro Urban Renewal and CF ON3 Lifesciences Urban Renewal), and the executed agreement for the senior citizen housing development the 2024 audit says the Township could not locate.
+2. The redevelopment agreements, the First Amendment (Resolution 212-25) and the Developer's Agreement (Resolution 118-26) with Nutley Town Center Redevelopers Urban Renewal Entity, LLC; the Global Settlement Agreement and redevelopment agreement with PB Nutclif Master, LLC (Resolutions 189-25 and 190-25).
+3. The application and calculation behind the waiver of residential development fees (Resolution 139-25), including the dollar amount waived and the public benefits relied on under Township Code § 285-4(C).
+4. The Ciccolini-site sale contract, appraisal(s), closing documents and the name and ownership disclosure of the buyer.
+5. The billing analysis the auditors recommended, reconciling annual service charges to the abatement agreements, for 2023 through 2026.
+
+## E. Salaries and professional engagements
+
+1. The payroll register or equivalent record showing the actual annual salary for each title in Ordinances 3530, 3532, 3545, 3546, 3561, 3588, 3596, 3597 and 3620, by year, with the date each rate took effect.
+2. The engagement letters, conflict disclosures and waivers for any law firm or engineering firm that serves both the Township and the Board of Education (including Inglesino Taylor), and the professional-services agreements between the Township and Pennoni Associates covering the Municipal Engineer and Board Engineer roles.

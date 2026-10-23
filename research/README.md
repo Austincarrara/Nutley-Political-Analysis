@@ -26,13 +26,27 @@ Category labels in `actions.csv` are keyword guesses. Titles and amounts are the
 | `staff-roster.csv` | Names, titles, offices and terms that the Township, the Free Public Library and the School District publish for their own staff, boards and committees (242 role rows). No phone numbers, e-mail addresses or home addresses. Classroom teachers, nurses and counselors are left out. | `scripts/build_staff_roster.py` (parser in `scripts/staff_roster.py`) |
 | `dual-roles.csv` | Same-name matches across governments, or between a staff job and a board seat, with what the Township's own documents show about each and a grade. A hit says "same name", not "same person", until the `same_person_status` column says it is documented. | `scripts/find_dual_roles.py`, then checked by hand against minutes and resolutions |
 
+## Vendors, owners and money (added Oct 23, 2026)
+
+| File | What it is |
+|---|---|
+| `vendor-ledger.csv` | Every payee in the bill lists (Jan 2021 to Oct 6, 2026), name variants merged and classified as pass-through, supplier or service provider, or individual. Individuals are not named unless the same name is on the staff roster. Built by `scripts/vendor_ledger.py`; the classification is a heuristic and the `class_basis` column says which rule applied. |
+| `vendor-awards.csv` | Contract-type agenda items linked to the payees they name, with the process the resolution text describes (`scripts/vendor_awards.py`, `scripts/award_process.py`). |
+| `vendor-summary.csv`, `procurement-summary.csv` | Per-vendor roll-up (payments, award mix, sponsoring commissioner, owner status) and the by-year mix of award processes. |
+| `vendor-owners.csv` | Owners, principals and named professionals, each with a source URL, an exact quotation and a grade. |
+| `money-flows.csv`, `vote-log.csv`, `key-statements.csv` | Sourced figures, recorded votes and quoted statements behind the case file and the areas of concern. |
+| `salary-ordinances.csv` | Adoption date against effective date for every salary ordinance in the posted files. |
+| `owner-lookup-worklist.csv` | The 60 largest contracted suppliers, with the award items and records to request to learn their owners. |
+
+`python3 scripts/check_quotes.py FILE --work WORKDIR` checks that every quotation in an evidence file occurs in the cached source document. All evidence files verify as of this commit (`money-flows.csv` row F014 is a computed total with no quotation).
+
 ## Review results
 
 | File | What it is |
 |---|---|
 | `corrections-review.csv` | Two independent re-checks of the 30 corrections in `data/conflicts.csv` (Oct 17, 2026). Applied to `data/`. |
 | `relationships-review.csv` | Re-check of the 88 mapped relationships. Applied to `data/` (25 fixed, 2 added). |
-| `record-verification.csv`, `record-claims.csv` | Claim-by-claim verification of the 550 spreadsheet records. **In progress.** |
+| `record-verification.csv`, `record-triage.csv` | Claim-by-claim verification of the 550 spreadsheet records. Done (550 of 550). |
 
 ## New ties found by the research sweeps
 

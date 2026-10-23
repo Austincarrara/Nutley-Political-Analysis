@@ -45,6 +45,27 @@ CAT = [
 ]
 
 
+# Same business under two spellings, where the evidence is in the Township's own documents:
+# Inglesino Taylor shares the 600 Parsippany Road, Suite 204 address with Inglesino, Webster, Wyciskala & Taylor (Mar 3, 2026 notice and 2021 resolutions);
+# "Preferred Outdoor Experience, L.L.C. (Geese Chasers)" is named in Res. 45-21; the rest are truncations of the same name in the bill lists.
+ALIAS = {
+    "INGLESINO TAYLOR": "INGLESINO WEBSTER WYCISKALA",
+    "ANTONELLI KANTOR RIVERA": "ANTONELLI KANTOR P C",
+    "CIFELLI & SON GEN CONTRACT": "CIFELLI & SON GENERAL CONTRACT",
+    "CIFELLI&SON GNRL CONTRACT": "CIFELLI & SON GENERAL CONTRACT",
+    "CIFELLI & SON GEN CONST": "CIFELLI & SON GENERAL CONTRACT",
+    "LAW FIRM OF PIRO ZINNA CIFELLI": "LAW FIRM OF PIRO ZINNA",
+    "GEESE CHASERS NORTH JERSEY": "GEESE CHASERS NEW JERSEY",
+    "PREFERRED OUTDOOREXPERIENCELLC": "GEESE CHASERS NEW JERSEY",
+    "WRIGHT NATIONAL FLOOD INS": "WRIGHT NATIONAL FLOOD",
+    "CORONIS HEALTH RCM I": "CORONIS HEALTH RCM",
+    "INTEGRITY RECYCLING & WASTEINC": "INTEGRITY RECYCLING & WASTE",
+    "INTEGRITY RECYCLING & WASTE IN": "INTEGRITY RECYCLING & WASTE",
+    "FRANKLIN CENTRAL COMM": "FRANKLIN CENTRAL COMMUNICATION",
+    "CAMBRIDGE HEIGHTS AT NUTLEY IN": "CAMBRIDGE HEIGHTS AT NUTLEY",
+}
+
+
 def norm_tokens(v):
     s = re.sub(r"[^A-Z0-9& ]", " ", v.upper().replace("&", " & "))
     toks = []
@@ -81,6 +102,9 @@ def name_key(v):
 
 def main(src, out, awards=None, roster=None):
     rows = list(csv.DictReader(open(src, encoding="utf-8-sig")))
+    for r in rows:
+        r["raw_vendor"] = r["vendor"]
+        r["vendor"] = ALIAS.get(r["vendor"], r["vendor"])
     years = ["2021", "2022", "2023", "2024", "2025", "2026"]
     depts = ["Public Affairs & Health", "Revenue & Finance", "Public Safety", "Public Works", "Parks & Public Property", "Water Utility"]
     award_pay = collections.defaultdict(list)
@@ -120,7 +144,7 @@ def main(src, out, awards=None, roster=None):
         by_dept = {d: sum(float(m[d]) for m in ms) for d in depts}
         first = min(m["first"] for m in ms); last = max(m["last"] for m in ms)
         pt = next((lab for pat, lab in PASS if any(re.search(pat, m["vendor"].upper()) for m in ms)), "")
-        linked = [a for m in ms for a in award_pay.get(m["vendor"], [])]
+        linked = [a for m in ms for a in award_pay.get(m["raw_vendor"], [])]
         shown, basis, rost = name, "", ""
         if pt:
             kind, basis = "pass-through", "name matches a pass-through pattern"
@@ -142,6 +166,7 @@ def main(src, out, awards=None, roster=None):
         out_rows.append({
             "payee": shown, "variants": variants, "total": f"{tot:.2f}", "lines": lines, "first": first, "last": last,
             **{f"y{y}": f"{by_year[y]:.2f}" for y in years},
+            **{"dept_" + re.sub(r"[^a-z]+", "_", d.lower()).strip("_"): f"{by_dept[d]:.2f}" for d in depts},
             "top_department": max(by_dept, key=by_dept.get) if tot else "", "payee_kind": kind, "pass_through": pt,
             "category_guess": cat, "award_items": len(linked), "same_name_on_roster": rost, "class_basis": basis})
     out_rows.sort(key=lambda r: -float(r["total"]))

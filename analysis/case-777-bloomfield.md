@@ -19,7 +19,7 @@ This file records what the documents say. It does not say anyone did anything wr
 - The renovation was done by the sellers rather than bid by the Township: "the seller has the ability to do these renovations and do it much quicker than if we were to do it through public contracting law which we don't have to do." Prevailing wage applies. Evans estimated the structure saved "about a million and a half." [S003]
 - Township Attorney Jonathan Bruno: "it's an installment contract and the payments will be made upon benchmarks being completed. We're not actually financing the renovation." [S004]
 - Evans says the school district will pay the Township $220,000 a year, "about the amount of the interest cost on the debt." [S005] The 2026 adopted budget carries "BOE Lease Payment - 777 Building ... 220,000.00" as anticipated revenue. [F015]
-- The Township's January 9, 2025 news post gives the same price: "the Township will acquire 777 Bloomfield Avenue for $9.8 million, including renovation costs and compliance with prevailing wage laws," to be paid "by lease payments from the Board of Education ... along with funds generated from commercial taxes created by an On3 pilot agreement." [S012; F018]
+- The Township's January 9, 2025 news post gives the same price: "the Township will acquire 777 Bloomfield Avenue for $9.8 million, including renovation costs and compliance with prevailing wage laws," to be paid "by lease payments from the Board of Education ... along with funds generated from commercial taxes created by an On3 pilot agreement." [S012; F017]
 - The building opened as the Early Childhood Center on September 3, 2025 [https://www.nutleynj.org/news/post/21625/], and the Township's 2026 address says the renovation "was completed on schedule, allowing for the Board of Education office relocation" [https://www.nutleynj.org/news/post/22824/].
 
 ## Timing of payments against title
@@ -87,4 +87,4 @@ Outside the Township: the Essex County Register of Deeds can show what 777 Nutle
 
 ## Evidence index
 
-Votes: `research/vote-log.csv` (V001–V019). Payments and funding: `research/money-flows.csv` (F001–F017). People and entities: `research/vendor-owners.csv` (O001–O012). Statements: `research/key-statements.csv` (S001–S013). Payment lines: `research/payments.csv`. All source quotations verify with `python3 scripts/check_quotes.py FILE --work WORKDIR`.
+Votes: `research/vote-log.csv` (V001–V019). Payments and funding: `research/money-flows.csv` (F001–F018). People and entities: `research/vendor-owners.csv` (O001–O010, O029). Statements: `research/key-statements.csv` (S001–S013). Payment lines: `research/payments.csv`. All source quotations verify with `python3 scripts/check_quotes.py FILE --work WORKDIR`.

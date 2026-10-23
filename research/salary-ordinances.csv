@@ -1,0 +1,19 @@
+ordinance_id,adopted,kind,effective_from,effective_through,months_after_effective_date,source_url,quote,grade
+3466,2021-04-06,fix,2020-01-01,,15,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/26.pdf,"PUBLIC HEARING: APRIL 6, 2021 ... EFFECTIVE JANUARY 1, 2020",A
+3468,2021-04-06,fix,2020-01-01,,15,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/25.pdf,"PUBLIC HEARING: APRIL 6, 2021 ... EFFECTIVE JANUARY 1, 2020",A
+3485,2022-02-01,fix,2022-01-01,,1,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/92.pdf,"PUBLIC HEARING: FEBRUARY 1, 2022 ... EFFECTIVE JANUARY 1, 2022",A
+3505,2023-01-03,fix,2023-01-01,,0,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/149.pdf,"PUBLIC HEARING: JANUARY 3, 2023 ... EFFECTIVE JANUARY 1, 2023",A
+3506,2023-01-03,fix,2023-01-01,,0,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/150.pdf,"PUBLIC HEARING: JANUARY 3, 2023 ... EFFECTIVE JANUARY 1, 2023",A
+3510,2023-02-21,amend,2023-01-01,,1,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/157.pdf,"PUBLIC HEARING: FEBRUARY 21, 2023 ... EFFECTIVE JANUARY 1, 2023",A
+3520,2023-07-18,amend,2023-07-01,,0,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/189.pdf,"PUBLIC HEARING: JULY 18, 2023 ... EFFECTIVE JULY 1, 2023",A
+3522,2023-08-01,amend,2023-01-01,,7,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/195.pdf,"PUBLIC HEARING: AUGUST 1, 2023 ... EFFECTIVE JANUARY 1, 2023",A
+3526,2023-09-05,fix,2023-01-01,,8,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/207.pdf,"PUBLIC HEARING: SEPTEMBER 5, 2023 ... EFFECTIVE JANUARY 1, 2023",A
+3530,2023-11-09,fix,2021-01-01,2025-12-31,34,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/220.pdf,"PUBLIC HEARING: NOVEMBER 9, 2023 ... EFFECTIVE JANUARY 1 ST, 2021",A
+3532,2023-11-09,fix,2021-01-01,2025-12-31,34,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/221.pdf,"PUBLIC HEARING: NOVEMBER 9, 2023 ... EFFECTIVE JANUARY 1, 2021",A
+3545,2024-04-02,fix,2021-01-01,2025-12-31,39,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/262.pdf,"PUBLIC HEARING: APRIL 2, 2024 ... EFFECTIVE JANUARY 1, 2021",A
+3546,2024-04-02,fix,2021-01-01,2025-12-31,39,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/261.pdf,"PUBLIC HEARING: APRIL 2, 2024 ... EFFECTIVE JANUARY 1, 2021",A
+3561,2024-09-17,fix,2024-01-01,,8,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/313.pdf,"PUBLIC HEARING: SEPTEMBER 17, 2024 ... EFFECTIVE JANUARY 1, 2024",A
+3588,2025-07-01,fix,2024-01-01,,18,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/442.pdf,"PUBLIC HEARING: JULY 1, 2025 ... EFFECTIVE JANUARY 1, 2024",A
+3596,2025-08-19,fix,2025-01-01,,7,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/470.pdf,"PUBLIC HEARING: AUGUST 19, 2025 ... EFFECTIVE JANUARY 1, 2025",A
+3597,2025-08-19,fix,2025-01-01,,7,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/471.pdf,"PUBLIC HEARING: AUGUST 19, 2025 ... EFFECTIVE JANUARY 1, 2025",A
+3620,2026-08-18,fix,2026-01-01,,7,https://www.nutleynj.org/meetingfiles/98489/ordinances/37737363b1cf4c8aa4023b672eba4f4d.pdf,"PUBLIC HEARING: AUGUST 18, 2026 ... EFFECTIVE JANUARY 1, 2026",A
