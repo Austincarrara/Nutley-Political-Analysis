@@ -430,11 +430,11 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 429,NFSB Board & Local Real Estate Developer / Contractor Interl,done,verified_with_corrections,2,2,8,6,0.75,0,0,0,yes,,FAMILY_SERVICE
 430,"Kucinski Family Triad Across BOE, Planning Board, NEF, UNICO",done,partly_verified,2,2,8,1,0.12,0,0,0,yes,,BOE;FIRE;KELLY;PLANNING_BOARD
 431,Library Board of Trustees & Nutley Educational Foundation In,done,verified,2,2,6,3,0.50,0,0,0,,,BOC;LIBRARY_BOARD
-432,"Nutley Rotary Club, Nutley Educational Foundation & Scarpell",review,,2,2,7,4,0.57,0,0,0,yes,,
-433,Nutley Historical Society & Nutley Educational Foundation Du,light,,2,2,5,5,1.00,0,0,0,,,
-434,"Library Board, NIAA & Greater Nutley Cancer Foundation Triad",review,,2,2,10,5,0.50,2,2,0,,,LIBRARY_BOARD;TUCCI
-435,Parks & Recreation Staff & Greater Nutley Cancer Foundation ,review,,2,1,5,3,0.60,0,0,0,,,TUCCI
-436,"Planning Board, Board of Education & Nutley UNICO Triple Int",full,,2,1,8,2,0.25,0,0,0,yes,,BOE;KELLY;PLANNING_BOARD
+432,"Nutley Rotary Club, Nutley Educational Foundation & Scarpell",done,partly_verified,2,2,7,4,0.57,0,0,0,yes,,
+433,Nutley Historical Society & Nutley Educational Foundation Du,done,verified,2,2,5,5,1.00,0,0,0,,,
+434,"Library Board, NIAA & Greater Nutley Cancer Foundation Triad",done,partly_verified,2,2,10,5,0.50,2,2,0,,,LIBRARY_BOARD;TUCCI
+435,Parks & Recreation Staff & Greater Nutley Cancer Foundation ,done,partly_verified,2,1,5,3,0.60,0,0,0,,,TUCCI
+436,"Planning Board, Board of Education & Nutley UNICO Triple Int",done,verified_with_corrections,2,1,8,2,0.25,0,0,0,yes,,BOE;KELLY;PLANNING_BOARD
 437,DPW Road Supervisor & Nutley UNICO Treasury Interlock,light,,2,2,7,5,0.71,0,0,0,,,DEPT_PW;PLANNING_BOARD;SCARPELLI
 438,Planning Board & Nutley UNICO Family Interlock (Arcuti Netwo,full,,2,1,8,1,0.12,0,0,0,yes,,KELLY;PLANNING_BOARD
 439,"Board of Education, Nutley UNICO Presidency & Nutley Rotary ",review,,2,2,7,3,0.43,0,0,0,,,BOE
