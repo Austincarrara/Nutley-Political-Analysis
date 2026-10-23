@@ -513,12 +513,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 512,Nutley Board of Education Remaining Elected Trustees (D'Elia,done,partly_verified,2,1,8,5,0.62,0,0,0,,,BOE
 513,Italian Tribune Publisher Buddy Fortunato & Nutley UNICO / C,done,partly_verified,2,1,8,3,0.38,0,0,0,yes,,BOC;BOE
 514,"Master Matrix of 22 Interlocking Municipal Boards, Nonprofit",done,unverified,2,1,8,0,0.00,0,0,0,yes,yes,FAMILY_SERVICE
-515,Complete 515-Record Master Synthesis (Phase 14 Exhaustive Ed,full,,2,1,8,0,0.00,0,0,0,yes,,ESSEX;POLICE;PUBLIC_DEFENDER
-516,Parcel & Block 3100 Redevelopment Chain — DMR Investigation ,full,,2,2,12,3,0.25,4,0,0,yes,,BOC;PLANNING_BOARD
-517,Parcel & Block 3100 Redevelopment Chain — Block 3100 RFEI (J,review,,2,2,8,5,0.62,0,0,0,,,BOC
-518,Parcel & Block 3100 Redevelopment Chain — Banker Group LLC C,light,,2,2,7,5,0.71,4,4,4,,,BOC
-519,Parcel & Block 3100 Redevelopment Chain — ORO NJ LLC Conditi,review,,2,2,5,3,0.60,0,0,0,,,BOC
-520,Parcel & Block 3100 Redevelopment Chain — 479 Franklin Ave &,full,,2,1,6,1,0.17,0,0,0,,,
+515,Complete 515-Record Master Synthesis (Phase 14 Exhaustive Ed,done,unverified,2,1,8,0,0.00,0,0,0,yes,,ESSEX;POLICE;PUBLIC_DEFENDER
+516,Parcel & Block 3100 Redevelopment Chain — DMR Investigation ,done,partly_verified,2,2,12,3,0.25,4,0,0,yes,,BOC;PLANNING_BOARD
+517,Parcel & Block 3100 Redevelopment Chain — Block 3100 RFEI (J,done,verified_with_corrections,2,2,8,5,0.62,0,0,0,,,BOC
+518,Parcel & Block 3100 Redevelopment Chain — Banker Group LLC C,done,contradicted,2,2,7,5,0.71,4,4,4,,,BOC
+519,Parcel & Block 3100 Redevelopment Chain — ORO NJ LLC Conditi,done,verified,2,2,5,3,0.60,0,0,0,,,BOC
+520,Parcel & Block 3100 Redevelopment Chain — 479 Franklin Ave &,done,partly_verified,2,1,6,1,0.17,0,0,0,,,
 521,Commercial Property Tax Refunds & Adjustments — 420 Franklin,review,,2,1,11,7,0.64,0,0,0,,,EVANS
 522,ON3 Parcel & PILOT Architecture — Phase 1 Medical School & K,review,,2,2,3,2,0.67,0,0,0,,,BOC;EVANS
 523,ON3 Parcel & PILOT Architecture — Block 201 Lot 1 & Block 30,full,,2,2,4,1,0.25,4,0,0,,,BOC;EVANS

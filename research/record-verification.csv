@@ -339,3 +339,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 512,partly_verified,B,4,1,1,0,2,0,,https://www.nutleyschools.org/district/boe/members https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 513,partly_verified,C,5,3,0,0,2,0,,https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli
 514,unverified,D,3,0,0,0,1,2,,
+515,unverified,D,3,0,0,1,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf
+516,partly_verified,B,6,4,1,1,0,0,,https://www.nutleynj.org/media/Meetings%20and%20Agendas/Planning%20Board/2020/Reports/Township%20of%20Nutley%20Block%203100%20DMR%20Investigation%20Study%2006-11-2020%20(r).pdf
+517,verified_with_corrections,A,4,2,1,0,1,0,,https://www.nutleynj.org/media/Bids%20RFPs%20and%20RFQs/RFEI/Block%203100%20Redevelopment%20Plan%20Area/Nutley%20RFEI%2007-01-21.pdf
+518,contradicted,X,3,2,0,1,0,0,,https://www.nutleynj.org/media/Public%20Notices/2022/2022%20CICCOLINI%20REDEVELOPMENT%20PROJECT%20Notice%20%20Contract%20Banker%20Group%20LLC%20Resolution%2053-22.pdf
+519,verified,A,3,2,0,0,1,0,,https://www.nutleynj.org/meetingfiles/98488/resolutions/d880f566f9f6432c88bc7ab22363198c.pdf
+520,partly_verified,B,3,1,0,0,2,0,private_commercial_parcel_owner,https://www.nutleynj.org/media/Meetings%20and%20Agendas/Planning%20Board/2020/Reports/Township%20of%20Nutley%20Block%203100%20DMR%20Investigation%20Study%2006-11-2020%20(r).pdf
