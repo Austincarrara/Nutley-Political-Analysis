@@ -142,13 +142,13 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 141,"Real Estate & Fraternal Interlock — Feb 21, 2024 PB Redevelo",done,contradicted,2,0,9,0,0.00,0,0,0,,yes,PLANNING_BOARD
 142,"Real Estate & Fraternal Interlock — Aug 20, 2025 Special PB ",done,verified_with_corrections,2,2,9,4,0.44,0,0,0,,yes,PLANNING_BOARD
 143,Fraternal Surplus Equipment Award — $200 CAN-AM Defender UTV,done,verified,2,2,9,5,0.56,2,2,2,yes,yes,TUCCI
-144,BOE Fiscal Crisis — ~$7M School Budget Deficit & NJDOE State,full,,2,2,8,1,0.12,0,0,0,,,BOE;EVANS;NJDOE
-145,"BOE Fiscal Clawback — $220,000/yr 'BOE Lease Payment - 777 B",full,,2,2,11,3,0.27,0,0,0,,,BOE;EVANS;KELLY
-146,"BOE Shared Services — $62,808/yr BOE Payments to Township fo",full,,2,2,16,4,0.25,5,5,3,,,BOE;ONE_NUTLEY
-147,ON3 Campus Litigation — Prism 2021 Developer Escrow Misuse L,review,,2,2,6,3,0.50,0,0,0,,,BOC;REDEVELOPMENT_LINE
-148,"ON3 Campus Settlement — Feb 4, 2025 Court Loss & June 17, 20",review,,2,1,14,8,0.57,8,8,7,,,BOC;PLANNING_BOARD
-149,"ON3 Residential Expansion — July 1, 2026 Roche Campus Townho",review,,2,2,6,2,0.33,2,2,2,,,KELLY;PLANNING_BOARD
-150,ON3 275 Kingsland Data Center & 21-Day AI Deregulation Flip-,review,,2,1,11,7,0.64,8,8,7,,,EVANS;KELLY
+144,BOE Fiscal Crisis — ~$7M School Budget Deficit & NJDOE State,done,partly_verified,2,2,8,1,0.12,0,0,0,,,BOE;EVANS;NJDOE
+145,"BOE Fiscal Clawback — $220,000/yr 'BOE Lease Payment - 777 B",done,verified_with_corrections,2,2,11,3,0.27,0,0,0,,,BOE;EVANS;KELLY
+146,"BOE Shared Services — $62,808/yr BOE Payments to Township fo",done,verified_with_corrections,2,2,16,4,0.25,5,5,3,,,BOE;ONE_NUTLEY
+147,ON3 Campus Litigation — Prism 2021 Developer Escrow Misuse L,done,partly_verified,2,2,6,3,0.50,0,0,0,,,BOC;REDEVELOPMENT_LINE
+148,"ON3 Campus Settlement — Feb 4, 2025 Court Loss & June 17, 20",done,partly_verified,2,1,14,8,0.57,8,8,7,,,BOC;PLANNING_BOARD
+149,"ON3 Residential Expansion — July 1, 2026 Roche Campus Townho",done,contradicted,2,2,6,2,0.33,2,2,2,,,KELLY;PLANNING_BOARD
+150,ON3 275 Kingsland Data Center & 21-Day AI Deregulation Flip-,done,partly_verified,2,1,11,7,0.64,8,8,7,,,EVANS;KELLY
 151,ON3 30-Year PILOT Tax Exemption #1 — PB 100 Metro Urban Rene,done,verified_with_corrections,2,2,10,2,0.20,0,0,0,,,
 152,ON3 30-Year PILOT Tax Exemption #2 — PB 200 Metro Urban Rene,done,verified_with_corrections,2,2,10,2,0.20,2,0,0,,,
 153,ON3 30-Year PILOT Tax Exemption #3 — Seton Hall Medical Scho,done,partly_verified,2,1,13,2,0.15,3,3,3,,,
