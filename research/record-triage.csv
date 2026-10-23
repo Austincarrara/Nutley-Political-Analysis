@@ -370,14 +370,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 369,Track 1 (School & Municipal Capital Ordinances) — Bond Ordin,done,verified_with_corrections,2,2,11,8,0.73,1,1,1,,,BOC;BOE;EVANS
 370,Track 1 (Town Hall Capital Stacking) — Ordinance No. 3599 (I,done,verified,2,2,15,10,0.67,5,5,5,,,BOC;EVANS;TUCCI
 371,Track 1 (Parks Capital Appropriations) — Ordinance No. 3593 ,done,verified,2,2,11,6,0.55,2,2,2,,,BOC;EVANS;TUCCI
-372,Track 1 (General Debt & Salary Ordinances) — Bond Ordinance ,review,,2,2,10,5,0.50,4,4,4,,,BOC;EVANS
-373,Track 1 (Planning Board Roll-Call Forensics on 777–789 Bloom,review,,2,1,8,3,0.38,0,0,0,yes,,KELLY;PLANNING_BOARD
-374,Track 2 (NJELEC & No-Bid Vendor Escalation Audit) — Millenni,review,,2,2,16,10,0.62,0,0,0,,,EVANS;MILLENNIUM;SCARPELLI
-375,Track 2 (No-Bid Vendor Audit) — Denise D. Cafone's Private C,review,,2,1,14,6,0.43,5,5,2,yes,,EVANS
-376,Track 2 (No-Bid Redevelopment Financial Consultants) — The B,review,,2,2,6,4,0.67,7,7,0,,,BANKER_GROUP;BOC;EVANS
-377,Track 2 (No-Bid Finance & Accounting Consultants) — Deyanira,review,,2,2,6,3,0.50,0,0,0,,,BOC;EVANS
-378,Track 2 (No-Bid Traffic & Environmental Consultants) — Klein,review,,2,2,11,7,0.64,18,18,12,,,KELLY;TUCCI;VIRIDIAN
-379,Track 2 (National Cooperative & Trade Vendor Contracts) — Mu,review,,2,2,13,10,0.77,6,5,2,,,ESSEX;EVANS;TUCCI
+372,Track 1 (General Debt & Salary Ordinances) — Bond Ordinance ,done,verified_with_corrections,2,2,10,5,0.50,4,4,4,,,BOC;EVANS
+373,Track 1 (Planning Board Roll-Call Forensics on 777–789 Bloom,done,partly_verified,2,1,8,3,0.38,0,0,0,yes,,KELLY;PLANNING_BOARD
+374,Track 2 (NJELEC & No-Bid Vendor Escalation Audit) — Millenni,done,partly_verified,2,2,16,10,0.62,0,0,0,,,EVANS;MILLENNIUM;SCARPELLI
+375,Track 2 (No-Bid Vendor Audit) — Denise D. Cafone's Private C,done,partly_verified,2,1,14,6,0.43,5,5,2,yes,,EVANS
+376,Track 2 (No-Bid Redevelopment Financial Consultants) — The B,done,verified_with_corrections,2,2,6,4,0.67,7,7,0,,,BANKER_GROUP;BOC;EVANS
+377,Track 2 (No-Bid Finance & Accounting Consultants) — Deyanira,done,partly_verified,2,2,6,3,0.50,0,0,0,,,BOC;EVANS
+378,Track 2 (No-Bid Traffic & Environmental Consultants) — Klein,done,verified,2,2,11,7,0.64,18,18,12,,,KELLY;TUCCI;VIRIDIAN
+379,Track 2 (National Cooperative & Trade Vendor Contracts) — Mu,done,partly_verified,2,2,13,10,0.77,6,5,2,,,ESSEX;EVANS;TUCCI
 380,Track 2 (Municipal Services Agreements Under N.J.S.A. 40:67-,review,,2,2,9,3,0.33,10,10,5,,,BOC;STREET_LIGHTING
 381,Track 3 (Cedar Grove Cross-Municipality Audit) — Commissione,full,,2,0,9,0,0.00,0,0,0,yes,,TUCCI
 382,"Track 3 (Cedar Grove Litigation Audit) — June 22, 2026 Cedar",review,,2,1,8,3,0.38,0,0,0,yes,,ESSEX;POLICE;TUCCI
