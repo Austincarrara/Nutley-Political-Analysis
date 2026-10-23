@@ -531,12 +531,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 530,NJELEC Statewide Contractor Contribution Surge Post-P.L. 202,done,verified_with_corrections,2,2,11,6,0.55,2,2,0,,,
 531,Core Connection Map Node 1 — Municipal Leadership: The Walsh,done,partly_verified,2,1,9,3,0.33,2,2,1,,yes,
 532,"Core Connection Map Node 2 — State, County & Regional Overla",done,contradicted,2,1,10,4,0.40,0,0,0,yes,,ESSEX;PVSC
-533,"Core Connection Map Node 3 — Commercial Zones, Parcels & Pri",full,,2,0,18,7,0.39,2,2,0,,,
-534,"Core Connection Map Node 4 — Political Donors, Lobbyists & N",full,,2,2,10,1,0.10,3,3,0,,,
-535,Core Connection Map Node 5 — Captured Land-Use Boards & 22 I,full,,2,1,6,0,0.00,0,0,0,yes,yes,PLANNING_BOARD;RENT_BOARD
-536,Structural Power Dynamic #1 — The Walsh Act 5-Silo 'Cross-Pl,full,,2,0,8,0,0.00,0,0,0,yes,yes,POLICE
-537,Structural Power Dynamic #2 — The 'Zero-School-Share PILOT &,review,,2,1,15,5,0.33,3,3,0,,yes,EVANS;TUCCI
-538,Structural Power Dynamic #3 — The 'Regional Payroll Anchor &,full,,2,2,11,1,0.09,3,3,0,yes,yes,ESSEX
+533,"Core Connection Map Node 3 — Commercial Zones, Parcels & Pri",done,partly_verified,2,0,18,7,0.39,2,2,0,,,
+534,"Core Connection Map Node 4 — Political Donors, Lobbyists & N",done,partly_verified,2,2,10,1,0.10,3,3,0,,,
+535,Core Connection Map Node 5 — Captured Land-Use Boards & 22 I,done,contradicted,2,1,6,0,0.00,0,0,0,yes,yes,PLANNING_BOARD;RENT_BOARD
+536,Structural Power Dynamic #1 — The Walsh Act 5-Silo 'Cross-Pl,done,unverified,2,0,8,0,0.00,0,0,0,yes,yes,POLICE
+537,Structural Power Dynamic #2 — The 'Zero-School-Share PILOT &,done,contradicted,2,1,15,5,0.33,3,3,0,,yes,EVANS;TUCCI
+538,Structural Power Dynamic #3 — The 'Regional Payroll Anchor &,done,contradicted,2,2,11,1,0.09,3,3,0,yes,yes,ESSEX
 539,Parcel-to-Vendor Link — Dassa-Haines Architectural Group's D,review,,2,1,16,7,0.44,2,2,0,,,DASSA;PLANNING_BOARD;TUCCI
 540,Parcel-to-Vendor Link — DMR Architects & FAR Planning's Dual,full,,2,2,13,2,0.15,2,2,0,,,EVANS;KELLY;TUCCI
 541,Parcel-to-Partner Link — Robert Grogan & John Canella's Dual,full,,2,0,11,4,0.36,5,5,0,yes,,BOC;PLANNING_BOARD

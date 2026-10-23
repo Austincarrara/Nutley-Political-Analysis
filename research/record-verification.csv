@@ -357,3 +357,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 530,verified_with_corrections,A,5,3,1,0,1,0,,https://www.elec.nj.gov/pdffiles/elec_tronic/elec_tronic_2026/elec_tronic_issue193_022026.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/247.pdf
 531,partly_verified,C,5,2,0,1,1,1,,https://www.nutleynj.org/board-of-commissioners https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35227.pdf
 532,contradicted,X,4,0,1,1,2,0,salary_claims_unsourced,https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/ https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+533,partly_verified,C,6,2,1,1,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/311.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf
+534,partly_verified,C,5,2,1,0,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/247.pdf
+535,contradicted,X,4,0,0,1,3,0,surname_only_kinship,https://www.nutleynj.org/zoning-board-of-adjustment
+536,unverified,D,3,1,0,0,2,0,private_family_members_named,https://www.nutleynj.org/board-of-commissioners https://www.nutleymusicboosters.org/executive-board/executive-board
+537,contradicted,X,6,0,3,1,2,0,,https://boe.nutleyschools.org/sites/default/files/boeagendas/2024-04-17DistrictFinancesFAQs.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+538,contradicted,X,4,0,2,1,1,0,,https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/ https://www.elec.nj.gov/pdffiles/elec_tronic/elec_tronic_2026/elec_tronic_issue193_022026.pdf
