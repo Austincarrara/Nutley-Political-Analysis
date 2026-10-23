@@ -543,9 +543,9 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 542,Parcel-to-Employee Link — 125 Kenzel Ave (Gabriele Roofing &,done,verified_with_corrections,2,0,14,3,0.21,8,8,3,,,CODE_ENFORCEMENT;EVANS;TUCCI
 543,Parcel-to-Nonprofit & Legal Hub — 609 Franklin Ave (Garruto ,done,partly_verified,2,1,7,2,0.29,0,0,0,,,BOC;COURT;KELLY;PUBLIC_DEFENDER
 544,"Parcel-to-Senior Housing Hub — 176, 180 & 190 Park Ave (Nutl",done,unverified,2,0,12,1,0.08,2,2,0,,,ESSEX;EVANS
-545,"Parcel-to-Preschool Expansion — Sept 28, 2026 'One Nutley' P",review,,2,1,10,6,0.60,2,2,0,yes,,BOC;EVANS;KELLY
-546,"ON3 Data Center Public Backlash — Sept 25, 2026 'Board of Co",review,,2,2,9,3,0.33,2,2,0,,,BOC;KELLY
-547,"ON3 Corporate Anchor — Reckitt 145,000-Sq-Ft R&D Facility An",review,,2,2,9,4,0.44,2,2,0,,,EVANS;KELLY
-548,NJDCA / DLGS Local Finance Board Certification Mandate — N.J,review,,2,1,9,4,0.44,1,1,0,,yes,BOC;EVANS
-549,Complete Mermaid.js Flowchart Architecture (`graph TD`) — 5-,full,,2,1,9,1,0.11,1,1,0,yes,,
-550,Complete 550-Record Master Synthesis (Phase 15 Exhaustive Ed,full,,2,2,10,1,0.10,0,0,0,yes,yes,BOC
+545,"Parcel-to-Preschool Expansion — Sept 28, 2026 'One Nutley' P",done,verified_with_corrections,2,1,10,6,0.60,2,2,0,yes,,BOC;EVANS;KELLY
+546,"ON3 Data Center Public Backlash — Sept 25, 2026 'Board of Co",done,partly_verified,2,2,9,3,0.33,2,2,0,,,BOC;KELLY
+547,"ON3 Corporate Anchor — Reckitt 145,000-Sq-Ft R&D Facility An",done,unverified,2,2,9,4,0.44,2,2,0,,,EVANS;KELLY
+548,NJDCA / DLGS Local Finance Board Certification Mandate — N.J,done,unverified,2,1,9,4,0.44,1,1,0,,yes,BOC;EVANS
+549,Complete Mermaid.js Flowchart Architecture (`graph TD`) — 5-,done,unverified,2,1,9,1,0.11,1,1,0,yes,,
+550,Complete 550-Record Master Synthesis (Phase 15 Exhaustive Ed,done,unverified,2,2,10,1,0.10,0,0,0,yes,yes,BOC

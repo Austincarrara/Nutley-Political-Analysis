@@ -277,7 +277,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 450,partly_verified,D,6,3,0,0,3,0,surname_only_kinship,https://www.nutleynj.org/rent-leveling-board https://www.nutleyrotary.org/clubexecutives
 451,verified_with_corrections,B,6,4,0,0,1,1,surname_only_kinship,https://www.nutleyrotary.org/clubexecutives https://www.nutleynj.org/news/post/23275/ https://www.nutleymusicboosters.org/executive-board/executive-board
 452,verified_with_corrections,B,5,3,0,0,2,0,,https://projects.propublica.org/nonprofits/organizations/221483642 https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf
-453,partly_verified,B,6,3,2,0,1,0,,https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf https://www.nutleynj.org/news/post/22824/ https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+453,partly_verified,B,7,5,2,0,0,0,,https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf https://www.nutleynj.org/news/post/22824/ https://www.nutleynj.org/news/post/23287/ https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 454,partly_verified,B,5,3,1,0,1,0,,https://www.nutleynj.org/news/post/17757/ https://www.nutleynj.org/news/post/22824/
 455,verified_with_corrections,A,7,5,0,0,1,1,,https://www.nutleynj.org/commissioner-mauro-g-tucci
 456,verified_with_corrections,A,8,5,0,0,3,0,,https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli
@@ -369,3 +369,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 542,verified_with_corrections,B,4,2,1,0,1,0,rank_and_file_employee_named; employee_email_withheld; surname_only_kinship,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32543.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/557.pdf https://www.nutleynj.org/code-enforcement-contact-information
 543,partly_verified,C,4,1,0,1,2,0,,https://nutleychamber.com/contact/ https://www.nutleynj.org/zoning-board-of-adjustment
 544,unverified,D,4,0,0,2,2,0,,https://projects.propublica.org/nonprofits/organizations/222333522
+545,verified_with_corrections,A,6,3,2,0,0,1,,https://www.nutleynj.org/news/post/23287/
+546,partly_verified,B,5,2,1,0,2,0,,https://www.nutleynj.org/news/post/23273/
+547,unverified,D,3,0,0,0,2,1,,https://theparlaygroupre.com/blog/nutleys-dollar600-million-headline-is-at-on3-the-real-change-is-happening-on-franklin-avenue
+548,unverified,D,4,0,1,0,2,1,,
+549,unverified,D,3,1,0,0,2,0,,https://www.nutleynj.org/board-of-commissioners
+550,unverified,D,3,0,0,1,2,0,,
