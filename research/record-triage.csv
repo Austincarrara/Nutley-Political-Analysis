@@ -415,12 +415,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 414,"Track 6 (Master Financial Ledger of Questioned, Insider, No-",full,,2,1,22,6,0.27,11,11,0,yes,yes,
 415,Complete 415-Record Master Synthesis (Phase 12 Tracks 1–6 Ex,full,,2,1,13,3,0.23,3,3,1,yes,,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
 416,Developer LLC & Municipal Buyout Interlock (Diamond Springs ,full,,2,0,14,4,0.29,9,9,0,yes,,BOC;PLANNING_BOARD
-417,"Board of Education, DPW & Nonprofit Triple Interlock",review,,2,2,9,3,0.33,0,0,0,,,BOE;DEPT_PW;SCARPELLI
-418,"Multi-Department, Multi-Board & Multi-Nonprofit Nexus",full,,2,2,12,3,0.25,0,0,0,yes,,IT;KELLY;SCARPELLI;TUCCI
-419,"No-Bid Municipal Architect, Private Developer Architect & No",review,,2,1,9,4,0.44,4,4,0,yes,,DASSA;FAMILY_SERVICE;TUCCI
-420,"Chamber of Commerce, Zoning Board & Police Command Family Tr",review,,2,2,8,3,0.38,0,0,0,yes,,BOC;PETRACCO;POLICE;ZBA
-421,Chamber of Commerce & DPW Commissioner's Office Spousal Inte,light,,2,2,8,6,0.75,0,0,0,,,DEPT_PW;GREENUTLEY;SCARPELLI
-422,"Chamber of Commerce, Municipal Court & Zoning Bar Triple Int",review,,2,2,8,3,0.38,0,0,0,,,COURT;PETRACCO;PUBLIC_DEFENDER;ZBA
+417,"Board of Education, DPW & Nonprofit Triple Interlock",done,partly_verified,2,2,9,3,0.33,0,0,0,,,BOE;DEPT_PW;SCARPELLI
+418,"Multi-Department, Multi-Board & Multi-Nonprofit Nexus",done,verified_with_corrections,2,2,12,3,0.25,0,0,0,yes,,IT;KELLY;SCARPELLI;TUCCI
+419,"No-Bid Municipal Architect, Private Developer Architect & No",done,verified_with_corrections,2,1,9,4,0.44,4,4,0,yes,,DASSA;FAMILY_SERVICE;TUCCI
+420,"Chamber of Commerce, Zoning Board & Police Command Family Tr",done,partly_verified,2,2,8,3,0.38,0,0,0,yes,,BOC;PETRACCO;POLICE;ZBA
+421,Chamber of Commerce & DPW Commissioner's Office Spousal Inte,done,partly_verified,2,2,8,6,0.75,0,0,0,,,DEPT_PW;GREENUTLEY;SCARPELLI
+422,"Chamber of Commerce, Municipal Court & Zoning Bar Triple Int",done,verified_with_corrections,2,2,8,3,0.38,0,0,0,,,COURT;PETRACCO;PUBLIC_DEFENDER;ZBA
 423,Chamber of Commerce & Nutley Family Service Bureau Dual Boar,light,,2,2,7,6,0.86,0,0,0,yes,,FAMILY_SERVICE
 424,"Rent Leveling Board, Board of Education & NFSB Triple Interl",review,,2,2,4,2,0.50,0,0,0,yes,,BOC;BOE;FAMILY_SERVICE;RENT_BOARD;SCARPELLI
 425,"Planning Board, Shade Tree Committee & NFSB Spousal Interloc",review,,2,2,7,3,0.43,0,0,0,yes,,FAMILY_SERVICE;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
