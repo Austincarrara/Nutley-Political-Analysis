@@ -225,18 +225,18 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 224,Appellate Division Civil Service Suspension Dispute (Matter ,done,unverified,2,2,4,0,0.00,0,0,0,,,BOC;DEPT_PW
 225,NJLAD Hostile Work Environment Suit Naming Commissioners Sca,done,unverified,2,1,8,2,0.25,0,0,0,,,BOC;SCARPELLI;TUCCI
 226,Government Records Council (GRC) OPRA Enforcement Decisions ,done,contradicted,2,2,5,3,0.60,0,0,0,,,BOC
-227,Tax Assessor's Office Leadership & Property Tax Revaluation ,review,,2,1,15,5,0.33,1,1,0,,,ASSESSOR;EVANS
-228,Tax Collector's Office & Municipal Revenue Collection Roster,review,,2,1,10,4,0.40,1,1,0,,,COLLECTOR;EVANS
-229,"Public Safety Director's Executive Staff, Hall of Fame Commi",review,,2,1,12,6,0.50,1,1,0,,,DEPT_PS;PETRACCO
-230,Nutley Police Command Staff & Chief's Executive Office,review,,2,1,12,5,0.42,1,1,0,,,PETRACCO;POLICE
-231,Nutley Police Internal Affairs (Professional Standards Unit),review,,2,2,11,6,0.55,0,0,0,,,PETRACCO;POLICE
-232,"Nutley Police Support Services, Records & Melillo/Melilli Ro",review,,2,1,13,7,0.54,1,1,0,,,PETRACCO;POLICE
-233,Nutley Police Detective Bureau & Municipal Towing Vendor Adm,full,,2,2,8,2,0.25,0,0,0,,,PETRACCO;POLICE
-234,Nutley Police Detective Bureau & Retired Officer Firearms / ,review,,2,2,11,6,0.55,1,1,0,,,PETRACCO;POLICE
-235,Nutley Police Patrol Command & Public Safety Motor Pool Mech,review,,2,2,13,7,0.54,1,1,0,,,PETRACCO;POLICE
-236,"Nutley Fire Department Command, OEM, HAZMAT & EMS Roster",review,,2,1,12,6,0.50,1,1,0,,,EMS;FIRE;OEM;PETRACCO
-237,Nutley Fire Prevention Bureau & Inspection Roster,review,,2,1,12,7,0.58,1,1,0,,,FIRE;FIRE_PREVENTION;PETRACCO
-238,Parks & Public Property Group Health Insurance & Claims Admi,review,,2,1,15,6,0.40,1,1,0,,,TUCCI
+227,Tax Assessor's Office Leadership & Property Tax Revaluation ,done,partly_verified,2,1,15,5,0.33,1,1,0,,,ASSESSOR;EVANS
+228,Tax Collector's Office & Municipal Revenue Collection Roster,done,partly_verified,2,1,10,4,0.40,1,1,0,,,COLLECTOR;EVANS
+229,"Public Safety Director's Executive Staff, Hall of Fame Commi",done,partly_verified,2,1,12,6,0.50,1,1,0,,,DEPT_PS;PETRACCO
+230,Nutley Police Command Staff & Chief's Executive Office,done,partly_verified,2,1,12,5,0.42,1,1,0,,,PETRACCO;POLICE
+231,Nutley Police Internal Affairs (Professional Standards Unit),done,partly_verified,2,2,11,6,0.55,0,0,0,,,PETRACCO;POLICE
+232,"Nutley Police Support Services, Records & Melillo/Melilli Ro",done,partly_verified,2,1,13,7,0.54,1,1,0,,,PETRACCO;POLICE
+233,Nutley Police Detective Bureau & Municipal Towing Vendor Adm,done,partly_verified,2,2,8,2,0.25,0,0,0,,,PETRACCO;POLICE
+234,Nutley Police Detective Bureau & Retired Officer Firearms / ,done,partly_verified,2,2,11,6,0.55,1,1,0,,,PETRACCO;POLICE
+235,Nutley Police Patrol Command & Public Safety Motor Pool Mech,done,partly_verified,2,2,13,7,0.54,1,1,0,,,PETRACCO;POLICE
+236,"Nutley Fire Department Command, OEM, HAZMAT & EMS Roster",done,partly_verified,2,1,12,6,0.50,1,1,0,,,EMS;FIRE;OEM;PETRACCO
+237,Nutley Fire Prevention Bureau & Inspection Roster,done,partly_verified,2,1,12,7,0.58,1,1,0,,,FIRE;FIRE_PREVENTION;PETRACCO
+238,Parks & Public Property Group Health Insurance & Claims Admi,done,partly_verified,2,1,15,6,0.40,1,1,0,,,TUCCI
 239,"Parks & Recreation Operations, Mechanics & Administrative Ro",review,,2,1,13,9,0.69,1,1,0,,,TUCCI
 240,"Public Affairs & Health Officer, Vital Statistics & Environm",review,,2,1,13,9,0.69,2,2,0,,,KELLY
 241,Dual Township Physician & Nutley BOE Shared Physician Appoin,review,,2,1,13,7,0.54,4,4,4,,,BOE;KELLY
