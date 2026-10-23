@@ -271,6 +271,14 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 361,partly_verified,B,5,2,1,0,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36326.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36593.pdf
 362,unverified,D,4,0,0,1,2,1,,
 363,unverified,D,4,1,0,1,1,1,,https://www.nutleynj.org/tax-collectors-office-contact-information https://www.nutleynj.org/meetingfiles/98489/ordinances/37737363b1cf4c8aa4023b672eba4f4d.pdf
+364,unverified,D,2,1,0,0,1,0,,https://www.nutleynj.org/board-of-commissioners
+365,unverified,D,4,1,0,1,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf
+366,verified_with_corrections,A,5,3,1,0,1,0,home_address_withheld,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1529.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16714.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf
+367,unverified,D,4,1,1,0,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf
+368,verified_with_corrections,A,4,3,1,0,0,0,,https://www.nutleynj.org/news/post/23287/
+369,verified_with_corrections,A,4,1,2,0,0,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/445.pdf
+370,verified,A,3,2,0,0,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/475.pdf
+371,verified,A,3,3,0,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/474.pdf
 417,partly_verified,D,8,3,2,1,2,0,same_name_only_link,https://www.nutleyschools.org/district/boe/members https://www.nutleynj.org/public-works-contact-information https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/614.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/17375.pdf https://boe.nutleyschools.org/sites/default/files/boeagendas/2024-04-17DistrictFinancesFAQs.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 418,verified_with_corrections,B,9,6,0,0,3,0,rank_and_file_employee_named,https://www.nutleymusicboosters.org/executive-board/executive-board https://www.nutleynj.org/library-board-of-trustees
 419,verified_with_corrections,B,7,3,1,0,1,2,,https://www.nutleyfamily.org/about-us/board-of-trustees/ https://www.nutleynj.org/meetingfiles/31212/minutes/3cea9e4d38c246a5a8723625819d77eb.pdf https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31534.pdf https://www.dassahaines.com/
@@ -375,7 +383,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 518,contradicted,X,3,2,0,1,0,0,,https://www.nutleynj.org/media/Public%20Notices/2022/2022%20CICCOLINI%20REDEVELOPMENT%20PROJECT%20Notice%20%20Contract%20Banker%20Group%20LLC%20Resolution%2053-22.pdf
 519,verified,A,3,2,0,0,1,0,,https://www.nutleynj.org/meetingfiles/98488/resolutions/d880f566f9f6432c88bc7ab22363198c.pdf
 520,partly_verified,B,3,1,0,0,2,0,private_commercial_parcel_owner,https://www.nutleynj.org/media/Meetings%20and%20Agendas/Planning%20Board/2020/Reports/Township%20of%20Nutley%20Block%203100%20DMR%20Investigation%20Study%2006-11-2020%20(r).pdf
-521,verified_with_corrections,A,5,3,1,0,1,0,private_commercial_parcel_owner,https://www.nutleynj.org/meetingfiles/98488/agendas/492ac8078f9d4372a202af9302d71456.pdf
+521,verified_with_corrections,A,5,4,0,0,1,0,private_commercial_parcel_owner,https://www.nutleynj.org/meetingfiles/98488/agendas/492ac8078f9d4372a202af9302d71456.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/475.pdf
 522,verified_with_corrections,B,5,3,0,0,2,0,,https://www.nutleynj.org/roche
 523,verified_with_corrections,A,4,2,1,0,1,0,,https://www.nutleynj.org/media/Meetings%20and%20Agendas/Board%20of%20Commissioners/2019/Ordinances/BOC%20Ord%203417%20Intro.pdf
 524,verified,A,3,2,1,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/439.pdf https://www.nutleynj.org/roche https://www.nutleynj.org/news/post/23273/

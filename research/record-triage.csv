@@ -362,14 +362,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 361,Diverting Federal Crisis Aid & Stacking Capital Ordinances f,done,partly_verified,2,1,19,6,0.32,12,12,9,,,TUCCI
 362,Using OPRA / Litigation Defense Retainers ($250k+ Scarinci H,done,unverified,2,1,14,2,0.14,2,2,0,,,BOC;POLICE
 363,Tax Assessment & Abatement Leverage in a Single Commissioner,done,unverified,2,1,9,1,0.11,0,0,0,yes,,ASSESSOR;COLLECTOR;EVANS
-364,Statutory Charter Reform Remedy Under New Jersey Law: How Ci,review,,2,1,8,3,0.38,0,0,0,,yes,
-365,Complete 365-Record Master Synthesis (Phase 11 Exhaustive Ac,full,,2,1,16,4,0.25,3,1,0,yes,yes,BOC;ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
-366,Track 1 ($9.8M Tucci Buyout & Surplus Equipment Audit) — Res,review,,2,2,11,6,0.55,7,6,6,yes,,BOC;TUCCI
-367,Track 1 ($9.8M Tucci Buyout Audit) — Parcel & Tax Assessment,review,,2,2,16,5,0.31,6,5,5,,,BOC
-368,"Track 1 ($9.8M Tucci Buyout Audit) — Sept 28, 2026 Township ",light,,2,2,10,7,0.70,0,0,0,,,BOC;BOE;EVANS;ONE_NUTLEY;PETRACCO;SCARPELLI
-369,Track 1 (School & Municipal Capital Ordinances) — Bond Ordin,light,,2,2,11,8,0.73,1,1,1,,,BOC;BOE;EVANS
-370,Track 1 (Town Hall Capital Stacking) — Ordinance No. 3599 (I,review,,2,2,15,10,0.67,5,5,5,,,BOC;EVANS;TUCCI
-371,Track 1 (Parks Capital Appropriations) — Ordinance No. 3593 ,review,,2,2,11,6,0.55,2,2,2,,,BOC;EVANS;TUCCI
+364,Statutory Charter Reform Remedy Under New Jersey Law: How Ci,done,unverified,2,1,8,3,0.38,0,0,0,,yes,
+365,Complete 365-Record Master Synthesis (Phase 11 Exhaustive Ac,done,unverified,2,1,16,4,0.25,3,1,0,yes,yes,BOC;ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+366,Track 1 ($9.8M Tucci Buyout & Surplus Equipment Audit) — Res,done,verified_with_corrections,2,2,11,6,0.55,7,6,6,yes,,BOC;TUCCI
+367,Track 1 ($9.8M Tucci Buyout Audit) — Parcel & Tax Assessment,done,unverified,2,2,16,5,0.31,6,5,5,,,BOC
+368,"Track 1 ($9.8M Tucci Buyout Audit) — Sept 28, 2026 Township ",done,verified_with_corrections,2,2,10,7,0.70,0,0,0,,,BOC;BOE;EVANS;ONE_NUTLEY;PETRACCO;SCARPELLI
+369,Track 1 (School & Municipal Capital Ordinances) — Bond Ordin,done,verified_with_corrections,2,2,11,8,0.73,1,1,1,,,BOC;BOE;EVANS
+370,Track 1 (Town Hall Capital Stacking) — Ordinance No. 3599 (I,done,verified,2,2,15,10,0.67,5,5,5,,,BOC;EVANS;TUCCI
+371,Track 1 (Parks Capital Appropriations) — Ordinance No. 3593 ,done,verified,2,2,11,6,0.55,2,2,2,,,BOC;EVANS;TUCCI
 372,Track 1 (General Debt & Salary Ordinances) — Bond Ordinance ,review,,2,2,10,5,0.50,4,4,4,,,BOC;EVANS
 373,Track 1 (Planning Board Roll-Call Forensics on 777–789 Bloom,review,,2,1,8,3,0.38,0,0,0,yes,,KELLY;PLANNING_BOARD
 374,Track 2 (NJELEC & No-Bid Vendor Escalation Audit) — Millenni,review,,2,2,16,10,0.62,0,0,0,,,EVANS;MILLENNIUM;SCARPELLI
