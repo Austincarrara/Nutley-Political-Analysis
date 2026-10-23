@@ -282,14 +282,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 281,Bowman Consulting Group Ltd. — Non-Fair-and-Open Topographic,done,partly_verified,2,1,7,1,0.14,4,4,4,,,BOC;BOWMAN;PENNONI
 282,"Dassa-Haines Architectural Group, LLC (74 E. Passaic Ave, Nu",done,partly_verified,2,1,9,3,0.33,5,5,5,,,BOC;DASSA;TUCCI
 283,"Cifelli & Son General Contracting, Inc. — $74,550.00 Contrac",done,verified,2,2,10,5,0.50,5,5,5,yes,,BOC;TUCCI
-284,"D&L Paving Contractors, Inc. (675 Franklin Ave, Nutley) — Ad",review,,2,2,9,5,0.56,5,5,5,,,BOC;DEPT_PW;SCARPELLI
-285,"ROK Industries, Inc. d/b/a NJ Tax Lien Investors.com — Elect",full,,2,1,8,2,0.25,10,10,10,,,BOC;EVANS
-286,"Turnout Uniforms, Inc. — $168,500.00 Non-Fair-and-Open Polic",full,,2,2,11,3,0.27,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
-287,"TTI Environmental, Inc. — Municipal Soil Remediation & Envir",review,,2,2,7,3,0.43,5,5,5,,,BOC;TUCCI
-288,"Tree Plus, Inc. — Outside Municipal Tree Removal Services Co",full,,2,1,11,3,0.27,5,5,5,,,BOC;SHADE_TREE_DIV;TUCCI
-289,"CDW Government, LLC / Extreme Networks (Res. # 247-26) & Oce",full,,2,0,11,2,0.18,9,9,9,yes,,BOC;IT;TUCCI
-290,"Ordinance No. 3618 — Appropriating $150,000.00 from Capital ",full,,2,1,11,2,0.18,0,0,0,,,BOC;IT;TUCCI
-291,"GTBM, Inc. & PoliceApp.com — Police IT Software, Info-Cop E-",review,,2,2,9,4,0.44,5,5,5,,,BOC;PETRACCO;POLICE
+284,"D&L Paving Contractors, Inc. (675 Franklin Ave, Nutley) — Ad",done,partly_verified,2,2,9,5,0.56,5,5,5,,,BOC;DEPT_PW;SCARPELLI
+285,"ROK Industries, Inc. d/b/a NJ Tax Lien Investors.com — Elect",done,verified,2,1,8,2,0.25,10,10,10,,,BOC;EVANS
+286,"Turnout Uniforms, Inc. — $168,500.00 Non-Fair-and-Open Polic",done,partly_verified,2,2,11,3,0.27,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
+287,"TTI Environmental, Inc. — Municipal Soil Remediation & Envir",done,verified_with_corrections,2,2,7,3,0.43,5,5,5,,,BOC;TUCCI
+288,"Tree Plus, Inc. — Outside Municipal Tree Removal Services Co",done,partly_verified,2,1,11,3,0.27,5,5,5,,,BOC;SHADE_TREE_DIV;TUCCI
+289,"CDW Government, LLC / Extreme Networks (Res. # 247-26) & Oce",done,partly_verified,2,0,11,2,0.18,9,9,9,yes,,BOC;IT;TUCCI
+290,"Ordinance No. 3618 — Appropriating $150,000.00 from Capital ",done,verified_with_corrections,2,1,11,2,0.18,0,0,0,,,BOC;IT;TUCCI
+291,"GTBM, Inc. & PoliceApp.com — Police IT Software, Info-Cop E-",done,partly_verified,2,2,9,4,0.44,5,5,5,,,BOC;PETRACCO;POLICE
 292,"Arbor Hills Condominium Association (1 River Road, Nutley) —",full,,2,2,8,2,0.25,5,5,5,,,BOC;SCARPELLI
 293,Diamond Spring Condemnation Redevelopment Plan (Ord. # 3497),review,,2,2,11,4,0.36,6,6,2,,,BOC;EVANS;TUCCI
 294,536–544 Washington Avenue Speculative Industrial/Warehouse D,review,,2,2,8,5,0.62,0,0,0,,,PENNONI;PLANNING_BOARD

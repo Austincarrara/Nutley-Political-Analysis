@@ -192,3 +192,11 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 281,partly_verified,A,4,1,2,0,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf
 282,partly_verified,A,4,3,1,0,0,0,,https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36593.pdf https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf
 283,verified,A,3,2,0,0,1,0,,https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf https://www.nutleynj.org/meetingfiles/98486/resolution/9b339c5b33fb487ea50949eea8ae723e.pdf
+284,partly_verified,A,5,3,0,1,1,0,,https://www.nutleynj.org/meetingfiles/98488/resolutions/d880f566f9f6432c88bc7ab22363198c.pdf https://www.nutleynj.org/meetingfiles/98492/agendas/e65eee2cd43641df87cb30fe48378931.pdf
+285,verified,A,3,3,0,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37268.pdf https://www.nutleynj.org/meetingfiles/98485/resolution/67e41a1733d94d6585e9750d5a0e1529.pdf
+286,partly_verified,A,3,1,1,0,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36593.pdf
+287,verified_with_corrections,A,3,2,1,0,0,0,,https://www.nutleynj.org/meetingfiles/98492/agendas/e65eee2cd43641df87cb30fe48378931.pdf
+288,partly_verified,A,3,0,1,1,1,0,rank_and_file_employee_named,https://www.nutleynj.org/meetingfiles/98492/agendas/e65eee2cd43641df87cb30fe48378931.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+289,partly_verified,A,4,1,2,0,1,0,rank_and_file_employee_named,https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf
+290,verified_with_corrections,A,3,1,1,0,1,0,,https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf
+291,partly_verified,A,3,2,1,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35993.pdf https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf
