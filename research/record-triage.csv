@@ -324,14 +324,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 323,"March 17, 2026 BoC Resolution: Appointment of Dr. Matthew Le",done,contradicted,2,0,6,0,0.00,0,0,0,,,BOC;HEALTH;KELLY
 324,"April 7, 2026 Glotzbach Park Ribbon-Cutting: Commissioner Ma",done,partly_verified,2,2,12,9,0.75,3,3,3,yes,,TUCCI
 325,Complete 325-Record Master Synthesis (Phase 10 Campaign Fina,full,,2,1,16,4,0.25,3,3,0,yes,yes,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
-326,The Second Tucci Brother in the $9.8M Preschool/Commercial D,full,,2,1,12,3,0.25,6,1,1,yes,,BOC;TUCCI
-327,"March 3, 2026 BoC Resolution # 52-26: Direct Municipal Bid/C",review,,2,2,8,3,0.38,6,1,0,yes,,BOC;TUCCI
-328,"Feb 21, 2024 Planning Board Minutes (13538.pdf): 777 Nutley ",full,,2,0,8,0,0.00,0,0,0,,,BOC;PLANNING_BOARD;SCARPELLI
-329,"Ordinance No. 3590 (Adopted July 1, 2025, 441.pdf): Adopting",full,,2,2,5,1,0.20,0,0,0,,,BOC;KELLY
-330,"Ordinance No. 3622 (Adopted Aug 2026, 66562578c74044a3ad2b10",full,,2,1,6,1,0.17,0,0,0,,,BOC;CODE_ENFORCEMENT
-331,"Ordinance No. 3551 (Adopted Aug 10, 2023, 750942419.pdf): Pr",full,,2,1,8,0,0.00,0,0,0,,,BOC;CODE_ENFORCEMENT
-332,"Ordinance No. 3606 (Adopted April 7, 2026, 538.pdf): Hidden ",review,,2,1,15,8,0.53,0,0,0,,,BOC;EVANS;SCARPELLI
-333,"Ordinance No. 3626 (Introduced Oct 6, 2026 by Commissioner J",review,,2,2,8,4,0.50,0,0,0,,,BOC;PENNONI;SCARPELLI
+326,The Second Tucci Brother in the $9.8M Preschool/Commercial D,done,partly_verified,2,1,12,3,0.25,6,1,1,yes,,BOC;TUCCI
+327,"March 3, 2026 BoC Resolution # 52-26: Direct Municipal Bid/C",done,contradicted,2,2,8,3,0.38,6,1,0,yes,,BOC;TUCCI
+328,"Feb 21, 2024 Planning Board Minutes (13538.pdf): 777 Nutley ",done,contradicted,2,0,8,0,0.00,0,0,0,,,BOC;PLANNING_BOARD;SCARPELLI
+329,"Ordinance No. 3590 (Adopted July 1, 2025, 441.pdf): Adopting",done,verified_with_corrections,2,2,5,1,0.20,0,0,0,,,BOC;KELLY
+330,"Ordinance No. 3622 (Adopted Aug 2026, 66562578c74044a3ad2b10",done,verified_with_corrections,2,1,6,1,0.17,0,0,0,,,BOC;CODE_ENFORCEMENT
+331,"Ordinance No. 3551 (Adopted Aug 10, 2023, 750942419.pdf): Pr",done,contradicted,2,1,8,0,0.00,0,0,0,,,BOC;CODE_ENFORCEMENT
+332,"Ordinance No. 3606 (Adopted April 7, 2026, 538.pdf): Hidden ",done,contradicted,2,1,15,8,0.53,0,0,0,,,BOC;EVANS;SCARPELLI
+333,"Ordinance No. 3626 (Introduced Oct 6, 2026 by Commissioner J",done,verified_with_corrections,2,2,8,4,0.50,0,0,0,,,BOC;PENNONI;SCARPELLI
 334,"Ordinance No. 3588 (Adopted July 1, 2025, 442.pdf): IBEW Loc",review,,2,1,8,4,0.50,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
 335,"Ordinances No. 3474, 3490, 3517, 3563, 3582, 3614 & 3624 (20",review,,2,2,12,8,0.67,7,7,1,,,BOC;PETRACCO
 336,"Resolution # 260-26 (Oct 6, 2026): Joining 'The Interlocal P",review,,2,1,7,4,0.57,5,5,5,,,BOC;EVANS

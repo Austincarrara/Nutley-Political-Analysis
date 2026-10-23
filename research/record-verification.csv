@@ -233,3 +233,11 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 322,verified_with_corrections,A,4,2,1,1,0,0,private_residents_named,https://www.nutleynj.org/meetingfiles/98488/agendas/492ac8078f9d4372a202af9302d71456.pdf https://www.nutleynj.org/departments/revenueandfinance/tax-assessors-office-contact-information
 323,contradicted,A,2,1,0,1,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1548.pdf
 324,partly_verified,A,5,4,0,0,1,0,,https://www.nutleynj.org/news/post/22519/ https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf
+326,partly_verified,A,6,2,1,0,3,0,home_address_in_record,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf
+327,contradicted,A,2,1,0,1,0,0,home_address_in_record,https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf
+328,contradicted,A,4,1,0,2,1,0,home_address_in_record,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13538.pdf https://www.nutleynj.org/planning-board
+329,verified_with_corrections,A,4,2,0,1,0,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/441.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/439.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/432.pdf
+330,verified_with_corrections,A,4,1,2,0,0,1,,https://www.nutleynj.org/meetingfiles/98488/ordinances/66562578c74044a3ad2b10fa5e26b4c7.pdf
+331,contradicted,A,2,0,0,1,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/30204.pdf
+332,contradicted,A,4,2,0,1,0,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37493.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/538.pdf
+333,verified_with_corrections,A,3,1,0,1,1,0,,https://www.nutleynj.org/meetingfiles/98492/ordinances/4874456a8ff94587aafc60103e0868f2.pdf
