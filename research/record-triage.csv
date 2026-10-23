@@ -237,11 +237,11 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 236,"Nutley Fire Department Command, OEM, HAZMAT & EMS Roster",done,partly_verified,2,1,12,6,0.50,1,1,0,,,EMS;FIRE;OEM;PETRACCO
 237,Nutley Fire Prevention Bureau & Inspection Roster,done,partly_verified,2,1,12,7,0.58,1,1,0,,,FIRE;FIRE_PREVENTION;PETRACCO
 238,Parks & Public Property Group Health Insurance & Claims Admi,done,partly_verified,2,1,15,6,0.40,1,1,0,,,TUCCI
-239,"Parks & Recreation Operations, Mechanics & Administrative Ro",review,,2,1,13,9,0.69,1,1,0,,,TUCCI
-240,"Public Affairs & Health Officer, Vital Statistics & Environm",review,,2,1,13,9,0.69,2,2,0,,,KELLY
-241,Dual Township Physician & Nutley BOE Shared Physician Appoin,review,,2,1,13,7,0.54,4,4,4,,,BOE;KELLY
-242,Code Enforcement Subcode Officials & Inspection Roster,light,,2,1,12,9,0.75,1,1,0,,,CODE_ENFORCEMENT;EVANS
-243,"Department of Public Works (DPW) Operations, Water/Sewer Ope",review,,2,2,12,8,0.67,3,3,0,,,DEPT_PW;SCARPELLI
+239,"Parks & Recreation Operations, Mechanics & Administrative Ro",done,partly_verified,2,1,13,9,0.69,1,1,0,,,TUCCI
+240,"Public Affairs & Health Officer, Vital Statistics & Environm",done,partly_verified,2,1,13,9,0.69,2,2,0,,,KELLY
+241,Dual Township Physician & Nutley BOE Shared Physician Appoin,done,partly_verified,2,1,13,7,0.54,4,4,4,,,BOE;KELLY
+242,Code Enforcement Subcode Officials & Inspection Roster,done,partly_verified,2,1,12,9,0.75,1,1,0,,,CODE_ENFORCEMENT;EVANS
+243,"Department of Public Works (DPW) Operations, Water/Sewer Ope",done,partly_verified,2,2,12,8,0.67,3,3,0,,,DEPT_PW;SCARPELLI
 244,2026 Non-Fair-and-Open Software & Technology Contracts (Spat,done,contradicted,2,2,11,2,0.18,9,9,9,,,BOC;CODE_ENFORCEMENT;EVANS;SCARPELLI
 245,2026 Non-Fair-and-Open Grant Consultants & Specialized Legal,done,unverified,2,2,10,0,0.00,0,0,0,,,BOC;EVANS;SCARPELLI;TUCCI
 246,Non-Fair-and-Open Electrical & Elevator Maintenance Contract,done,unverified,2,2,9,1,0.11,0,0,0,,,BOC;SCARPELLI;TUCCI
