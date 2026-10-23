@@ -537,12 +537,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 536,Structural Power Dynamic #1 — The Walsh Act 5-Silo 'Cross-Pl,done,unverified,2,0,8,0,0.00,0,0,0,yes,yes,POLICE
 537,Structural Power Dynamic #2 — The 'Zero-School-Share PILOT &,done,contradicted,2,1,15,5,0.33,3,3,0,,yes,EVANS;TUCCI
 538,Structural Power Dynamic #3 — The 'Regional Payroll Anchor &,done,contradicted,2,2,11,1,0.09,3,3,0,yes,yes,ESSEX
-539,Parcel-to-Vendor Link — Dassa-Haines Architectural Group's D,review,,2,1,16,7,0.44,2,2,0,,,DASSA;PLANNING_BOARD;TUCCI
-540,Parcel-to-Vendor Link — DMR Architects & FAR Planning's Dual,full,,2,2,13,2,0.15,2,2,0,,,EVANS;KELLY;TUCCI
-541,Parcel-to-Partner Link — Robert Grogan & John Canella's Dual,full,,2,0,11,4,0.36,5,5,0,yes,,BOC;PLANNING_BOARD
-542,Parcel-to-Employee Link — 125 Kenzel Ave (Gabriele Roofing &,full,,2,0,14,3,0.21,8,8,3,,,CODE_ENFORCEMENT;EVANS;TUCCI
-543,Parcel-to-Nonprofit & Legal Hub — 609 Franklin Ave (Garruto ,full,,2,1,7,2,0.29,0,0,0,,,BOC;COURT;KELLY;PUBLIC_DEFENDER
-544,"Parcel-to-Senior Housing Hub — 176, 180 & 190 Park Ave (Nutl",full,,2,0,12,1,0.08,2,2,0,,,ESSEX;EVANS
+539,Parcel-to-Vendor Link — Dassa-Haines Architectural Group's D,done,partly_verified,2,1,16,7,0.44,2,2,0,,,DASSA;PLANNING_BOARD;TUCCI
+540,Parcel-to-Vendor Link — DMR Architects & FAR Planning's Dual,done,partly_verified,2,2,13,2,0.15,2,2,0,,,EVANS;KELLY;TUCCI
+541,Parcel-to-Partner Link — Robert Grogan & John Canella's Dual,done,unverified,2,0,11,4,0.36,5,5,0,yes,,BOC;PLANNING_BOARD
+542,Parcel-to-Employee Link — 125 Kenzel Ave (Gabriele Roofing &,done,verified_with_corrections,2,0,14,3,0.21,8,8,3,,,CODE_ENFORCEMENT;EVANS;TUCCI
+543,Parcel-to-Nonprofit & Legal Hub — 609 Franklin Ave (Garruto ,done,partly_verified,2,1,7,2,0.29,0,0,0,,,BOC;COURT;KELLY;PUBLIC_DEFENDER
+544,"Parcel-to-Senior Housing Hub — 176, 180 & 190 Park Ave (Nutl",done,unverified,2,0,12,1,0.08,2,2,0,,,ESSEX;EVANS
 545,"Parcel-to-Preschool Expansion — Sept 28, 2026 'One Nutley' P",review,,2,1,10,6,0.60,2,2,0,yes,,BOC;EVANS;KELLY
 546,"ON3 Data Center Public Backlash — Sept 25, 2026 'Board of Co",review,,2,2,9,3,0.33,2,2,0,,,BOC;KELLY
 547,"ON3 Corporate Anchor — Reckitt 145,000-Sq-Ft R&D Facility An",review,,2,2,9,4,0.44,2,2,0,,,EVANS;KELLY

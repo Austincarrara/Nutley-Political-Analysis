@@ -363,3 +363,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 536,unverified,D,3,1,0,0,2,0,private_family_members_named,https://www.nutleynj.org/board-of-commissioners https://www.nutleymusicboosters.org/executive-board/executive-board
 537,contradicted,X,6,0,3,1,2,0,,https://boe.nutleyschools.org/sites/default/files/boeagendas/2024-04-17DistrictFinancesFAQs.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 538,contradicted,X,4,0,2,1,1,0,,https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/ https://www.elec.nj.gov/pdffiles/elec_tronic/elec_tronic_2026/elec_tronic_issue193_022026.pdf
+539,partly_verified,C,5,1,2,0,1,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf
+540,partly_verified,C,6,1,2,1,2,0,,https://www.nutleynj.org/media/Meetings%20and%20Agendas/Planning%20Board/2020/Reports/Township%20of%20Nutley%20Block%203100%20DMR%20Investigation%20Study%2006-11-2020%20(r).pdf https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Non-Fair%20%20Open%20Contracts%20Resos%20No.%20251-25%20265-25%20%20271-25.pdf
+541,unverified,D,5,1,1,1,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/34840.pdf
+542,verified_with_corrections,B,4,2,1,0,1,0,rank_and_file_employee_named; employee_email_withheld; surname_only_kinship,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32543.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/557.pdf https://www.nutleynj.org/code-enforcement-contact-information
+543,partly_verified,C,4,1,0,1,2,0,,https://nutleychamber.com/contact/ https://www.nutleynj.org/zoning-board-of-adjustment
+544,unverified,D,4,0,0,2,2,0,,https://projects.propublica.org/nonprofits/organizations/222333522
