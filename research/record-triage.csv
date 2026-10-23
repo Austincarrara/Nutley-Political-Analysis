@@ -507,12 +507,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 506,"DPW Road, Sewer & Water Supervisory Roster Under Commissione",done,verified_with_corrections,2,2,9,8,0.89,0,0,0,yes,,DEPT_PW;PLANNING_BOARD;SCARPELLI
 507,Parks Staffer Sandra 'Sam' Carella's Dual Role Across Public,done,verified_with_corrections,2,1,4,1,0.25,0,0,0,,,DEPT_PPP;DEPT_PS;PETRACCO;TUCCI
 508,Tax Collector's Office & Former BOE President Moscaritola Fa,done,unverified,2,2,6,3,0.50,0,0,0,yes,,BOE;COLLECTOR;DEPT_RF;EVANS
-509,Former Nutley Senior Citizens Housing Corp. President & Fede,review,,2,1,8,3,0.38,0,0,0,,,
-510,Nutley Historical Society Specialized Historians & Board Dir,light,,2,2,8,8,1.00,0,0,0,,,
-511,Nutley Educational Foundation (NEF) Ex-Officio School Admini,review,,2,1,8,4,0.50,0,0,0,,,BOE
-512,Nutley Board of Education Remaining Elected Trustees (D'Elia,review,,2,1,8,5,0.62,0,0,0,,,BOE
-513,Italian Tribune Publisher Buddy Fortunato & Nutley UNICO / C,review,,2,1,8,3,0.38,0,0,0,yes,,BOC;BOE
-514,"Master Matrix of 22 Interlocking Municipal Boards, Nonprofit",full,,2,1,8,0,0.00,0,0,0,yes,yes,FAMILY_SERVICE
+509,Former Nutley Senior Citizens Housing Corp. President & Fede,done,verified,2,1,8,3,0.38,0,0,0,,,
+510,Nutley Historical Society Specialized Historians & Board Dir,done,verified_with_corrections,2,2,8,8,1.00,0,0,0,,,
+511,Nutley Educational Foundation (NEF) Ex-Officio School Admini,done,partly_verified,2,1,8,4,0.50,0,0,0,,,BOE
+512,Nutley Board of Education Remaining Elected Trustees (D'Elia,done,partly_verified,2,1,8,5,0.62,0,0,0,,,BOE
+513,Italian Tribune Publisher Buddy Fortunato & Nutley UNICO / C,done,partly_verified,2,1,8,3,0.38,0,0,0,yes,,BOC;BOE
+514,"Master Matrix of 22 Interlocking Municipal Boards, Nonprofit",done,unverified,2,1,8,0,0.00,0,0,0,yes,yes,FAMILY_SERVICE
 515,Complete 515-Record Master Synthesis (Phase 14 Exhaustive Ed,full,,2,1,8,0,0.00,0,0,0,yes,,ESSEX;POLICE;PUBLIC_DEFENDER
 516,Parcel & Block 3100 Redevelopment Chain — DMR Investigation ,full,,2,2,12,3,0.25,4,0,0,yes,,BOC;PLANNING_BOARD
 517,Parcel & Block 3100 Redevelopment Chain — Block 3100 RFEI (J,review,,2,2,8,5,0.62,0,0,0,,,BOC

@@ -248,7 +248,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 421,partly_verified,D,4,2,0,0,2,0,rank_and_file_employee_named; surname_only_kinship,https://nutleychamber.com/board/ https://www.nutleynj.org/public-works-contact-information
 422,verified_with_corrections,B,6,1,2,0,3,0,,https://projects.propublica.org/nonprofits/organizations/221483642 https://nutleychamber.com/contact/ https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1272.pdf
 423,verified,B,4,2,0,0,0,2,,https://nutleychamber.com/board/ https://www.nutleyfamily.org/about-us/board-of-trustees/
-424,partly_verified,B,5,2,1,0,2,0,,https://www.nutleynj.org/rent-leveling-board https://www.nutleyfamily.org/about-us/board-of-trustees/
+424,partly_verified,B,5,3,1,0,1,0,,https://www.nutleynj.org/rent-leveling-board https://www.nutleyfamily.org/about-us/board-of-trustees/ https://boe.nutleyschools.org/sites/default/files/boeminutes/2008-04-07.pdf
 425,contradicted,C,7,2,1,1,2,1,spousal_link_not_directly_documented,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15914.pdf https://www.nutleynj.org/shade-tree-committee https://www.nutleyfamily.org/about-us/board-of-trustees/
 426,verified_with_corrections,B,5,1,2,0,2,0,rank_and_file_employee_named,https://www.nutleynj.org/police-department-directory https://www.nutleyfamily.org/nutley-family-service-bureau-introduces-new-board-leadership/
 427,partly_verified,B,5,1,1,0,3,0,,https://www.nutleyschools.org/district/boe/members https://www.nutleynj.org/police-department-directory
@@ -260,7 +260,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 433,verified,B,3,3,0,0,0,0,,https://www.nutleyhistoricalsociety.org/about/board https://www.nutleyschools.org/news/2026-06-15/nef-raises-17k-nutley-schools
 434,partly_verified,C,7,3,1,0,3,0,,https://www.nutleyirish.com/leadership https://www.nutleynj.org/library-board-of-trustees https://www.nutleynj.org/commissioner-mauro-g-tucci https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf
 435,partly_verified,C,4,3,0,0,1,0,rank_and_file_employee_named; same_name_only_link,https://www.nutleynj.org/news/post/19202/ https://www.nutleymusicboosters.org/executive-board/executive-board https://www.nutleynj.org/media/Government%20/2022%20Master%20Plan%20Reexamination.pdf
-436,verified_with_corrections,B,7,1,3,0,2,1,rank_and_file_employee_named,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15914.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf https://projects.propublica.org/nonprofits/organizations/311672552
+436,verified_with_corrections,B,7,2,3,0,1,1,rank_and_file_employee_named,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15914.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf https://projects.propublica.org/nonprofits/organizations/311672552 https://boe.nutleyschools.org/sites/default/files/boeminutes/2008-04-07.pdf
 437,verified_with_corrections,B,5,3,0,0,2,0,rank_and_file_employee_named; employee_email_withheld,https://www.nutleynj.org/public-works-contact-information https://projects.propublica.org/nonprofits/organizations/311672552
 438,contradicted,X,4,0,1,2,1,0,surname_only_kinship,https://www.nutleynj.org/planning-board https://projects.propublica.org/nonprofits/organizations/311672552 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf
 439,partly_verified,B,5,2,0,0,3,0,,https://www.nutleynj.org/meetingfiles/33973/minutes/57ec628eba55480bb25ad001ffc6ad93.pdf https://essexnewsdaily.com/news/nutley/nutley-unico-gives-lifetime-achievement-award-at-january-meeting/
@@ -332,4 +332,10 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 505,partly_verified,B,4,2,0,0,2,0,,https://observer.com/2009/12/nutley-usa/ https://boe.nutleyschools.org/sites/default/files/boeminutes/2012-10-09.pdf
 506,verified_with_corrections,B,4,2,0,0,2,0,rank_and_file_employee_named; employee_email_withheld,https://www.nutleynj.org/public-works-contact-information https://projects.propublica.org/nonprofits/organizations/311672552
 507,verified_with_corrections,A,4,3,0,0,1,0,rank_and_file_employee_named; employee_phone_email_withheld,https://www.nutleynj.org/public-safety-contact-information https://www.nutleynj.org/news/post/23275/
-508,unverified,D,4,1,0,0,3,0,rank_and_file_employee_named; private_family_members_named; surname_only_kinship,https://www.nutleynj.org/tax-collectors-office-contact-information
+508,unverified,D,4,1,1,0,2,0,rank_and_file_employee_named; private_family_members_named; surname_only_kinship,https://www.nutleynj.org/tax-collectors-office-contact-information https://boe.nutleyschools.org/sites/default/files/boeminutes/2008-04-07.pdf
+509,verified,B,4,3,0,0,1,0,deceased_private_person_named,https://patch.com/connecticut/shelton/obituary-barbara-ann-debarbieri
+510,verified_with_corrections,A,4,3,1,0,0,0,private_residents_in_nonprofit_roster,https://www.nutleyhistoricalsociety.org/about/board
+511,partly_verified,B,4,2,0,0,2,0,,https://www.nutleyschools.org/news/2026-06-15/nef-raises-17k-nutley-schools https://boe.nutleyschools.org/sites/default/files/boeminutes/2008-04-07.pdf
+512,partly_verified,B,4,1,1,0,2,0,,https://www.nutleyschools.org/district/boe/members https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+513,partly_verified,C,5,3,0,0,2,0,,https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli
+514,unverified,D,3,0,0,0,1,2,,
