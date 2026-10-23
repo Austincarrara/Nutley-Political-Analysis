@@ -60,7 +60,7 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 59,OPRA & Affordable Housing Liaison,review,,2,1,10,4,0.40,3,3,3,,,BOC;CLERK;HOUSING_LIAISON
 60,Tax Assessor,light,,2,2,12,9,0.75,3,3,0,,,ASSESSOR;BOC;EVANS
 61,Treasurer's Office Staff,light,,2,2,11,11,1.00,3,3,0,,,EVANS;PRIMEPOINT;TREASURER
-62,Purchasing & Tax Collector Staff,light,,2,2,10,7,0.70,2,2,0,,,EVANS
+62,Purchasing & Tax Collector Staff,done,partly_verified,2,2,10,7,0.70,2,2,0,,,EVANS
 63,Public Safety Executive Staff,full,,2,2,9,2,0.22,0,0,0,,yes,DEPT_PS;PETRACCO
 64,Parks & Recreation Executive Staff (Former BOE Member),review,,2,2,9,5,0.56,0,0,0,,yes,BOE;TUCCI
 65,Parks & Public Property Insurance & Recreation Staff,review,,2,2,12,8,0.67,0,0,0,,,TUCCI
@@ -87,17 +87,17 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 86,Appointed Board — Zoning Board & Shade Tree Surname Tie,done,partly_verified,2,2,7,4,0.57,0,0,0,,yes,BOC;ZBA
 87,Appointed Board — Zoning Board (Regular Member),done,partly_verified,2,1,4,2,0.50,0,0,0,,yes,BOC;ZBA
 88,Appointed Board — Zoning Board (Alternates #2 & #3),done,verified,2,1,3,2,0.67,0,0,0,,,BOC;ZBA
-89,Appointed Board — Library Board President,review,,2,1,8,3,0.38,0,0,0,yes,yes,LIBRARY_BOARD;SCARPELLI
-90,Appointed Board — Library Board VP & Hall of Fame Chair,review,,2,2,8,3,0.38,0,0,0,,yes,LIBRARY_BOARD;PLANNING_BOARD;TUCCI
-91,Appointed Board — Library Board Treasurer & Trustees,light,,2,2,7,6,0.86,0,0,0,,,LIBRARY_BOARD;SCARPELLI;TUCCI
-92,Appointed Board — Library Board Ex-Officio Delegates & Direc,review,,2,2,8,5,0.62,0,0,0,,,KELLY;LIBRARY_BOARD
-93,Appointed Board — Rent Leveling Board Chairman & Members,review,,2,2,8,4,0.50,0,0,0,,,RENT_BOARD;SCARPELLI
-94,Appointed Board — Rent Leveling Board Members & Secretary,review,,2,2,6,4,0.67,0,0,0,yes,,POLICE;RENT_BOARD;SCARPELLI
-95,Appointed Committee — Shade Tree Advisory Committee (Kozyra ,review,,2,2,10,4,0.40,1,1,0,yes,yes,PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
-96,Appointed Committee — Shade Tree Advisory Committee Chair & ,light,,2,2,9,7,0.78,0,0,0,,,SHADE_TREE_COMMITTEE;TUCCI
+89,Appointed Board — Library Board President,done,verified_with_corrections,2,1,8,3,0.38,0,0,0,yes,yes,LIBRARY_BOARD;SCARPELLI
+90,Appointed Board — Library Board VP & Hall of Fame Chair,done,partly_verified,2,2,8,3,0.38,0,0,0,,yes,LIBRARY_BOARD;PLANNING_BOARD;TUCCI
+91,Appointed Board — Library Board Treasurer & Trustees,done,partly_verified,2,2,7,6,0.86,0,0,0,,,LIBRARY_BOARD;SCARPELLI;TUCCI
+92,Appointed Board — Library Board Ex-Officio Delegates & Direc,done,verified_with_corrections,2,2,8,5,0.62,0,0,0,,,KELLY;LIBRARY_BOARD
+93,Appointed Board — Rent Leveling Board Chairman & Members,done,verified_with_corrections,2,2,8,4,0.50,0,0,0,,,RENT_BOARD;SCARPELLI
+94,Appointed Board — Rent Leveling Board Members & Secretary,done,partly_verified,2,2,6,4,0.67,0,0,0,yes,,POLICE;RENT_BOARD;SCARPELLI
+95,Appointed Committee — Shade Tree Advisory Committee (Kozyra ,done,partly_verified,2,2,10,4,0.40,1,1,0,yes,yes,PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
+96,Appointed Committee — Shade Tree Advisory Committee Chair & ,done,partly_verified,2,2,9,7,0.78,0,0,0,,,SHADE_TREE_COMMITTEE;TUCCI
 97,Township Forester Contract & Change Order,done,partly_verified,2,2,8,5,0.62,3,3,3,,,PLANNING_BOARD;TUCCI
-98,Appointed Committee — Historic Preservation Committee Admitt,review,,2,2,8,5,0.62,0,0,0,,yes,ESSEX;HPC;KELLY;PLANNING_BOARD
-99,Appointed Committee — Historic Preservation Committee Chair ,light,,2,2,7,6,0.86,0,0,0,,,HPC;KELLY
+98,Appointed Committee — Historic Preservation Committee Admitt,done,verified_with_corrections,2,2,8,5,0.62,0,0,0,,yes,ESSEX;HPC;KELLY;PLANNING_BOARD
+99,Appointed Committee — Historic Preservation Committee Chair ,done,verified_with_corrections,2,2,7,6,0.86,0,0,0,,,HPC;KELLY
 100,Civic & Political Interlock — Nutley Hall of Fame Inductees ,light,,2,2,8,7,0.88,0,0,0,,yes,BOC
 101,Civic & Political Interlock — Greater Nutley Cancer Foundati,review,,2,2,10,5,0.50,0,0,0,yes,yes,TUCCI
 102,Civic & Political Interlock — Nutley Irish American Alliance,light,,2,2,13,12,0.92,3,3,3,yes,,BOC;TUCCI
