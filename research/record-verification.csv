@@ -303,3 +303,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 476,partly_verified,C,5,1,1,0,3,0,,https://www.nutleynj.org/historic-preservation-committee https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/17500.pdf
 477,partly_verified,B,5,4,0,0,1,0,,https://www.nutleyhistoricalsociety.org/about/board https://www.vanriperhouse.org/who-we-are
 478,partly_verified,B,6,3,1,0,2,0,,https://friendsofnutleypl.membershiptoolkit.com/leadership https://www.kingslandmanornutley.org/board https://www.nutleyhistoricalsociety.org/about/board https://www.nutleymusicboosters.org/executive-board/executive-board
+479,partly_verified,B,5,3,0,0,2,0,surname_only_kinship,https://www.nutleynj.org/greenutley https://www.kingslandmanornutley.org/board
+480,verified_with_corrections,A,5,3,1,0,0,1,,https://profcu.org/2025/10/30/proponent-federal-credit-union-shares-50000-grant-with-local-nonprofits/ https://nutleychamber.com/board/
+481,partly_verified,C,6,3,0,1,1,1,,https://boe.nutleyschools.org/sites/default/files/boeminutes/2012-10-09.pdf https://projects.propublica.org/nonprofits/organizations/311672552 https://www.nutleynj.org/public-works-contact-information https://www.nutleynj.org/rent-leveling-board
+482,contradicted,X,5,1,1,1,2,0,surname_only_kinship,https://essexnewsdaily.com/sports/sports-nutley/field-of-dreams-nutley-hs-softball-team-has-a-new-home/ https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35021.pdf
+483,partly_verified,C,6,4,0,0,2,0,,https://projects.propublica.org/nonprofits/organizations/237144185 https://projects.propublica.org/nonprofits/organizations/222333522
+484,unverified,D,5,1,1,0,3,0,rank_and_file_employee_named; surname_only_kinship,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/13.pdf

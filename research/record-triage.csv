@@ -477,12 +477,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 476,Historic Preservation Committee to Board of Education & NFSB,done,partly_verified,2,2,8,7,0.88,0,0,0,yes,,BOC;BOE;FAMILY_SERVICE;HPC
 477,"Van Riper House, Historical Society, NFSB & Friends of Libra",done,partly_verified,2,2,8,7,0.88,0,0,0,yes,,FAMILY_SERVICE
 478,"Friends of the Nutley Public Library, Kingsland Manor, Histo",done,partly_verified,2,2,8,5,0.62,0,0,0,,,
-479,"Greenutley (Go Green Committee), Chamber of Commerce, Kingsl",review,,2,2,8,5,0.62,0,0,0,yes,,DEPT_PW;GREENUTLEY;SCARPELLI
-480,"Proponent Federal Credit Union's $50,000 Grant Loop Across 8",light,,2,2,10,8,0.80,0,0,0,yes,,FAMILY_SERVICE
-481,2012 Nutley BOE Roll Call Proving the BOE-to-UNICO / DPW / R,review,,2,1,8,3,0.38,0,0,0,,,BOE;RENT_BOARD
-482,Piro Dynasty Expansion: Nutley High School Athletic Director,review,,2,2,10,4,0.40,4,4,2,yes,,BOE;DEPT_PPP;POLICE;TUCCI;TWP_ATTORNEY
-483,Nutley Volunteer Emergency & Rescue Squad (NVERS) Board & Co,light,,2,2,9,7,0.78,0,0,0,,,DEPT_PS;PETRACCO;RESCUE_SQUAD
-484,"Nutley PBA Local #33, PBA Civic Association & FMBA Local #44",full,,2,1,12,2,0.17,0,0,0,yes,,FIRE;PETRACCO;POLICE
+479,"Greenutley (Go Green Committee), Chamber of Commerce, Kingsl",done,partly_verified,2,2,8,5,0.62,0,0,0,yes,,DEPT_PW;GREENUTLEY;SCARPELLI
+480,"Proponent Federal Credit Union's $50,000 Grant Loop Across 8",done,verified_with_corrections,2,2,10,8,0.80,0,0,0,yes,,FAMILY_SERVICE
+481,2012 Nutley BOE Roll Call Proving the BOE-to-UNICO / DPW / R,done,partly_verified,2,1,8,3,0.38,0,0,0,,,BOE;RENT_BOARD
+482,Piro Dynasty Expansion: Nutley High School Athletic Director,done,contradicted,2,2,10,4,0.40,4,4,2,yes,,BOE;DEPT_PPP;POLICE;TUCCI;TWP_ATTORNEY
+483,Nutley Volunteer Emergency & Rescue Squad (NVERS) Board & Co,done,partly_verified,2,2,9,7,0.78,0,0,0,,,DEPT_PS;PETRACCO;RESCUE_SQUAD
+484,"Nutley PBA Local #33, PBA Civic Association & FMBA Local #44",done,unverified,2,1,12,2,0.17,0,0,0,yes,,FIRE;PETRACCO;POLICE
 485,"Gaccione & Melillo Family Interlock Across Police Records, D",review,,2,2,8,5,0.62,0,0,0,yes,,DEPT_PW;PETRACCO;POLICE;SCARPELLI;TUCCI
 486,"Nutley Third Half Club, Nutley UNICO & Commissioner Tucci's ",review,,2,2,5,3,0.60,0,0,0,,,TUCCI
 487,"Nutley Elks Lodge #1290, Youth Sports Boosters & Commissione",light,,2,2,8,8,1.00,0,0,0,yes,,SHADE_TREE_COMMITTEE;TUCCI
