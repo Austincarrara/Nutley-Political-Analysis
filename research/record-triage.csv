@@ -307,14 +307,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 306,Mayor's Public Relations & Military/Veterans Affairs Apparat,done,contradicted,2,0,10,1,0.10,2,2,2,,,BOC;KELLY;PVSC
 307,Emergency Medical Services (EMS) Per-Diem & Public Safety Di,done,unverified,2,1,11,3,0.27,5,5,3,,,BOC;DEPT_PS;EMS;PETRACCO;POLICE
 308,"Municipal Clerk Eleni Pettas, CMC — Simultaneous Control Ove",done,partly_verified,2,1,9,1,0.11,2,2,0,,,BOC
-309,Complete 18-Family Cross-Departmental Patronage & Nepotism M,full,,2,0,7,0,0.00,0,0,0,yes,yes,
-310,Master Capstone Synthesis (310-Record Complete Investigation,review,,2,1,22,10,0.45,7,7,0,yes,,EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
-311,NJELEC Pay-to-Play Analysis: Why Nutley Repealed Ord. # 3403,review,,2,2,15,5,0.33,6,6,6,,,BOC;EVANS
-312,The Non-Fair-and-Open 'Party Committee & PAC Wheel' Under P.,review,,2,2,13,5,0.38,2,2,2,,,BOC;ESSEX
-313,NJELEC Form L-2 & L1-A Lobbying Filings: Commissioner Joseph,full,,2,0,11,0,0.00,0,0,0,,,EVANS;MILLENNIUM;SCARPELLI
-314,NJELEC Lobbying & Form BE Registrations of Nutley's Core No-,full,,2,0,11,0,0.00,0,0,0,,,BOC;NW_FINANCIAL
-315,The Piro Zinna Political Origin Story: Founding Partner Jame,full,,2,2,10,1,0.10,1,1,1,yes,,BOC;ESSEX;PROSECUTOR;SCARPELLI;TWP_ATTORNEY
-316,Three-Generation John V. Kelly Political Dynasty: State Sena,full,,2,2,10,0,0.00,0,0,0,yes,yes,ESSEX;KELLY;PVSC
+309,Complete 18-Family Cross-Departmental Patronage & Nepotism M,done,contradicted,2,0,7,0,0.00,0,0,0,yes,yes,
+310,Master Capstone Synthesis (310-Record Complete Investigation,done,contradicted,2,1,22,10,0.45,7,7,0,yes,,EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+311,NJELEC Pay-to-Play Analysis: Why Nutley Repealed Ord. # 3403,done,partly_verified,2,2,15,5,0.33,6,6,6,,,BOC;EVANS
+312,The Non-Fair-and-Open 'Party Committee & PAC Wheel' Under P.,done,unverified,2,2,13,5,0.38,2,2,2,,,BOC;ESSEX
+313,NJELEC Form L-2 & L1-A Lobbying Filings: Commissioner Joseph,done,unverified,2,0,11,0,0.00,0,0,0,,,EVANS;MILLENNIUM;SCARPELLI
+314,NJELEC Lobbying & Form BE Registrations of Nutley's Core No-,done,unverified,2,0,11,0,0.00,0,0,0,,,BOC;NW_FINANCIAL
+315,The Piro Zinna Political Origin Story: Founding Partner Jame,done,partly_verified,2,2,10,1,0.10,1,1,1,yes,,BOC;ESSEX;PROSECUTOR;SCARPELLI;TWP_ATTORNEY
+316,Three-Generation John V. Kelly Political Dynasty: State Sena,done,contradicted,2,2,10,0,0.00,0,0,0,yes,yes,ESSEX;KELLY;PVSC
 317,Bipartisan Machine Alliance: Commissioners Alphonse Petracco,review,,2,2,8,4,0.50,0,0,0,,yes,ESSEX;EVANS;KELLY;PETRACCO
 318,"Essex County Executive Joseph DiVincenzo's $295,000 CDBG Gra",review,,2,1,12,4,0.33,0,0,0,,,ESSEX;SCARPELLI
 319,"May 12, 2020 vs. May 14, 2024 Election Vote-Shift Analysis: ",full,,2,1,8,1,0.12,0,0,0,,yes,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
