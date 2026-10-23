@@ -471,12 +471,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 470,"Health Dept / Greenutley Coordinator, Senior Housing Trustee",done,partly_verified,2,1,10,4,0.40,3,3,0,yes,,GREENUTLEY;HEALTH;KELLY
 471,"Four-Board Civic & Nonprofit Power Broker (Rotary, NEF, Seni",done,partly_verified,2,1,8,2,0.25,0,0,0,,yes,
 472,Real Estate Broker Leading Three Nonprofit Boards + Hall of ,done,verified_with_corrections,2,2,9,3,0.33,0,0,0,yes,,FAMILY_SERVICE
-473,Planning Board Chair's Wife Is a Salaried Nutley BOE Teacher,light,,2,2,8,6,0.75,0,0,0,yes,,BOE;FAMILY_SERVICE;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
-474,Commissioner Thomas J. Evans's Family Ties to Zoning Board C,full,,2,2,8,2,0.25,0,0,0,yes,,BOC;DEPT_RF;EVANS;ZBA
-475,"Historic Preservation Committee, Historical Society & Van Ri",light,,2,2,8,6,0.75,0,0,0,yes,,BOC;CODE_ENFORCEMENT;HPC
-476,Historic Preservation Committee to Board of Education & NFSB,light,,2,2,8,7,0.88,0,0,0,yes,,BOC;BOE;FAMILY_SERVICE;HPC
-477,"Van Riper House, Historical Society, NFSB & Friends of Libra",light,,2,2,8,7,0.88,0,0,0,yes,,FAMILY_SERVICE
-478,"Friends of the Nutley Public Library, Kingsland Manor, Histo",review,,2,2,8,5,0.62,0,0,0,,,
+473,Planning Board Chair's Wife Is a Salaried Nutley BOE Teacher,done,verified_with_corrections,2,2,8,6,0.75,0,0,0,yes,,BOE;FAMILY_SERVICE;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
+474,Commissioner Thomas J. Evans's Family Ties to Zoning Board C,done,verified,2,2,8,2,0.25,0,0,0,yes,,BOC;DEPT_RF;EVANS;ZBA
+475,"Historic Preservation Committee, Historical Society & Van Ri",done,verified_with_corrections,2,2,8,6,0.75,0,0,0,yes,,BOC;CODE_ENFORCEMENT;HPC
+476,Historic Preservation Committee to Board of Education & NFSB,done,partly_verified,2,2,8,7,0.88,0,0,0,yes,,BOC;BOE;FAMILY_SERVICE;HPC
+477,"Van Riper House, Historical Society, NFSB & Friends of Libra",done,partly_verified,2,2,8,7,0.88,0,0,0,yes,,FAMILY_SERVICE
+478,"Friends of the Nutley Public Library, Kingsland Manor, Histo",done,partly_verified,2,2,8,5,0.62,0,0,0,,,
 479,"Greenutley (Go Green Committee), Chamber of Commerce, Kingsl",review,,2,2,8,5,0.62,0,0,0,yes,,DEPT_PW;GREENUTLEY;SCARPELLI
 480,"Proponent Federal Credit Union's $50,000 Grant Loop Across 8",light,,2,2,10,8,0.80,0,0,0,yes,,FAMILY_SERVICE
 481,2012 Nutley BOE Roll Call Proving the BOE-to-UNICO / DPW / R,review,,2,1,8,3,0.38,0,0,0,,,BOE;RENT_BOARD
