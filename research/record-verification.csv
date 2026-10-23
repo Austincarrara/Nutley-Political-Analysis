@@ -351,3 +351,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 524,verified,A,3,2,1,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/439.pdf https://www.nutleynj.org/roche https://www.nutleynj.org/news/post/23273/
 525,contradicted,X,3,1,0,1,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/34090.pdf https://theparlaygroupre.com/blog/nutleys-dollar600-million-headline-is-at-on3-the-real-change-is-happening-on-franklin-avenue
 526,verified,A,4,2,0,0,2,0,,https://www.nutleynj.org/roche https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf
+527,verified_with_corrections,A,6,3,1,0,2,0,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf
+528,partly_verified,B,4,1,0,0,2,1,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf
+529,verified_with_corrections,B,4,1,1,0,2,0,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2024%20Audit.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf
+530,verified_with_corrections,A,5,3,1,0,1,0,,https://www.elec.nj.gov/pdffiles/elec_tronic/elec_tronic_2026/elec_tronic_issue193_022026.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/247.pdf
+531,partly_verified,C,5,2,0,1,1,1,,https://www.nutleynj.org/board-of-commissioners https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35227.pdf
+532,contradicted,X,4,0,1,1,2,0,salary_claims_unsourced,https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/ https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf

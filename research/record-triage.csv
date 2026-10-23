@@ -525,12 +525,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 524,ON3 Data Center Overlay Zones — Roche Southside Kingsland St,done,verified,2,2,7,4,0.57,2,2,2,,,BOC;KELLY
 525,ON3 Data Center Overlay Zones — Roche Innovation Center Plan,done,contradicted,2,2,6,3,0.50,2,2,2,,,BOC;KELLY
 526,ON3 Residential Reversal — Roche Townhome (Windsor Place) Re,done,verified,2,2,7,4,0.57,4,4,4,,,BOC;KELLY
-527,NJDCA / DLGS Municipal Financial Disclosures — 2026 Adopted ,light,,2,2,10,7,0.70,0,0,0,,,EVANS
-528,NJDCA / DLGS Municipal Financial Disclosures — 2024 & 2025 A,full,,2,2,9,2,0.22,0,0,0,,,EVANS
-529,NJDCA / DLGS Debt & Audit Oversight — 2024 & 2025 Annual Deb,review,,2,2,6,2,0.33,1,1,1,,,EVANS
-530,NJELEC Statewide Contractor Contribution Surge Post-P.L. 202,review,,2,2,11,6,0.55,2,2,0,,,
-531,Core Connection Map Node 1 — Municipal Leadership: The Walsh,review,,2,1,9,3,0.33,2,2,1,,yes,
-532,"Core Connection Map Node 2 — State, County & Regional Overla",review,,2,1,10,4,0.40,0,0,0,yes,,ESSEX;PVSC
+527,NJDCA / DLGS Municipal Financial Disclosures — 2026 Adopted ,done,verified_with_corrections,2,2,10,7,0.70,0,0,0,,,EVANS
+528,NJDCA / DLGS Municipal Financial Disclosures — 2024 & 2025 A,done,partly_verified,2,2,9,2,0.22,0,0,0,,,EVANS
+529,NJDCA / DLGS Debt & Audit Oversight — 2024 & 2025 Annual Deb,done,verified_with_corrections,2,2,6,2,0.33,1,1,1,,,EVANS
+530,NJELEC Statewide Contractor Contribution Surge Post-P.L. 202,done,verified_with_corrections,2,2,11,6,0.55,2,2,0,,,
+531,Core Connection Map Node 1 — Municipal Leadership: The Walsh,done,partly_verified,2,1,9,3,0.33,2,2,1,,yes,
+532,"Core Connection Map Node 2 — State, County & Regional Overla",done,contradicted,2,1,10,4,0.40,0,0,0,yes,,ESSEX;PVSC
 533,"Core Connection Map Node 3 — Commercial Zones, Parcels & Pri",full,,2,0,18,7,0.39,2,2,0,,,
 534,"Core Connection Map Node 4 — Political Donors, Lobbyists & N",full,,2,2,10,1,0.10,3,3,0,,,
 535,Core Connection Map Node 5 — Captured Land-Use Boards & 22 I,full,,2,1,6,0,0.00,0,0,0,yes,yes,PLANNING_BOARD;RENT_BOARD
