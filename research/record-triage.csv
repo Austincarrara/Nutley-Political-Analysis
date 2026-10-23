@@ -378,14 +378,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 377,Track 2 (No-Bid Finance & Accounting Consultants) — Deyanira,done,partly_verified,2,2,6,3,0.50,0,0,0,,,BOC;EVANS
 378,Track 2 (No-Bid Traffic & Environmental Consultants) — Klein,done,verified,2,2,11,7,0.64,18,18,12,,,KELLY;TUCCI;VIRIDIAN
 379,Track 2 (National Cooperative & Trade Vendor Contracts) — Mu,done,partly_verified,2,2,13,10,0.77,6,5,2,,,ESSEX;EVANS;TUCCI
-380,Track 2 (Municipal Services Agreements Under N.J.S.A. 40:67-,review,,2,2,9,3,0.33,10,10,5,,,BOC;STREET_LIGHTING
-381,Track 3 (Cedar Grove Cross-Municipality Audit) — Commissione,full,,2,0,9,0,0.00,0,0,0,yes,,TUCCI
-382,"Track 3 (Cedar Grove Litigation Audit) — June 22, 2026 Cedar",review,,2,1,8,3,0.38,0,0,0,yes,,ESSEX;POLICE;TUCCI
-383,Track 3 (Cedar Grove / Essex County / Port Authority Nexus) ,review,,2,2,13,6,0.46,5,5,0,yes,,BOC;ESSEX;OTOOLE;TUCCI
-384,Track 3 (PVSC Official Agendas & Leadership Transition Audit,review,,2,2,9,6,0.67,0,0,0,yes,,BOC;KELLY;PVSC
-385,Track 3 (Belleville / Nutley Political Lineage) — Former Bel,full,,2,1,10,0,0.00,0,0,0,,,DEPT_PS;PETRACCO;POLICE
-386,Track 3 (Four-Firm Township/BOE Legal Overlap) — Appellate D,full,,2,1,9,1,0.11,0,0,0,,,BOC;BOE;OTOOLE
-387,Track 4 (ON3 Data Center & Prism Settlement Bombshell) — Sep,review,,2,2,8,4,0.50,0,0,0,,,BOC
+380,Track 2 (Municipal Services Agreements Under N.J.S.A. 40:67-,done,verified_with_corrections,2,2,9,3,0.33,10,10,5,,,BOC;STREET_LIGHTING
+381,Track 3 (Cedar Grove Cross-Municipality Audit) — Commissione,done,contradicted,2,0,9,0,0.00,0,0,0,yes,,TUCCI
+382,"Track 3 (Cedar Grove Litigation Audit) — June 22, 2026 Cedar",done,verified_with_corrections,2,1,8,3,0.38,0,0,0,yes,,ESSEX;POLICE;TUCCI
+383,Track 3 (Cedar Grove / Essex County / Port Authority Nexus) ,done,verified_with_corrections,2,2,13,6,0.46,5,5,0,yes,,BOC;ESSEX;OTOOLE;TUCCI
+384,Track 3 (PVSC Official Agendas & Leadership Transition Audit,done,partly_verified,2,2,9,6,0.67,0,0,0,yes,,BOC;KELLY;PVSC
+385,Track 3 (Belleville / Nutley Political Lineage) — Former Bel,done,unverified,2,1,10,0,0.00,0,0,0,,,DEPT_PS;PETRACCO;POLICE
+386,Track 3 (Four-Firm Township/BOE Legal Overlap) — Appellate D,done,partly_verified,2,1,9,1,0.11,0,0,0,,,BOC;BOE;OTOOLE
+387,Track 4 (ON3 Data Center & Prism Settlement Bombshell) — Sep,done,verified_with_corrections,2,2,8,4,0.50,0,0,0,,,BOC
 388,Track 4 (ON3 PILOT Forensics) — Ordinance No. 3600 (75319928,review,,2,2,7,4,0.57,1,1,1,,,BOC;EVANS
 389,Track 4 (ON3 PILOT Transfers & Escrow Refunds) — Ordinance 3,light,,2,2,8,6,0.75,6,6,0,,,BOC;EVANS
 390,Track 4 (ON3 PILOT & RAB Origin Architecture) — Ordinances N,review,,2,2,6,4,0.67,0,0,0,,,BOC;EVANS
