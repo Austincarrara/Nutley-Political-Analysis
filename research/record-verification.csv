@@ -207,3 +207,13 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 296,verified_with_corrections,A,3,1,2,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/444.pdf
 297,verified_with_corrections,A,5,3,0,1,0,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/372.pdf
 298,contradicted,A,4,0,0,2,2,0,,https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf https://www.nutleynj.org/meetingfiles/98492/agendas/e65eee2cd43641df87cb30fe48378931.pdf
+299,contradicted,A,2,0,0,2,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/421.pdf
+300,verified_with_corrections,A,5,2,2,0,1,0,,https://www.nutleynj.org/meetingfiles/98482/ordinances/3d41f1c8e0234604a106f1dcd7673e1e.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+301,contradicted,A,4,0,0,3,1,0,private_residents_named,https://www.nutleynj.org/meetingfiles/98492/agendas/e65eee2cd43641df87cb30fe48378931.pdf https://www.nutleynj.org/departments/revenueandfinance/tax-assessors-office-contact-information https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+302,contradicted,A,3,0,0,2,1,0,,https://www.nutleynj.org/meetingfiles/98492/agendas/e65eee2cd43641df87cb30fe48378931.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/538.pdf
+303,contradicted,A,5,0,0,2,3,0,surname_only_kinship,https://www.nutleynj.org/zoning-board-of-adjustment
+304,contradicted,A,4,1,0,2,1,0,,https://www.nutleynj.org/meetingfiles/98492/agendas/e65eee2cd43641df87cb30fe48378931.pdf https://www.nutleynj.org/planning-board https://www.nutleynj.org/meetingfiles/31196/minutes/e5f333c1ac63413aae6eccc3e8e94324.pdf
+305,unverified,D,3,0,0,0,2,1,rank_and_file_employee_named; surname_only_kinship,
+306,contradicted,A,3,0,1,2,0,0,rank_and_file_employee_named; work contact details in the record; do not repeat,https://norrismclaughlin.com/Attorneys/john-v-kelly-iii/ https://www.nutleynj.org/meetingfiles/98489/ordinances/37737363b1cf4c8aa4023b672eba4f4d.pdf
+307,unverified,D,4,0,0,1,2,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/256.pdf
+308,partly_verified,A,6,1,2,1,2,0,work contact details in the record; do not repeat,https://www.nutleynj.org/municipalclerk https://www.nutleynj.org/meetingfiles/98489/ordinances/37737363b1cf4c8aa4023b672eba4f4d.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf

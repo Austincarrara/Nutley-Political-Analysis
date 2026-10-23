@@ -297,16 +297,16 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 296,"Ordinance No. 3595 — $206,000.00 Bond Ordinance for Acquisit",done,verified_with_corrections,2,1,11,4,0.36,0,0,0,yes,,BOC;DEPT_PW;EVANS;SCARPELLI
 297,Ordinance No. 3578 — Amending Chapter 285 ('Development Fees,done,verified_with_corrections,2,1,7,3,0.43,0,0,0,,,BOC;EVANS
 298,Commissioner Thomas J. Evans's Official BoC Resolutions Atta,done,contradicted,2,0,8,2,0.25,9,9,9,yes,,BOC;EVANS
-299,Ordinance No. 3585 — 2025 Municipal CAP Bank Ordinance Raisi,full,,2,0,7,0,0.00,0,0,0,,,BOC;EVANS
-300,Ordinance No. 3611 — 2026 Municipal CAP Bank Ordinance (3.5%,full,,2,0,7,0,0.00,0,0,0,,,BOC;EVANS
-301,"Resolutions # 255-26 to # 260-26 (Oct 6, 2026) — Batch Retro",full,,2,1,11,2,0.18,7,2,2,,,BOC;EVANS
-302,"Resolution # 264-26 (Oct 6, 2026) — Municipal Water Utility ",review,,2,2,11,4,0.36,6,6,6,,,BOC;SCARPELLI
-303,Nutley Zoning Board of Adjustment Use-Variance Power: Chaire,full,,2,1,10,1,0.10,0,0,0,yes,,BOC;POLICE;TUCCI;ZBA
-304,Developer Escrow Trust Fund Loop: How Private Applicants Pay,full,,2,2,10,2,0.20,8,8,0,,,BOC;PENNONI;PLANNING_BOARD
-305,DPW Civic Branding Apparatus: Nutley Farmers Market & Greenu,full,,2,0,9,1,0.11,1,1,1,yes,,DEPT_PW;GREENUTLEY;SCARPELLI
-306,Mayor's Public Relations & Military/Veterans Affairs Apparat,full,,2,0,10,1,0.10,2,2,2,,,BOC;KELLY;PVSC
-307,Emergency Medical Services (EMS) Per-Diem & Public Safety Di,full,,2,1,11,3,0.27,5,5,3,,,BOC;DEPT_PS;EMS;PETRACCO;POLICE
-308,"Municipal Clerk Eleni Pettas, CMC — Simultaneous Control Ove",full,,2,1,9,1,0.11,2,2,0,,,BOC
+299,Ordinance No. 3585 — 2025 Municipal CAP Bank Ordinance Raisi,done,contradicted,2,0,7,0,0.00,0,0,0,,,BOC;EVANS
+300,Ordinance No. 3611 — 2026 Municipal CAP Bank Ordinance (3.5%,done,verified_with_corrections,2,0,7,0,0.00,0,0,0,,,BOC;EVANS
+301,"Resolutions # 255-26 to # 260-26 (Oct 6, 2026) — Batch Retro",done,contradicted,2,1,11,2,0.18,7,2,2,,,BOC;EVANS
+302,"Resolution # 264-26 (Oct 6, 2026) — Municipal Water Utility ",done,contradicted,2,2,11,4,0.36,6,6,6,,,BOC;SCARPELLI
+303,Nutley Zoning Board of Adjustment Use-Variance Power: Chaire,done,contradicted,2,1,10,1,0.10,0,0,0,yes,,BOC;POLICE;TUCCI;ZBA
+304,Developer Escrow Trust Fund Loop: How Private Applicants Pay,done,contradicted,2,2,10,2,0.20,8,8,0,,,BOC;PENNONI;PLANNING_BOARD
+305,DPW Civic Branding Apparatus: Nutley Farmers Market & Greenu,done,unverified,2,0,9,1,0.11,1,1,1,yes,,DEPT_PW;GREENUTLEY;SCARPELLI
+306,Mayor's Public Relations & Military/Veterans Affairs Apparat,done,contradicted,2,0,10,1,0.10,2,2,2,,,BOC;KELLY;PVSC
+307,Emergency Medical Services (EMS) Per-Diem & Public Safety Di,done,unverified,2,1,11,3,0.27,5,5,3,,,BOC;DEPT_PS;EMS;PETRACCO;POLICE
+308,"Municipal Clerk Eleni Pettas, CMC — Simultaneous Control Ove",done,partly_verified,2,1,9,1,0.11,2,2,0,,,BOC
 309,Complete 18-Family Cross-Departmental Patronage & Nepotism M,full,,2,0,7,0,0.00,0,0,0,yes,yes,
 310,Master Capstone Synthesis (310-Record Complete Investigation,review,,2,1,22,10,0.45,7,7,0,yes,,EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
 311,NJELEC Pay-to-Play Analysis: Why Nutley Repealed Ord. # 3403,review,,2,2,15,5,0.33,6,6,6,,,BOC;EVANS
