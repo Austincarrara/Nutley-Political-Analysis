@@ -275,13 +275,13 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 274,"Genova Burns LLC's 3rd Municipal Legal Role: Joseph Hannon, ",light,,2,2,11,8,0.73,2,2,0,yes,,BOC;POLICE;RENT_BOARD
 275,Shade Tree Advisory Committee Appointments & Kozyra Family O,full,,2,2,8,2,0.25,0,0,0,yes,,BOC;PLANNING_BOARD;SHADE_TREE_COMMITTEE;TUCCI
 276,Second Concurrent No-Bid Grant Writing Retainer: Millennium ,full,,2,2,12,3,0.25,0,0,0,,,BOC;EVANS;MILLENNIUM;TUCCI
-277,"The Law Firm of Bruno and Ferraro, Esqs. — Non-Fair-and-Open",review,,2,2,9,3,0.33,5,5,5,,,BOC;BOE;TWP_ATTORNEY
-278,"Primepoint, LLC — Non-Fair-and-Open Outsourced Payroll Proce",full,,2,2,8,2,0.25,10,10,5,,,BOC;EVANS;HR;PRIMEPOINT;TREASURER
-279,"Visual Computer Solutions (VCS), Inc. d/b/a Jobs4Blue — Non-",full,,2,2,8,2,0.25,5,5,5,,,BOC;EVANS;PETRACCO;POLICE
-280,Extra Duty Solutions (Hart Halsey LLC) — 2026–2027 Non-Fair-,review,,2,2,8,3,0.38,4,4,4,,,BOC;PETRACCO;POLICE
-281,Bowman Consulting Group Ltd. — Non-Fair-and-Open Topographic,full,,2,1,7,1,0.14,4,4,4,,,BOC;BOWMAN;PENNONI
-282,"Dassa-Haines Architectural Group, LLC (74 E. Passaic Ave, Nu",review,,2,1,9,3,0.33,5,5,5,,,BOC;DASSA;TUCCI
-283,"Cifelli & Son General Contracting, Inc. — $74,550.00 Contrac",review,,2,2,10,5,0.50,5,5,5,yes,,BOC;TUCCI
+277,"The Law Firm of Bruno and Ferraro, Esqs. — Non-Fair-and-Open",done,partly_verified,2,2,9,3,0.33,5,5,5,,,BOC;BOE;TWP_ATTORNEY
+278,"Primepoint, LLC — Non-Fair-and-Open Outsourced Payroll Proce",done,contradicted,2,2,8,2,0.25,10,10,5,,,BOC;EVANS;HR;PRIMEPOINT;TREASURER
+279,"Visual Computer Solutions (VCS), Inc. d/b/a Jobs4Blue — Non-",done,contradicted,2,2,8,2,0.25,5,5,5,,,BOC;EVANS;PETRACCO;POLICE
+280,Extra Duty Solutions (Hart Halsey LLC) — 2026–2027 Non-Fair-,done,contradicted,2,2,8,3,0.38,4,4,4,,,BOC;PETRACCO;POLICE
+281,Bowman Consulting Group Ltd. — Non-Fair-and-Open Topographic,done,partly_verified,2,1,7,1,0.14,4,4,4,,,BOC;BOWMAN;PENNONI
+282,"Dassa-Haines Architectural Group, LLC (74 E. Passaic Ave, Nu",done,partly_verified,2,1,9,3,0.33,5,5,5,,,BOC;DASSA;TUCCI
+283,"Cifelli & Son General Contracting, Inc. — $74,550.00 Contrac",done,verified,2,2,10,5,0.50,5,5,5,yes,,BOC;TUCCI
 284,"D&L Paving Contractors, Inc. (675 Franklin Ave, Nutley) — Ad",review,,2,2,9,5,0.56,5,5,5,,,BOC;DEPT_PW;SCARPELLI
 285,"ROK Industries, Inc. d/b/a NJ Tax Lien Investors.com — Elect",full,,2,1,8,2,0.25,10,10,10,,,BOC;EVANS
 286,"Turnout Uniforms, Inc. — $168,500.00 Non-Fair-and-Open Polic",full,,2,2,11,3,0.27,0,0,0,,,BOC;DEPT_PS;PETRACCO;POLICE
