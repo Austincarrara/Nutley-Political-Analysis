@@ -279,3 +279,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 452,verified_with_corrections,B,5,3,0,0,2,0,,https://projects.propublica.org/nonprofits/organizations/221483642 https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf
 453,partly_verified,B,6,3,2,0,1,0,,https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf https://www.nutleynj.org/news/post/22824/ https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 454,partly_verified,B,5,3,1,0,1,0,,https://www.nutleynj.org/news/post/17757/ https://www.nutleynj.org/news/post/22824/
+455,verified_with_corrections,A,7,5,0,0,1,1,,https://www.nutleynj.org/commissioner-mauro-g-tucci
+456,verified_with_corrections,A,8,5,0,0,3,0,,https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli
+457,verified_with_corrections,A,6,4,1,0,0,1,,https://www.nutleynj.org/library-board-of-trustees https://www.javerbaumwurgaft.com/attorney/wayne-d-greenfeder/ https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+458,unverified,D,5,2,1,0,2,0,,https://essexnewsdaily.com/news/nutley/nutley-unico-gives-lifetime-achievement-award-at-january-meeting/ https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf
+459,partly_verified,C,6,2,0,0,4,0,surname_only_kinship,https://www.nutleyschools.org/district/boe/members https://essexnewsdaily.com/news/nutley/nutley-unico-gives-lifetime-achievement-award-at-january-meeting/
+460,partly_verified,B,5,2,0,0,3,0,private_residents_in_press_statement_withheld,https://www.insidernj.com/press-release/19-year-old-elected-nutley-boe-ousts-incumbent/ https://www.nutleyschools.org/district/boe/members

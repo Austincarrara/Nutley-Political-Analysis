@@ -453,12 +453,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 452,"Chamber of Commerce, Public Affairs & Local Restaurant Inter",done,verified_with_corrections,2,2,7,3,0.43,0,0,0,,,DEPT_PAH;KELLY
 453,One Nutley Shared-Services Committee & 777 Bloomfield Ave Ea,done,partly_verified,2,1,10,1,0.10,0,0,0,yes,,BOC;BOE;KELLY;ONE_NUTLEY
 454,Ciccolini Brothers Downtown Redevelopment Agreement & Scarpe,done,partly_verified,2,2,7,2,0.29,0,0,0,,,BOC;KELLY;SCARPELLI;TWP_ATTORNEY
-455,Commissioner Mauro G. Tucci's 11-Organization Civic & Insura,light,,2,2,9,7,0.78,0,0,0,,yes,BOC;ECUA;ESSEX;JIF;TUCCI
-456,Commissioner Dr. Joseph P. Scarpelli's County Mental Health ,review,,2,1,9,6,0.67,0,0,0,,,ESSEX;SCARPELLI
-457,Library Board President & Statewide Library / Bar Associatio,review,,2,2,8,5,0.62,0,0,0,,,BOC;LIBRARY_BOARD
-458,Nutley-Belleville Columbus Day Parade Committee & Town Hall ,full,,2,0,8,0,0.00,0,0,0,,,BOC;COURT;POLICE;PUBLIC_DEFENDER
-459,Board of Education & Nutley UNICO Family Interlock (Balsamo ,review,,2,2,8,5,0.62,0,0,0,yes,,BOE
-460,Youngest BOE Trustee & Essex County Young Democrats / Inside,review,,2,2,5,3,0.60,0,0,0,,,BOE;ESSEX
+455,Commissioner Mauro G. Tucci's 11-Organization Civic & Insura,done,verified_with_corrections,2,2,9,7,0.78,0,0,0,,yes,BOC;ECUA;ESSEX;JIF;TUCCI
+456,Commissioner Dr. Joseph P. Scarpelli's County Mental Health ,done,verified_with_corrections,2,1,9,6,0.67,0,0,0,,,ESSEX;SCARPELLI
+457,Library Board President & Statewide Library / Bar Associatio,done,verified_with_corrections,2,2,8,5,0.62,0,0,0,,,BOC;LIBRARY_BOARD
+458,Nutley-Belleville Columbus Day Parade Committee & Town Hall ,done,unverified,2,0,8,0,0.00,0,0,0,,,BOC;COURT;POLICE;PUBLIC_DEFENDER
+459,Board of Education & Nutley UNICO Family Interlock (Balsamo ,done,partly_verified,2,2,8,5,0.62,0,0,0,yes,,BOE
+460,Youngest BOE Trustee & Essex County Young Democrats / Inside,done,partly_verified,2,2,5,3,0.60,0,0,0,,,BOE;ESSEX
 461,"Nutley Educational Foundation, UNICO & Local Catering / Flor",light,,2,1,11,9,0.82,0,0,0,,,
 462,Historic Restoration Trust of Nutley (Kingsland Manor) & Van,light,,2,2,10,9,0.90,2,2,2,,,DEPT_PPP;TUCCI
 463,Nutley Historical Society Executive Board & Former Code Enfo,light,,2,2,8,8,1.00,0,0,0,yes,,CODE_ENFORCEMENT
