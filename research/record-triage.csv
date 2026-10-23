@@ -98,12 +98,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 97,Township Forester Contract & Change Order,done,partly_verified,2,2,8,5,0.62,3,3,3,,,PLANNING_BOARD;TUCCI
 98,Appointed Committee — Historic Preservation Committee Admitt,done,verified_with_corrections,2,2,8,5,0.62,0,0,0,,yes,ESSEX;HPC;KELLY;PLANNING_BOARD
 99,Appointed Committee — Historic Preservation Committee Chair ,done,verified_with_corrections,2,2,7,6,0.86,0,0,0,,,HPC;KELLY
-100,Civic & Political Interlock — Nutley Hall of Fame Inductees ,light,,2,2,8,7,0.88,0,0,0,,yes,BOC
-101,Civic & Political Interlock — Greater Nutley Cancer Foundati,review,,2,2,10,5,0.50,0,0,0,yes,yes,TUCCI
-102,Civic & Political Interlock — Nutley Irish American Alliance,light,,2,2,13,12,0.92,3,3,3,yes,,BOC;TUCCI
-103,Civic & Political Interlock — Columbus Day & Italian Heritag,review,,2,2,13,8,0.62,4,4,1,,,BOC;TUCCI
-104,Appointed Advisory Body — Nutley Cultural Inclusion & Divers,review,,2,1,7,3,0.43,0,0,0,,,BOC;KELLY;NCIDC
-105,Civic & Business Events — Women's Networking Group & Mamma V,review,,2,2,8,5,0.62,0,0,0,,,DEPT_PAH;KELLY
+100,Civic & Political Interlock — Nutley Hall of Fame Inductees ,done,partly_verified,2,2,8,7,0.88,0,0,0,,yes,BOC
+101,Civic & Political Interlock — Greater Nutley Cancer Foundati,done,partly_verified,2,2,10,5,0.50,0,0,0,yes,yes,TUCCI
+102,Civic & Political Interlock — Nutley Irish American Alliance,done,partly_verified,2,2,13,12,0.92,3,3,3,yes,,BOC;TUCCI
+103,Civic & Political Interlock — Columbus Day & Italian Heritag,done,verified_with_corrections,2,2,13,8,0.62,4,4,1,,,BOC;TUCCI
+104,Appointed Advisory Body — Nutley Cultural Inclusion & Divers,done,partly_verified,2,1,7,3,0.43,0,0,0,,,BOC;KELLY;NCIDC
+105,Civic & Business Events — Women's Networking Group & Mamma V,done,partly_verified,2,2,8,5,0.62,0,0,0,,,DEPT_PAH;KELLY
 106,Professional Vendor — Township Attorney Salary Cap Violation,done,partly_verified,2,2,14,7,0.50,7,7,0,,yes,BOC;TWP_ATTORNEY
 107,Professional Vendor — Township Attorney's Private Law Firm C,done,partly_verified,2,2,9,5,0.56,3,3,3,,yes,BOC;TWP_ATTORNEY
 108,Professional Vendor — Municipal Judge & Outside Law Firm Par,done,partly_verified,2,1,8,4,0.50,3,3,0,,yes,COURT
