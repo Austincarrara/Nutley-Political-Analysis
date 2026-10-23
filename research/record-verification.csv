@@ -169,6 +169,11 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 198,partly_verified,B,7,2,1,4,0,0,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf https://www.nj.gov/pvsc/home/public/agenda/pdf/20250515.pdf
 199,partly_verified,B,7,5,0,0,1,1,,https://www.nutleynj.org/media/Public%20Notices/2024/2024%20Democrat%20%20Republican%20%20County%20Committee%20June%20Primary%20Election.pdf http://www.millvillenj.gov/AgendaCenter/ViewFile/Item/5318?fileID=10326 https://www.insidernj.com/essex-county-commissioner-brendan-gill-announces-campaign-for-congress-in-new-jerseys-11th-congressional-district/
 200,unverified,D,5,1,0,0,3,1,,https://www.nutleynj.org/township-of-nutley-mayors https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf
+244,contradicted,A,4,1,0,3,0,0,,https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf
+245,unverified,D,3,0,0,0,2,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36593.pdf
+246,unverified,D,3,0,0,1,2,0,,https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf
+247,partly_verified,A,5,2,1,1,0,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/20774.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/19785.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/19302.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+248,unverified,D,3,0,0,0,2,1,,
 249,contradicted,A,4,1,0,3,0,0,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf https://www.nutleynj.org/meetingfiles/98489/ordinances/7c4af653164949e7a5de6ac65e39169a.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf
 250,contradicted,A,5,0,0,3,1,1,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 251,contradicted,A,5,2,0,2,1,0,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
@@ -177,3 +182,6 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 254,contradicted,A,4,1,0,1,1,1,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 255,unverified,D,3,1,0,0,2,0,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 256,contradicted,A,5,0,0,3,1,1,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf
+257,contradicted,A,5,1,0,2,2,0,,https://www.nutleynj.org/zoning-board-of-adjustment https://www.nutleynj.org/planning-board https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
+258,contradicted,A,4,0,1,2,1,0,,https://www.nutleynj.org/historic-preservation-committee https://www.nutleynj.org/historic-preservation-commission
+259,partly_verified,B,4,0,1,1,2,0,,https://www.nutleynj.org/rent-leveling-board https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf https://jmfproperties.com/projects/clarus-nutley/
