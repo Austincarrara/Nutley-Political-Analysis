@@ -354,14 +354,14 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 353,Historical Walsh Act Machine Case Study #2 — Federal Extorti,done,unverified,2,2,8,3,0.38,0,0,0,,yes,ESSEX
 354,Historical Statewide Walsh Act Corruption Pattern — Why Jers,done,unverified,2,1,8,2,0.25,0,0,0,,yes,
 355,The 2024 Municipal Audit Fixed-Asset Disclaimer (PKF O'Conno,done,partly_verified,2,1,9,3,0.33,0,0,0,,,EVANS
-356,Dual Legal Representation Conflict Mechanism — How Retaining,full,,2,2,12,3,0.25,1,1,0,,,BOC;BOE
-357,Police & Fire Overtime / Off-Duty Detail Vendor Fee Loop in ,full,,2,2,18,3,0.17,6,6,0,yes,,DEPT_PS;PETRACCO;POLICE
-358,Regional Authority Double-Dipping Loop: How Walsh Act Commis,full,,2,2,16,0,0.00,0,0,0,yes,,ESSEX;KELLY;PVSC;SCARPELLI;TUCCI
-359,Weaponizing Municipal Code Enforcement & Zoning Inspections:,review,,2,1,14,5,0.36,7,7,0,yes,,CODE_ENFORCEMENT;EVANS
-360,Reversing Voter-Facing Redevelopment Pledges by Simple 5-0 O,review,,2,2,9,4,0.44,2,2,2,,,PLANNING_BOARD
-361,Diverting Federal Crisis Aid & Stacking Capital Ordinances f,review,,2,1,19,6,0.32,12,12,9,,,TUCCI
-362,Using OPRA / Litigation Defense Retainers ($250k+ Scarinci H,full,,2,1,14,2,0.14,2,2,0,,,BOC;POLICE
-363,Tax Assessment & Abatement Leverage in a Single Commissioner,full,,2,1,9,1,0.11,0,0,0,yes,,ASSESSOR;COLLECTOR;EVANS
+356,Dual Legal Representation Conflict Mechanism — How Retaining,done,partly_verified,2,2,12,3,0.25,1,1,0,,,BOC;BOE
+357,Police & Fire Overtime / Off-Duty Detail Vendor Fee Loop in ,done,partly_verified,2,2,18,3,0.17,6,6,0,yes,,DEPT_PS;PETRACCO;POLICE
+358,Regional Authority Double-Dipping Loop: How Walsh Act Commis,done,contradicted,2,2,16,0,0.00,0,0,0,yes,,ESSEX;KELLY;PVSC;SCARPELLI;TUCCI
+359,Weaponizing Municipal Code Enforcement & Zoning Inspections:,done,contradicted,2,1,14,5,0.36,7,7,0,yes,,CODE_ENFORCEMENT;EVANS
+360,Reversing Voter-Facing Redevelopment Pledges by Simple 5-0 O,done,partly_verified,2,2,9,4,0.44,2,2,2,,,PLANNING_BOARD
+361,Diverting Federal Crisis Aid & Stacking Capital Ordinances f,done,partly_verified,2,1,19,6,0.32,12,12,9,,,TUCCI
+362,Using OPRA / Litigation Defense Retainers ($250k+ Scarinci H,done,unverified,2,1,14,2,0.14,2,2,0,,,BOC;POLICE
+363,Tax Assessment & Abatement Leverage in a Single Commissioner,done,unverified,2,1,9,1,0.11,0,0,0,yes,,ASSESSOR;COLLECTOR;EVANS
 364,Statutory Charter Reform Remedy Under New Jersey Law: How Ci,review,,2,1,8,3,0.38,0,0,0,,yes,
 365,Complete 365-Record Master Synthesis (Phase 11 Exhaustive Ac,full,,2,1,16,4,0.25,3,1,0,yes,yes,BOC;ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
 366,Track 1 ($9.8M Tucci Buyout & Surplus Equipment Audit) — Res,review,,2,2,11,6,0.55,7,6,6,yes,,BOC;TUCCI
