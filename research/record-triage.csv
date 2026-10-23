@@ -483,12 +483,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 482,Piro Dynasty Expansion: Nutley High School Athletic Director,done,contradicted,2,2,10,4,0.40,4,4,2,yes,,BOE;DEPT_PPP;POLICE;TUCCI;TWP_ATTORNEY
 483,Nutley Volunteer Emergency & Rescue Squad (NVERS) Board & Co,done,partly_verified,2,2,9,7,0.78,0,0,0,,,DEPT_PS;PETRACCO;RESCUE_SQUAD
 484,"Nutley PBA Local #33, PBA Civic Association & FMBA Local #44",done,unverified,2,1,12,2,0.17,0,0,0,yes,,FIRE;PETRACCO;POLICE
-485,"Gaccione & Melillo Family Interlock Across Police Records, D",review,,2,2,8,5,0.62,0,0,0,yes,,DEPT_PW;PETRACCO;POLICE;SCARPELLI;TUCCI
-486,"Nutley Third Half Club, Nutley UNICO & Commissioner Tucci's ",review,,2,2,5,3,0.60,0,0,0,,,TUCCI
-487,"Nutley Elks Lodge #1290, Youth Sports Boosters & Commissione",light,,2,2,8,8,1.00,0,0,0,yes,,SHADE_TREE_COMMITTEE;TUCCI
-488,"Nutley Little Theatre Board, Elks Leadership & Proponent Gra",review,,2,2,9,4,0.44,0,0,0,,yes,
-489,"Nutley Thriving Survivors, Inc. (Breast Cancer Nonprofit) & ",review,,2,1,8,3,0.38,0,0,0,,,
-490,Nutley Family Service Bureau Executive Committee & Local Sma,light,,2,2,8,7,0.88,0,0,0,yes,,FAMILY_SERVICE;PLANNING_BOARD;RENT_BOARD
+485,"Gaccione & Melillo Family Interlock Across Police Records, D",done,unverified,2,2,8,5,0.62,0,0,0,yes,,DEPT_PW;PETRACCO;POLICE;SCARPELLI;TUCCI
+486,"Nutley Third Half Club, Nutley UNICO & Commissioner Tucci's ",done,partly_verified,2,2,5,3,0.60,0,0,0,,,TUCCI
+487,"Nutley Elks Lodge #1290, Youth Sports Boosters & Commissione",done,partly_verified,2,2,8,8,1.00,0,0,0,yes,,SHADE_TREE_COMMITTEE;TUCCI
+488,"Nutley Little Theatre Board, Elks Leadership & Proponent Gra",done,contradicted,2,2,9,4,0.44,0,0,0,,yes,
+489,"Nutley Thriving Survivors, Inc. (Breast Cancer Nonprofit) & ",done,partly_verified,2,1,8,3,0.38,0,0,0,,,
+490,Nutley Family Service Bureau Executive Committee & Local Sma,done,verified_with_corrections,2,2,8,7,0.88,0,0,0,yes,,FAMILY_SERVICE;PLANNING_BOARD;RENT_BOARD
 491,NFSB Board & Regional Chamber / Banking / Legal Interlocks (,light,,2,2,8,7,0.88,0,0,0,yes,,FAMILY_SERVICE
 492,Nutley Cultural Inclusion and Diversity Council (NCIDC) Unde,light,,2,2,4,3,0.75,0,0,0,,,BOC;DEPT_PAH;KELLY;NCIDC;VETERANS_BUREAU
 493,"Nutley AMVETS Post #30, Nutley Community Garden & Frankie Tu",review,,2,2,8,3,0.38,0,0,0,yes,,FAMILY_SERVICE;GREENUTLEY;HEALTH
