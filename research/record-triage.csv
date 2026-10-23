@@ -495,12 +495,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 494,Planning Board Approval Where Developer's Attorney Refused t,done,verified_with_corrections,2,1,8,1,0.12,0,0,0,,,KELLY;PLANNING_BOARD
 495,Diamond Springs 82-Unit Redevelopment Completion vs. Stalled,done,partly_verified,2,1,9,1,0.11,2,2,0,yes,,BOC;PLANNING_BOARD
 496,Township Purchase & Demolition of Collapsed Ciccolini Brothe,done,verified_with_corrections,2,2,8,4,0.50,0,0,0,yes,,BOC
-497,"PB Nutcliff Master, LLC (Prism Capital Partners) & Sills Cum",full,,2,0,7,0,0.00,0,0,0,,,BOC;PLANNING_BOARD
-498,Roche Innovation Center Redevelopment Plan (Ord. #3590) & Re,review,,2,2,9,4,0.44,1,1,1,,,BOC;KELLY
-499,Planning Board Acoustical & Exhaust Fan Stipulations on Augu,full,,2,1,8,1,0.12,0,0,0,,,PLANNING_BOARD;SCARPELLI
-500,Pennoni Engineer Dipti Raja & Planning Board HOA / Runoff Re,review,,2,1,6,3,0.50,0,0,0,,,PENNONI;PLANNING_BOARD;SCARPELLI
-501,Township Engineer Todd Hay & Planner Paul Ricci's Warnings o,full,,2,1,7,0,0.00,0,0,0,,,PENNONI;ZBA
-502,"June 17, 2026 & Nov 12, 2025 Planning Board Multi-Family / M",full,,2,2,9,1,0.11,0,0,0,yes,,KELLY;PLANNING_BOARD;SCARPELLI
+497,"PB Nutcliff Master, LLC (Prism Capital Partners) & Sills Cum",done,contradicted,2,0,7,0,0.00,0,0,0,,,BOC;PLANNING_BOARD
+498,Roche Innovation Center Redevelopment Plan (Ord. #3590) & Re,done,verified_with_corrections,2,2,9,4,0.44,1,1,1,,,BOC;KELLY
+499,Planning Board Acoustical & Exhaust Fan Stipulations on Augu,done,verified,2,1,8,1,0.12,0,0,0,,,PLANNING_BOARD;SCARPELLI
+500,Pennoni Engineer Dipti Raja & Planning Board HOA / Runoff Re,done,verified_with_corrections,2,1,6,3,0.50,0,0,0,,,PENNONI;PLANNING_BOARD;SCARPELLI
+501,Township Engineer Todd Hay & Planner Paul Ricci's Warnings o,done,partly_verified,2,1,7,0,0.00,0,0,0,,,PENNONI;ZBA
+502,"June 17, 2026 & Nov 12, 2025 Planning Board Multi-Family / M",done,contradicted,2,2,9,1,0.11,0,0,0,yes,,KELLY;PLANNING_BOARD;SCARPELLI
 503,Nutley Music Boosters Executive Board & Costa / Ritacco / Fr,light,,2,2,8,8,1.00,0,0,0,yes,,
 504,Nutley High School Boys Soccer & Raider Coaching / Rotary Co,light,,2,2,8,6,0.75,0,0,0,yes,,BOE
 505,"Former Assemblyman, Deputy Fire Chief, Town Construction Off",full,,2,2,8,2,0.25,0,0,0,,yes,BOE;CODE_ENFORCEMENT;FIRE

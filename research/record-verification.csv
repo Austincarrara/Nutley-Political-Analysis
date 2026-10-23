@@ -321,3 +321,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 494,verified_with_corrections,A,6,3,1,1,0,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15297.pdf
 495,partly_verified,C,6,2,1,0,2,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/311.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13538.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf
 496,verified_with_corrections,C,7,5,2,0,0,0,deceased_person_named,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/18933.pdf https://www.nutleynj.org/news/post/17757/ https://localtalkweekly.com/index.php/2023/06/21/lawyer-convicted-in-ex-girlfriends-death-found-dead/ https://www.nutleynj.org/news/post/22824/
+497,contradicted,X,7,4,0,2,1,0,private_residents_addresses_withheld,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15492.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16032.pdf https://www.nutleynj.org/news/post/23273/
+498,verified_with_corrections,A,4,3,1,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/34090.pdf https://theparlaygroupre.com/blog/nutleys-dollar600-million-headline-is-at-on3-the-real-change-is-happening-on-franklin-avenue
+499,verified,A,4,2,0,0,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15811.pdf
+500,verified_with_corrections,B,5,2,1,0,1,1,employee_email_withheld,https://www.nutleynj.org/public-works-contact-information https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/14385.pdf
+501,partly_verified,B,4,2,0,0,1,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13819.pdf
+502,contradicted,X,5,1,1,1,1,1,rank_and_file_employee_named,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/bc98881455954b1da7369d86ee572492.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16446.pdf
