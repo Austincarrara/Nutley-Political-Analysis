@@ -258,13 +258,13 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 257,"Zoning Board of Adjustment Attorney Diana Powell McGovern, E",done,contradicted,2,2,11,1,0.09,0,0,0,,,PLANNING_BOARD;ZBA
 258,Historic Preservation Commission & Township Historian Appoin,done,contradicted,2,0,8,0,0.00,0,0,0,,,BOC
 259,Rent Leveling Board & Tenant/Landlord Regulatory Appointment,done,partly_verified,2,0,9,0,0.00,0,0,0,yes,,BOC;RENT_BOARD
-260,Master Synthesis of the 260-Record Investigation: Structural,review,,2,1,16,6,0.38,2,2,0,yes,,CODE_ENFORCEMENT;ESSEX;EVANS;KELLY;PETRACCO;POLICE;SCARPELLI;TUCCI
-261,Regional Authority Patronage & Nepotism Interlock (PVSC Chai,full,,2,2,14,4,0.29,0,0,0,yes,yes,BOC;KELLY;PVSC;TUCCI
-262,Campaign Finance Deregulation & Repeal of Local Pay-to-Play ,review,,2,1,7,4,0.57,3,3,3,,,BOC;EVANS
-263,Escalating Cost of Renovating the Commissioners' Own Chamber,review,,2,2,17,7,0.41,12,12,11,,,BOC;TUCCI
-264,No-Bid Architectural Design Contracts for 1 Kennedy Drive To,review,,2,2,12,6,0.50,12,12,4,,,BOC;TUCCI
-265,Reversing the 'No Residential Housing at ON3' Pledge: Adopti,review,,2,2,9,4,0.44,1,1,1,,,BOC;PLANNING_BOARD
-266,Independent Auditor's Formal Refusal to Audit Nutley's Gener,full,,2,2,9,2,0.22,0,0,0,,,BOC;EVANS
+260,Master Synthesis of the 260-Record Investigation: Structural,done,unverified,2,1,16,6,0.38,2,2,0,yes,,CODE_ENFORCEMENT;ESSEX;EVANS;KELLY;PETRACCO;POLICE;SCARPELLI;TUCCI
+261,Regional Authority Patronage & Nepotism Interlock (PVSC Chai,done,partly_verified,2,2,14,4,0.29,0,0,0,yes,yes,BOC;KELLY;PVSC;TUCCI
+262,Campaign Finance Deregulation & Repeal of Local Pay-to-Play ,done,verified_with_corrections,2,1,7,4,0.57,3,3,3,,,BOC;EVANS
+263,Escalating Cost of Renovating the Commissioners' Own Chamber,done,partly_verified,2,2,17,7,0.41,12,12,11,,,BOC;TUCCI
+264,No-Bid Architectural Design Contracts for 1 Kennedy Drive To,done,partly_verified,2,2,12,6,0.50,12,12,4,,,BOC;TUCCI
+265,Reversing the 'No Residential Housing at ON3' Pledge: Adopti,done,partly_verified,2,2,9,4,0.44,1,1,1,,,BOC;PLANNING_BOARD
+266,Independent Auditor's Formal Refusal to Audit Nutley's Gener,done,partly_verified,2,2,9,2,0.22,0,0,0,,,BOC;EVANS
 267,"2026 Municipal Water Rate Hike ($49.62/1,000 Cu. Ft.) & Mand",review,,2,1,13,6,0.46,1,1,1,yes,,BOC;EVANS;SCARPELLI
 268,"May 14, 2024 Municipal Election Official Vote Totals: Commis",full,,2,1,9,2,0.22,1,1,1,yes,,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
 269,Nutley Public Schools $7 Million Budget Deficit Forensic Aud,full,,2,2,11,3,0.27,0,0,0,,,BOC;BOE
