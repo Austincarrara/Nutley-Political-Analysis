@@ -128,20 +128,20 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 127,Professional Vendor — Pennoni Associates 19-Year Engineering,done,partly_verified,2,2,11,4,0.36,4,2,2,,yes,DEPT_PW;PENNONI;PLANNING_BOARD
 128,Professional Vendor — Bowman Ltd. +191% Topographical Survey,done,partly_verified,2,1,9,2,0.22,3,3,3,,,BOC
 129,"Professional Vendor — Overlapping Planning Consultants (DMR,",done,contradicted,2,2,17,9,0.53,4,4,2,,,BOC;PLANNING_BOARD;RICCI
-130,"Capital Construction Vendor — Louis Gargiulo, Inc. ($802,000",review,,2,2,8,5,0.62,3,3,3,,,BOC;TUCCI
-131,Construction Dispute — MOLBA Construction Termination & Fran,review,,2,1,10,4,0.40,7,7,7,,,DEPT_PS
-132,Roadway Paving Vendors & Change Orders,review,,2,2,14,7,0.50,4,4,0,,,DEPT_PW
-133,Park Contracting & Athletic Lighting Vendors,review,,2,2,10,6,0.60,8,6,3,yes,,TUCCI
-134,"IT & Telecom Vendors (Eleven-Eleven, CDW-G, Ocean Computer &",review,,2,2,18,12,0.67,9,9,9,,,IT;TUCCI
-135,"Police Uniform, Off-Duty Detail, Towing & Parking Vendors",review,,2,2,16,9,0.56,5,5,5,,,POLICE
-136,"Facilities HVAC, Plumbing & Tree Vendors",light,,2,2,15,13,0.87,7,7,5,,,DEPT_PPP;ESSEX;TUCCI
-137,Private Gated Condo Reimbursements & Event Permits,review,,2,1,12,5,0.42,5,5,5,,,BOC
-138,Township Auditor & Unaudited Fixed Assets Finding,review,,2,2,9,5,0.56,3,3,0,,,AUDITOR
-139,Regional Utility Interlock — Passaic Valley Sewerage Commiss,full,,2,2,15,4,0.27,1,1,0,yes,yes,PVSC;TUCCI;WATER_SEWER
-140,Real Estate & Fraternal Interlock — $9.8M Buyout of 777 Bloo,full,,2,1,13,2,0.15,6,3,3,yes,yes,BOE;PLANNING_BOARD;TUCCI
-141,"Real Estate & Fraternal Interlock — Feb 21, 2024 PB Redevelo",full,,2,0,9,0,0.00,0,0,0,,yes,PLANNING_BOARD
-142,"Real Estate & Fraternal Interlock — Aug 20, 2025 Special PB ",review,,2,2,9,4,0.44,0,0,0,,yes,PLANNING_BOARD
-143,Fraternal Surplus Equipment Award — $200 CAN-AM Defender UTV,review,,2,2,9,5,0.56,2,2,2,yes,yes,TUCCI
+130,"Capital Construction Vendor — Louis Gargiulo, Inc. ($802,000",done,verified_with_corrections,2,2,8,5,0.62,3,3,3,,,BOC;TUCCI
+131,Construction Dispute — MOLBA Construction Termination & Fran,done,contradicted,2,1,10,4,0.40,7,7,7,,,DEPT_PS
+132,Roadway Paving Vendors & Change Orders,done,verified_with_corrections,2,2,14,7,0.50,4,4,0,,,DEPT_PW
+133,Park Contracting & Athletic Lighting Vendors,done,verified_with_corrections,2,2,10,6,0.60,8,6,3,yes,,TUCCI
+134,"IT & Telecom Vendors (Eleven-Eleven, CDW-G, Ocean Computer &",done,contradicted,2,2,18,12,0.67,9,9,9,,,IT;TUCCI
+135,"Police Uniform, Off-Duty Detail, Towing & Parking Vendors",done,verified_with_corrections,2,2,16,9,0.56,5,5,5,,,POLICE
+136,"Facilities HVAC, Plumbing & Tree Vendors",done,partly_verified,2,2,15,13,0.87,7,7,5,,,DEPT_PPP;ESSEX;TUCCI
+137,Private Gated Condo Reimbursements & Event Permits,done,partly_verified,2,1,12,5,0.42,5,5,5,,,BOC
+138,Township Auditor & Unaudited Fixed Assets Finding,done,verified_with_corrections,2,2,9,5,0.56,3,3,0,,,AUDITOR
+139,Regional Utility Interlock — Passaic Valley Sewerage Commiss,done,partly_verified,2,2,15,4,0.27,1,1,0,yes,yes,PVSC;TUCCI;WATER_SEWER
+140,Real Estate & Fraternal Interlock — $9.8M Buyout of 777 Bloo,done,verified_with_corrections,2,1,13,2,0.15,6,3,3,yes,yes,BOE;PLANNING_BOARD;TUCCI
+141,"Real Estate & Fraternal Interlock — Feb 21, 2024 PB Redevelo",done,contradicted,2,0,9,0,0.00,0,0,0,,yes,PLANNING_BOARD
+142,"Real Estate & Fraternal Interlock — Aug 20, 2025 Special PB ",done,verified_with_corrections,2,2,9,4,0.44,0,0,0,,yes,PLANNING_BOARD
+143,Fraternal Surplus Equipment Award — $200 CAN-AM Defender UTV,done,verified,2,2,9,5,0.56,2,2,2,yes,yes,TUCCI
 144,BOE Fiscal Crisis — ~$7M School Budget Deficit & NJDOE State,full,,2,2,8,1,0.12,0,0,0,,,BOE;EVANS;NJDOE
 145,"BOE Fiscal Clawback — $220,000/yr 'BOE Lease Payment - 777 B",full,,2,2,11,3,0.27,0,0,0,,,BOE;EVANS;KELLY
 146,"BOE Shared Services — $62,808/yr BOE Payments to Township fo",full,,2,2,16,4,0.25,5,5,3,,,BOE;ONE_NUTLEY
