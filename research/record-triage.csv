@@ -501,12 +501,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 500,Pennoni Engineer Dipti Raja & Planning Board HOA / Runoff Re,done,verified_with_corrections,2,1,6,3,0.50,0,0,0,,,PENNONI;PLANNING_BOARD;SCARPELLI
 501,Township Engineer Todd Hay & Planner Paul Ricci's Warnings o,done,partly_verified,2,1,7,0,0.00,0,0,0,,,PENNONI;ZBA
 502,"June 17, 2026 & Nov 12, 2025 Planning Board Multi-Family / M",done,contradicted,2,2,9,1,0.11,0,0,0,yes,,KELLY;PLANNING_BOARD;SCARPELLI
-503,Nutley Music Boosters Executive Board & Costa / Ritacco / Fr,light,,2,2,8,8,1.00,0,0,0,yes,,
-504,Nutley High School Boys Soccer & Raider Coaching / Rotary Co,light,,2,2,8,6,0.75,0,0,0,yes,,BOE
-505,"Former Assemblyman, Deputy Fire Chief, Town Construction Off",full,,2,2,8,2,0.25,0,0,0,,yes,BOE;CODE_ENFORCEMENT;FIRE
-506,"DPW Road, Sewer & Water Supervisory Roster Under Commissione",light,,2,2,9,8,0.89,0,0,0,yes,,DEPT_PW;PLANNING_BOARD;SCARPELLI
-507,Parks Staffer Sandra 'Sam' Carella's Dual Role Across Public,full,,2,1,4,1,0.25,0,0,0,,,DEPT_PPP;DEPT_PS;PETRACCO;TUCCI
-508,Tax Collector's Office & Former BOE President Moscaritola Fa,review,,2,2,6,3,0.50,0,0,0,yes,,BOE;COLLECTOR;DEPT_RF;EVANS
+503,Nutley Music Boosters Executive Board & Costa / Ritacco / Fr,done,partly_verified,2,2,8,8,1.00,0,0,0,yes,,
+504,Nutley High School Boys Soccer & Raider Coaching / Rotary Co,done,unverified,2,2,8,6,0.75,0,0,0,yes,,BOE
+505,"Former Assemblyman, Deputy Fire Chief, Town Construction Off",done,partly_verified,2,2,8,2,0.25,0,0,0,,yes,BOE;CODE_ENFORCEMENT;FIRE
+506,"DPW Road, Sewer & Water Supervisory Roster Under Commissione",done,verified_with_corrections,2,2,9,8,0.89,0,0,0,yes,,DEPT_PW;PLANNING_BOARD;SCARPELLI
+507,Parks Staffer Sandra 'Sam' Carella's Dual Role Across Public,done,verified_with_corrections,2,1,4,1,0.25,0,0,0,,,DEPT_PPP;DEPT_PS;PETRACCO;TUCCI
+508,Tax Collector's Office & Former BOE President Moscaritola Fa,done,unverified,2,2,6,3,0.50,0,0,0,yes,,BOE;COLLECTOR;DEPT_RF;EVANS
 509,Former Nutley Senior Citizens Housing Corp. President & Fede,review,,2,1,8,3,0.38,0,0,0,,,
 510,Nutley Historical Society Specialized Historians & Board Dir,light,,2,2,8,8,1.00,0,0,0,,,
 511,Nutley Educational Foundation (NEF) Ex-Officio School Admini,review,,2,1,8,4,0.50,0,0,0,,,BOE

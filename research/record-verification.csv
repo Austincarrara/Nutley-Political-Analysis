@@ -266,8 +266,8 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 439,partly_verified,B,5,2,0,0,3,0,,https://www.nutleynj.org/meetingfiles/33973/minutes/57ec628eba55480bb25ad001ffc6ad93.pdf https://essexnewsdaily.com/news/nutley/nutley-unico-gives-lifetime-achievement-award-at-january-meeting/
 440,partly_verified,C,6,2,1,0,3,0,,https://www.nutleynj.org/meetingfiles/31208/minutes/6d05022966e3432599782386dad06e60.pdf https://boe.nutleyschools.org/sites/default/files/boeminutes/2023-12-11.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf
 441,verified_with_corrections,B,6,2,2,0,1,1,surname_only_kinship,https://www.nutleynj.org/zoning-board-of-adjustment
-442,partly_verified,C,6,3,0,0,3,0,surname_only_kinship; rank_and_file_employee_named,https://nutleypubliclibrary.org/board-of-trustees/ https://www.nutleynj.org/news/post/21899/ https://www.nutleymusicboosters.org/executive-board/executive-board
-443,verified_with_corrections,B,8,3,0,0,4,1,,https://www.nutleynj.org/news/post/23275/ https://www.nutleynj.org/news/post/21899/
+442,partly_verified,C,6,3,1,0,2,0,surname_only_kinship; rank_and_file_employee_named,https://nutleypubliclibrary.org/board-of-trustees/ https://www.nutleynj.org/news/post/21899/ https://www.nutleymusicboosters.org/executive-board/executive-board https://www.nutleynj.org/public-safety-contact-information
+443,verified_with_corrections,B,8,3,1,0,3,1,,https://www.nutleynj.org/news/post/23275/ https://www.nutleynj.org/news/post/21899/ https://www.nutleynj.org/public-safety-contact-information
 444,partly_verified,B,4,2,0,0,2,0,,https://www.nutleynj.org/news/post/23275/
 445,verified,B,2,2,0,0,0,0,,https://www.nutleyhistoricalsociety.org/about/board https://www.nutleynj.org/news/post/23275/
 446,partly_verified,C,4,1,1,0,2,0,,https://www.nutleynj.org/shade-tree-committee https://www.nutleynj.org/planning-board
@@ -275,7 +275,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 448,partly_verified,C,4,1,1,0,2,0,surname_only_kinship,https://www.nutleynj.org/zoning-board-of-adjustment https://www.kingslandmanornutley.org/board
 449,partly_verified,C,5,1,2,0,2,0,private_resident_family_detail,https://www.nutleynj.org/zoning-board-of-adjustment https://www.rate.com/loan-officers/marc-calicchio-78468
 450,partly_verified,D,6,3,0,0,3,0,surname_only_kinship,https://www.nutleynj.org/rent-leveling-board https://www.nutleyrotary.org/clubexecutives
-451,verified_with_corrections,B,6,3,0,0,2,1,surname_only_kinship,https://www.nutleyrotary.org/clubexecutives https://www.nutleynj.org/news/post/23275/
+451,verified_with_corrections,B,6,4,0,0,1,1,surname_only_kinship,https://www.nutleyrotary.org/clubexecutives https://www.nutleynj.org/news/post/23275/ https://www.nutleymusicboosters.org/executive-board/executive-board
 452,verified_with_corrections,B,5,3,0,0,2,0,,https://projects.propublica.org/nonprofits/organizations/221483642 https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf
 453,partly_verified,B,6,3,2,0,1,0,,https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf https://www.nutleynj.org/news/post/22824/ https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 454,partly_verified,B,5,3,1,0,1,0,,https://www.nutleynj.org/news/post/17757/ https://www.nutleynj.org/news/post/22824/
@@ -327,3 +327,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 500,verified_with_corrections,B,5,2,1,0,1,1,employee_email_withheld,https://www.nutleynj.org/public-works-contact-information https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/14385.pdf
 501,partly_verified,B,4,2,0,0,1,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13819.pdf
 502,contradicted,X,5,1,1,1,1,1,rank_and_file_employee_named,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/bc98881455954b1da7369d86ee572492.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16446.pdf
+503,partly_verified,C,5,2,2,0,1,0,private_residents_in_nonprofit_roster,https://www.nutleymusicboosters.org/executive-board/executive-board
+504,unverified,D,4,1,0,0,2,1,surname_only_kinship,https://essexnewsdaily.com/sports/sports-nutley/field-of-dreams-nutley-hs-softball-team-has-a-new-home/ https://www.nutleyrotary.org/clubexecutives
+505,partly_verified,B,4,2,0,0,2,0,,https://observer.com/2009/12/nutley-usa/ https://boe.nutleyschools.org/sites/default/files/boeminutes/2012-10-09.pdf
+506,verified_with_corrections,B,4,2,0,0,2,0,rank_and_file_employee_named; employee_email_withheld,https://www.nutleynj.org/public-works-contact-information https://projects.propublica.org/nonprofits/organizations/311672552
+507,verified_with_corrections,A,4,3,0,0,1,0,rank_and_file_employee_named; employee_phone_email_withheld,https://www.nutleynj.org/public-safety-contact-information https://www.nutleynj.org/news/post/23275/
+508,unverified,D,4,1,0,0,3,0,rank_and_file_employee_named; private_family_members_named; surname_only_kinship,https://www.nutleynj.org/tax-collectors-office-contact-information
