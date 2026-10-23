@@ -204,7 +204,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 203,partly_verified,B,5,2,2,0,1,0,private_resident_parcels_withheld,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/17748.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16416.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf
 204,partly_verified,B,4,2,0,0,2,0,,https://www.nutleynj.org/media/Meetings%20and%20Agendas/Historic%20Preservation%20Committee/2020/Minutes(1)/HPC%20Minutes%20-%206-18-20(1)(1).pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/f833e1b77b354a1cb7766e9cb89328bd.pdf
 205,partly_verified,C,3,1,0,0,2,0,,https://www.nutleynj.org/media/Government%20/2022%20Master%20Plan%20Reexamination.pdf
-206,partly_verified,B,5,1,2,0,1,1,,https://www.nutleynj.org/media/Government%20/2022%20Master%20Plan%20Reexamination.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/29408.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/bc98881455954b1da7369d86ee572492.pdf
+206,partly_verified,B,5,2,1,0,1,1,,https://www.nutleynj.org/media/Government%20/2022%20Master%20Plan%20Reexamination.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/29408.pdf https://www.nutleynj.org/legal-department
 207,contradicted,A,3,1,0,1,1,0,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Introduced-Municipal-Budget.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31677.pdf
 208,verified_with_corrections,A,4,3,0,0,1,0,employee_email_withheld; employee_phone_withheld,https://www.nutleynj.org/events/100194/ https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf
 209,verified_with_corrections,A,4,4,0,0,0,0,private_resident_refunds_not_itemized,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf https://www.nutleynj.org/meetingfiles/98481/agendas/d1bbbc08c47e4aad98576e1f196e4010.pdf https://www.nutleynj.org/meetingfiles/98488/agendas/492ac8078f9d4372a202af9302d71456.pdf https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf
@@ -347,7 +347,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 346,partly_verified,C,4,1,1,0,1,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32222.pdf
 347,partly_verified,B,4,2,1,0,1,0,rank_and_file_employee_named; surname_only_kinship,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/557.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32543.pdf
 348,partly_verified,C,5,2,1,0,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf https://www.nutleynj.org/news/post/23287/
-349,contradicted,X,6,2,1,1,2,0,,https://www.nutleynj.org/zoning-board-of-adjustment https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf
+349,contradicted,X,7,4,1,1,1,0,,https://www.nutleynj.org/zoning-board-of-adjustment https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf https://www.nutleynj.org/planning-board https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/14827.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15708.pdf
 350,unverified,D,3,0,0,0,2,1,,
 351,unverified,D,3,1,0,0,2,0,,https://www.nutleynj.org/board-of-commissioners
 352,verified_with_corrections,B,4,2,1,0,0,1,,https://observer.com/2008/01/the-power-of-nutley-and-the-old-orechio-machine/ https://observer.com/2009/12/nutley-usa/
@@ -500,7 +500,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 499,verified,A,4,2,0,0,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15811.pdf
 500,verified_with_corrections,B,5,2,1,0,1,1,employee_email_withheld,https://www.nutleynj.org/public-works-contact-information https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/14385.pdf
 501,partly_verified,B,4,2,0,0,1,1,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13819.pdf
-502,contradicted,X,5,1,1,1,1,1,rank_and_file_employee_named,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/bc98881455954b1da7369d86ee572492.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16446.pdf
+502,contradicted,X,5,1,2,1,0,1,rank_and_file_employee_named,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/bc98881455954b1da7369d86ee572492.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16446.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/14827.pdf
 503,partly_verified,C,5,2,2,0,1,0,private_residents_in_nonprofit_roster,https://www.nutleymusicboosters.org/executive-board/executive-board
 504,unverified,D,4,1,0,0,2,1,surname_only_kinship,https://essexnewsdaily.com/sports/sports-nutley/field-of-dreams-nutley-hs-softball-team-has-a-new-home/ https://www.nutleyrotary.org/clubexecutives
 505,partly_verified,B,4,2,0,0,2,0,,https://observer.com/2009/12/nutley-usa/ https://boe.nutleyschools.org/sites/default/files/boeminutes/2012-10-09.pdf
