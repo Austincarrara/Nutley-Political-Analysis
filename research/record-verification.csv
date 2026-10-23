@@ -267,3 +267,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 440,partly_verified,C,6,2,1,0,3,0,,https://www.nutleynj.org/meetingfiles/31208/minutes/6d05022966e3432599782386dad06e60.pdf https://boe.nutleyschools.org/sites/default/files/boeminutes/2023-12-11.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf
 441,verified_with_corrections,B,6,2,2,0,1,1,surname_only_kinship,https://www.nutleynj.org/zoning-board-of-adjustment
 442,partly_verified,C,6,3,0,0,3,0,surname_only_kinship; rank_and_file_employee_named,https://nutleypubliclibrary.org/board-of-trustees/ https://www.nutleynj.org/news/post/21899/ https://www.nutleymusicboosters.org/executive-board/executive-board
+443,verified_with_corrections,B,8,3,0,0,4,1,,https://www.nutleynj.org/news/post/23275/ https://www.nutleynj.org/news/post/21899/
+444,partly_verified,B,4,2,0,0,2,0,,https://www.nutleynj.org/news/post/23275/
+445,verified,B,2,2,0,0,0,0,,https://www.nutleyhistoricalsociety.org/about/board https://www.nutleynj.org/news/post/23275/
+446,partly_verified,C,4,1,1,0,2,0,,https://www.nutleynj.org/shade-tree-committee https://www.nutleynj.org/planning-board
+447,contradicted,X,5,1,1,1,2,0,surname_only_kinship,https://www.nutleynj.org/shade-tree-committee https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1272.pdf https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf
+448,partly_verified,C,4,1,1,0,2,0,surname_only_kinship,https://www.nutleynj.org/zoning-board-of-adjustment https://www.kingslandmanornutley.org/board
