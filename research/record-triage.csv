@@ -519,12 +519,12 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 518,Parcel & Block 3100 Redevelopment Chain — Banker Group LLC C,done,contradicted,2,2,7,5,0.71,4,4,4,,,BOC
 519,Parcel & Block 3100 Redevelopment Chain — ORO NJ LLC Conditi,done,verified,2,2,5,3,0.60,0,0,0,,,BOC
 520,Parcel & Block 3100 Redevelopment Chain — 479 Franklin Ave &,done,partly_verified,2,1,6,1,0.17,0,0,0,,,
-521,Commercial Property Tax Refunds & Adjustments — 420 Franklin,review,,2,1,11,7,0.64,0,0,0,,,EVANS
-522,ON3 Parcel & PILOT Architecture — Phase 1 Medical School & K,review,,2,2,3,2,0.67,0,0,0,,,BOC;EVANS
-523,ON3 Parcel & PILOT Architecture — Block 201 Lot 1 & Block 30,full,,2,2,4,1,0.25,4,0,0,,,BOC;EVANS
-524,ON3 Data Center Overlay Zones — Roche Southside Kingsland St,review,,2,2,7,4,0.57,2,2,2,,,BOC;KELLY
-525,ON3 Data Center Overlay Zones — Roche Innovation Center Plan,review,,2,2,6,3,0.50,2,2,2,,,BOC;KELLY
-526,ON3 Residential Reversal — Roche Townhome (Windsor Place) Re,review,,2,2,7,4,0.57,4,4,4,,,BOC;KELLY
+521,Commercial Property Tax Refunds & Adjustments — 420 Franklin,done,verified_with_corrections,2,1,11,7,0.64,0,0,0,,,EVANS
+522,ON3 Parcel & PILOT Architecture — Phase 1 Medical School & K,done,verified_with_corrections,2,2,3,2,0.67,0,0,0,,,BOC;EVANS
+523,ON3 Parcel & PILOT Architecture — Block 201 Lot 1 & Block 30,done,verified_with_corrections,2,2,4,1,0.25,4,0,0,,,BOC;EVANS
+524,ON3 Data Center Overlay Zones — Roche Southside Kingsland St,done,verified,2,2,7,4,0.57,2,2,2,,,BOC;KELLY
+525,ON3 Data Center Overlay Zones — Roche Innovation Center Plan,done,contradicted,2,2,6,3,0.50,2,2,2,,,BOC;KELLY
+526,ON3 Residential Reversal — Roche Townhome (Windsor Place) Re,done,verified,2,2,7,4,0.57,4,4,4,,,BOC;KELLY
 527,NJDCA / DLGS Municipal Financial Disclosures — 2026 Adopted ,light,,2,2,10,7,0.70,0,0,0,,,EVANS
 528,NJDCA / DLGS Municipal Financial Disclosures — 2024 & 2025 A,full,,2,2,9,2,0.22,0,0,0,,,EVANS
 529,NJDCA / DLGS Debt & Audit Oversight — 2024 & 2025 Annual Deb,review,,2,2,6,2,0.33,1,1,1,,,EVANS

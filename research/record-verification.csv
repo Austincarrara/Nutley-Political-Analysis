@@ -345,3 +345,9 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 518,contradicted,X,3,2,0,1,0,0,,https://www.nutleynj.org/media/Public%20Notices/2022/2022%20CICCOLINI%20REDEVELOPMENT%20PROJECT%20Notice%20%20Contract%20Banker%20Group%20LLC%20Resolution%2053-22.pdf
 519,verified,A,3,2,0,0,1,0,,https://www.nutleynj.org/meetingfiles/98488/resolutions/d880f566f9f6432c88bc7ab22363198c.pdf
 520,partly_verified,B,3,1,0,0,2,0,private_commercial_parcel_owner,https://www.nutleynj.org/media/Meetings%20and%20Agendas/Planning%20Board/2020/Reports/Township%20of%20Nutley%20Block%203100%20DMR%20Investigation%20Study%2006-11-2020%20(r).pdf
+521,verified_with_corrections,A,5,3,1,0,1,0,private_commercial_parcel_owner,https://www.nutleynj.org/meetingfiles/98488/agendas/492ac8078f9d4372a202af9302d71456.pdf
+522,verified_with_corrections,B,5,3,0,0,2,0,,https://www.nutleynj.org/roche
+523,verified_with_corrections,A,4,2,1,0,1,0,,https://www.nutleynj.org/media/Meetings%20and%20Agendas/Board%20of%20Commissioners/2019/Ordinances/BOC%20Ord%203417%20Intro.pdf
+524,verified,A,3,2,1,0,0,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/439.pdf https://www.nutleynj.org/roche https://www.nutleynj.org/news/post/23273/
+525,contradicted,X,3,1,0,1,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/34090.pdf https://theparlaygroupre.com/blog/nutleys-dollar600-million-headline-is-at-on3-the-real-change-is-happening-on-franklin-avenue
+526,verified,A,4,2,0,0,2,0,,https://www.nutleynj.org/roche https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf
