@@ -265,10 +265,10 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 264,No-Bid Architectural Design Contracts for 1 Kennedy Drive To,done,partly_verified,2,2,12,6,0.50,12,12,4,,,BOC;TUCCI
 265,Reversing the 'No Residential Housing at ON3' Pledge: Adopti,done,partly_verified,2,2,9,4,0.44,1,1,1,,,BOC;PLANNING_BOARD
 266,Independent Auditor's Formal Refusal to Audit Nutley's Gener,done,partly_verified,2,2,9,2,0.22,0,0,0,,,BOC;EVANS
-267,"2026 Municipal Water Rate Hike ($49.62/1,000 Cu. Ft.) & Mand",review,,2,1,13,6,0.46,1,1,1,yes,,BOC;EVANS;SCARPELLI
-268,"May 14, 2024 Municipal Election Official Vote Totals: Commis",full,,2,1,9,2,0.22,1,1,1,yes,,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
-269,Nutley Public Schools $7 Million Budget Deficit Forensic Aud,full,,2,2,11,3,0.27,0,0,0,,,BOC;BOE
-270,NJDOE Appointment of State Fiscal Monitor Jeanette Makus (Ma,review,,2,2,9,5,0.56,4,4,4,,,BOC;BOE;NJDOE
+267,"2026 Municipal Water Rate Hike ($49.62/1,000 Cu. Ft.) & Mand",done,partly_verified,2,1,13,6,0.46,1,1,1,yes,,BOC;EVANS;SCARPELLI
+268,"May 14, 2024 Municipal Election Official Vote Totals: Commis",done,verified_with_corrections,2,1,9,2,0.22,1,1,1,yes,,ESSEX;EVANS;KELLY;PETRACCO;SCARPELLI;TUCCI
+269,Nutley Public Schools $7 Million Budget Deficit Forensic Aud,done,partly_verified,2,2,11,3,0.27,0,0,0,,,BOC;BOE
+270,NJDOE Appointment of State Fiscal Monitor Jeanette Makus (Ma,done,partly_verified,2,2,9,5,0.56,4,4,4,,,BOC;BOE;NJDOE
 271,Inglesino Taylor's Dual Legal Representation of BOTH the Tow,full,,2,2,12,3,0.25,2,2,0,,,BOC;BOE
 272,Scarpelli & Tangorra Family Seats on the Nutley Public Libra,full,,2,1,11,3,0.27,0,0,0,yes,,BOC;CODE_ENFORCEMENT;LIBRARY_BOARD;SCARPELLI
 273,"Nutley Public Library Board Officers (Wayne D. Greenfeder, E",light,,2,2,10,7,0.70,0,0,0,yes,,BOC;EVANS;KELLY

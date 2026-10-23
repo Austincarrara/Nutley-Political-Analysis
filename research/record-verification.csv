@@ -265,6 +265,10 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 264,partly_verified,B,4,2,0,1,1,0,,https://www.nutleynj.org/media/Public%20Notices/2025/2025%20DMR%20Award%20Contract%20Conceptual%20Design%20for%201%20Kennedy%20Reso%2043-25.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35453.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/639.pdf
 265,partly_verified,B,4,1,1,0,2,0,,https://www.nutleynj.org/meetingfiles/98486/agendas/3edde37be48c42fe9bbe054f68d8bfe1.pdf https://www.nutleynj.org/media/Public%20Notices/2026/Planning%20Board/Planning%20Board%20Notice%20of%20Action%20-%201-7-26.pdf
 266,partly_verified,B,4,1,1,1,1,0,,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2024%20Audit.pdf
+267,partly_verified,A,6,3,1,0,2,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/538.pdf
+268,verified_with_corrections,B,6,3,2,0,1,0,private_candidates_named_from_public_results,https://patch.com/new-jersey/belleville/belleville-nutley-2024-election-results-see-local-updates https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf
+269,partly_verified,B,5,2,2,0,1,0,,https://patch.com/new-jersey/belleville/bad-budgeting-leads-7m-shortfall-nutley-schools
+270,partly_verified,B,5,2,2,0,1,0,,https://www.nutleyschools.org/news/2024-05-07/district-update-may-7th https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf
 277,partly_verified,A,4,2,1,0,1,0,surname_only_kinship,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35452.pdf
 278,contradicted,A,4,0,1,2,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1289.pdf https://www.nutleynj.org/meetingfiles/98492/agendas/e65eee2cd43641df87cb30fe48378931.pdf https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf
 279,contradicted,A,3,0,1,1,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1289.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35227.pdf
@@ -400,7 +404,7 @@ record,verdict,grade,claims,supported,corrected,contradicted,unsupported,charact
 410,unverified,D,1,0,0,0,1,0,,
 411,unverified,D,2,1,0,0,0,1,,https://www.nutleynj.org/board-of-commissioners
 412,unverified,D,2,0,1,0,1,0,,https://www.nutleynj.org/news/post/23273/
-413,unverified,D,3,1,0,0,2,0,private_candidate_named_unverified,https://www.nutleynj.org/board-of-commissioners
+413,unverified,D,4,2,0,0,2,0,private_candidate_named_unverified,https://patch.com/new-jersey/belleville/belleville-nutley-2024-election-results-see-local-updates https://www.nutleynj.org/board-of-commissioners
 414,unverified,D,3,1,1,0,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf
 415,unverified,D,2,0,1,1,0,0,home_address_withheld,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1529.pdf
 416,partly_verified,C,5,2,1,1,1,0,,https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/359.pdf https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/34840.pdf
