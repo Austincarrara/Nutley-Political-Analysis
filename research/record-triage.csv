@@ -199,16 +199,16 @@ record,category,tier,verdict,cited_links,cited_readable,terms,terms_found,share_
 198,North Jersey District Water Supply Commission & Passaic Vall,done,partly_verified,2,2,15,3,0.20,0,0,0,,,NJDWSC;PVWC;SCARPELLI;WATER_SEWER
 199,Essex County Democratic & Republican County Committee Primar,done,partly_verified,2,2,8,1,0.12,0,0,0,,,ESSEX
 200,Bipartisan Incumbent Cartel — How All 5 Commissioners Cross ,done,unverified,2,2,5,0,0.00,0,0,0,yes,yes,
-201,Public Comment Cut by 40% (5 Min to 3 Min) & Written Stateme,full,,2,2,5,1,0.20,0,0,0,,,BOC
-202,Court Stenographer Transcripts & Verbatim Unanimous Roll Cal,review,,2,2,3,2,0.67,0,0,0,,,BOC;TWP_ATTORNEY
-203,Zoning Board Variance Approvals for Township Architect Josep,review,,2,2,10,3,0.30,0,0,0,,yes,ZBA
-204,Kingsland Manor Historic Trust & Van Riper House Municipal G,light,,2,2,7,6,0.86,0,0,0,,,DEPT_PPP;HPC
-205,Kingsland Avenue (De Jessa Memorial) Bridge Project & Essex ,full,,2,2,4,0,0.00,0,0,0,,,DEPT_PW;ESSEX;PENNONI
-206,2022 Master Plan Reexamination Report & Redevelopment Overla,review,,2,2,9,3,0.33,2,2,0,,,BOC;PLANNING_BOARD;RICCI
-207,"Nutley Family Service Bureau ($70,000/yr Budget Line & Menta",review,,2,2,4,2,0.50,0,0,0,yes,,FAMILY_SERVICE;KELLY
-208,Nutley Farmers Market & Greenutley Committee (Booth Drive),review,,2,2,3,2,0.67,0,0,0,,,GREENUTLEY
-209,"Recreation Fee Refund Resolutions (March, April, May, Aug & ",light,,2,2,6,6,1.00,5,5,5,,,DEPT_PPP;TUCCI
-210,Raffle & Bingo License Approvals (Municipal Clerk & Police D,review,,2,1,7,3,0.43,3,3,1,,,BOC;POLICE
+201,Public Comment Cut by 40% (5 Min to 3 Min) & Written Stateme,done,verified_with_corrections,2,2,5,1,0.20,0,0,0,,,BOC
+202,Court Stenographer Transcripts & Verbatim Unanimous Roll Cal,done,partly_verified,2,2,3,2,0.67,0,0,0,,,BOC;TWP_ATTORNEY
+203,Zoning Board Variance Approvals for Township Architect Josep,done,partly_verified,2,2,10,3,0.30,0,0,0,,yes,ZBA
+204,Kingsland Manor Historic Trust & Van Riper House Municipal G,done,partly_verified,2,2,7,6,0.86,0,0,0,,,DEPT_PPP;HPC
+205,Kingsland Avenue (De Jessa Memorial) Bridge Project & Essex ,done,partly_verified,2,2,4,0,0.00,0,0,0,,,DEPT_PW;ESSEX;PENNONI
+206,2022 Master Plan Reexamination Report & Redevelopment Overla,done,partly_verified,2,2,9,3,0.33,2,2,0,,,BOC;PLANNING_BOARD;RICCI
+207,"Nutley Family Service Bureau ($70,000/yr Budget Line & Menta",done,contradicted,2,2,4,2,0.50,0,0,0,yes,,FAMILY_SERVICE;KELLY
+208,Nutley Farmers Market & Greenutley Committee (Booth Drive),done,verified_with_corrections,2,2,3,2,0.67,0,0,0,,,GREENUTLEY
+209,"Recreation Fee Refund Resolutions (March, April, May, Aug & ",done,verified_with_corrections,2,2,6,6,1.00,5,5,5,,,DEPT_PPP;TUCCI
+210,Raffle & Bingo License Approvals (Municipal Clerk & Police D,done,partly_verified,2,1,7,3,0.43,3,3,1,,,BOC;POLICE
 211,Whistleblower Lawsuit & Confidential Payout,full,,2,1,13,1,0.08,1,1,0,yes,,BOC;CLERK;ESSEX;EVANS;FIRE;PETRACCO;POLICE
 212,Whistleblower Retaliation & Promotion Bypass Lawsuit,full,,2,1,5,0,0.00,0,0,0,,,DEPT_PS;PETRACCO;POLICE
 213,Personal Injury Law Firm Suing Government Entities & Petillo,light,,2,2,8,6,0.75,0,0,0,yes,,BOC;PETRACCO
