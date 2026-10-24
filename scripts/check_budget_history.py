@@ -12,7 +12,14 @@ For each row of research/budget-history.csv, audit-history.csv, tax-bill-history
   3. each year's levy equals the next year's 'prior year amount' on the cap sheet (or differs by exactly the library tax,
      which the 2012 and 2013 sheets carry inside the base),
   4. the fund balance rolls forward: January 1 balance plus the amount added, less the amount used in the budget, equals the
-     December 31 balance.
+     December 31 balance,
+  5. research/budget-amendments.csv: every 'from' and 'to' amount is in the cached text of the amendment resolution (rows read from a
+     page image are noted when the text layer lacks them), each change is to minus from, each resolution's revenue and appropriation
+     totals agree, and each levy 'to' amount equals the adopted levy in budget-history.csv,
+  6. research/introduced-cap-sheets.csv: the maximum, levy, margin, bank and base-deduction lines of the cap sheet are in the introduced and adopted
+     budgets, the margin is levy minus maximum, and the adopted columns equal budget-history.csv,
+  7. research/introduced-vs-adopted.csv: the levies are in the cached introduced and adopted budgets (or, for scans, in the amendment
+     and the audit), the dates are the ones the Township's budget page lists, and the changes and percentages recompute.
 
 Exit status 1 if anything fails. WORKDIR holds the caches (cache/, mcache/, xcache/ with index.json) as for check_quotes.py.
 """
@@ -176,6 +183,152 @@ def check_simple(work, rows, cols, errs, notes, url_col="source_url", year_col="
     return anchored
 
 
+def check_amendments(work, rows, hist, errs, notes):
+    cache = {}
+    anchored = 0
+    by_res = {}
+    for r in rows:
+        url = r["source_url"]
+        if url not in cache:
+            cache[url] = load_text(work, url)
+        text = cache[url]
+        if text is None:
+            errs.append(f"{r['year']} {r['resolution_no']}: amendment not cached ({url})")
+            continue
+        image = "page image" in r["read_from"]
+        a, b, d = fnum(r["from_amount"]), fnum(r["to_amount"]), fnum(r["change"])
+        if abs((b - a) - d) > 0.005:
+            errs.append(f"{r['resolution_no']} {r['line']}: change {d:,.2f} != to - from {b - a:,.2f}")
+        for tag, v in (("from", a), ("to", b)):
+            if not v:
+                continue
+            if found(text, v):
+                anchored += 1
+            elif image:
+                notes.append(f"{r['resolution_no']} {r['line']} {tag} {v:,.2f}: read from the page image, not in the text layer")
+            else:
+                errs.append(f"{r['resolution_no']} {r['line']} {tag} {v:,.2f} not found in the cached text")
+        by_res.setdefault(r["resolution_no"], []).append(r)
+    for rno, rs in by_res.items():
+        rev = [r for r in rs if r["line"].startswith("Total general revenue")]
+        app = [r for r in rs if r["line"] == "Total general appropriations"]
+        if rev and app:
+            for tag in ("from_amount", "to_amount"):
+                x, y = fnum(rev[0][tag]), fnum(app[0][tag])
+                if abs(x - y) > 0.005:
+                    msg = f"{rno}: revenue total {x:,.2f} and appropriations total {y:,.2f} differ by {x - y:,.2f} ({tag.split('_')[0]})"
+                    (notes if rno == "173-21" else errs).append(msg)
+        for r in rs:
+            if r["line"].startswith("Local tax for municipal purposes") and rno != "173-21":
+                year = int(r["year"])
+                h = hist.get(year)
+                if h and abs(fnum(r["to_amount"]) - fnum(h["levy_municipal"])) > 1.0:
+                    errs.append(f"{rno}: levy 'to' {fnum(r['to_amount']):,.2f} != adopted levy {fnum(h['levy_municipal']):,.2f} in budget-history")
+    return anchored
+
+
+def check_cap_sheets(work, rows, hist, errs, notes):
+    cache = {}
+    anchored = 0
+    for r in rows:
+        y = int(r["year"])
+        for side, url_col in (("introduced", "introduced_url"), ("adopted", "adopted_url")):
+            url = r[url_col]
+            if url not in cache:
+                cache[url] = load_text(work, url)
+            text = cache[url]
+            if text is None:
+                errs.append(f"{y} {side}: not cached ({url})")
+                continue
+            for col in ("max", "levy", "bank_applied", "less_line"):
+                v = fnum(r[f"{side}_{col}"])
+                if v is None:
+                    continue
+                if found(text, v):
+                    anchored += 1
+                elif y == 2022 and side == "adopted":
+                    notes.append(f"{y} adopted {col} {v:,.2f}: the document is a scan; the figure is in budget-history.csv from the page image")
+                else:
+                    errs.append(f"{y} {side} {col} {v:,.2f} not found in the cached text")
+            mx, lv, ou = fnum(r[f"{side}_max"]), fnum(r[f"{side}_levy"]), fnum(r[f"{side}_over_under"])
+            if abs((lv - mx) - ou) > 0.011:
+                errs.append(f"{y} {side}: levy - maximum {lv - mx:,.2f} != printed margin {ou:,.2f}")
+        h = hist.get(y)
+        if h:
+            for col, hcol in (("adopted_max", "max_allowable_printed"), ("adopted_levy", "levy_on_sheet"), ("adopted_bank_applied", "cap_bank_applied")):
+                a, b = fnum(r[col]), fnum(h[hcol])
+                if (a or 0) and abs(a - (b or 0)) > 0.011 or (b or 0) and not a:
+                    errs.append(f"{y}: {col} {a} differs from budget-history {hcol} {b}")
+    return anchored
+
+
+def check_introduced(work, rows, amendments, hist, errs, notes):
+    import datetime
+    cache = {}
+    anchored = 0
+    index = load_text(work, "https://www.nutleynj.org/budget-and-financial-documents") or ""
+    am_levy = {}
+    for r in amendments:
+        if r["line"].startswith("Local tax for municipal purposes") and r["resolution_no"] != "173-21":
+            am_levy[int(r["year"])] = r
+    prev_adopted = {}
+    for r in rows:
+        y = int(r["year"])
+        for label, key in (("Introduced", "introduced_date"), ("Adopted", "adopted_date")):
+            d = datetime.date.fromisoformat(r[key])
+            want = f"{y} {label} Municipal Budget ({d.month}/{d.day}/{d.year})"
+            if want not in index:
+                errs.append(f"{y}: the Township's budget page does not list '{want}'")
+            else:
+                anchored += 1
+        days = (datetime.date.fromisoformat(r["adopted_date"]) - datetime.date.fromisoformat(r["introduced_date"])).days
+        if days != int(r["days_between"]):
+            errs.append(f"{y}: days between {r['days_between']} != {days}")
+        li, la, ch = fnum(r["levy_introduced"]), fnum(r["levy_adopted"]), fnum(r["levy_change"])
+        prior = fnum(r["prior_year_levy_adopted"])
+        if abs((la - li) - ch) > 0.005:
+            errs.append(f"{y}: change {ch:,.2f} != adopted - introduced {la - li:,.2f}")
+        for col, val, ref in (("levy_change_pct", ch / li * 100, None), ("pct_vs_prior_introduced", (li / prior - 1) * 100, None), ("pct_vs_prior_adopted", (la / prior - 1) * 100, None)):
+            if abs(fnum(r[col]) - val) > 0.006:
+                errs.append(f"{y}: {col} {r[col]} != {val:.2f}")
+        h = hist.get(y)
+        if h:
+            if abs(la - fnum(h["levy_municipal"])) > 1.0:
+                errs.append(f"{y}: adopted levy {la:,.2f} differs from budget-history {fnum(h['levy_municipal']):,.2f}")
+            if abs(fnum(r["library_adopted"]) - fnum(h["levy_library"])) > 0.01:
+                errs.append(f"{y}: library tax {r['library_adopted']} differs from budget-history {h['levy_library']}")
+        hp = hist.get(y - 1)
+        if hp and abs(prior - fnum(hp["levy_municipal"])) > 1.0:
+            errs.append(f"{y}: prior-year levy {prior:,.2f} differs from budget-history {fnum(hp['levy_municipal']):,.2f}")
+        am = am_levy.get(y)
+        if am:
+            frm, to = fnum(am["from_amount"]), fnum(am["to_amount"])
+            if abs(to - la) > 1.0:
+                errs.append(f"{y}: amendment 'to' levy {to:,.2f} != adopted {la:,.2f}")
+            if abs(frm - li) > 0.005:
+                if y == 2021 and abs((li - frm) - 150000.0) < 0.005:
+                    notes.append("2021: the amendment's 'from' levy is $150,000 below the introduced budget's; its 'from' total agrees with the introduced budget")
+                else:
+                    errs.append(f"{y}: amendment 'from' levy {frm:,.2f} != introduced {li:,.2f}")
+        elif not r["amendment_resolutions"] and abs(la - li) > 0.005:
+            errs.append(f"{y}: no amendment is listed but the levies differ")
+        for col, url_col, scans in (("levy_introduced", "introduced_url", (2019,)), ("levy_adopted", "adopted_url", (2019, 2022))):
+            url = r[url_col]
+            if url not in cache:
+                cache[url] = load_text(work, url)
+            text = cache[url]
+            v = fnum(r[col])
+            if text is None:
+                errs.append(f"{y}: {url_col} not cached ({url})")
+            elif found(text, v):
+                anchored += 1
+            elif y in scans:
+                notes.append(f"{y} {col} {v:,.2f}: the document is a scan; the figure comes from the amendment resolution and the audit")
+            else:
+                errs.append(f"{y} {col} {v:,.2f} not found in the cached text")
+    return anchored
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--work", required=True)
@@ -221,6 +374,20 @@ def main():
     if os.path.exists(p):
         k = check_simple(a.work, load(p), ("pilot_billing", "assessed_value", "taxes_if_billed_in_full"), errs, notes)
         print(f"pilot-history: {k} figures found in the cached user-friendly budgets")
+    p = os.path.join(a.tables, "budget-amendments.csv")
+    if os.path.exists(p):
+        hist = {int(r["year"]): r for r in load(os.path.join(a.tables, "budget-history.csv"))}
+        am = load(p)
+        k = check_amendments(a.work, am, hist, errs, notes)
+        print(f"budget-amendments: {k} figures found in the cached resolutions")
+        p3 = os.path.join(a.tables, "introduced-cap-sheets.csv")
+        if os.path.exists(p3):
+            k = check_cap_sheets(a.work, load(p3), hist, errs, notes)
+            print(f"introduced-cap-sheets: {k} figures found in the cached introduced and adopted budgets")
+        p2 = os.path.join(a.tables, "introduced-vs-adopted.csv")
+        if os.path.exists(p2):
+            k = check_introduced(a.work, load(p2), am, hist, errs, notes)
+            print(f"introduced-vs-adopted: {k} figures and dates found in the cached budgets and budget page")
     for m in notes:
         print("  note:", m)
     for e in errs:

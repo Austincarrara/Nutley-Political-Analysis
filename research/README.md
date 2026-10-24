@@ -112,5 +112,16 @@ Read from the Township's Budget page (adopted budgets 2008 to 2026, audits 2009 
 | `pilot-history.csv` | Long-term tax-exemption agreements in the user-friendly budgets (2022 to 2025): PILOT billing, assessed value and taxes if billed in full. |
 | `budget-facts.csv` | 42 quoted facts (BF01 to BF71): cap lines, the sewer move, the reserve, the surplus, State aid, PILOTs, and the places where the Township's documents disagree. Same columns as `resident-facts.csv`. |
 
-`python3 -I scripts/check_budget_history.py --work WORKDIR` checks that every figure in the first five tables occurs in the cached text of its source, that the cap arithmetic and the fund-balance roll-forward hold, and that each year's levy equals the next sheet's prior-year amount (0 failures; 18 notes for figures read from page images or from noisy older text layers). `python3 -I scripts/check_quotes.py --work WORKDIR research/budget-facts.csv` checks the quotations (42 of 42). `python3 -I scripts/budget_charts.py` redraws `analysis/charts/`.
+### Amendments and the introduced budgets (added Oct 24, 2026)
+
+From the "Resolution to Amend Introduced Budget" in each year's meeting files and the introduced budgets on the Township's Budget page; described in `analysis/budget-and-tax-history.md`, finding F11.
+
+| File | What it holds |
+|---|---|
+| `budget-amendments.csv` | One row per changed line in ten amendment resolutions (2017 x2, 2019, 2021 x2, 2022, 2023, 2024, 2025, 2026): the line, the "from" and "to" amounts, the change, the source URL and how it was read. Page-image readings are marked. |
+| `introduced-vs-adopted.csv` | One row per year, 2016 to 2026 except 2018: dates introduced and adopted (as the Township's Budget page lists them), the levy introduced and adopted, the change, the percentages against the prior year, and the amendments involved. |
+| `introduced-cap-sheets.csv` | The cap sheet at introduction and at adoption, 2020 to 2025: maximum, levy, margin, bank applied and, for 2025, the base deduction. |
+| `boe-facts.csv` | 39 quoted facts (BE01 to BE38) from the school district's decks, the State's budget summaries and the district's audit reports, with the Township's own statements about the district. Same columns as `budget-facts.csv`. |
+
+`python3 -I scripts/check_budget_history.py --work WORKDIR` checks that every figure in the first five tables occurs in the cached text of its source, that the cap arithmetic and the fund-balance roll-forward hold, and that each year's levy equals the next sheet's prior-year amount (0 failures; notes for figures read from page images or from noisy older text layers). It also checks the three amendment tables: each figure in the resolution's text (or noted as read from the image), each change as to minus from, revenue and appropriation totals equal, each amended levy equal to the adopted levy, and the dates against the Township's Budget page. `python3 -I scripts/check_quotes.py --work WORKDIR research/budget-facts.csv` checks the quotations (42 of 42); the same command on `research/boe-facts.csv` checks 39 of 39. `python3 -I scripts/budget_charts.py` redraws the four charts in `analysis/charts/`.
 

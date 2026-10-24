@@ -2,17 +2,18 @@
 
 Prepared October 24, 2026. This note reads the Township's adopted budgets (2008 to 2026), the yearly audits (2009 to 2025) and the user-friendly budgets the State requires, and asks one question: how does the Board of Commissioners set the municipal property-tax levy, and what do the documents show about how close it runs to its limits? Everything below is from the Township's own documents unless marked. Grades: **A** is a Township record; **C** is my arithmetic or reading of A records and is labeled as such. No finding here says anyone broke a rule. Where a legal question arises it is stated as a question.
 
-The tables are in `research/` (`budget-history.csv`, `audit-history.csv`, `tax-bill-history.csv`, `reserve-history.csv`, `pilot-history.csv`, `budget-facts.csv`); `python3 -I scripts/check_budget_history.py` and `check_quotes.py` check every figure against the cached source (see the end of this note).
+The tables are in `research/` (`budget-history.csv`, `audit-history.csv`, `tax-bill-history.csv`, `reserve-history.csv`, `pilot-history.csv`, `budget-facts.csv`, and for the amendments `budget-amendments.csv`, `introduced-vs-adopted.csv`, `introduced-cap-sheets.csv`); `python3 -I scripts/check_budget_history.py` and `check_quotes.py` check every figure against the cached source (see the end of this note). The Board of Education, the largest part of the bill, is in `analysis/board-of-education.md`.
 
 ## Short answer
 
 1. **The levy was below the cap's maximum in 14 of the 17 years that have a posted cap sheet.** It matched the maximum in 2010 ($1 under), 2024 and 2025. From 2010 to 2022 the municipal levy plus the library tax grew 15.6% in twelve years, about 1.2% a year. (A; the growth rate is C.) That does not fit a picture of a Board taxing to the limit every year.
 2. **In 2024 and 2025 it did reach the limit, using banked room.** The sheets apply $1,779,357 (2024) and $31,979 (2025) of cap room carried over from earlier years; without it the levy would have been above the limit's base figure by those amounts. The room had been left unused in 2019 to 2023. (A; the subtraction is C.)
 3. **The "2% cap" is not a 2% limit.** Exclusions for health insurance, pensions, debt service and capital items sit on top. The 2026 sheet allows a levy 11.3% above 2025's; the Board adopted +7.2% and left $1.82 million of the allowance unused. (A; the percentage is C.)
-4. **The sewer move left the levy rising.** About $5 million of sewer cost came off the levy in 2024 and 2025 by the Township's own figures, yet the levy rose 1.9%, 2.4% and 7.2% in 2024, 2025 and 2026. On the same scope as 2023 the 2026 levy is about 27% to 29% higher. Households also now pay a quarterly sewer charge. (A figures; the like-for-like comparison is C.)
+4. **The sewer move left the levy rising.** Between $3.9 million and $5.7 million of sewer cost came off the levy in 2024 and 2025, depending on how it is counted (the Township's 9.3% share, its cost-change slides, or the cap sheets' base reductions), yet the levy rose 1.9%, 2.4% and 7.2% in 2024, 2025 and 2026. On the same scope as 2023 the 2026 levy is about 23% to 29% higher. Households also now pay a quarterly sewer charge. (A figures; the like-for-like comparison is C.)
 5. **The reserve for unpaid taxes is set with a collection rate about two points below the actual rate** (96.5% against 98.8%), which adds roughly $2.5 to $3.3 million a year to the levy (C). The money not needed comes back as surplus: about $4.9 million is added each year and about $4.7 million is spent in the budget; the balance grew from $5.1 million (2009) to $8.9 million (2025). Both a reserve and the use of surplus are built into the State's budget form; the size of each is the Township's choice.
-6. **The Township's own documents disagree in places that matter.** A $1,000,000 difference in the 2021 levy between the budget and its own cap-bank tables; a 2023 levy in the 2024 user-friendly budget that is $1.1 million above the audit's and shows a 0.77% cut in a year the levy rose; an average municipal tax for 2022 in the 2023 user-friendly budget ($6,200.72) that is about half again what households paid (about $4,066, C). (A against A.)
-7. **Context that cuts the other way:** the Township's levy is about a third of the bill. Since 2009 the total levy is up 36%, the school levy 45%, municipal plus library about 33%. (A.)
+6. **The Township's own documents disagree in places that matter.** A $1,000,000 difference in the 2021 levy between the budget and its own cap-bank tables (the tables carry the levy of a draft amendment that the Commissioners rescinded, C); a 2023 levy in the 2024 user-friendly budget that is $1.1 million above the audit's and shows a 0.77% cut in a year the levy rose; an average municipal tax for 2022 in the 2023 user-friendly budget ($6,200.72) that is about half again what households paid (about $4,066, C). (A against A.)
+7. **The levy announced in the spring is usually higher than the levy adopted.** In 7 of the 10 years that can be compared, the Commissioners amended the introduced budget and cut the levy by $0.30 million to $2.23 million; in 2021 the introduction announced +5.0% and the adopted levy was 0.5% below 2020's. In 2026 it was not cut. The amendments are published and list each changed line, but they do not give reasons. (A; the differences are C, F11.)
+8. **Context that cuts the other way:** the Township's levy is about a third of the bill. Since 2009 the total levy is up 36%, the school levy 45%, municipal plus library about 33%. (A.)
 
 ## 1. What the cap is, in plain words
 
@@ -63,7 +64,11 @@ The smallest margin is $63,240 (2014, 0.2%); the largest printed margin is $2,43
 
 The 2024 sheet's maximum is $42,828,417.20 and the levy is $42,828,417.20 ("OVER OR (UNDER) 2% LEVY CAP (0.00)", BF03). It includes "Levy CAP Bank Applied 1,779,356.64." Without the bank amount the maximum would have been $41,049,060.56, which is $994,741 *below* the 2023 levy. The 2025 sheet does the same with $31,978.81 (BF01, BF02). In other words, in 2024 the cap's own arithmetic, with sewer cost removed from the base, would have required the levy to fall about 2.4%; banked room allowed it to rise 1.9% (my arithmetic, C). The State's form provides for banked room; the record shows its use was chosen, and that it was the first time in the 17 sheets that the levy exceeded the pre-bank maximum.
 
+The bank figure is a free entry on the sheet, not a measured need: the 2024 sheet applied $2,080,300 at introduction and $1,779,356.64 at adoption, and the 2022 sheet's bank rose by $157,661.86 at adoption while the levy fell by $617,000 (F11).
+
 ### F3. The limit that binds is not 2% (A)
+
+![What the 2026 cap formula allows and what was adopted](charts/cap-formula-2026.svg)
 
 The 2026 sheet: 2% on the prior levy is $877,528; exclusions are $3,993,666 (health-insurance cost increase $3,224,489; pension $293,536; debt service and capital leases $475,641); new construction adds $100,252. The printed maximum is $48,847,853 (BF06, BF07), 11.3% above the 2025 levy. The Board adopted $47,024,397 (+7.2%). The 2025 sheet's exclusions were $3,088,530, of which $1,862,161 is an "allowable capital improvements increase" (BF08); the Township's 2025 presentation shows a $1,774,028 "Partial Payment for Pre-K School" matched by an equal one-time "Reserve Adjustment" counted as revenue (BF18). In plain terms: when costs the statute treats as excluded rise (health insurance rose 17% in the 2026 user-friendly budget: $10.28 million to $12.02 million, BF70), the allowed levy rises with them, and the Board chooses how much of that allowance to use.
 
@@ -73,7 +78,7 @@ The 2026 sheet: 2% on the prior levy is $877,528; exclusions are $3,993,666 (hea
 - 2024 presentation: operating costs rose $1,384,212 "after transfers to establish a new combined Sewer/Water Utility of $2,673,760"; half of 2024 sewer cost moved, the rest in 2025 (BF22, BF23). 2025 presentation: "Sewer related costs are no longer included in the property tax" (BF24); a further $2,202,589 of Passaic Valley cost moved (BF25), and the utility's sewer side carries $6,540,485 of revenue (BF26).
 - The cap sheets lower the base, as the State's form provides when a function moves out of the budget: "Assumption of Service/Function (2,679,858.40)" in 2024 (BF04) and an unlabeled "Less:" line of $2,982,834.00 in 2025 (BF05; the sheet does not say what it is).
 - Result (A): the levy was $42.04 million (2023), $42.83 million (2024), $43.88 million (2025) and $47.02 million (2026).
-- Like-for-like (C): the Township's transfers total about $5.06 million ($2,673,760 + $2,202,589 + $181,461). Taking that out of 2023 leaves $36.99 million on today's scope; $47.02 million is 27% above it. Using the $5.66 million the two cap sheets removed from the base ($2,679,858 + $2,982,834) gives 29%. The Township's own explanations for the growth are in its presentations (health insurance, a school-building payment, trash carts, a lost State aid program); this note does not test them.
+- Like-for-like (C). The sewer cost inside the 2023 levy is not stated, so here are three ways to take it out. (a) The Township's own 9.3% of the municipal levy, about $3.91 million: the 2026 levy is 23% above the rest. (b) The transfers on the Township's cost-change slides, $2,673,760 and $185,914 (2024) plus $2,202,589 and $181,461 (2025), $5.24 million in all: 28% above. (c) The reductions the two cap sheets made to the base, $2,679,858 and $2,982,834, $5.66 million: 29% above. In every version the levy for the same services has grown several times faster than 2% a year (7% to 9% a year). The Township's own explanations for the growth are in its presentations (health insurance, public-safety pay, a school-building payment, trash carts, a lost State aid program); this note does not test them.
 
 **What it means for a household (C).** The Township's average-home figures (its user-friendly budgets): municipal tax $4,161 (2023), $4,245 (2024), $4,351 (2025), $4,674 (2026, estimate). The sewer share that left the tax bill, at about 9.3% of $4,161, was about $387. The new charge depends on use. From the 2025 rate sheet (one- to four-family homes), per quarterly bill, plus the $5.76 improvement charge (the rate sheets do not say how often it is billed; I assume each quarterly bill):
 
@@ -103,13 +108,14 @@ Every budget sets aside a reserve for taxes that will not be collected and inclu
 
 ![Surplus added, used and balance](charts/surplus-cycle.svg)
 
-From the audits: the Current Fund added between $3.85 million and $5.95 million to surplus each year from 2009 to 2025 (average $4.94 million) and the budget counted between $3.8 million and $5.5 million of it as revenue (average $4.73 million). The year-end balance was $5.11 million (2009), $6.26 million (2020) and $8.91 million (2025) (BF33). The 2025 audit says $5,250,000 was in the introduced 2026 budget; the adopted 2026 budget anticipates $5,500,000 (BF34), a $250,000 change between introduction and adoption that the files do not explain. Seeing surplus used as revenue is normal; the point for residents is that the "levy" they see already has about $5 million of last year's cushion subtracted from it, and the cushion is refilled from their taxes each year (the reserve in F5 is part of how).
+From the audits: the Current Fund added between $3.85 million and $5.95 million to surplus each year from 2009 to 2025 (average $4.94 million) and the budget counted between $3.8 million and $5.5 million of it as revenue (average $4.73 million). The year-end balance was $5.11 million (2009), $6.26 million (2020) and $8.91 million (2025) (BF33). The 2025 audit says $5,250,000 was in the introduced 2026 budget; the adopted 2026 budget anticipates $5,500,000 (BF34), a $250,000 change between introduction and adoption. The amending resolution (134-26, May 19, 2026) shows it: surplus anticipated $5,250,000 to $5,500,000, in the same resolution that adds a new $500,000 general-fund payment to the water and sewer utility ("Local Government Rents - Water & Sewer Use") and trims health insurance, Social Security and unemployment lines by $244,480 (F11). It does not give a reason. Seeing surplus used as revenue is normal; the point for residents is that the "levy" they see already has about $5 million of last year's cushion subtracted from it, and the cushion is refilled from their taxes each year (the reserve in F5 is part of how).
 
 ### F7. Documents that disagree (A against A)
 
 | Item | Document A says | Document B says | Why it matters |
 |---|---|---|---|
-| 2021 levy | $40,344,648.08 (2021 budget, 2021 audit, 2022 sheet's prior-year line, 2022 user-friendly budget) | $41,344,648 in the cap-bank tables of the 2022 and 2023 budgets; 414,344,648 in 2024's (BF09, BF10) | Exactly $1,000,000 apart; it cuts 2021's banked room from $1,639,974 to $639,974 (C). |
+| 2021 levy | $40,344,648.08 (2021 budget, 2021 audit, 2022 sheet's prior-year line, 2022 user-friendly budget) | $41,344,648 in the cap-bank tables of the 2022 and 2023 budgets; 414,344,648 in 2024's (BF09, BF10) | Exactly $1,000,000 apart; it cuts 2021's banked room from $1,639,974 to $639,974 (C). The figure matches to the cent the levy in Resolution 173-21 (July 20, 2021, $41,344,648.08), which the Commissioners rescinded on August 3 and replaced with 186-21 at $40,344,648.08 (F11); the tables appear to carry the draft's number (C). |
+| 2021 "from" levy | $42,575,827.08 in the introduced budget; its total with the library tax, $43,975,890.00, is what the introduction deck announced | $42,425,827.08 in the "from" column of both amendment resolutions (173-21, 186-21), whose own "from" total is still $43,975,890.00 | $150,000 apart inside one resolution: a typing slip in the "from" column (C). |
 | 2023 levy | $42,043,801.46 (2023 audit, 2024 budget presentation, BF12, BF13) | $43,162,332.94 in the 2024 user-friendly budget, with a "-0.77%" change (BF11) | The user-friendly budget is the document written for residents. |
 | 2022 "average" bill | 2022 bill on the old average assessment ($321,936): about $4,066 for municipal tax (C) | $6,200.72 municipal and $18,970.39 total in the 2023 user-friendly budget (BF14) | The old rate was applied to the new, revalued average assessment, so the table shows a drop that did not happen. |
 | 2023 bank used | 2024 table: $687,770 of 2023's bank used in 2024, $946,668 left (BF15) | 2025 table: $1,634,438 of 2023's bank available again (BF16) | The balance carried forward changes between tables. |
@@ -131,11 +137,54 @@ The separate cap on appropriations (2.5%, or 3.5% with a cost-of-living increase
 
 Energy Receipts Tax was $2,128,201 in 2008 and is $5,310,204 in 2026 (BF41, BF42; the 2023 budget folds the former Consolidated Municipal Property Tax Relief Aid into it). The $547,358 drop the 2025 presentation cites was a "Municipal Relief Aid" line that the State eliminated (BF40). The Energy Receipts line has been $5.28 to $5.31 million in each budget since 2023.
 
+### F11. The levy announced in the spring is usually higher than the levy adopted (A; C for the arithmetic)
+
+![Municipal levy cut between introduction and adoption](charts/introduced-vs-adopted.svg)
+
+Each year the Township introduces its budget, holds a hearing, and some weeks or months later adopts it. In between it passes a "Resolution to Amend Introduced Budget" that changes named lines and is itself published and heard. Reading the introduced budget, each amendment and the adopted budget for 2016 to 2026 (the 2018 introduced budget is a poor scan and was not compared; `research/introduced-vs-adopted.csv`, `research/budget-amendments.csv`):
+
+| Year | Introduced | Adopted | Days | Levy introduced | Levy adopted | Change | Increase over prior year: introduced, then adopted |
+|---:|---|---|---:|---:|---:|---:|---|
+| 2016 | 4/19 | 5/17 | 28 | $37,687,739 | $37,687,739 | none | +2.1%, then +2.1% |
+| 2017 | 3/21 | 9/11 | 174 | $39,184,375 | $38,708,375 | −$476,000 | +4.0%, then +2.7% |
+| 2019 | 4/2 | 9/17 | 168 | $41,357,138 | $40,597,138 | −$760,000 | +3.9%, then +2.0% |
+| 2020 | 5/5 | 9/17 | 135 | $40,538,388 | $40,538,388 | none | −0.1%, then −0.1% |
+| 2021 | 4/6 | 8/17 | 133 | $42,575,827 | $40,344,648 | −$2,231,179 | +5.0%, then −0.5% |
+| 2022 | 4/5 | 6/7 | 63 | $41,791,191 | $41,174,191 | −$617,000 | +3.6%, then +2.1% |
+| 2023 | 4/4 | 6/20 | 77 | $43,377,892 | $42,043,801 | −$1,334,091 | +5.3%, then +2.1% |
+| 2024 | 5/21 | 6/26 | 36 | $43,129,360 | $42,828,417 | −$300,943 | +2.6%, then +1.9% |
+| 2025 | 4/1 | 6/17 | 77 | $44,176,408 | $43,876,408 | −$300,000 | +3.1%, then +2.5% |
+| 2026 | 4/7 | 6/4 | 58 | $47,024,397 | $47,024,397 | none | +7.2%, then +7.2% |
+
+Dates are the ones the Township's Budget page lists. The percentages are the municipal levy alone against the prior year's adopted levy (the library tax is separate).
+
+What the record shows:
+
+- **The levy was cut in 7 of 10 compared years** (2017, 2019, 2021 to 2025), by $0.30 million to $2.23 million, and not changed in 2016, 2020 and 2026. In 2021 the introduction deck announced "Amount to be Paid By Taxpayers $43,975,890 $41,872,752 $2,103,138 5.02%"; the adopted total, $41,744,711, is 0.31% below 2020's (C).
+- **Two cuts equal a new school revenue line to the dollar.** Resolution 181-17 (2017) added a $476,000 "Reimbursement for School Crossing Guards" and cut the levy by $476,000; Resolution 156-25 (2025) added a $300,000 "Board of Education Contribution for Crossing Guards" and cut the levy by $300,000. In 2022 and 2023 the same $300,000 line was added in resolutions that also cut the levy by $617,000 and $1,334,091 (BE35; `analysis/board-of-education.md`).
+- **What else moves.** The listed lines are State aid (2017's replacement revenue fell $2,000,000 and was restored $1,000,000 six days later; 2021's Transitional Aid fell $800,000 as Consolidated Municipal Property Tax Relief Aid rose $800,000), interest income, insurance premiums (2024: group insurance $272,609 lower, liability $242,808 lower), salaries, the reserve for uncollected taxes (2023: $250,000 lower), the Township Attorney's budget (2023: $100,000 lower, 2024: $36,000 lower), and the contribution to the sewer utility (2024: $750,000 to $513,000, matched by sewer rents up $237,000). The resolutions do not state reasons.
+- **The cap sheet moves too.** The levy at introduction was within $1 of the maximum in 2022 and 2024 (and in 2019, by the resolution's own figures), $0.2 to $0.3 million under in 2021 and 2023, and $1.3 to $1.9 million under in 2020 and 2025:
+
+| Year | Maximum at introduction | Levy at introduction | Margin | Bank applied | Maximum at adoption | Levy at adoption | Margin | Bank applied |
+|---:|---:|---:|---|---:|---:|---:|---|---:|
+| 2020 | $41,843,071.56 | $40,538,387.74 | $1,304,684 under | none | $41,843,071.56 | $40,538,387.74 | $1,304,684 under | none |
+| 2021 | $42,774,791.08 | $42,575,827.08 | $198,964 under | $906,302.22 | $42,774,791.08 | $40,344,648.08 | $2,430,143 under | $906,302.22 |
+| 2022 | $41,791,190.78 | $41,791,190.78 | at the maximum | $226,694.14 | $41,948,852.64 | $41,174,190.78 | $774,662 under | $384,356.00 |
+| 2023 | $43,678,239.21 | $43,377,892.46 | $300,347 under | none | $43,678,239.21 | $42,043,801.46 | $1,634,438 under | none |
+| 2024 | $43,129,360.56 | $43,129,360.20 | at the maximum | $2,080,300.00 | $42,828,417.20 | $42,828,417.20 | at the maximum | $1,779,356.64 |
+| 2025 | $46,088,429.32 | $44,176,408.12 | $1,912,021 under | none | $43,876,408.12 | $43,876,408.12 | at the maximum | $31,978.81 |
+
+  The 2025 sheet shows why the "at the limit" reading needs care: at introduction (April 1, 2025) the sheet deducted $782,834 from the base and the levy was $1,912,021 under the maximum; the adopted sheet deducts $2,982,834 ($2,200,000 more), which lowers the maximum by $2,212,021 and puts the (now $300,000 lower) levy at it with $31,978.81 of bank. Why the deduction grew is not stated in the files (OPRA K-10).
+- **2021's rescinded draft.** Resolution 173-21 (July 20, 2021) set the levy at $41,344,648.08, with revenue of $57,742,790.79 against appropriations of $56,742,790.79, exactly $1,000,000 apart. On August 3 the Deputy Mayor told the meeting "we have a need to re-advertise the amendment" and rescinded it; 186-21 set $40,344,648.08, and both totals are $56,742,790.79. The later cap-bank tables carry the rescinded draft's levy (F7).
+- **2026's amendment kept the levy and moved other lines.** Resolution 134-26 raised surplus anticipated by $250,000, removed a $7,500 school fiber-optics revenue line, added the $500,000 general-fund payment to the utility ("Local Government Rents - Water & Sewer Use"; the utility side shows the same $500,000 as revenue), and cut group insurance by $94,480, Social Security by $25,000 and unemployment by $125,000. In the utility budget, operating surplus anticipated went from $31,730.67 to $350,000, water rents from $4,415,000 to $4,283,877.06, and the two "special items" for rate increases ($397,146.39 and $305,836.14) were folded into regular lines (C: the new line is consistent with municipal buildings now being billed as customers under the usage-based sewer system; the resolution does not say).
+
+What this means for residents: the figure announced at introduction has usually been a ceiling that came down, so comparing years on introduced numbers overstates the final bill in most years and comparing adopted numbers does not. It also means the introduction hearing happens on figures that are likely to change. What it does not show is why: the files do not say whether the introduced numbers are set cautiously, whether State aid and insurance quotes arrive late, or whether the Division of Local Government Services asks for changes. Nothing here is a breach: each resolution cites N.J.S.A. 40A:4-9, publishes the amendment and sets a hearing, which is the amendment process the Township says it is following.
+
 ## 3. Are these loopholes?
 
 Each step has a basis in the statute or on the State's form: exclusions, the bank, the assumption-of-service adjustment, the reserve percentage ("must not exceed"), surplus as revenue. "Loophole" is a judgment. What the record supports is narrower and checkable:
 
-- **Chosen, not required:** how much bank to use (2024, 2025), what collection rate to assume (about 96.5%), how much surplus to count as revenue ($5.0 to $5.5 million), and how much of the allowed increase to adopt (2026: 7.2% of an 11.3% allowance).
+- **Chosen, not required:** how much bank to use (2024, 2025), what collection rate to assume (about 96.5%), how much surplus to count as revenue ($5.0 to $5.5 million), how much of the allowed increase to adopt (2026: 7.2% of an 11.3% allowance), and how high to introduce the levy before amending it (7 of 10 years it came down).
 - **Provided for by the formula:** the 2% base, the exclusions, the lowering of the base when sewer moved.
 - **Pattern, not breach:** restraint from 2010 to 2022 (levy plus library about 1.2% a year, room banked), then the banked room spent in 2024 and 2025 as the sewer cost left, then a 7.2% rise in 2026 that the exclusions allow.
 - **Not measured:** whether other New Jersey towns of Nutley's size do the same (benchmark task #28 needs a list of comparison towns). Running a levy to the limit is common practice; this note does not claim it is unusual.
@@ -143,19 +192,21 @@ Each step has a basis in the statute or on the State's form: exclusions, the ban
 ## 4. Questions a resident can ask at the budget hearing
 
 1. What is the line labeled "Less:" for $2,982,834.00 in the 2025 cap calculation, and which sewer costs does it remove?
-2. How much cap bank does the Township believe it has now, and which figure is right for 2021 ($40,344,648 or $41,344,648)?
+2. How much cap bank does the Township believe it has now? The cap-bank tables still carry $41,344,648 for 2021, the levy of a draft amendment rescinded in 2021; the adopted levy was $40,344,648.
 3. Why is the reserve for uncollected taxes calculated at 96.5% when 98.8% was collected? What would the levy be at the actual rate?
-4. What is the policy for the size of the surplus, and why was the 2026 surplus applied $250,000 higher at adoption than at introduction?
+4. What is the policy for the size of the surplus, and why did the 2026 amendment raise the surplus applied by $250,000 while adding a $500,000 payment from the general fund to the water and sewer utility?
 5. How was the sewer charge set (the rate study, the share of cost recovered from residential, commercial and exempt users), and what is the utility's projected surplus after 2025's $202,522?
 6. Why does the 2024 user-friendly budget show the 2024 levy falling 0.77% when the budget and audit show it rising?
+7. In seven of the last ten years the adopted levy was lower than the introduced one. What changed each time, and why was it not in the introduced budget? (For 2025, why did the deduction in the cap sheet's base grow by $2,200,000 between April 1 and June 17?)
 
-Records requests that would settle the open points are in `analysis/opra-requests.md`, section K.
+Records requests that would settle the open points are in `analysis/opra-requests.md`, section K; the school district's questions are in section L.
 
 ## 5. What this note does not show
 
 - It does not show that any figure is wrong in the adopted budgets or the audits; the checks below pass. It shows where the Township's resident-facing documents differ from them.
-- It does not test the Township's explanations for the cost increases (health insurance, the school-building payment, trash carts), or the Board of Education's budget, which is the largest part of the bill and is the next area to read.
+- It does not test the Township's explanations for the cost increases (health insurance, the school-building payment, trash carts), or the Board of Education's budget, which is the largest part of the bill (see `analysis/board-of-education.md`).
 - It uses the Township's average-home figures; I have no source for typical water use or for the sewer share of the old tax (9.3% is the Township's own number, read as a share of the municipal tax).
+- The amendment resolutions list changed lines but not reasons, so F11 describes what changed, not why. The 2018 introduced budget and the introduced budgets before 2016 were not compared.
 - Maximums for 2011 and 2018 are not available; 2015 and 2019 were read from images; the 2022 budget is a scan read by OCR and checked against the page image.
 - Legal conclusions belong to the Township Attorney and the Division of Local Government Services; a lawyer should read this before it is public.
 
@@ -163,7 +214,7 @@ Records requests that would settle the open points are in `analysis/opra-request
 
 - Cap-sheet values were read from the adopted budgets on the Township's Budget page; scanned pages (2015, 2019, 2022) were read from images and the figures checked against the printed components (adjusted levy + exclusions + new ratables + bank = maximum, to the cent). The levy raised is the audit's schedule A-7 ("Local Tax for Municipal Purposes Levied"); the fund balance is the audit's Current Fund statement (A-1). Per-home figures are from the user-friendly budgets.
 - `python3 -I scripts/check_budget_history.py --work WORKDIR` confirms that each printed figure in the five history tables occurs in the cached text of its source, that the cap arithmetic and the fund-balance roll-forward hold, and that each year's levy equals the next sheet's prior-year amount. `python3 -I scripts/check_quotes.py --work WORKDIR research/budget-facts.csv` checks the quotations in the facts file.
-- `python3 -I scripts/budget_charts.py` redraws the two charts from the tables.
+- `python3 -I scripts/budget_charts.py` redraws the three charts from the tables. The checker also confirms that each amendment figure is in the resolution's cached text (page-image readings are listed as notes), that revenue and appropriation totals agree, that each amended levy equals the adopted levy, and that the dates are the ones on the Township's Budget page.
 - Scanned documents were read with the OCR step in `scripts/ocr_scanned.py` (cache copies) and, for the user-friendly budgets, page-by-page with a layout-preserving read.
 
 ## Files
@@ -176,5 +227,8 @@ Records requests that would settle the open points are in `analysis/opra-request
 | `research/reserve-history.csv` | Reserve for uncollected taxes against the actual collection rate |
 | `research/pilot-history.csv` | Long-term exemption agreements: billing against billed-in-full |
 | `research/budget-facts.csv` | 42 quoted facts (BF01 to BF71) with sources |
-| `analysis/charts/` | The two charts |
+| `research/budget-amendments.csv` | 92 changed lines in 10 amendment resolutions, 2017 to 2026, from and to |
+| `research/introduced-vs-adopted.csv` | Introduced against adopted levy and dates, 2016 to 2026 |
+| `research/introduced-cap-sheets.csv` | The cap sheet at introduction and at adoption, 2020 to 2025 |
+| `analysis/charts/` | The three charts |
 | `scripts/check_budget_history.py`, `scripts/budget_charts.py` | Checks and charts |
