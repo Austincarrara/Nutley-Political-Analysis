@@ -17,6 +17,8 @@ def squash(s):
 
 
 def load_text(work, url):
+    """All cached copies of the URL joined: a scanned PDF can have an empty copy in one cache and the OCR text in another."""
+    found = []
     for name in ("cache", "mcache", "xcache"):
         p = os.path.join(work, name, "index.json")
         if not os.path.exists(p):
@@ -28,8 +30,8 @@ def load_text(work, url):
         key = e.get("key") or e.get("file")
         t = os.path.join(work, name, str(key).split(".")[0] + ".txt")
         if os.path.exists(t):
-            return open(t, encoding="utf-8", errors="replace").read()
-    return None
+            found.append(open(t, encoding="utf-8", errors="replace").read())
+    return "\n".join(found) if found else None
 
 
 def main():

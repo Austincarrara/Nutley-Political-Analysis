@@ -31,14 +31,15 @@ Category labels in `actions.csv` are keyword guesses. Titles and amounts are the
 | File | What it is |
 |---|---|
 | `vendor-ledger.csv` | Every payee in the bill lists (Jan 2021 to Oct 6, 2026), name variants merged and classified as pass-through, supplier or service provider, or individual. Individuals are not named unless the same name is on the staff roster. Built by `scripts/vendor_ledger.py`; the classification is a heuristic and the `class_basis` column says which rule applied. |
-| `vendor-awards.csv` | Contract-type agenda items linked to the payees they name, with the process the resolution text describes (`scripts/vendor_awards.py`, `scripts/award_process.py`). |
+| `vendor-awards.csv` | Contract-type agenda items linked to the payees they name, with the process the resolution text describes (`scripts/vendor_awards.py`, `scripts/award_process.py`). `award_type_mine` is my own reading; `award_type` takes the Clerk's notice where my reading was silent (`award_type_source` says which). |
+| `award-notices.csv`, `notice-check.csv` | The Clerk's published contract notices (2021 to Oct 20, 2026): 227 entries with resolution number, awardee name and business address, term, nature, amount and the process the Township states; and the comparison of each with my label (`scripts/award_notices.py`, `scripts/notice_check.py`). Street addresses of individuals are withheld. |
 | `vendor-summary.csv`, `procurement-summary.csv` | Per-vendor roll-up (payments, award mix, sponsoring commissioner, owner status) and the by-year mix of award processes. |
 | `vendor-owners.csv` | Owners, principals and named professionals, each with a source URL, an exact quotation and a grade. |
 | `money-flows.csv`, `vote-log.csv`, `key-statements.csv` | Sourced figures, recorded votes and quoted statements behind the case file and the areas of concern. |
 | `salary-ordinances.csv` | Adoption date against effective date for every salary ordinance in the posted files. |
-| `owner-lookup-worklist.csv` | The 60 largest contracted suppliers, with the award items and records to request to learn their owners. |
+| `owner-lookup-worklist.csv` | The 60 largest contracted suppliers, with the award items, the legal name and address in the Clerk's notices where one exists, and the records to request to learn their owners. |
 
-`python3 scripts/check_quotes.py FILE --work WORKDIR` checks that every quotation in an evidence file occurs in the cached source document. All evidence files verify as of this commit (`money-flows.csv` row F014 is a computed total with no quotation).
+`python3 scripts/check_quotes.py FILE --work WORKDIR` checks that every quotation in an evidence file occurs in the cached source document. All evidence files verify as of this commit (`money-flows.csv` row F014 is a computed total with no quotation). Run order for the award tables: `vendor_awards.py`, `award_process.py`, `award_notices.py`, `notice_check.py --merge`, then `procurement_summary.py`, `vendor_summary.py`, `owner_worklist.py`, `vendor_mentions.py`.
 
 ## Review results
 

@@ -3,7 +3,8 @@
 usage: vendor_mentions.py --work WORKDIR [--min 100000]   -> research/vendor-mentions.csv
 
 For each such payee, searches agendas, resolution bundles, minutes and ordinances (not bill lists) for the payee's name and reports how many
-documents of each kind mention it, the first and last dates, and one sample passage. A payee with resolutions behind it is "explained";
+documents of each kind mention it, the first and last dates, and one sample passage. It also counts the Clerk's published notices
+(research/award-notices.csv, fetched into the extra cache by award_notices.py --fetch) that name the payee. A payee with resolutions behind it is "explained";
 one with no mention outside bill lists is a question to put to the Clerk. Name matching is by the leading words of the bill-list name, so a
 miss can also mean the Board's documents spell the name differently.
 """
@@ -48,6 +49,10 @@ def main():
             key = (date, label)
             if key not in docs:
                 docs[key] = (kind, body, snip)
+        ncmd = [sys.executable, "-I", os.path.join(HERE, "cache_tool.py"), "--work", a.work, "grep", pat, "--scope", "extra", "--url",
+                r"nutleynj\.org/media/Public(%20| )Notices", "-n", "100", "-w", "120", "-i"]
+        ntxt = subprocess.run(ncmd, capture_output=True, text=True).stdout
+        notices = sorted({blk.split(" | ")[0].strip() for blk in ntxt.split("\n## ")[1:]} | ({ntxt.split("\n")[0][3:].split(" | ")[0].strip()} if ntxt.startswith("## ") else set()))
         by = collections.Counter(v[0] for v in docs.values())
         dates = sorted(k[0] for k in docs)
         sample = ""
@@ -59,8 +64,8 @@ def main():
                 break
         out.append({"payee": r["payee"], "paid_total": r["total"], "paid_first": r["first"], "paid_last": r["last"], "top_department": r["top_department"],
                     "docs_resolution": by["resolution"], "docs_agenda": by["agenda"], "docs_minutes": by["minutes"], "docs_ordinance": by["ordinance"],
-                    "first_mention": dates[0] if dates else "", "last_mention": dates[-1] if dates else "", "sample": sample,
-                    "reading": "named in Board resolutions or agendas" if (by["resolution"] or by["agenda"]) else ("named only in minutes" if by["minutes"] else "not named in any Board document searched")})
+                    "docs_clerk_notice": len(notices), "first_mention": dates[0] if dates else "", "last_mention": dates[-1] if dates else "", "sample": sample,
+                    "reading": "named in Board resolutions or agendas" if (by["resolution"] or by["agenda"]) else ("named only in minutes" if by["minutes"] else ("named only in the Clerk's published notices" if notices else "not named in any Board document or Clerk's notice searched"))})
         print(f"{r['payee'][:34]:34} res {by['resolution']:3} agenda {by['agenda']:3} min {by['minutes']:3}", flush=True)
     cols = list(out[0].keys())
     with open(os.path.join(R, "vendor-mentions.csv"), "w", newline="", encoding="utf-8") as f:

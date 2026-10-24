@@ -64,10 +64,10 @@ TAGS = [
     ("extraordinary unspecifiable services", r"extraordinary\s+unspecifiable|40A:11-5\(1\)\(a\)\(ii\)"),
     ("sole source / proprietary", r"sole\s+source|proprietary|40A:11-5\(1\)\(d\)"),
     ("non-fair-and-open", r"non[\s\-–]*fair"),
-    ("fair and open", r"(?<!non)(?<!non-)(?<!non )fair[\s\-–]*(and|&)[\s\-–]*open"),
+    ("fair and open", r"(?<!non)(?<!non-)(?<!non )fair[\s\-–]*(and|an|&)[\s\-–]*open"),
     ("cooperative purchasing", r"cooperative|co-?op\b|purchasing\s+(program|alliance|council|network|system)|40A:11-11"),
     ("state contract", r"state\s+contract|40A:11-12|52:34"),
-    ("competitive bids", r"sealed\s+bids?|lowest\s+responsible\s+bidder|public\s+bidding|received\s+bids?|bids?\s+(were|was)\s+received"),
+    ("competitive bids", r"sealed\s+bids?|lowest\s+(responsible\s+)?(bidder|bid)\b|public\s+bidding|solicited\s+(public\s+)?bids?|public\s+bid\s+opening|bid\s+opening|received\s+bids?|bids?\s+(were|was)\s+(publicly\s+)?(received|opened)|bids?\s+received"),
     ("quotes (40A:11-6.1)", r"quotations?|40A:11-6\.1|\bquotes\b"),
     ("professional services", r"40A:11-5\(1\)\(a\)\(i\)|professional\s+services?"),
     ("public utility", r"public\s+utility|40A:11-5\(1\)\(f\)"),
@@ -82,7 +82,12 @@ LABEL = {"cooperative purchasing": "cooperative / state contract", "state contra
          "professional services": "professional services (process unstated)"}
 
 
+EXEMPT = re.compile(r"(without|exempt\s+from|not\s+(subject\s+to|require)|outside\s+(of\s+)?)\s+(the\s+)?(requirements\s+of\s+)?(public\s+|competitive\s+)*bidd?ing", re.I)
+
+
 def classify(t):
+    # 'exempt from public bidding' states the opposite of a bid process; drop it before looking for bid language
+    t = EXEMPT.sub(" ", t)
     tags = [name for name, pat in TAGS if re.search(pat, t, re.I)]
     for name in ORDER:
         if name in tags:
@@ -124,6 +129,7 @@ def main():
         else:
             r["process_tags"] = ""
             r["award_type"] = r["title_award_type"]
+        r["award_type_mine"] = r["award_type"]  # notice_check.py --merge may later replace award_type; this column keeps my own reading
     cols = list(rows[0].keys())
     with open(a.out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)

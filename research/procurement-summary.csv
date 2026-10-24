@@ -1,64 +1,71 @@
 year,process,items,stated_amount
-2021,competitive bid,6,967827
+2021,competitive bid,5,950827
 2021,fair and open (RFP or bid),7,769984
+2021,competitive quotes,0,0
 2021,cooperative or state contract,0,0
-2021,no-bid professional or other,15,704846
+2021,no-bid professional or other,16,721846
 2021,sole source,1,45000
 2021,emergency,0,0
 2021,public utility exemption,0,0
 2021,shared or interlocal service,0,0
 2021,process not stated,7,528100
 2022,competitive bid,8,1750201
-2022,fair and open (RFP or bid),4,1048800
+2022,fair and open (RFP or bid),6,1150800
+2022,competitive quotes,0,0
 2022,cooperative or state contract,5,806159
-2022,no-bid professional or other,14,531719
+2022,no-bid professional or other,14,509719
 2022,sole source,0,0
 2022,emergency,1,100000
 2022,public utility exemption,0,0
 2022,shared or interlocal service,0,0
-2022,process not stated,4,80000
-2023,competitive bid,2,355871
+2022,process not stated,2,0
+2023,competitive bid,1,355721
 2023,fair and open (RFP or bid),5,892388
-2023,cooperative or state contract,4,1343037
+2023,competitive quotes,0,0
+2023,cooperative or state contract,3,1323037
 2023,no-bid professional or other,21,987794
-2023,sole source,2,45000
+2023,sole source,3,45000
 2023,emergency,0,0
 2023,public utility exemption,1,23760
 2023,shared or interlocal service,1,0
-2023,process not stated,6,7944
+2023,process not stated,7,28094
 2024,competitive bid,7,3271841
-2024,fair and open (RFP or bid),2,8564500
+2024,fair and open (RFP or bid),3,8591000
+2024,competitive quotes,0,0
 2024,cooperative or state contract,3,645000
-2024,no-bid professional or other,18,966138
+2024,no-bid professional or other,17,939638
 2024,sole source,1,45000
 2024,emergency,0,0
 2024,public utility exemption,1,15333
 2024,shared or interlocal service,1,0
 2024,process not stated,7,117512
 2025,competitive bid,9,1138270
-2025,fair and open (RFP or bid),2,1320876
+2025,fair and open (RFP or bid),4,1413376
+2025,competitive quotes,0,0
 2025,cooperative or state contract,2,422244
-2025,no-bid professional or other,17,491225
+2025,no-bid professional or other,16,458725
 2025,sole source,2,25000
 2025,emergency,1,60821
 2025,public utility exemption,0,0
 2025,shared or interlocal service,0,0
-2025,process not stated,4,80000
+2025,process not stated,3,20000
 2026,competitive bid,1,182289
 2026,fair and open (RFP or bid),0,0
+2026,competitive quotes,1,49500
 2026,cooperative or state contract,3,107263
-2026,no-bid professional or other,7,254725
+2026,no-bid professional or other,11,284616
 2026,sole source,1,45000
 2026,emergency,1,395000
 2026,public utility exemption,2,26082
 2026,shared or interlocal service,0,0
-2026,process not stated,7,84989
-2021-2026,competitive bid,33,7666299
-2021-2026,fair and open (RFP or bid),20,12596549
-2021-2026,cooperative or state contract,17,3323702
-2021-2026,no-bid professional or other,92,3936447
-2021-2026,sole source,7,205000
+2026,process not stated,2,5598
+2021-2026,competitive bid,31,7649149
+2021-2026,fair and open (RFP or bid),25,12817549
+2021-2026,competitive quotes,1,49500
+2021-2026,cooperative or state contract,16,3303702
+2021-2026,no-bid professional or other,95,3902338
+2021-2026,sole source,8,205000
 2021-2026,emergency,3,555821
 2021-2026,public utility exemption,4,65175
 2021-2026,shared or interlocal service,2,0
-2021-2026,process not stated,35,898545
+2021-2026,process not stated,28,699304

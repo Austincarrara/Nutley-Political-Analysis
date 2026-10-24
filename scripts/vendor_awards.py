@@ -31,6 +31,7 @@ ALIASES = {
     "W B MASON": ["W B MASON", "WB MASON"],
     "S ROTONDI & SONS": ["ROTONDI"],
     "V E RALPH & SON": ["V E RALPH", "RALPH & SON"],
+    "ANTONELLI KANTOR P C": ["ANTONELLI KANTOR"],
 }
 
 
@@ -89,12 +90,13 @@ def award_type(text):
     if "nonfair" in c and "open" in c: return "non-fair-and-open"
     if "fairandopen" in c: return "fair and open"
     if re.search(r"19:44A-20\.5", text): return "non-fair-and-open"
+    if re.search(r"shared service|interlocal|municipal service agreement", text, re.I): return "shared / interlocal / municipal service agreement"
     if re.search(r"extraordinary\s*unspecifiable|\bEUS\b", text, re.I): return "extraordinary unspecifiable services"
-    if re.search(r"cooperative|co-op|purchasing (program|alliance|network)|state contract|state of new jersey|joint powers|sourcewell|40A:11-12", text, re.I): return "cooperative / state contract"
-    if re.search(r"\bemergency\b", text, re.I): return "emergency"
+    if re.search(r"cooperative\s+(purchas|pricing|agreement|program|contract|bid)|\bco-?op\b|purchasing (program|alliance|network|council)|state contract|joint powers|sourcewell|40A:11-12", text, re.I): return "cooperative / state contract"
+    if re.search(r"\bemergency\s+(contract|purchase|repair|procurement|work|replacement|situation|condition|award|order|demolition)|40A:11-6(?![.\d])", text, re.I): return "emergency"
     if re.search(r"sole source|proprietary|40A:11-5\(1\)\(d\)", text, re.I): return "sole source / proprietary"
     if re.search(r"public utility|40A:11-5\(f\)", text, re.I): return "public utility exemption"
-    if re.search(r"shared service|interlocal|municipal service agreement|memorandum of", text, re.I): return "shared / interlocal / municipal service agreement"
+    if re.search(r"memorandum of", text, re.I): return "shared / interlocal / municipal service agreement"
     if re.search(r"professional services?", text, re.I): return "professional services (process unstated)"
     return "unstated"
 

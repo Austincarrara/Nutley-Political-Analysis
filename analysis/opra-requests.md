@@ -1,6 +1,6 @@
 # Records requests (OPRA) that would settle the open questions
 
-Prepared October 23, 2026. These are ready-to-adapt requests to the Township's Municipal Clerk, 1 Kennedy Drive, Nutley, NJ 07110, under the Open Public Records Act (N.J.S.A. 47:1A-1 et seq.). OPRA asks for identifiable records, not explanations, so each item names a document. Use the Township's OPRA form or a written request; ask for electronic copies. As I understand the law, the custodian must respond within seven business days, and a denial can be challenged before the Government Records Council or in Superior Court (check the Council's current guidance for deadlines). Requests are neutral on purpose: they ask for records and make no accusation.
+Prepared October 23, 2026 and updated October 24, 2026. These are ready-to-adapt requests to the Township's Municipal Clerk, 1 Kennedy Drive, Nutley, NJ 07110, under the Open Public Records Act (N.J.S.A. 47:1A-1 et seq.). OPRA asks for identifiable records, not explanations, so each item names a document. Use the Township's OPRA form or a written request; ask for electronic copies. As I understand the law, the custodian must respond within seven business days, and a denial can be challenged before the Government Records Council or in Superior Court (check the Council's current guidance for deadlines). Requests are neutral on purpose: they ask for records and make no accusation.
 
 ## A. The 777–789 Bloomfield Avenue / 413 Kingsland Street purchase
 
@@ -46,7 +46,9 @@ For each contract below: the ownership disclosure statement (stockholders or par
 - Musco Sports Lighting (paid $465,431): R-158-25 (2025-06-17)
 - Cdw Government (paid $461,654): R-247-26 (2026-09-15)
 - Appraisal Systems (paid $428,828): R-74-23 (2023-03-21)
-- Thomas Greco Publishing (paid $359,000): R-299-24 (2024-10-15), R-282-25 (2025-10-21)
+- Thomas Greco Publishing (paid $359,000): R-299-24 (2024-10-15), R-282-25 (2025-10-21), R-284-26 (2026-10-20). Also request every agreement since November 2021, the monthly invoices, and the work delivered (reports, releases, schedules, correspondence with the redeveloper) under the "government relations and support" scope.
+- Dynamic Municipal Consulting, LLC (Denise D. Cafone; paid $16,500): the executed Qualified Purchasing Agent agreement (Res. 247-25, term to Sept 15, 2028), the 2027 award (Res. 275-26), the duties and supervision, and any outside-interest or conflict statement.
+- The Shade Tree Department LLC (John Linson; paid $139,182): Res. 18-22, 317-22 and 277-26, the executed contracts, and invoices showing which payments are the Township Forester retainer.
 
 For the fourteen payees of $150,000 or more that no Board agenda, resolution or minutes names (Advanced Enterprises Recycling, Mobile Techtronics, Philip M. Casciano / PMC Associates, Coronis Health RCM, Lombardy Overhead Doors, Gabrielli Kenworth of N.J., Setcon Industries, Viola Brothers, Bobcat of North Jersey, Morton Salt, Edmunds GovTech, V.E. Ralph & Son, Princeton Hosted Solutions, Kennedy Companies): the contract, quotation, bid or cooperative / state contract number that authorized the purchases, and the purchasing agent's award record.
 
@@ -57,8 +59,19 @@ For the fourteen payees of $150,000 or more that no Board agenda, resolution or 
 3. The application and calculation behind the waiver of residential development fees (Resolution 139-25), including the dollar amount waived and the public benefits relied on under Township Code § 285-4(C).
 4. The Ciccolini-site sale contract, appraisal(s), closing documents and the name and ownership disclosure of the buyer.
 5. The billing analysis the auditors recommended, reconciling annual service charges to the abatement agreements, for 2023 through 2026.
+6. Diamond Spring (116 Harrison Street, Block 7400, Lots 1 and 13): the redevelopment agreement (Resolution 154-23); the financial agreement dated September 3, 2024 (Ordinance 3562) with the "Proposed PILOT Terms"; the December 5, 2024 notice that the entity sold the redevelopment area; the assignment and assumption documents (Ordinance 3576); the ownership disclosure statements naming the members of Diamond Spring Real Estate Investment, Inc., LLC and Urban Renewal, Inc.; and the Planning Board application listing the owners of the applicant.
 
 ## E. Salaries and professional engagements
 
 1. The payroll register or equivalent record showing the actual annual salary for each title in Ordinances 3530, 3532, 3545, 3546, 3561, 3588, 3596, 3597 and 3620, by year, with the date each rate took effect.
 2. The engagement letters, conflict disclosures and waivers for any law firm or engineering firm that serves both the Township and the Board of Education (including Inglesino Taylor), and the professional-services agreements between the Township and Pennoni Associates covering the Municipal Engineer and Board Engineer roles.
+3. For each of the five commissioners: whether he is enrolled in the State Health Benefits Program, the coverage tier, the enrollment date, the annual premium cost to the Township, and the statute or ordinance relied on for eligibility. (The 2026 budget shows three elected officials covered at a cost of $135,734.)
+4. For Resolutions 111-21, 182-21 and 117-26: the executed contract, the proposal or bid file, and the notice as actually published in the newspaper, because the Clerk's web notices and the resolutions describe different processes or contracts.
+5. The calculation behind the retiree health-benefit line in the 2025 user-friendly budget (sheet UFB-7), which prices 63 "employee and spouse" retirees at $3,588 each instead of $35,888.
+
+## F. Records held outside the Township
+
+- Essex County Register of Deeds: the deeds, consideration and mortgages for Block 2304, Lots 17 and 18 (777 and 413 Nutley, LLC: what the sellers paid, and when) and for Block 7400, Lots 1 and 13 (the Diamond Spring sale to Soho Park Realty Urban Renewal, LLC).
+- New Jersey Division of Revenue and Enterprise Services (business records): formation documents, registered agents and annual reports for the LLCs and corporations named in `research/vendor-owners.csv` and `research/owner-lookup-worklist.csv`.
+- Division of Local Government Services, Department of Community Affairs: the Local Government Ethics Law financial disclosure statements filed by local officers and board members (for the Zoning Board and Planning Board members named in `research/dual-roles.csv`), and the Local Finance Board's records of any ethics complaint or advisory opinion about the 777 transaction.
+- Election Law Enforcement Commission: contribution records for the owners and firms above (see `analysis/campaign-finance-request.md`).
