@@ -366,10 +366,94 @@ function renderCases() {
       h("p", { class: "note" }, "Tap a dot or a row for the record behind it."),
       h("details", { class: "tv" }, h("summary", null, "Show the timeline as tables"), h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Date", "Amount", "To", "Donor, as filed", "Record"].map((t, i) => h("th", { class: i === 1 ? "n" : "" }, t)))), h("tbody", null, gt))),
         h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Resolution", "Adopted", "By", "Ceiling", "Term", "Gifts, 12 months before", "Gifts in term"].map((t, i) => h("th", { class: i > 4 || i === 3 ? "n" : "" }, t)))), h("tbody", null, at)))));
-    if (card) art.append(pvCard(card, c));
+    if (card) art.append(plainLine(card), pvCard(card, c));
     else art.append(h("p", { class: "note" }, "Not one of the 19 cards: every award here is at or under $15,000, below the $17,500 line the 2023 rule uses, so the rule does not apply by its terms. It is shown because the firm appears on both lists."));
     root.append(art);
   });
+}
+
+/* ---------- plain-language layer: start here, tax bill, family, what you can do, words ---------- */
+const evs = (refs) => (refs || []).map((r) => [evBtn(r), " "]);
+function renderStart() {
+  const P = D.plain.start;
+  $("#h-start").textContent = P.title;
+  const q = P.quote;
+  $("#start-body").append(
+    h("ol", { class: "start-list" }, P.items.map((i) => h("li", null, h("b", null, i.k + ". "), i.t, " ", evs(i.refs)))),
+    h("blockquote", { class: "q start-q" }, "“…" + q.t + ".”", h("div", { class: "small" }, "— " + q.who + " ", evs(q.refs)), h("p", { class: "small", style: "margin:6px 0 0" }, q.after)));
+}
+function renderGuide() {
+  const g = D.plain.timeline_guide;
+  $("#tl-guide-h").textContent = g.title;
+  $("#tl-guide-list").append(...g.steps.map((s) => h("li", null, s)));
+}
+function barRows(rows, max) {
+  return h("div", { class: "bars cmp" }, rows.map((r) => h(r.on ? "button" : "div", { class: "bar-row" + (r.on ? " click" : ""), type: r.on ? "button" : null, on: r.on ? { click: r.on } : null },
+    h("span", null, r.label), h("div", { class: "track" }, h("div", { class: "fill" + (r.hot ? " hot" : ""), style: "width:" + (100 * r.value / max) + "%" })), h("span", { class: "val" }, r.text))));
+}
+function renderBill() {
+  const B = D.household, host = $("#bill-body");
+  $("#bill-lede").textContent = "The Township’s own 2026 budget presentation builds its examples on an average assessed home of " + f0(B.assessed) + ". The combined 2026 rate is $" + B.rate.toFixed(3) + " for every $100 of assessed value.";
+  const col = { school: ["var(--seg-dark)", "var(--on-seg-dark)"], muni: ["var(--blue)", "var(--on-blue)"], county: ["var(--seg-mid)", "var(--ink)"], library: ["var(--aqua)", "var(--ink)"] };
+  const bar = h("div", { class: "per100", role: "img", "aria-label": "The average 2026 bill of " + f0(B.total) + ": " + B.parts.map((p) => f0(p.amount) + " " + p.label).join("; ") },
+    B.parts.map((p) => h("div", { class: "seg", style: "flex:" + p.amount + " 1 0;background:" + col[p.id][0] + ";color:" + col[p.id][1] }, 100 * p.amount / B.total > 8 ? f0(p.amount) : "")));
+  const key = h("div", { class: "key" }, B.parts.map((p) => h("div", null, h("span", { class: "sw", style: "background:" + col[p.id][0] }),
+    h("span", { style: "min-width:0" }, h("b", null, f0(p.amount) + " "), p.label + " · " + p.who + " · up " + f0(p.change) + " from 2025 ", evBtn(p.ref)))));
+  host.append(h("h3", null, "The average home’s 2026 bill: " + f0(B.total)), bar, key,
+    h("p", { class: "small", style: "margin-top:10px" }, "Up " + f0(B.total_change) + " from 2025, about $" + B.per_month_change + " a month. The Township has no say over the school, county and library parts: its own deck says each is “set independently.” ", evBtn("RF06"), " ", evBtn("RF09"), " ", grades([["A", "Township budget presentation"]])));
+  // where the town's part goes
+  const top = B.muni_lines[0].dollars;
+  host.append(h("h3", { style: "margin-top:30px" }, "Where the town’s " + f0(B.muni_total) + " goes"),
+    h("p", { class: "small" }, "The deck says all people costs (salary, health, pension) are included in each area. ", evBtn("RF10"), " ", evBtn("RF11")),
+    barRows(B.muni_lines.map((l, i) => ({ label: l.label, value: l.dollars, hot: i === 0, text: f0(l.dollars) + " · " + l.pct.toFixed(1) + "%" })), top));
+  // rule of thumb with a small calculator
+  const out = h("output", { "aria-live": "polite" });
+  const inp = h("input", { type: "text", inputmode: "numeric", value: "1,000,000", "aria-label": "A dollar amount raised in property tax" });
+  const show = () => { const v = parseFloat(inp.value.replace(/[^0-9.]/g, "")) || 0; out.textContent = "If the town raised " + f0(v) + " in property tax in one year, the average home would pay about " + f0(v * B.per_million / 1e6) + " of it that year."; };
+  inp.addEventListener("input", show);
+  const chip = (t, v) => h("button", { class: "btn chipf", type: "button", "aria-pressed": "false", on: { click: () => { inp.value = v.toLocaleString("en-US"); show(); } } }, t);
+  host.append(h("div", { class: "callout rot" }, h("b", null, "A rule of thumb you can try"),
+    h("p", { style: "margin:0 0 8px" }, "Every $1 million the town raises in property tax adds about $" + Math.round(B.per_million) + " a year to the average home’s bill. ", grades([["C", "My arithmetic from the deck"]])),
+    h("div", { class: "calc" }, h("label", null, "Try an amount: ", inp), out),
+    h("div", { class: "xp-bar", style: "margin:8px 0 0" }, chip("$87,000 · the new “government relations” renewal", 87000), chip("$359,000 · total paid to that firm since 2022, over several years", 359000), chip("$3,147,989 · this year’s increase in the town levy (the deck says the bill rose $324)", 3147989)),
+    h("p", { class: "small", style: "margin:8px 0 0" }, "How: the average assessed value (" + f0(B.assessed) + ") divided by the town’s total taxable value (" + compactB(B.valuation) + "), times $1 million. The State requires a cushion for unpaid taxes, so the true figure is a little higher. ", evBtn("RF17"))));
+  show();
+  // the Township's own five-town comparison
+  const mx = Math.max(...B.peers.map((p) => p.bill));
+  host.append(h("h3", { style: "margin-top:30px" }, "How the bill compares with four nearby towns"),
+    h("p", { class: "small" }, "This is the Township’s own table of 2025 average bills. The Township chose the four towns, and says Belleville and Bloomfield are lower while West Orange and Montclair are higher. Bills depend on home values and State aid as well as on how a town spends. Tap a row. ", evBtn(B.peer_ref), " ", grades([["A", "Township budget presentation"]])),
+    barRows(B.peers.map((p) => ({ label: p.name, value: p.bill, hot: p.name === "Nutley", text: f0(p.bill), on: () => showDrawer(p.name, [kv([["Average 2025 tax bill", f0(p.bill)], ["Average assessed home", f0(p.home)], ["Median household income", f0(p.income)], ["Population", p.pop.toLocaleString("en-US")], ["School aid per resident", f0(p.aid)]]),
+      h("p", { class: "small" }, "From the Township’s 2026 budget presentation, which says it chose towns with similar incomes, home values and populations, and that Nutley gets less school aid per resident than Belleville or Bloomfield."), h("p", null, evBtn("RF20"), " ", evBtn("RF23"), " ", evBtn("RF24"))]) })), mx));
+}
+const compactB = (v) => "$" + (v / 1e9).toFixed(2) + " billion";
+function famBlock(b) {
+  return h("details", { class: "fam-block", id: "fam-" + b.id, open: innerWidth >= 760 },
+    h("summary", null, h("h3", null, b.title), h("span", { class: "tag" }, b.dept), h("span", { class: "small muted" }, b.facts.length + (b.facts.length === 1 ? " record" : " records"))),
+    h("ul", { class: "facts" }, b.facts.map((f) => h("li", null, gradeChip(f.grade), h("span", null, f.text + " ", evs(f.refs))))),
+    h("p", { class: "ns" }, h("b", null, "Not shown: "), b.not_shown), h("p", { class: "st" }, h("b", null, "What would settle it: "), b.settle));
+}
+function renderFamily() {
+  const Fm = D.family, host = $("#family-body"), d = Fm.definitions;
+  $("#family-lede").textContent = Fm.lede;
+  host.append(h("div", { class: "fam-def" }, h("h3", null, d.title),
+    h("div", { class: "two-col" },
+      h("div", { class: "panel" }, h("div", { class: "lab" }, d.state.label), h("p", { style: "margin:0 0 6px" }, d.state.text), evs(d.state.refs)),
+      h("div", { class: "panel" }, h("div", { class: "lab" }, d.town.label), h("p", { style: "margin:0 0 6px" }, d.town.text), evs(d.town.refs))),
+    h("p", { style: "margin-top:12px" }, d.so_what),
+    h("div", { class: "mynote2" }, h("b", null, d.example_title), h("p", { style: "margin:4px 0 6px" }, d.example), evs(d.example_refs))));
+  host.append(h("div", { class: "fam-blocks" }, Fm.blocks.map(famBlock)));
+  host.append(h("div", { class: "panel fam-others" }, h("h3", null, Fm.others.title), h("p", null, Fm.others.text), h("p", null, Fm.others.more), h("p", { class: "small", style: "margin:0" }, Fm.others.checked)));
+}
+function renderAct() {
+  const A = D.plain.actions, host = $("#act-body");
+  $("#h-act").textContent = A.title; $("#act-lede").textContent = A.intro;
+  host.append(h("ol", { class: "steps" }, A.steps.map((s) => h("li", null, h("b", null, s.k), h("p", null, s.t, " ", evs(s.refs))))),
+    h("div", { class: "panel qs" }, h("h3", null, A.questions_title), h("p", { class: "small" }, A.questions_note), h("ul", null, A.questions.map((q) => h("li", null, q)))));
+}
+function renderWords() {
+  const G = D.plain.glossary;
+  $("#h-words").textContent = G.title;
+  $("#words-body").append(...G.terms.flatMap((t) => [h("dt", null, t.t), h("dd", null, t.d, " ", evs(t.refs))]));
 }
 
 /* ---------- cards ---------- */
@@ -380,6 +464,9 @@ function side(s, card, c) {
   if (s.gifts && c) el.append(h("div", { class: "rows" }, c.gifts.map((g) => h("button", { class: "gift", type: "button", on: { click: () => openGift(g, c) } }, h("b", null, fd(g.date) + " · " + f0(g.amount)), h("br"), g.donor + " → Commissioner " + g.to))));
   if (s.caption) el.append(h("p", { class: "cap" }, s.caption));
   return el;
+}
+function plainLine(card) {
+  return h("div", { class: "plainline" }, h("p", { class: "pl" }, card.plain), card.sowhat ? h("p", { class: "sw" }, h("b", null, "Why it matters: "), card.sowhat) : null);
 }
 function pvCard(card, c) {
   const root = h("div", { class: "pv", id: c ? "pv-" + card.id : null }, h("h4", null, card.headline), h("div", { class: "two" }, side(card.left, card, c), side(card.right, card, c)));
@@ -413,8 +500,8 @@ function renderCards() {
     const list = h("div", { class: "cardlist" });
     D.cards.cards.filter((c) => c.kind === k.id).forEach((c) => {
       const cs = c.case ? D.cases.find((z) => z.id === c.case) : null;
-      list.append(h("details", { class: "ci", id: "card-" + c.id }, h("summary", null, h("span", { class: "id" }, c.id), h("span", { class: "hd" }, c.headline), h("span", { class: "sc" }, c.scale || "")),
-        c.kind === "paper" ? h("div", { class: "body" }, pvCard(c, cs), cs ? h("p", { class: "small" }, h("a", { href: "#case-" + cs.id }, "See the timeline for this case")) : null) : plainCard(c)));
+      list.append(h("details", { class: "ci", id: "card-" + c.id }, h("summary", null, h("span", { class: "id" }, c.id), h("span", { class: "hd" }, c.plain || c.headline), h("span", { class: "sc" }, c.sowhat || c.scale || "")),
+        c.kind === "paper" ? h("div", { class: "body" }, pvCard(c, cs), cs ? h("p", { class: "small" }, h("a", { href: "#case-" + cs.id }, "See the timeline for this case")) : null) : h("div", null, h("p", { class: "exact" }, h("b", null, "In exact terms: "), c.headline), plainCard(c))));
     });
     host.append(h("div", { class: "kind" }, h("h3", null, k.title), h("p", null, k.blurb), list));
   });
@@ -430,10 +517,10 @@ function openFromHash() {
 /* ---------- explorer ---------- */
 const TIER = { "1": "Township government", "2": "Boards, committees and the school board", "3a": "State, county and regional bodies", "3b": "Firms, owners and deals" };
 const SHAPE = (type) => (type === "person" || type === "role" ? "circle" : (type === "company" || type === "organization" || type === "agency" || type === "government") ? "square" : "diamond");
-const xs = { view: innerWidth < 760 ? "list" : "graph", layers: new Set([1, 2, 3, 4, 5, 6]), grades: new Set(["A", "C"]), q: "", sel: null };
+const xs = { view: innerWidth < 760 ? "list" : "graph", layers: new Set([1, 2, 3, 4, 5, 6]), grades: new Set(["A", "B", "C"]), q: "", sel: null };
 function renderExplorer() {
   const N = D.network, host = $("#explorer"), byId = Object.fromEntries(N.nodes.map((n) => [n.id, n]));
-  $("#explore-lede").textContent = N.nodes.length + " offices, boards, people and firms, and the " + N.links.length + " links between them that a document records. A solid line is documented (A); a dashed line is my inference (C). A few people were left out of this draft for privacy. Pick a name for its links and sources.";
+  $("#explore-lede").textContent = N.nodes.length + " offices, boards, people and firms, and the " + N.links.length + " links between them that a document records. A solid line is documented (A or B); a dashed line is my inference (C). A few people were left out of this draft for privacy. Pick a name for its links and sources.";
   host.replaceChildren();
   const bar = h("div", { class: "xp-bar" });
   bar.append(h("button", { class: "btn", type: "button", "aria-pressed": String(xs.view === "graph"), on: { click: () => { xs.view = "graph"; renderExplorer(); } } }, "Graph"),
@@ -443,7 +530,7 @@ function renderExplorer() {
   const chips = h("div", { class: "xp-bar", role: "group", "aria-label": "Show these kinds of links" });
   const SHORT = { 1: "Governance", 2: "Money", 3: "Property", 4: "Regional", 5: "Family ties", 6: "Pay-to-play" };
   Object.entries(N.layers).forEach(([k, t]) => chips.append(h("button", { class: "btn chipf", type: "button", title: t, "aria-pressed": String(xs.layers.has(+k)), on: { click: () => { xs.layers.has(+k) ? xs.layers.delete(+k) : xs.layers.add(+k); renderExplorer(); } } }, SHORT[k] || t)));
-  ["A", "C"].forEach((g) => chips.append(h("button", { class: "btn chipf", type: "button", "aria-pressed": String(xs.grades.has(g)), on: { click: () => { xs.grades.has(g) ? xs.grades.delete(g) : xs.grades.add(g); renderExplorer(); } } }, "Grade " + g)));
+  ["A", "B", "C"].forEach((g) => chips.append(h("button", { class: "btn chipf", type: "button", "aria-pressed": String(xs.grades.has(g)), on: { click: () => { xs.grades.has(g) ? xs.grades.delete(g) : xs.grades.add(g); renderExplorer(); } } }, "Grade " + g)));
   host.append(chips);
   const vis = N.links.filter((l) => xs.grades.has(l.grade) && l.layers.some((x) => xs.layers.has(x)));
   const q = xs.q.trim().toLowerCase();
@@ -574,7 +661,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph") renderExplorer(); }
 
 try {
-  renderTiles(); renderSchematic(); renderMoney(); renderCases(); renderCards(); renderNothing(); renderExplorer(); setupTheme(); setupNav();
+  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderCards(); renderNothing(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
   renderCharts();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
   addEventListener("hashchange", openFromHash);

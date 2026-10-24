@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>Nutley Civic Map</title>
-<meta name="description" content="Independent research from public records on how Nutley is run, where the money goes, and where official records disagree. Draft for review.">
+<meta name="description" content="Independent research from public records on how Nutley is run, what a home pays, where the money goes, and where official records disagree. Draft for review.">
 <style>
 /*STYLE*/
 </style>
@@ -17,7 +17,7 @@
 <header class="top">
   <p class="eyebrow">Draft for review · not published</p>
   <h1>Nutley Civic Map</h1>
-  <p class="sub">How the town is run, where the money goes, and where the official records disagree. Independent research from public records. Not a Township publication.</p>
+  <p class="sub">How the town is run, what a home pays, where the money goes, and where the official records disagree. Independent research from public records. Not a Township publication.</p>
   <p class="banner"><b>Read this first.</b> The firms and officials named here have not yet been asked to respond. Nothing on this page says that anyone broke a rule. It shows what documents say, where two of them disagree, and what a resident cannot see.</p>
   <div class="legend-row" aria-label="How to read the grades">
     <span class="item"><span class="grade g-A">A</span> official record</span>
@@ -31,34 +31,55 @@
 </div>
 
 <nav class="sec" aria-label="Sections"><ul>
+  <li><a href="#start">Start here</a></li>
   <li><a href="#numbers">Six numbers</a></li>
-  <li><a href="#how">How it fits</a></li>
+  <li><a href="#bill">Your tax bill</a></li>
+  <li><a href="#how">Who decides</a></li>
   <li><a href="#money">Money out</a></li>
   <li><a href="#committees">Campaign money</a></li>
-  <li><a href="#names">Names on both lists</a></li>
-  <li><a href="#cards">All 19 cards</a></li>
-  <li><a href="#nothing">Checked, nothing found</a></li>
+  <li><a href="#names">Gifts and contracts</a></li>
+  <li><a href="#family">Family ties</a></li>
+  <li><a href="#cards">The 19 findings</a></li>
+  <li><a href="#nothing">Not found</a></li>
+  <li><a href="#act">What you can do</a></li>
   <li><a href="#explore">Explore the ties</a></li>
+  <li><a href="#words">Words</a></li>
   <li><a href="#about">About</a></li>
 </ul></nav>
 
 <main id="main" class="wrap">
 
+<section id="start" aria-labelledby="h-start">
+  <header>
+    <h2 id="h-start"></h2>
+    <p class="lede">Seven short points. Tap a grey tag such as <span class="ev" style="cursor:default">RF06</span> to see the record behind a statement.</p>
+  </header>
+  <div id="start-body"></div>
+</section>
+
 <section id="numbers" aria-labelledby="h-numbers">
   <header>
     <h2 id="h-numbers">Six numbers</h2>
-    <p class="lede">Each one opens to where this page shows it. The letters say how solid the record is. Tap any grey tag such as <span class="ev" style="cursor:default">S043</span>, any dot or any bar to see the record behind it.</p>
+    <p class="lede">Each one opens to where this page shows it. The letters say how solid the record is. Tap any grey tag, dot or bar to see the record behind it.</p>
   </header>
   <div class="tiles" id="tiles"></div>
 </section>
 
+<section id="bill" aria-labelledby="h-bill">
+  <header>
+    <h2 id="h-bill">Your tax bill, in plain numbers</h2>
+    <p class="lede" id="bill-lede"></p>
+  </header>
+  <div id="bill-body"></div>
+</section>
+
 <section id="how" aria-labelledby="h-how">
   <header>
-    <h2 id="h-how">How it fits together</h2>
+    <h2 id="h-how">Who decides</h2>
     <p class="lede">Nutley has no separate mayor’s office or council. Five elected commissioners vote together as the Board, and each one also runs a department. The Mayor is one of the five, chosen by the others.</p>
   </header>
   <div class="schematic" id="schematic"></div>
-  <p class="rule-note"><b>The dashed line is a State rule, not something this page found.</b> Since 2023 a town may not give a business a no-bid contract over $17,500 if, in the year before, that business made a reportable gift to the campaign committee of any sitting official. A gift to a party committee no longer counts. The Board’s resolutions recite that each firm certified it made no such gift. The sections below check that sentence against the Commission’s filings. <button class="ev" data-ev="S043" type="button">S043</button> <button class="ev" data-ev="S047" type="button">S047</button></p>
+  <p class="rule-note"><b>The dashed line is a State rule, not something this page found.</b> Since 2023 a town may not give a business a no-bid contract over $17,500 if, in the year before, that business made a reportable gift to the campaign committee of any sitting official. A gift to a party committee no longer counts. The Board’s resolutions recite that each firm certified it made no such gift. The sections below check that sentence against the State’s filings. <button class="ev" data-ev="S043" type="button">S043</button> <button class="ev" data-ev="S047" type="button">S047</button></p>
   <div class="seats" id="seats" aria-label="The five seats"></div>
 </section>
 
@@ -81,7 +102,7 @@
 <section id="committees" aria-labelledby="h-comm">
   <header>
     <h2 id="h-comm">Who funds the five commissioners</h2>
-    <p class="lede">The Election Law Enforcement Commission publishes every committee’s itemized gifts and spending. These are the five sitting commissioners’ committees, 2013 to 2026. Bars share one scale.</p>
+    <p class="lede">The State’s Election Law Enforcement Commission publishes every campaign committee’s itemized gifts and spending. These are the five sitting commissioners’ committees, 2013 to 2026. Bars share one scale.</p>
   </header>
   <h3>Money in</h3>
   <div class="legend" id="comm-legend"></div>
@@ -95,17 +116,26 @@
 
 <section id="names" aria-labelledby="h-names">
   <header>
-    <h2 id="h-names">Names on both lists</h2>
-    <p class="lede">State law looks at a one-year window. These timelines line up each firm that appears on both the donor list and the Township’s supplier list: gifts above, the Board’s awards in the middle, Township payments below. The pale band is the year before each vote, the period the law looks at. Nothing here shows that a gift influenced an award.</p>
+    <h2 id="h-names">Do donors get town contracts?</h2>
+    <p class="lede">State law looks at a one-year window. These timelines line up four firms that appear on both the donor list and the Township’s supplier list: gifts above, the Board’s awards in the middle, Township payments below. Nothing here shows that a gift influenced an award.</p>
     <p class="small" id="base-rate"></p>
   </header>
+  <details class="tv guide" id="tl-guide" open><summary id="tl-guide-h"></summary><ol id="tl-guide-list"></ol></details>
   <div id="cases"></div>
+</section>
+
+<section id="family" aria-labelledby="h-family">
+  <header>
+    <h2 id="h-family">Family and personal ties</h2>
+    <p class="lede" id="family-lede"></p>
+  </header>
+  <div id="family-body"></div>
 </section>
 
 <section id="cards" aria-labelledby="h-cards">
   <header>
-    <h2 id="h-cards">All 19 cards</h2>
-    <p class="lede">Each card says what the record shows, how big it is, what could explain it and what would settle it. The first four sit under their timelines above and are repeated here.</p>
+    <h2 id="h-cards">The 19 findings</h2>
+    <p class="lede">Each card gives the finding in one plain sentence and says why it matters. Open a card for the exact wording, the size of it, what could explain it and what would settle it. The first four sit under their timelines above and are repeated here.</p>
   </header>
   <div class="filters" id="card-filters" role="group" aria-label="Filter the cards"></div>
   <div id="card-list"></div>
@@ -119,6 +149,14 @@
   <ul class="nf" id="nothing-list"></ul>
 </section>
 
+<section id="act" aria-labelledby="h-act">
+  <header>
+    <h2 id="h-act"></h2>
+    <p class="lede" id="act-lede"></p>
+  </header>
+  <div id="act-body"></div>
+</section>
+
 <section id="explore" aria-labelledby="h-explore">
   <header>
     <h2 id="h-explore">Explore the documented ties</h2>
@@ -127,15 +165,23 @@
   <div id="explorer"></div>
 </section>
 
+<section id="words" aria-labelledby="h-words">
+  <header>
+    <h2 id="h-words"></h2>
+  </header>
+  <dl class="gloss" id="words-body"></dl>
+</section>
+
 <footer class="about" id="about">
   <h2>About this draft</h2>
   <ul>
-    <li><b>Sources.</b> Township agendas, resolutions, ordinances, minutes and bill lists (January 2021 to October 2026); the Clerk’s contract notices; the 2024 audit and 2026 budget; State law and guidance; and the Election Law Enforcement Commission’s public filings. Every quotation on this page was checked word for word against the cached source document.</li>
+    <li><b>Sources.</b> Township agendas, resolutions, ordinances, minutes and bill lists (January 2021 to October 2026); the Clerk’s contract notices; the 2024 audit and the 2025 and 2026 budget documents; State law and guidance; and the Election Law Enforcement Commission’s public filings. Every quotation on this page was checked word for word against the cached source document.</li>
     <li><b>Grades.</b> A is an official record. B is a company or press statement. C is my inference, including every step from a donor’s name to a Township supplier. D is weak. Where a link is C the page says so.</li>
-    <li><b>What it cannot show.</b> Whether a certification was true, who owns a firm, whether a gift was refunded, or why a vendor was chosen. The Township holds the records that settle those; the records requests are drafted in the repository.</li>
+    <li><b>What it cannot show.</b> Whether a certification was true, who owns a firm, whether a gift was refunded, why a vendor was chosen, or whether two people who share a last name are related. The Township holds the records that settle those; the records requests are drafted in the repository.</li>
     <li><b>Still to do before anything is public.</b> Give each named firm and official time to respond; a legal read by a New Jersey attorney (I am not one); a privacy pass; and an accessibility check.</li>
-    <li><b>Names.</b> Officials, appointed professionals, firms paid by the Township and their named partners are named. Individual donors are counted, not named. No street addresses of private people appear.</li>
-    <li><b>Where the work lives.</b> The tables, scripts and notes are in the repository under <code>research/</code>, <code>analysis/</code> and <code>scripts/</code>. The plan for this page is <code>analysis/connections-map-plan.md</code>.</li>
+    <li><b>Names.</b> Officials, appointed professionals, board members, firms paid by the Township and their named partners are named. Rank-and-file employees appear by job title. Individual donors are counted, not named. No street addresses of private people appear. A shared last name is never treated as a family tie.</li>
+    <li><b>Tax figures.</b> The household numbers are the Township’s own, from its 2026 budget presentation and user-friendly budget. The $99-per-million rule of thumb is my arithmetic from them. The five-town comparison is the Township’s table, with towns the Township chose.</li>
+    <li><b>Where the work lives.</b> The tables, scripts and notes are in the repository under <code>research/</code>, <code>analysis/</code> and <code>scripts/</code>. The plan for this page is <code>analysis/connections-map-plan.md</code>; the family review is <code>analysis/family-connections.md</code>.</li>
   </ul>
 </footer>
 </main>

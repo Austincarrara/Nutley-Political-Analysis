@@ -349,6 +349,65 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
   .pv dl { padding-bottom: 4px; }
 }
 
+/* ---- plain-language layer ---- */
+.start-list, .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-width: 78ch; }
+.start-list { counter-reset: s; }
+.steps { counter-reset: a; }
+.start-list li, .steps li { position: relative; padding: 12px 14px 12px 50px; background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; }
+.start-list li { counter-increment: s; }
+.steps li { counter-increment: a; }
+.start-list li::before, .steps li::before { position: absolute; left: 14px; top: 12px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font: 700 .85rem var(--sans); }
+.start-list li::before { content: counter(s); background: var(--ink); color: var(--bg); }
+.steps li::before { content: counter(a); border: 2px solid var(--ink); color: var(--ink); }
+.steps li > b { display: block; }
+.steps li p { margin: 2px 0 0; }
+.start-q { margin-top: 18px; max-width: 70ch; font-size: 1.125rem; }
+.bars.cmp .fill { background: var(--seg-dark); }
+.bars.cmp .fill.hot { background: var(--blue); }
+button.bar-row { font: inherit; color: inherit; background: transparent; border: 0; border-radius: 6px; text-align: left; width: calc(100% + 12px); padding: 4px 6px; margin: 0 -6px; cursor: pointer; }
+button.bar-row:hover { background: var(--sel); }
+.callout.rot { margin-top: 24px; max-width: 78ch; }
+.calc { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.calc label { display: inline-flex; gap: 8px; align-items: center; }
+.calc input { font: inherit; min-height: 40px; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--axis); background: var(--surface); color: var(--ink); width: 11rem; max-width: 100%; }
+.calc output { font-weight: 600; }
+details.guide { margin: 0 0 14px; max-width: 78ch; padding: 10px 14px; background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; }
+details.guide > summary { font-weight: 600; cursor: pointer; }
+details.guide ol { margin: 8px 0 0; padding-left: 1.2em; }
+details.guide li { margin-bottom: 4px; }
+.plainline { margin: 16px 0 0; max-width: 78ch; }
+.plainline .pl { font: 600 1.0625rem/1.45 var(--sans); margin: 0 0 6px; }
+.plainline .sw { margin: 0 0 6px; color: var(--ink2); font-size: .9375rem; }
+details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
+.fam-def h3 { margin-bottom: 10px; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 720px) { .two-col { grid-template-columns: 1fr; } }
+.panel .lab { font: 700 .7rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.mynote2 { margin-top: 12px; padding: 12px 14px; background: var(--note-bg); border: 1px solid var(--note-line); border-radius: 8px; font-size: .9375rem; max-width: 78ch; }
+.fam-blocks { display: grid; gap: 14px; margin-top: 22px; }
+.fam-block { background: var(--surface); border: 1px solid var(--ring); border-radius: 14px; padding: 14px 16px; }
+.fam-block > summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin-bottom: 10px; }
+.fam-block > summary::-webkit-details-marker { display: none; }
+.fam-block > summary::before { content: "▸"; display: inline-block; width: 1em; color: var(--ink2); transition: transform .15s; }
+.fam-block[open] > summary::before { transform: rotate(90deg); }
+.fam-block:not([open]) > summary { margin-bottom: 0; }
+.fam-block .tag { font-size: .8rem; border: 1px solid var(--axis); border-radius: 999px; padding: 1px 10px; color: var(--ink2); }
+.facts { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 10px; }
+.facts li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: start; }
+.facts li .grade { margin-top: 3px; }
+.fam-block .ns, .fam-block .st { margin: 4px 0 0; font-size: .9rem; color: var(--ink2); }
+.fam-others { margin-top: 22px; max-width: 78ch; }
+.fam-others h3 { margin-bottom: 8px; }
+.qs { margin-top: 18px; max-width: 78ch; }
+.qs h3 { margin-bottom: 4px; }
+.qs ul { margin: 0; padding-left: 1.2em; }
+.qs li { margin-bottom: 6px; }
+.gloss { display: grid; grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr); margin: 0; border: 1px solid var(--ring); border-radius: 12px; background: var(--surface); overflow: hidden; }
+.gloss dt { font-weight: 600; padding: 10px 14px; border-top: 1px solid var(--hair); }
+.gloss dd { margin: 0; padding: 10px 14px; border-top: 1px solid var(--hair); }
+.gloss dt:first-of-type, .gloss dt:first-of-type + dd { border-top: 0; }
+@media (max-width: 640px) { .gloss { grid-template-columns: 1fr; } .gloss dt { padding-bottom: 0; } .gloss dd { border-top: 0; padding-top: 2px; } }
+
 </style>
 <a class="skip" href="#main">Skip to the content</a>
 
@@ -356,7 +415,7 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
 <header class="top">
   <p class="eyebrow">Draft for review · not published</p>
   <h1>Nutley Civic Map</h1>
-  <p class="sub">How the town is run, where the money goes, and where the official records disagree. Independent research from public records. Not a Township publication.</p>
+  <p class="sub">How the town is run, what a home pays, where the money goes, and where the official records disagree. Independent research from public records. Not a Township publication.</p>
   <p class="banner"><b>Read this first.</b> The firms and officials named here have not yet been asked to respond. Nothing on this page says that anyone broke a rule. It shows what documents say, where two of them disagree, and what a resident cannot see.</p>
   <div class="legend-row" aria-label="How to read the grades">
     <span class="item"><span class="grade g-A">A</span> official record</span>
@@ -370,34 +429,55 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
 </div>
 
 <nav class="sec" aria-label="Sections"><ul>
+  <li><a href="#start">Start here</a></li>
   <li><a href="#numbers">Six numbers</a></li>
-  <li><a href="#how">How it fits</a></li>
+  <li><a href="#bill">Your tax bill</a></li>
+  <li><a href="#how">Who decides</a></li>
   <li><a href="#money">Money out</a></li>
   <li><a href="#committees">Campaign money</a></li>
-  <li><a href="#names">Names on both lists</a></li>
-  <li><a href="#cards">All 19 cards</a></li>
-  <li><a href="#nothing">Checked, nothing found</a></li>
+  <li><a href="#names">Gifts and contracts</a></li>
+  <li><a href="#family">Family ties</a></li>
+  <li><a href="#cards">The 19 findings</a></li>
+  <li><a href="#nothing">Not found</a></li>
+  <li><a href="#act">What you can do</a></li>
   <li><a href="#explore">Explore the ties</a></li>
+  <li><a href="#words">Words</a></li>
   <li><a href="#about">About</a></li>
 </ul></nav>
 
 <main id="main" class="wrap">
 
+<section id="start" aria-labelledby="h-start">
+  <header>
+    <h2 id="h-start"></h2>
+    <p class="lede">Seven short points. Tap a grey tag such as <span class="ev" style="cursor:default">RF06</span> to see the record behind a statement.</p>
+  </header>
+  <div id="start-body"></div>
+</section>
+
 <section id="numbers" aria-labelledby="h-numbers">
   <header>
     <h2 id="h-numbers">Six numbers</h2>
-    <p class="lede">Each one opens to where this page shows it. The letters say how solid the record is. Tap any grey tag such as <span class="ev" style="cursor:default">S043</span>, any dot or any bar to see the record behind it.</p>
+    <p class="lede">Each one opens to where this page shows it. The letters say how solid the record is. Tap any grey tag, dot or bar to see the record behind it.</p>
   </header>
   <div class="tiles" id="tiles"></div>
 </section>
 
+<section id="bill" aria-labelledby="h-bill">
+  <header>
+    <h2 id="h-bill">Your tax bill, in plain numbers</h2>
+    <p class="lede" id="bill-lede"></p>
+  </header>
+  <div id="bill-body"></div>
+</section>
+
 <section id="how" aria-labelledby="h-how">
   <header>
-    <h2 id="h-how">How it fits together</h2>
+    <h2 id="h-how">Who decides</h2>
     <p class="lede">Nutley has no separate mayor’s office or council. Five elected commissioners vote together as the Board, and each one also runs a department. The Mayor is one of the five, chosen by the others.</p>
   </header>
   <div class="schematic" id="schematic"></div>
-  <p class="rule-note"><b>The dashed line is a State rule, not something this page found.</b> Since 2023 a town may not give a business a no-bid contract over $17,500 if, in the year before, that business made a reportable gift to the campaign committee of any sitting official. A gift to a party committee no longer counts. The Board’s resolutions recite that each firm certified it made no such gift. The sections below check that sentence against the Commission’s filings. <button class="ev" data-ev="S043" type="button">S043</button> <button class="ev" data-ev="S047" type="button">S047</button></p>
+  <p class="rule-note"><b>The dashed line is a State rule, not something this page found.</b> Since 2023 a town may not give a business a no-bid contract over $17,500 if, in the year before, that business made a reportable gift to the campaign committee of any sitting official. A gift to a party committee no longer counts. The Board’s resolutions recite that each firm certified it made no such gift. The sections below check that sentence against the State’s filings. <button class="ev" data-ev="S043" type="button">S043</button> <button class="ev" data-ev="S047" type="button">S047</button></p>
   <div class="seats" id="seats" aria-label="The five seats"></div>
 </section>
 
@@ -420,7 +500,7 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
 <section id="committees" aria-labelledby="h-comm">
   <header>
     <h2 id="h-comm">Who funds the five commissioners</h2>
-    <p class="lede">The Election Law Enforcement Commission publishes every committee’s itemized gifts and spending. These are the five sitting commissioners’ committees, 2013 to 2026. Bars share one scale.</p>
+    <p class="lede">The State’s Election Law Enforcement Commission publishes every campaign committee’s itemized gifts and spending. These are the five sitting commissioners’ committees, 2013 to 2026. Bars share one scale.</p>
   </header>
   <h3>Money in</h3>
   <div class="legend" id="comm-legend"></div>
@@ -434,17 +514,26 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
 
 <section id="names" aria-labelledby="h-names">
   <header>
-    <h2 id="h-names">Names on both lists</h2>
-    <p class="lede">State law looks at a one-year window. These timelines line up each firm that appears on both the donor list and the Township’s supplier list: gifts above, the Board’s awards in the middle, Township payments below. The pale band is the year before each vote, the period the law looks at. Nothing here shows that a gift influenced an award.</p>
+    <h2 id="h-names">Do donors get town contracts?</h2>
+    <p class="lede">State law looks at a one-year window. These timelines line up four firms that appear on both the donor list and the Township’s supplier list: gifts above, the Board’s awards in the middle, Township payments below. Nothing here shows that a gift influenced an award.</p>
     <p class="small" id="base-rate"></p>
   </header>
+  <details class="tv guide" id="tl-guide" open><summary id="tl-guide-h"></summary><ol id="tl-guide-list"></ol></details>
   <div id="cases"></div>
+</section>
+
+<section id="family" aria-labelledby="h-family">
+  <header>
+    <h2 id="h-family">Family and personal ties</h2>
+    <p class="lede" id="family-lede"></p>
+  </header>
+  <div id="family-body"></div>
 </section>
 
 <section id="cards" aria-labelledby="h-cards">
   <header>
-    <h2 id="h-cards">All 19 cards</h2>
-    <p class="lede">Each card says what the record shows, how big it is, what could explain it and what would settle it. The first four sit under their timelines above and are repeated here.</p>
+    <h2 id="h-cards">The 19 findings</h2>
+    <p class="lede">Each card gives the finding in one plain sentence and says why it matters. Open a card for the exact wording, the size of it, what could explain it and what would settle it. The first four sit under their timelines above and are repeated here.</p>
   </header>
   <div class="filters" id="card-filters" role="group" aria-label="Filter the cards"></div>
   <div id="card-list"></div>
@@ -458,6 +547,14 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
   <ul class="nf" id="nothing-list"></ul>
 </section>
 
+<section id="act" aria-labelledby="h-act">
+  <header>
+    <h2 id="h-act"></h2>
+    <p class="lede" id="act-lede"></p>
+  </header>
+  <div id="act-body"></div>
+</section>
+
 <section id="explore" aria-labelledby="h-explore">
   <header>
     <h2 id="h-explore">Explore the documented ties</h2>
@@ -466,15 +563,23 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
   <div id="explorer"></div>
 </section>
 
+<section id="words" aria-labelledby="h-words">
+  <header>
+    <h2 id="h-words"></h2>
+  </header>
+  <dl class="gloss" id="words-body"></dl>
+</section>
+
 <footer class="about" id="about">
   <h2>About this draft</h2>
   <ul>
-    <li><b>Sources.</b> Township agendas, resolutions, ordinances, minutes and bill lists (January 2021 to October 2026); the Clerk’s contract notices; the 2024 audit and 2026 budget; State law and guidance; and the Election Law Enforcement Commission’s public filings. Every quotation on this page was checked word for word against the cached source document.</li>
+    <li><b>Sources.</b> Township agendas, resolutions, ordinances, minutes and bill lists (January 2021 to October 2026); the Clerk’s contract notices; the 2024 audit and the 2025 and 2026 budget documents; State law and guidance; and the Election Law Enforcement Commission’s public filings. Every quotation on this page was checked word for word against the cached source document.</li>
     <li><b>Grades.</b> A is an official record. B is a company or press statement. C is my inference, including every step from a donor’s name to a Township supplier. D is weak. Where a link is C the page says so.</li>
-    <li><b>What it cannot show.</b> Whether a certification was true, who owns a firm, whether a gift was refunded, or why a vendor was chosen. The Township holds the records that settle those; the records requests are drafted in the repository.</li>
+    <li><b>What it cannot show.</b> Whether a certification was true, who owns a firm, whether a gift was refunded, why a vendor was chosen, or whether two people who share a last name are related. The Township holds the records that settle those; the records requests are drafted in the repository.</li>
     <li><b>Still to do before anything is public.</b> Give each named firm and official time to respond; a legal read by a New Jersey attorney (I am not one); a privacy pass; and an accessibility check.</li>
-    <li><b>Names.</b> Officials, appointed professionals, firms paid by the Township and their named partners are named. Individual donors are counted, not named. No street addresses of private people appear.</li>
-    <li><b>Where the work lives.</b> The tables, scripts and notes are in the repository under <code>research/</code>, <code>analysis/</code> and <code>scripts/</code>. The plan for this page is <code>analysis/connections-map-plan.md</code>.</li>
+    <li><b>Names.</b> Officials, appointed professionals, board members, firms paid by the Township and their named partners are named. Rank-and-file employees appear by job title. Individual donors are counted, not named. No street addresses of private people appear. A shared last name is never treated as a family tie.</li>
+    <li><b>Tax figures.</b> The household numbers are the Township’s own, from its 2026 budget presentation and user-friendly budget. The $99-per-million rule of thumb is my arithmetic from them. The five-town comparison is the Township’s table, with towns the Township chose.</li>
+    <li><b>Where the work lives.</b> The tables, scripts and notes are in the repository under <code>research/</code>, <code>analysis/</code> and <code>scripts/</code>. The plan for this page is <code>analysis/connections-map-plan.md</code>; the family review is <code>analysis/family-connections.md</code>.</li>
   </ul>
 </footer>
 </main>
@@ -594,6 +699,453 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    "to": "cards"
   }
  ],
+ "plain": {
+  "start": {
+   "title": "Start here: the short version",
+   "items": [
+    {
+     "k": "Who runs Nutley",
+     "t": "Five elected commissioners vote together as the Board. Each one also runs a department, such as police and fire or public works. They write the budget, choose who gets contracts and pass the town’s rules.",
+     "refs": [
+      "RF15"
+     ]
+    },
+    {
+     "k": "What a home pays",
+     "t": "In 2026 the average home, assessed at $494,786, pays $14,073 in property tax. The commissioners set only the town’s part, $4,676, about 33% of the bill. The schools, the county and the library are set by others.",
+     "refs": [
+      "RF01",
+      "RF06",
+      "RF09"
+     ]
+    },
+    {
+     "k": "Where the money goes",
+     "t": "Of every $100 the Township paid out since 2021, $89 passed through to school and county taxes, benefits, pensions and debt. About $11 went to suppliers and individuals.",
+     "refs": []
+    },
+    {
+     "k": "How contracts are chosen",
+     "t": "About half of new contracts (111 of 228) were given without bidding. State law allows that for professional services, such as lawyers, engineers and architects.",
+     "refs": []
+    },
+    {
+     "k": "Campaign gifts and contracts",
+     "t": "A State rule bars a no-bid contract over $17,500 if the business gave a reportable gift to an official’s campaign in the year before. The Board’s resolutions say each firm gave none. This page lines up the gift records and the contract records, shows where they sit close together, and says what a resident cannot see.",
+     "refs": [
+      "S043",
+      "S047"
+     ]
+    },
+    {
+     "k": "Family ties",
+     "t": "The records document family ties for four of the five commissioners: a son, brothers, a late wife and a family business. Each is shown with exactly what its record says. A shared last name is never treated as proof.",
+     "refs": []
+    },
+    {
+     "k": "What this page is not",
+     "t": "It does not say anyone broke a rule, and it does not guess at motives. The people and firms named have not yet been asked to respond.",
+     "refs": []
+    }
+   ],
+   "quote": {
+    "t": "posting a document is not the same as explaining it",
+    "who": "Commissioner Thomas J. Evans, in the Township’s 2026 budget presentation",
+    "after": "This page tries to explain records that are posted but spread over hundreds of files.",
+    "refs": [
+     "RF14"
+    ]
+   }
+  },
+  "timeline_guide": {
+   "title": "How to read these timelines",
+   "steps": [
+    "Each timeline is one firm. Time runs from left to right.",
+    "Orange dots are gifts to a commissioner’s campaign committee, from the State’s filings.",
+    "Blue bars are contracts the Board awarded. A black diamond is the day the Board voted.",
+    "The gray band is the 12 months before that vote. It is the window State law looks at.",
+    "The blue wave at the bottom is what the Township paid the firm each month.",
+    "What to look for: an orange dot inside a gray band, for an award over $17,500 that was not bid. That is the case the State rule is written for. It does not show that the gift caused the award."
+   ]
+  },
+  "glossary": {
+   "title": "Words used on this page",
+   "terms": [
+    {
+     "t": "Board of Commissioners",
+     "d": "The five elected officials who run Nutley together. Each also directs one department. This is the commission form of government.",
+     "refs": [
+      "RF15"
+     ]
+    },
+    {
+     "t": "Mayor",
+     "d": "One of the five commissioners, chosen by the Board. The Mayor appoints some board members, such as the Library trustees.",
+     "refs": [
+      "FT01k"
+     ]
+    },
+    {
+     "t": "Ordinance and resolution",
+     "d": "An ordinance is a local law. A resolution is a formal decision, such as awarding a contract. The Board votes on both at public meetings.",
+     "refs": []
+    },
+    {
+     "t": "Bill list",
+     "d": "The list of payments the Board approves at its meetings.",
+     "refs": []
+    },
+    {
+     "t": "Assessed value and tax rate",
+     "d": "Your home’s value for tax purposes, and the dollars charged per $100 of it. Your municipal tax is the assessed value divided by 100, times the municipal rate.",
+     "refs": [
+      "RF08"
+     ]
+    },
+    {
+     "t": "Tax levy",
+     "d": "The total the town raises from property taxes after subtracting its other income.",
+     "refs": [
+      "RF26"
+     ]
+    },
+    {
+     "t": "Pass-through",
+     "d": "My word for money the Township pays on to someone else: school and county taxes, health benefits, pensions and debt. The bill lists do not use the term.",
+     "refs": []
+    },
+    {
+     "t": "PILOT",
+     "d": "“Payment in lieu of taxes.” A yearly payment from a property instead of ordinary property tax.",
+     "refs": [
+      "RF27"
+     ]
+    },
+    {
+     "t": "No-bid award",
+     "d": "A contract given without public bidding. State law allows it for professional services such as law, engineering and architecture.",
+     "refs": []
+    },
+    {
+     "t": "Bid limit",
+     "d": "The dollar amount above which a town must advertise and take bids. It is $17,500, or up to $53,000 for a town with a Qualified Purchasing Agent (since July 1, 2025).",
+     "refs": [
+      "RF30",
+      "RF31"
+     ]
+    },
+    {
+     "t": "Qualified Purchasing Agent",
+     "d": "A certified person who runs a town’s buying. Having one raises the bid limit. Nutley’s staff directory lists one.",
+     "refs": [
+      "RF30"
+     ]
+    },
+    {
+     "t": "Pay-to-play rule",
+     "d": "A State law that bars a business from a no-bid public contract over $17,500 if it gave a reportable gift to an official’s campaign in the year before. Since 2023 a gift to a party committee no longer counts.",
+     "refs": [
+      "S043",
+      "S047"
+     ]
+    },
+    {
+     "t": "Reportable gift",
+     "d": "A campaign gift above the line at which it must be itemized. The line is $200 since 2023.",
+     "refs": [
+      "S043"
+     ]
+    },
+    {
+     "t": "Certification",
+     "d": "A form the business signs saying it made no gift that would bar the contract. The Board’s resolutions recite that each firm signed one.",
+     "refs": []
+    },
+    {
+     "t": "ELEC",
+     "d": "New Jersey’s Election Law Enforcement Commission. It publishes every campaign’s gifts and spending, and anyone can search them.",
+     "refs": [
+      "RF56"
+     ]
+    },
+    {
+     "t": "Campaign committee",
+     "d": "The account a candidate uses to raise and spend campaign money.",
+     "refs": []
+    },
+    {
+     "t": "Itemized gift and lump sum",
+     "d": "Gifts above the reporting line are listed by donor. Small gifts can be reported as one lump sum with no names.",
+     "refs": []
+    },
+    {
+     "t": "OPRA",
+     "d": "The Open Public Records Act. It lets anyone ask for government records. In Nutley the Municipal Clerk handles requests.",
+     "refs": [
+      "RF54"
+     ]
+    },
+    {
+     "t": "Recuse and abstain",
+     "d": "To step aside from a vote. An abstention is recorded in the minutes.",
+     "refs": []
+    },
+    {
+     "t": "Financial Disclosure Statement",
+     "d": "A yearly form that lists an official’s income sources over $2,000, business interests over 10% and property, plus those of a spouse or dependent child in the home. It is a public record filed with the Municipal Clerk.",
+     "refs": [
+      "RF34",
+      "RF35",
+      "RF36",
+      "RF38"
+     ]
+    },
+    {
+     "t": "Immediate family and immediate relative",
+     "d": "The State form counts only a spouse or a dependent child in the same household. The Township’s nepotism policy lists many more relatives.",
+     "refs": [
+      "RF32",
+      "RF41"
+     ]
+    },
+    {
+     "t": "Grades A to D",
+     "d": "A is an official record. B is a company or press statement. C is my inference. D is weak. The grade says how solid the record is, not how important it is.",
+     "refs": []
+    }
+   ]
+  },
+  "actions": {
+   "title": "What you can do",
+   "intro": "None of these steps needs a lawyer or a political group. They are the ordinary tools every resident has.",
+   "steps": [
+    {
+     "k": "Go to a Board meeting",
+     "t": "Regular meetings are on Tuesdays at 7:00 p.m. The agenda names the place: usually Commission Chambers at 1 Kennedy Drive, third floor, or the Parks and Recreation Building at 44 Park Avenue, Room 201. Public comment is “on agenda items only,” three minutes. Come to the podium and state your name. Questions about an agenda go to the Municipal Clerk at 973-284-4955.",
+     "refs": [
+      "RF50",
+      "RF51",
+      "RF52",
+      "RF53"
+     ]
+    },
+    {
+     "k": "Read the papers first",
+     "t": "Agendas, resolutions and bill lists are posted on nutleynj.org before each meeting. A resolution tells you what the Board will decide and who asked for it.",
+     "refs": [
+      "RF53"
+     ]
+    },
+    {
+     "k": "Ask the Clerk for a record",
+     "t": "The Municipal Clerk keeps the Township’s records and handles every OPRA request. The office is in the Municipal Building, first floor, open 8 a.m. to 4 p.m., Monday to Friday. This project drafted requests for the records that would settle the open questions: analysis/opra-requests.md.",
+     "refs": [
+      "RF54",
+      "RF55"
+     ]
+    },
+    {
+     "k": "Look up who funds a campaign",
+     "t": "The State’s search site lists every gift and expense by candidate or committee: njelecefilesearch.com.",
+     "refs": [
+      "RF56"
+     ]
+    },
+    {
+     "k": "Ask to see a Financial Disclosure Statement",
+     "t": "These yearly forms are public records. The original is filed with the Municipal Clerk. They show income sources over $2,000 and business interests over 10% for an official and a spouse or dependent child in the home.",
+     "refs": [
+      "RF35",
+      "RF36",
+      "RF34",
+      "RF38"
+     ]
+    },
+    {
+     "k": "Know where a complaint goes",
+     "t": "For an ethics concern, the State’s Local Finance Board accepts a signed written complaint from any person and must acknowledge it within 30 days. A town may have its own ethics board instead. Talk to a lawyer first. This page does not say anyone broke a rule.",
+     "refs": [
+      "RF37"
+     ]
+    }
+   ],
+   "questions_title": "Questions you could ask at the microphone",
+   "questions_note": "Public comment is limited to agenda items, so tie each question to an item on that night’s agenda. Each takes under a minute.",
+   "questions": [
+    "Which bid limit has the Board adopted, $17,500 or $53,000, and which resolution set it?",
+    "Will the Board post the signed pay-to-play certification with each no-bid resolution?",
+    "Will the Board post the Township’s nepotism policy and say how a commissioner’s relative’s hire or appointment is reviewed?",
+    "Who owns the firm in this resolution, and where is that stated?",
+    "Where can a resident see which commissioner sat out which vote, and why?"
+   ]
+  }
+ },
+ "household": {
+  "year": 2026,
+  "assessed": 494786,
+  "valuation": 4978370100.0,
+  "rate": 2.844,
+  "parts": [
+   {
+    "id": "school",
+    "label": "Schools",
+    "who": "set by the Board of Education",
+    "amount": 7234,
+    "change": 411,
+    "ref": "RF04"
+   },
+   {
+    "id": "muni",
+    "label": "Town (the five commissioners)",
+    "who": "set by the Board of Commissioners",
+    "amount": 4676,
+    "change": 324,
+    "ref": "RF02"
+   },
+   {
+    "id": "county",
+    "label": "Essex County",
+    "who": "set by the county",
+    "amount": 1960,
+    "change": 1,
+    "ref": "RF05"
+   },
+   {
+    "id": "library",
+    "label": "Library",
+    "who": "set by a State formula",
+    "amount": 203,
+    "change": 20,
+    "ref": "RF03"
+   }
+  ],
+  "total": 14073,
+  "total_change": 756,
+  "per_month_change": 63,
+  "muni_lines": [
+   {
+    "label": "Police, fire, EMS and courts",
+    "pct": 53.5,
+    "dollars": 2502,
+    "ref": "RF10"
+   },
+   {
+    "label": "Parks, buildings and recreation",
+    "pct": 8.7,
+    "dollars": 407,
+    "ref": "RF11"
+   },
+   {
+    "label": "Cushion for unpaid taxes (State-required)",
+    "pct": 7.3,
+    "dollars": 341,
+    "ref": "RF11"
+   },
+   {
+    "label": "Administration",
+    "pct": 7.0,
+    "dollars": 327,
+    "ref": "RF11"
+   },
+   {
+    "label": "Roads and streetlights",
+    "pct": 6.0,
+    "dollars": 281,
+    "ref": "RF11"
+   },
+   {
+    "label": "Garbage and recycling",
+    "pct": 4.5,
+    "dollars": 210,
+    "ref": "RF11"
+   },
+   {
+    "label": "Debt payments",
+    "pct": 3.9,
+    "dollars": 182,
+    "ref": "RF11"
+   },
+   {
+    "label": "Insurance (other than health)",
+    "pct": 3.6,
+    "dollars": 168,
+    "ref": "RF11"
+   },
+   {
+    "label": "Health and veterans",
+    "pct": 3.2,
+    "dollars": 150,
+    "ref": "RF11"
+   },
+   {
+    "label": "Planning and zoning",
+    "pct": 1.3,
+    "dollars": 61,
+    "ref": "RF11"
+   },
+   {
+    "label": "Capital projects; town and school water use",
+    "pct": 1.0,
+    "dollars": 47,
+    "ref": "RF11"
+   }
+  ],
+  "muni_total": 4676,
+  "per_million": 99.4,
+  "residential_parcels": 8212,
+  "residential_share": 81.62,
+  "peers": [
+   {
+    "name": "Belleville",
+    "bill": 11635,
+    "income": 90140,
+    "pop": 38200,
+    "home": 279899,
+    "aid": 1788
+   },
+   {
+    "name": "Bloomfield",
+    "bill": 12381,
+    "income": 103604,
+    "pop": 53100,
+    "home": 354872,
+    "aid": 970
+   },
+   {
+    "name": "Nutley",
+    "bill": 13316,
+    "income": 119734,
+    "pop": 30100,
+    "home": 493362,
+    "aid": 402
+   },
+   {
+    "name": "West Orange",
+    "bill": 16168,
+    "income": 129753,
+    "pop": 48800,
+    "home": 615472,
+    "aid": 668
+   },
+   {
+    "name": "Montclair",
+    "bill": 22489,
+    "income": 151075,
+    "pop": 40900,
+    "home": 639628,
+    "aid": 242
+   }
+  ],
+  "peer_ref": "RF20",
+  "refs": {
+   "rate": "RF07",
+   "formula": "RF08",
+   "levies": "RF09",
+   "deck": "RF14",
+   "bid": "RF30",
+   "users": "RF15"
+  }
+ },
  "money": {
   "total": 722521456.34,
   "first": "2021-01-05",
@@ -2219,6 +2771,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
     "id": "P1",
     "kind": "paper",
     "case": "A",
+    "plain": "Town resolutions say a law firm made no reportable campaign gift in the past year. State filings show two gifts under the firm’s name to the commissioner who introduced the contracts.",
+    "sowhat": "State law bars a no-bid contract over $17,500 if the firm gave a reportable gift in the year before, so the sentence matters. The signed form and the firm’s State report would show whether it is accurate.",
     "headline": "The resolutions say the labor-counsel firm made no reportable gift in the past year. ELEC lists two gifts under the firm’s name to the committee of the commissioner who introduced them.",
     "scale": "Gifts total $1,300. The firm gave $274,320 in 177 gifts across New Jersey since 2019, so Nutley is 0.5% of its giving. The Township paid it $276,805. Each award is up to $75,000.",
     "also": "Resolution 305-23 recites the same sentence 47 days after the first gift, and a gift also falls inside the term of 350-22. Resolution 294-24 dates the firm’s proposal “December 1, 2024”, six weeks after the vote.",
@@ -2287,6 +2841,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
     "id": "P2",
     "kind": "paper",
     "case": "B",
+    "plain": "Four contracts for an outside law firm say it made no disqualifying gift. State filings show two of its named partners each gave a commissioner’s campaign $1,000 on June 4, 2024.",
+    "sowhat": "Whether a partner’s gift counts as the firm’s depends on the partner’s ownership share, which the public cannot see. Two of the resolutions also cite a local rule that Nutley repealed in January 2024.",
     "headline": "Outside counsel: four awards recite no disqualifying gift. Two of the firm’s named partners each gave a commissioner’s committee $1,000 on June 4, 2024, inside the term of the first award and 182 to 217 days before the other three. Two of the resolutions still cite a local ordinance repealed in January 2024.",
     "scale": "Gifts since 2021 total $2,000. Ceilings: $25,000, $25,000, $42,000 and $50,000. The Township has paid the firm $261,804 since February 2024.",
     "also": "Ordinance 3539 repealed the Township’s own pay-to-play ordinance on January 16, 2024 (introduced by Commissioner Evans), yet Resolutions 361-24 and 9-25 still recite it.",
@@ -2354,6 +2910,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
     "id": "P3",
     "kind": "paper",
     "case": "C",
+    "plain": "A tax-appeals law firm gave $200, and two of its lawyers gave $1,000 each, all during the year of the firm’s Township contract.",
+    "sowhat": "The State rule looks at the year before an award, so what matters is each renewal date and what the firm signed. The signed forms and the Tax Assessor’s value for the contract would settle it.",
     "headline": "Tax-appeals counsel: the firm gave $200 and two of its lawyers gave $1,000 each, all inside the contract year.",
     "scale": "Gifts since 2021 total $2,200. The award is up to $42,000 for 2024. The Township paid the firm $47,302 between June 2022 and September 2024.",
     "also": "",
@@ -2418,6 +2976,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
     "id": "P4",
     "kind": "paper",
     "case": "D",
+    "plain": "An architect and its owner each gave $250, 231 days before a contract was awarded. The resolution names a different company as the one barred from giving.",
+    "sowhat": "A paperwork mix-up is not proof of a problem. It does mean a resident cannot tell from the resolution which firm was checked.",
     "headline": "Architect: the firm and its principal gave $250 each, 231 days before an award whose recital names a different company as the one barred from giving.",
     "scale": "Gifts total $500. The award is up to $38,000 (renovations to the municipal chambers and emergency building). The Township has paid the firm $78,090 since September 2021.",
     "also": "The recital names Viridian Environmental Consultants, another vendor, as the party the contract will prohibit from contributing: a template carried over. Later awards to the firm are more than a year after the gifts.",
@@ -2478,6 +3038,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "P5",
     "kind": "paper",
+    "plain": "A commissioner said his brother is part of the group behind a building the Township is buying for $9.8 million, and that he stepped aside from every vote on it. The minutes show him voting Aye on three bill lists that carried $3.18 million of the payments.",
+    "sowhat": "A bill list holds hundreds of payments, so a vote on the whole list can include one he meant to skip. The Clerk’s tally sheets and any ethics advice would show what was intended.",
     "headline": "A commissioner said a brother is part of the investment group behind the building the Township is buying, and that he recused himself from every vote about it. The posted minutes record him seconding and voting Aye, with no exception, on three bill lists that carried $3,180,000 of the payments.",
     "scale": "Price $9.8 million. The Township paid $9.03 million (92%) in 2025, before it held title.",
     "also": "Deputy Mayor Evans said the same night that Commissioner Tucci “has abstained from voting on that item” on every payment. The minutes show him abstaining on the ordinances, the resolutions and the payment line on four other bill lists.",
@@ -2569,6 +3131,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "P6",
     "kind": "paper",
+    "plain": "Three public contract notices do not match the resolutions they report. Two give a different bidding process. One gives a different job and amount.",
+    "sowhat": "The notices are what most residents would see. When one differs from the resolution, only the contract file shows what happened.",
     "headline": "Three of the Clerk’s published notices do not match the resolutions they report: two on the process (the resolution says “non-fair and open”, the notice says “FAIR AND OPEN”) and one on the work and amount.",
     "scale": "Two process conflicts among 117 notices that state a process. The third notice reports medical-director services at $6,000 for a bond-counsel award of up to $17,500.",
     "also": "Resolution 182-21 (Millennium Strategies) has the same process mismatch. Resolution 117-26 (Hawkins, Delafield & Wood) is the work-and-amount mismatch.",
@@ -2637,6 +3201,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "P7",
     "kind": "paper",
+    "plain": "Two tables in the Township’s own budget disagree. One line prints $3,588 where the matching active-employee rate is $35,888, which leaves a printed total about $2 million low.",
+    "sowhat": "This may be a typing error. The adopted budget is the document that sets your tax, so the Chief Financial Officer’s worksheets are the way to check.",
     "headline": "The budget’s own tables disagree: a retiree line prints $3,588 where the active rate is $35,888 (the total is about $2.03 million low), and the governing-body health line shows $65,560 where the sheet shows $86,138 (2024) and $103,747 (2025).",
     "scale": "A difference of $20,578 in 2024 and $38,187 in 2025 for the same three covered members. The retiree line is about $2.03 million low in the printed 2025 total.",
     "also": "The 2025 retiree line prints the “employee and spouse” rate for 63 retirees as $3,588.00, which looks like a dropped digit for $35,888.00.",
@@ -2703,6 +3269,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "G1",
     "kind": "gap",
+    "plain": "Fourteen suppliers were paid $150,000 or more since 2021, and no Board agenda, resolution or set of minutes names them.",
+    "sowhat": "Many are probably purchases through State or cooperative contracts, which the Board approves in general terms. A resident still cannot see from the Board’s papers who was paid or why.",
     "headline": "The Board’s documents never name 14 suppliers paid $150,000 or more.",
     "shows": "Together they received $3.87 million from January 2021 to October 2026. None appears in any agenda, resolution, ordinance or set of minutes I could search, and the Clerk’s notices do not name them. Many are probably purchases through cooperative or State contracts, which the Board approves in general terms without naming vendors; the bill lists cannot say which.",
     "scale": "$3.87 million across 14 suppliers. The largest are Advanced Enterprises Recycling ($674,000) and Mobile Techtronics ($523,000).",
@@ -2727,6 +3295,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "G2",
     "kind": "gap",
+    "plain": "Most pay ordinances are passed long after the pay took effect, and the newest lists ranges, not actual pay.",
+    "sowhat": "From the ordinance alone, a resident cannot tell what a department head earns. Payroll records would show it.",
     "headline": "Salary ordinances come after the year they cover and give ranges, not pay.",
     "shows": "Of 18 salary ordinances in the posted files, 13 were adopted at least six months after their effective date and 5 within a month. Ordinances 3530 and 3532 (November 9, 2023) fixed salaries “effective January 1, 2021 through December 31, 2025”, 34 months after the start. The 2026 ordinance (3620, adopted August 18, 2026) sets ranges: Township Attorney $55,000 to $150,000; Chief Financial Officer $125,000 to $185,000. A resident cannot learn from an ordinance what anyone is paid, or when a raise was authorized.",
     "scale": "13 of 18 ordinances adopted six or more months after their effective date.",
@@ -2748,6 +3318,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "G3",
     "kind": "gap",
+    "plain": "The Township pays a Nutley firm for “government relations” without bidding: $359,000 so far, and a new $87,000 renewal. No public document says who owns the firm or what it delivers.",
+    "sowhat": "A retainer this size for work no one can see is a fair thing to ask about. The contract and what it requires would show the work.",
     "headline": "A no-bid “government relations” retainer: $359,000 paid since 2022, an $87,000 renewal awarded October 20, 2026, and no document says who owns the firm or what it delivers.",
     "shows": "Since November 2021 the Township has retained a Nutley firm, Thomas Greco Publishing, for “government relations and support primarily related to the ongoing redevelopments” of the former Roche site, each year as a no-bid award (introduced for the whole Board in the minutes I read), with each term split equally across the five commissioners’ departments. The monthly rate rose from $5,000 to $7,000. Mr. Greco, who gives the firm as his employer, gave four $500 gifts to three commissioners’ committees in 2019 and 2020, 20 to 32 months before the first award, and none since.",
     "scale": "$359,000 paid since 2022; renewal up to $87,000 for 2026–27.",
@@ -2777,6 +3349,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "G4",
     "kind": "gap",
+    "plain": "The Township’s auditors said it had no copy of a signed tax-break agreement, and its records could not total payments by category to check bid limits.",
+    "sowhat": "The auditors found nothing clear-cut in the payments they tested, and the Township promised a quarterly check. The signed agreement is the key document.",
     "headline": "The auditors say the Township had no copy of an executed tax-abatement agreement, and its records could not total payments by category to test bid limits.",
     "shows": "The 2024 audit’s Comments and Recommendations say so in plain words. The opinion on the funds is unmodified, the auditors reviewed disbursements and found nothing clear-cut, and the Township’s response commits to a quarterly abatement reconciliation.",
     "scale": "Two findings in the 2024 audit.",
@@ -2798,6 +3372,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "G5",
     "kind": "gap",
+    "plain": "One printing company was paid by all five commissioners’ campaigns and is also paid by the Township. No Board paper names it.",
+    "sowhat": "Nothing says this is improper. It shows how the same few local suppliers can serve both campaigns and government. The Township’s purchase records would show how it was chosen.",
     "headline": "The printer all five campaigns used is also a Township supplier that no Board document names.",
     "shows": "Delgen Press was paid $69,578 by the five commissioners’ committees (Petracco $25,967, Kelly $15,582, Evans $14,030, Scarpelli $13,817, Tucci $181) and $103,452 by the Township (180 lines, 2021 to August 2026). No agenda, resolution, ordinance or set of minutes in the 981 Board documents searched names it, and neither do the Clerk’s notices. One printer serving every campaign and the Township is common in a small town; it is also the kind of overlap a quotes file would show.",
     "scale": "$69,578 from the committees; $103,452 from the Township.",
@@ -2819,6 +3395,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "L1",
     "kind": "lawful",
+    "plain": "About half of new contracts since 2021 (111 of 228) were awarded without bidding, under the professional-services rules.",
+    "sowhat": "The law allows it for work like legal and engineering services. Whether half is high or normal needs a comparison with nearby towns, which has not been done yet.",
     "headline": "About half of new awards (111 of 228) were made without bidding, under the professional-services rules.",
     "shows": "Of 228 new-award agenda items since 2021: 35 by competitive bid, 21 fair and open, 111 no-bid professional services or other (each with a pay-to-play certification), 16 through cooperative contracts, 8 sole-source, 3 emergency, and the rest quotations, utilities, shared services or not stated. By stated dollars the no-bid awards are about 15% of $29.8 million. No-bid professional awards are permitted by State law.",
     "scale": "49% of awards by count; about 15% by dollars.",
@@ -2840,6 +3418,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "L2",
     "kind": "lawful",
+    "plain": "In 2023 the State changed its campaign-gift rule for contracts. In January 2024 Nutley repealed its own stricter rule. The same commissioner introduced both.",
+    "sowhat": "The State changes voided stricter local rules, so Nutley’s repeal followed the State’s change. Today the State rule is the only one that applies.",
     "headline": "The 2023 State changes loosened the pay-to-play rules, and Nutley repealed its own stricter ordinance.",
     "shows": "Since P.L. 2023, c. 30: a gift to a municipal party committee no longer bars a no-bid award; the line for a “reportable” gift fell from $300 to $200; and the State voided stricter local rules. Nutley’s Ordinance 3403 (introduced by Commissioner Evans in 2018) was repealed by Ordinance 3539 (introduced by Commissioner Evans, adopted January 16, 2024), which the Township said followed the change in State law.",
     "scale": "Both ordinances were introduced by the same commissioner.",
@@ -2864,6 +3444,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "L3",
     "kind": "lawful",
+    "plain": "Some campaign money is reported only as lump sums of small gifts, with no donor names. For Commissioner Evans’s committee that is 40% of the money.",
+    "sowhat": "Reporting this way is legal. It means that for those gifts a resident cannot check whether a donor also does business with the Township.",
     "headline": "Lump sums hide donors: 40% of one committee’s itemized money arrives as unnamed small-gift totals.",
     "shows": "Commissioner Evans’s committee reports $33,300 of its $82,500 as six lump-sum rows (“contributors giving less than $300”, “check less than $200”); Commissioner Tucci’s reports 12% that way. Those donors cannot be identified from the filings. Reporting this way is lawful.",
     "scale": "$33,300 of $82,500 (Evans); 12% (Tucci).",
@@ -2881,6 +3463,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "L4",
     "kind": "lawful",
+    "plain": "71 gifts to the commissioners’ campaigns came from people who list the Township as their employer.",
+    "sowhat": "Giving is lawful. The filings do not show whether anyone was asked, so this is a starting point for a question, not an answer.",
     "headline": "71 gifts to the commissioners’ committees came from people who list the Township as their employer.",
     "shows": "$16,280 from 54 donors (Tucci 30 gifts, Petracco 27, Scarpelli 11, Evans 2, Kelly 1). These are the donors’ own statements; I have not tied them to individuals on the staff roster. Giving is lawful, and the filings do not say whether anyone was asked.",
     "scale": "71 gifts, $16,280, 54 donors.",
@@ -2898,6 +3482,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "L5",
     "kind": "lawful",
+    "plain": "About 80 people, including a sitting commissioner, get Medicare premium refunds from the Township twice a year, about $270,000 a year.",
+    "sowhat": "A section of the Township Code allows it. A resident can ask who qualifies and how eligibility is decided; the Township Attorney’s opinion would show.",
     "headline": "About 80 people, including a sitting commissioner, get Medicare premium refunds twice a year.",
     "shows": "The bill lists show about 80 individuals a year receiving two refunds, each June and December, charged to Parks & Public Property: about $270,000 a year, $1.55 million from 2021 to October 2026 (my totals). The authority is Township Code § 127-32. One payee has the same name as the commissioner who directs that department ($6,550.80 in June and again in December 2021), and he described the benefit in public (S015). Whether a sitting commissioner counts as an “active employee” under the Code is a legal question for the Township Attorney.",
     "scale": "About $270,000 a year.",
@@ -2922,6 +3508,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "L6",
     "kind": "lawful",
+    "plain": "One trade-association political committee gave a commissioner’s campaign $32,800, about a quarter of the money that campaign reports.",
+    "sowhat": "Large gifts from a group outside Nutley are lawful. I found no Township contract tied to this group.",
     "headline": "One trade-association PAC gave a commissioner’s committee $32,800, about a quarter of that committee’s itemized money.",
     "shows": "The ATU Special Holding Account (Silver Spring, Maryland) gave Commissioner Petracco’s committee $1,000 on October 19, 2023, $15,400 on April 4, 2024 and $16,400 on June 2, 2026. That is 7% of the five committees’ itemized money. I found no Township contract or other tie to it.",
     "scale": "$32,800 of $137,680 (Petracco’s committee).",
@@ -2943,6 +3531,8 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    {
     "id": "R1",
     "kind": "overlap",
+    "plain": "The Township’s engineer works for its largest engineering firm. Its forester and purchasing agent are hired through their own companies. The school board’s lawyer is a law firm the Township also pays $1.75 million.",
+    "sowhat": "Nothing here is shown to be improper. It means the same people or firms sit on both sides of some decisions. Conflict waivers and engagement letters show how that is handled.",
     "headline": "The Township’s engineer works for its largest engineering vendor; its forester and purchasing agent are bought as contracts from their own firms; the school board’s counsel is also a law firm the Township pays $1.75 million.",
     "shows": "The Municipal Engineer appears in Township and board records as an employee of Pennoni, the Township’s largest engineering vendor ($1.16 million). The staff directory lists a Township Forester and a Qualified Purchasing Agent; the Clerk’s notices show each function is bought from the person’s own firm. Inglesino Taylor ($1.75 million from the Township) is also counsel to the Board of Education, the Township’s tenant at 777 Bloomfield Avenue.",
     "scale": "Pennoni $1.16 million; Inglesino $1.75 million; Shade Tree Department LLC $139,182.",
@@ -2985,6 +3575,228 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
     "detail": "analysis/areas-of-concern.md item 10"
    }
   ]
+ },
+ "family": {
+  "lede": "Nutley is a small town, and a shared last name often does mean a shared family. A last name is still not proof, and this page does not use it as proof. Below is every family tie that a document records, how solid each record is, and what the public cannot see.",
+  "definitions": {
+   "title": "What counts as “family”?",
+   "state": {
+    "label": "State ethics law and the yearly disclosure form",
+    "text": "“Immediate family” means a spouse or a dependent child who lives in the same household.",
+    "refs": [
+     "RF32"
+    ]
+   },
+   "town": {
+    "label": "The Township’s own nepotism policy",
+    "text": "“Immediate relative” includes a spouse or significant other, child, parent, stepchild, sibling, grandparents, in-laws, grandchildren, niece, nephew, uncle, aunt, “or any person related by blood or marriage.” It governs hiring, promotion and transfer where a relative takes part in the decision or supervises the employee.",
+    "refs": [
+     "RF41",
+     "RF40"
+    ]
+   },
+   "so_what": "So the State disclosure form will not show a commissioner’s adult son, brother or parent. The Township’s policy reaches them, but the policy sits in an Employee Handbook that is not among the files collected. A resident cannot see from the filings whether a family tie was reviewed.",
+   "example_title": "How the question has been answered in public",
+   "example": "In April 2022 a resident asked the then-Mayor whether appointing a Township vendor to the Zoning Board was nepotism. He answered that the man was a vendor through public bid and “not related to anyone in my department.” Asked if the man was related to anyone, he said: “No, sir. Not to my knowledge.”",
+   "example_refs": [
+    "CT01a",
+    "CT01b"
+   ]
+  },
+  "blocks": [
+   {
+    "id": "scarpelli",
+    "title": "Commissioner Scarpelli",
+    "dept": "Public Works",
+    "facts": [
+     {
+      "grade": "B",
+      "text": "The Commissioner’s official biography lists three children, one named Salvatore. The Nutley Music Boosters’ biography of Salvatore Scarpelli says he is the Commissioner’s son.",
+      "refs": [
+       "FT01a",
+       "FT01b"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The Township’s IT directory lists Salvatore Scarpelli as Senior Computer Service Technician. That is a Township job.",
+      "refs": [
+       "FT01c"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The Library’s page lists him as a trustee for 2025 to 2029. The Township’s page says the Mayor appoints library trustees. Mayor Kelly made that appointment; the Commissioner did not.",
+      "refs": [
+       "FT01g",
+       "FT01k"
+      ]
+     },
+     {
+      "grade": "B",
+      "text": "His own biography also says he serves as the Township’s Assistant Water Operator. The water system is run by the Public Works department that his father directs. No Township document in the files collected names an Assistant Water Operator.",
+      "refs": [
+       "FT01d",
+       "FT01e",
+       "FT01f"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "Resolution 372-24 (December 17, 2024) lists him as an Emergency Operations Center coordinator for 2025 to 2027. The resolution shows his father seconded it. The minutes of that meeting are not among the files collected, so the vote is not shown.",
+      "refs": [
+       "FT01i"
+      ]
+     },
+     {
+      "grade": "C",
+      "text": "The bill lists show 14 small payments, $2,184 in all, to a payee named Salvatore Scarpelli between 2021 and 2026. This is a name match only, and the lists do not say what the payments were for.",
+      "refs": [
+       "FT01j"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The Commissioner’s biography says his father was a Mayor with over 39 years on the Board and his grandfather was a community activist.",
+      "refs": [
+       "FT01h"
+      ]
+     }
+    ],
+    "not_shown": "The Commissioner’s only recorded abstention (May 17, 2022) was on his own election as Mayor. No recorded abstention or recusal concerns his son. How the IT and water-operator jobs were filled is not in the files.",
+    "settle": "The hiring and appointment files, any review under the Township’s nepotism policy, the Commissioner’s Financial Disclosure Statement, and the December 17, 2024 minutes with the roll call."
+   },
+   {
+    "id": "tucci",
+    "title": "Commissioner Tucci",
+    "dept": "Parks and Public Property",
+    "facts": [
+     {
+      "grade": "A",
+      "text": "At the September 16, 2025 meeting the Commissioner said he has “a brother who is part of an investment group” that bought the 777 Bloomfield Avenue property. He also said he “recused myself from every vote that had anything to do with any of that building.”",
+      "refs": [
+       "FT02a",
+       "FT02b"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "Planning Board minutes (August 27, 2025) name Gerard Tucci as the owners’ representative and as one of four named owners of four of the six condominium units. The Township agreed to buy the property for $9.8 million and paid $9.03 million to 777 Nutley, LLC in 2025.",
+      "refs": [
+       "FT02c",
+       "O003"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The minutes record the Commissioner seconding and voting Aye on three bill lists that carried $3.18 million of those payments. See card P5.",
+      "refs": [
+       "V007",
+       "V009",
+       "V014"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "In March 2026, Resolution 43-26 sold a surplus 2020 Can-Am vehicle to Gerard Tucci on a $200 bid. It appears in the Commissioner’s own agenda section. The notice does not say whether anyone else bid.",
+      "refs": [
+       "FT02d"
+      ]
+     },
+     {
+      "grade": "B",
+      "text": "A 2021 obituary for their father lists his children, including Tom, Mauro and Gerard Tucci.",
+      "refs": [
+       "O009"
+      ]
+     },
+     {
+      "grade": "B",
+      "text": "Thomas Tucci Jr. chaired the Passaic Valley Sewerage Commission from 2015 to 2025, according to The Observer (2015) and the Commission’s agendas. The Observer calls him the Commissioner’s brother. Nutley budgets about $5 million a year for the Commission’s sewer charge, and the Township’s budget says that rate is not set by Nutley. By April 2026 the chair was someone else.",
+      "refs": [
+       "FT03a",
+       "FT03b",
+       "FT03c",
+       "FT03d"
+      ]
+     }
+    ],
+    "not_shown": "Whether anyone else bid on the Can-Am vehicle. Which votes he skipped, beyond his own statement.",
+    "settle": "The bid file for Resolution 43-26, the Clerk’s tally sheets for the three bill lists, any ethics advice he received, and his Financial Disclosure Statement."
+   },
+   {
+    "id": "evans",
+    "title": "Deputy Mayor Evans",
+    "dept": "Revenue and Finance",
+    "facts": [
+     {
+      "grade": "A",
+      "text": "The Commissioner’s official biography says his late wife, Yolanda Perrotta Evans, was an attorney who served as counsel to the Zoning Board of Adjustment.",
+      "refs": [
+       "FT04a"
+      ]
+     }
+    ],
+    "not_shown": "The biography gives no dates and does not say who appointed her. I found no relative of the Commissioner in a current Township role, vendor or deal.",
+    "settle": "The Board of Adjustment’s attorney appointments for the years she served."
+   },
+   {
+    "id": "petracco",
+    "title": "Commissioner Petracco",
+    "dept": "Public Safety",
+    "facts": [
+     {
+      "grade": "A",
+      "text": "The Commissioner’s official biography says he is married with three sons and that he built the store now called Petracco and Sons.",
+      "refs": [
+       "FT05a",
+       "FT05b"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "His campaign committee paid “Petracco & Sons Deli” $4,739 in four payments from 2024 to 2026 (fundraising food, a senior luncheon, catering donations). The State filings do not say who owns the business now.",
+      "refs": [
+       "FT05c"
+      ]
+     }
+    ],
+    "not_shown": "The Township’s bill lists show no payment to a business with that name.",
+    "settle": "His Financial Disclosure Statement (business interests over 10%) and the State business registry."
+   },
+   {
+    "id": "kelly",
+    "title": "Mayor Kelly",
+    "dept": "Public Affairs and Health",
+    "facts": [
+     {
+      "grade": "A",
+      "text": "The Mayor appoints the Library trustees. He appointed Commissioner Scarpelli’s son to the Library Board for 2025 to 2029.",
+      "refs": [
+       "FT01k",
+       "FT01g"
+      ]
+     }
+    ],
+    "not_shown": "I found no family tie between the Mayor and a Township role, vendor or deal. That is not proof there is none, because the State form asks only about a spouse or dependent child.",
+    "settle": "The Mayor’s Financial Disclosure Statement."
+   }
+  ],
+  "others": {
+   "title": "Other pairs of public roles with the same last name",
+   "text": "Across the 233 people on the Township roster and the vendor-principal list, 14 last names are shared by two or more people. In 7 of those, two or more people hold roles that can be named. 3 are ties that a document records (the Scarpelli and Tucci families above, and one pair at grade C in research/family-ties.csv). The other 4 are shared names and nothing more: the list, with each person’s role, is in research/family-leads.csv, graded D. This page does not treat them as relatives. A shared name in a town this size may mean kinship, or may not.",
+   "more": "5 more last names pair one person in a named role with rank-and-file staff. Those are counted and not listed.",
+   "checked": "I also searched the roster, the vendor lists, the payees and the Board’s documents for the last names of the documented relatives (the Tucci siblings’ married names, the Commissioner’s late wife’s maiden name) and found no public role or vendor.",
+   "counts": {
+    "people": 233,
+    "shared": 14,
+    "pairs": 7,
+    "documented": 3,
+    "leads": 4,
+    "one_only": 5
+   },
+   "lead_surnames_n": 4
+  }
  },
  "evidence": {
   "DR08": {
@@ -3795,6 +4607,798 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
    "page": "48-49",
    "what": "Public comment answer (statement, not a vote)",
    "vote": "Statement: recused from every vote about the building; brother is one of the investors"
+  },
+  "FT01j": {
+   "id": "FT01j",
+   "table": "family-ties.csv",
+   "quote": "",
+   "url": "",
+   "grade": "C",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · a payee named Salvatore Scarpelli",
+   "note": "Same name only (research/vendor-ledger.csv, research/payments.csv). The bill lists do not say what the payments were for; amounts of this size are typical of reimbursements. Not shown to be the same person.",
+   "page": "",
+   "what": "The bill lists show 14 reimbursement-sized payments, $42.40 to $963.49 and $2,184.27 in all, to a payee named Salvatore Scarpelli (April 2021 to July 2026), charged to Public Works, the Water Utility, Parks and Public Property and Public Safety."
+  },
+  "O003": {
+   "id": "O003",
+   "table": "vendor-owners.csv",
+   "quote": "The current owners, (Gerard Tucci, Robert Grogan ... own four (4) of the six",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Gerard Tucci",
+   "note": "The minutes do not say whether the units are held personally or through 777 Nutley, LLC / 413 Nutley, LLC.",
+   "page": "",
+   "what": "one of four named 'current owners' of four of the six condominiums"
+  },
+  "RF37": {
+   "id": "RF37",
+   "table": "resident-facts.csv",
+   "quote": "upon receipt of a signed written complaint by any person alleging that the conduct of any local government officer or employee, not regulated by a county or municipal code of ethics, is in conflict with the provisions of this act, shall acknowledge receipt of the complaint within 30 days of receipt",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "Section 40A:9-22.9. Whether a municipal ethics board has jurisdiction instead is a legal question.",
+   "page": "",
+   "what": "Anyone may send the Local Finance Board a signed written complaint; the Board must acknowledge it within 30 days."
+  },
+  "RF32": {
+   "id": "RF32",
+   "table": "resident-facts.csv",
+   "quote": "means the spouse or dependent child of a local government officer or employee residing in the same household",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "Text as printed by the Division of Local Government Services (current to 3/15/91).",
+   "page": "",
+   "what": "The State Local Government Ethics Law counts only a spouse or a dependent child living in the same household as 'immediate family'."
+  },
+  "RF30": {
+   "id": "RF30",
+   "table": "resident-facts.csv",
+   "quote": "LPCL Units without QPAs $17,500 $2,625 PSCL Units without QPAs $39,000 $5,850 LPCL & PSCL Units with QPAs $53,000 $7,950",
+   "url": "https://nj.gov/dca/dlgs/lfns/2025/2025-08.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "bidding",
+   "note": "The Township has a Qualified Purchasing Agent (staff directory). Which limit it has adopted is a question for its resolution.",
+   "page": "",
+   "what": "Without a Qualified Purchasing Agent a town must bid contracts above $17,500; with one the limit is $53,000 (since July 1, 2025)."
+  },
+  "RF52": {
+   "id": "RF52",
+   "table": "resident-facts.csv",
+   "quote": "The next Board of Commissioners meeting is scheduled for Tuesday, July 7, 2026 at 7:00 P.M., at the Nutley Parks & Recreation Building, 44 Park Avenue, Room 201.",
+   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "meetings",
+   "note": "",
+   "page": "",
+   "what": "The meeting place varies: Commission Chambers at 1 Kennedy Drive, or the Parks and Recreation Building."
+  },
+  "RF38": {
+   "id": "RF38",
+   "table": "resident-facts.csv",
+   "quote": "List when more than 10% of profits, assets, or stocks are held by you or members of the immediate family.",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/resources/fds_docs/fds_general_form_instructions.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "",
+   "page": "",
+   "what": "The form asks about business interests of more than 10% held by the officer or immediate family."
+  },
+  "FT01a": {
+   "id": "FT01a",
+   "table": "family-ties.csv",
+   "quote": "Dr. Scarpelli is married to the former Suzanne Kent and have three grown children: Salvatore, Arielle, and Gianna, and five grandchildren.",
+   "url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "A first name in a child list; the bio does not say which Salvatore holds which job.",
+   "page": "",
+   "what": "The Commissioner's own official biography lists three children, one of them Salvatore."
+  },
+  "O009": {
+   "id": "O009",
+   "table": "vendor-owners.csv",
+   "quote": "Tucci Sr.’s children Tom Tucci, Michele Pucci, Cathie Soriano, Mauro Tucci and Gerard Tucci",
+   "url": "https://essexnewsdaily.com/news/cedar-grove/cedar-grove-playground-renamed-in-honor-of-nutley-mayors-father",
+   "grade": "B",
+   "date": "",
+   "who": "Gerard Tucci",
+   "note": "Press caption (Essex County photo credit). Kinship is documented for Gerard; that he is 'the brother' in O008 is an inference from the two documents.",
+   "page": "",
+   "what": "listed as a child of Thomas J. Tucci Sr. with Mauro Tucci"
+  },
+  "FT04a": {
+   "id": "FT04a",
+   "table": "family-ties.csv",
+   "quote": "His wife, the late Yolanda Perrotta Evans, was an attorney and proudly served as counsel to Nutley’s Zoning Board of Adjustment.",
+   "url": "https://www.nutleynj.org/commissioner-thomas-j-evans",
+   "grade": "A",
+   "date": "",
+   "who": "Deputy Mayor Thomas J. Evans (Revenue and Finance) · Yolanda Perrotta Evans (late)",
+   "note": "Dates and appointing authority are not stated. Included because the Board of Adjustment Attorney portfolio is assigned to the Mayor in the reorganization resolution.",
+   "page": "",
+   "what": "The Commissioner's official bio says his late wife was an attorney who served as counsel to the Zoning Board of Adjustment."
+  },
+  "RF09": {
+   "id": "RF09",
+   "table": "resident-facts.csv",
+   "quote": "Each is set independently — the Township has no authority over the other three.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "Four levies, each set by a different body; the Township has no authority over the other three."
+  },
+  "FT02b": {
+   "id": "FT02b",
+   "table": "family-ties.csv",
+   "quote": "recused myself from every vote that had anything to do with any of that building",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property)",
+   "note": "His statement. The vote records for Ord. 3575 and Res. 01-25 show an abstention (see analysis/maps/5-family.md F02).",
+   "page": "",
+   "what": "In the same answer the Commissioner said he recused himself from every vote that had anything to do with the building."
+  },
+  "RF21": {
+   "id": "RF21",
+   "table": "resident-facts.csv",
+   "quote": "$90,140 $103,604 $119,734 $129,753 $151,075 38,200 53,100 30,100 48,800 40,900",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "Columns follow the town order Belleville, Bloomfield, Nutley, West Orange, Montclair.",
+   "page": "",
+   "what": "Median household income and population of Nutley in that table."
+  },
+  "CT01a": {
+   "id": "CT01a",
+   "table": "family-ties.csv",
+   "quote": "He's not related to anyone in my department",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11017.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "then-Mayor Mauro G. Tucci",
+   "note": "A resident asked; the Mayor answered. The vendor's name is in the minutes (research/new-ties.csv T0107).",
+   "page": "",
+   "what": "Asked in public on April 5, 2022 whether appointing a Township vendor to the Zoning Board was nepotism, the then-Mayor said the man was a vendor through public bid and 'not related to anyone in my department'."
+  },
+  "FT01e": {
+   "id": "FT01e",
+   "table": "family-ties.csv",
+   "quote": "Commissioner Dr. Joseph P. Scarpelli - Bio Director, Department of Public Works",
+   "url": "https://www.nutleynj.org/board-of-commissioners",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works)",
+   "note": "",
+   "page": "",
+   "what": "The Board's page lists Commissioner Scarpelli as Director of the Department of Public Works."
+  },
+  "FT03c": {
+   "id": "FT03c",
+   "table": "family-ties.csv",
+   "quote": "BRENDAN MURPHY Chairman",
+   "url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20260416.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
+   "note": "So the tie is historical. Why the change was made is not stated in the agenda.",
+   "page": "",
+   "what": "By the Commission's April 16, 2026 agenda the Chairman is Brendan Murphy and Thomas Tucci, Jr. is not on the roll."
+  },
+  "RF51": {
+   "id": "RF51",
+   "table": "resident-facts.csv",
+   "quote": "PUBLIC COMMENT ON AGENDA ITEMS ONLY: (3 MINUTES)",
+   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "meetings",
+   "note": "The minutes of the June 16 and July 7, 2026 meetings show the same wording from the Mayor.",
+   "page": "",
+   "what": "The agenda lists public comment 'on agenda items only', three minutes."
+  },
+  "RF54": {
+   "id": "RF54",
+   "table": "resident-facts.csv",
+   "quote": "All requests for public records under the Open Public Records Act (OPRA) are processed through the Municipal Clerk’s Office.",
+   "url": "https://www.nutleynj.org/municipalclerk",
+   "grade": "A",
+   "date": "",
+   "who": "records",
+   "note": "",
+   "page": "",
+   "what": "The Municipal Clerk is the records custodian and handles all OPRA requests."
+  },
+  "FT01c": {
+   "id": "FT01c",
+   "table": "family-ties.csv",
+   "quote": "Salvatore Scarpelli Senior Computer Service Technician A+ Certified",
+   "url": "https://www.nutleynj.org/office-of-information-technology-contact-information",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "Township employee, shown by job title on the resident page. How he was hired is not in the files collected.",
+   "page": "",
+   "what": "The Township's Office of Information Technology directory lists Salvatore Scarpelli as Senior Computer Service Technician."
+  },
+  "FT02d": {
+   "id": "FT02d",
+   "table": "family-ties.csv",
+   "quote": "Bid award for surplus equipment: 2020 CAN-AM Defender … Awarded to: Gerard Tucci … Amount to be Received from Bidder: $200.00",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
+   "note": "Listed in the Commissioner's own agenda section. The Township notice also prints a street address, which is not reproduced here. Whether others bid is not stated in the notice.",
+   "page": "",
+   "what": "Resolution 43-26 (March 2026) awarded a surplus 2020 Can-Am vehicle to Gerard Tucci on a $200 bid."
+  },
+  "FT05a": {
+   "id": "FT05a",
+   "table": "family-ties.csv",
+   "quote": "Al is married to Fran with three sons; Alphonse (Sonny), Vincent, and Salvatore.",
+   "url": "https://www.nutleynj.org/commissioner-alphonse-petracco",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Alphonse Petracco (Public Safety) · three sons",
+   "note": "",
+   "page": "",
+   "what": "The Commissioner's bio says he is married with three sons."
+  },
+  "RF50": {
+   "id": "RF50",
+   "table": "resident-facts.csv",
+   "quote": "BOARD OF COMMISSIONERS PUBLIC MEETING AGENDA Tuesday, June 16, 2026 / 7:00 P.M.",
+   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "meetings",
+   "note": "",
+   "page": "",
+   "what": "Regular Board meetings are on Tuesdays at 7:00 p.m. (agenda for June 16, 2026)."
+  },
+  "RF01": {
+   "id": "RF01",
+   "table": "resident-facts.csv",
+   "quote": "For the average assessed home of $494,786",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "The 2025 figure in the Township's July 2025 news post is $493,362.",
+   "page": "",
+   "what": "The Township's 2026 deck builds its examples on an average assessed home of $494,786."
+  },
+  "FT02a": {
+   "id": "FT02a",
+   "table": "family-ties.csv",
+   "quote": "I have a brother who is part of an investment group who actually purchased that property",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
+   "note": "Case file: analysis/case-777-bloomfield.md. Card P5.",
+   "page": "",
+   "what": "At the Sept 16, 2025 Board meeting the Commissioner said a brother is part of the investment group that bought the 777 Bloomfield Ave property."
+  },
+  "RF26": {
+   "id": "RF26",
+   "table": "resident-facts.csv",
+   "quote": "The total amount raised from local property taxes to fund the budget after all other revenues are subtracted.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "glossary",
+   "note": "",
+   "page": "",
+   "what": "The deck's own definition of tax levy."
+  },
+  "RF55": {
+   "id": "RF55",
+   "table": "resident-facts.csv",
+   "quote": "Office hours are 8:00 a.m. to 4:00 p.m. Monday through Friday.",
+   "url": "https://www.nutleynj.org/municipalclerk",
+   "grade": "A",
+   "date": "",
+   "who": "records",
+   "note": "Clerk's office phone (973) 284-4955 appears on the Board agenda.",
+   "page": "",
+   "what": "Clerk's office hours are 8:00 a.m. to 4:00 p.m., Monday to Friday, in the Municipal Building."
+  },
+  "FT03a": {
+   "id": "FT03a",
+   "table": "family-ties.csv",
+   "quote": "Tucci Jr., brother of Nutley Township Councilman Dr. Mauro Tucci, was appointed to the PVSC board in 2014.",
+   "url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/",
+   "grade": "B",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
+   "note": "The paper gives the Commissioner's office as 'Councilman'. Grade C on its own; B with the sibling list in R02/F01.",
+   "page": "",
+   "what": "The Observer (2015) calls Thomas Tucci Jr. a brother of 'Nutley Township Councilman Dr. Mauro Tucci' and says he was appointed to the Passaic Valley Sewerage Commission in 2014."
+  },
+  "RF34": {
+   "id": "RF34",
+   "table": "resident-facts.csv",
+   "quote": "Each source of income, earned or unearned, exceeding $2,000 received by the local government officer or a member of his immediate family during the preceding calendar year",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "Section 40A:9-22.6(a)(1).",
+   "page": "",
+   "what": "The annual Financial Disclosure Statement lists income sources over $2,000 of the officer or a member of the immediate family."
+  },
+  "RF07": {
+   "id": "RF07",
+   "table": "resident-facts.csv",
+   "quote": "The combined 2026 property tax rate is $2.844 is now certified by the Essex County Board of Taxation. An increase of 14.5 cents over 2025.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "The combined 2026 rate is $2.844 per $100 of assessed value, 14.5 cents above 2025."
+  },
+  "RF15": {
+   "id": "RF15",
+   "table": "resident-facts.csv",
+   "quote": "Each Commissioner directs their own department and prepares their own budget.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "how the Township describes itself",
+   "note": "",
+   "page": "",
+   "what": "Five commissioners, each directing a department and preparing its budget."
+  },
+  "RF06": {
+   "id": "RF06",
+   "table": "resident-facts.csv",
+   "quote": "TOTAL Average Residential Increase $14,073 +$756",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "The deck also says this is $63 per month.",
+   "page": "",
+   "what": "Average 2026 bill, all four parts."
+  },
+  "FT03b": {
+   "id": "FT03b",
+   "table": "family-ties.csv",
+   "quote": "THOMAS TUCCI, JR. Chairman",
+   "url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20250417.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
+   "note": "The Township paid the Commission $17,499,957.36 in 26 payments from Jan 19, 2021 to Oct 6, 2026 (research/vendor-ledger.csv).",
+   "page": "",
+   "what": "The Sewerage Commission's April 17, 2025 agenda names Thomas Tucci, Jr. as its Chairman."
+  },
+  "RF27": {
+   "id": "RF27",
+   "table": "resident-facts.csv",
+   "quote": "annual payments from certain properties (e.g. 777 Building) instead of standard taxes",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "glossary",
+   "note": "",
+   "page": "",
+   "what": "The deck's own definition of PILOT."
+  },
+  "FT01b": {
+   "id": "FT01b",
+   "table": "family-ties.csv",
+   "quote": "Salvatore is the son of Commissioner Dr. Joseph Scarpelli and Suzanne Scarpelli.",
+   "url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
+   "grade": "B",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "An organization's statement, not a Township record. With FT01a it fixes the tie.",
+   "page": "",
+   "what": "The Nutley Music Boosters' executive-board page, in Salvatore Scarpelli's biography, says he is the Commissioner's son."
+  },
+  "RF20": {
+   "id": "RF20",
+   "table": "resident-facts.csv",
+   "quote": "Avg Tax Bill Median Income Population Avg Assessed Home Value $11,635 $12,381 $13,316 $16,168 $22,489 $90,140 $103,604 $119,734 $129,753 $151,075 38,200 53,100 30,100 48,800 40,900 $279,899 $354,872 $493,362 $615,472 $639,628",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "The Township chose the five towns; its deck says why. Columns follow the town order Belleville, Bloomfield, Nutley, West Orange, Montclair; the deck's school-aid and municipal-aid columns come after these.",
+   "page": "",
+   "what": "The Township's own five-town comparison (2025 bills): Belleville $11,635; Bloomfield $12,381; Nutley $13,316; West Orange $16,168; Montclair $22,489."
+  },
+  "FT05b": {
+   "id": "FT05b",
+   "table": "family-ties.csv",
+   "quote": "he consolidated both stores to what is now known as Petracco and Sons",
+   "url": "https://www.nutleynj.org/commissioner-alphonse-petracco",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Alphonse Petracco (Public Safety) · Petracco & Sons (business)",
+   "note": "The bio does not say who owns the business now.",
+   "page": "",
+   "what": "The bio says he built the store now known as Petracco and Sons."
+  },
+  "RF40": {
+   "id": "RF40",
+   "table": "resident-facts.csv",
+   "quote": "the Employee Handbook contains a Nepotism and Conflicts of Interest Policy, which establishes specific procedures and provisions governing and/or prohibiting the hiring, promotion, or transfer of employees where an immediate relative would be a part of the decision-making process and/or have supervisory authority over the subordinate employee",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/758.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "nepotism",
+   "note": "From a 2024 resolution on police hiring. The Handbook was last updated January 2020, per the same resolution. It is not among the files collected.",
+   "page": "",
+   "what": "The Township's Employee Handbook has a Nepotism and Conflicts of Interest Policy covering hiring, promotion and transfer."
+  },
+  "CT01b": {
+   "id": "CT01b",
+   "table": "family-ties.csv",
+   "quote": "No, sir. Not to my knowledge.",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11017.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "then-Mayor Mauro G. Tucci",
+   "note": "",
+   "page": "",
+   "what": "Asked whether the vendor was related to anyone, the then-Mayor answered that he was not, to his knowledge."
+  },
+  "RF08": {
+   "id": "RF08",
+   "table": "resident-facts.csv",
+   "quote": "Your assessed home value ÷ 100 × the municipal tax rate = your municipal tax.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "How the municipal tax is computed."
+  },
+  "RF36": {
+   "id": "RF36",
+   "table": "resident-facts.csv",
+   "quote": "the original statement shall be filed with the municipal clerk in the municipality in which the local government officer serves",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "",
+   "page": "",
+   "what": "The original statement is filed with the clerk of the municipality the officer serves."
+  },
+  "RF04": {
+   "id": "RF04",
+   "table": "resident-facts.csv",
+   "quote": "School District $7,234 +$411",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "Set by the Board of Education, per the deck.",
+   "page": "",
+   "what": "Average 2026 bill, school part."
+  },
+  "RF24": {
+   "id": "RF24",
+   "table": "resident-facts.csv",
+   "quote": "We selected towns with median household incomes, average assessed home values, and population sizes in a reasonable range of Nutley's.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "A selection by the Township, not an independent benchmark.",
+   "page": "",
+   "what": "How the Township chose the five towns."
+  },
+  "FT01g": {
+   "id": "FT01g",
+   "table": "family-ties.csv",
+   "quote": "Salvatore Scarpelli Member at Large",
+   "url": "https://nutleypubliclibrary.org/board-of-trustees/",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "Appointing authority and term: analysis/maps/5-family.md F06 and research/staff-roster.csv S0010.",
+   "page": "",
+   "what": "The Library's own page lists Salvatore Scarpelli as a trustee (member at large); the Township roster gives the term as 2025 to 2029 and the Mayor appoints trustees."
+  },
+  "RF16": {
+   "id": "RF16",
+   "table": "resident-facts.csv",
+   "quote": "2 Residential 8,212 $4,063,185,500.00 81.62%",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "taxable property",
+   "note": "Total taxable parcels 8,856.",
+   "page": "",
+   "what": "Taxable residential parcels in the 2026 user-friendly budget: 8,212, which carry 81.62% of assessed value."
+  },
+  "RF56": {
+   "id": "RF56",
+   "table": "resident-facts.csv",
+   "quote": "Contribution By Candidate or Committee",
+   "url": "https://www.njelecefilesearch.com/",
+   "grade": "A",
+   "date": "",
+   "who": "records",
+   "note": "Also 'Expense By Candidate or Committee' on the same page.",
+   "page": "",
+   "what": "The State's campaign-finance search lets anyone look up a committee's contributions and expenses."
+  },
+  "FT01i": {
+   "id": "FT01i",
+   "table": "family-ties.csv",
+   "quote": "Seconded by: Commissioner Joseph P. Scarpelli No. 372-24 … Salvatore Scarpelli Emergency Operations Center/ Deputy Alert and Warning Coordinator",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "The resolution is a list of about two dozen role holders, introduced by Commissioner Petracco. The minutes of that meeting are not among the files collected, so his vote is not shown. The State definition of 'immediate family' (spouse or dependent child in the same household) may not reach an adult son who lives elsewhere.",
+   "page": "",
+   "what": "Res. 372-24 (Dec 17, 2024) appointed the Emergency Management Council for 2025 to 2027 and lists Salvatore Scarpelli as Emergency Operations Center / Deputy Alert and Warning Coordinator; the resolution shows Commissioner Scarpelli as the seconder."
+  },
+  "FT02c": {
+   "id": "FT02c",
+   "table": "family-ties.csv",
+   "quote": "introduced Mr. Gerard Tucci as the representative for the owners",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
+   "note": "",
+   "page": "",
+   "what": "A Planning Board attorney introduced Gerard Tucci as the owners' representative at the Aug 27, 2025 hearing on the property."
+  },
+  "RF02": {
+   "id": "RF02",
+   "table": "resident-facts.csv",
+   "quote": "Municipal $4,676 +$324",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "Average 2026 bill, municipal part."
+  },
+  "RF31": {
+   "id": "RF31",
+   "table": "resident-facts.csv",
+   "quote": "the maximum bid threshold has been increased from $44,000 to $53,000",
+   "url": "https://nj.gov/dca/dlgs/lfns/2025/2025-08.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "bidding",
+   "note": "",
+   "page": "",
+   "what": "The State notice: the threshold rose from $44,000 to $53,000 for towns with a Qualified Purchasing Agent."
+  },
+  "RF35": {
+   "id": "RF35",
+   "table": "resident-facts.csv",
+   "quote": "All financial disclosure statements filed shall be public records.",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "",
+   "page": "",
+   "what": "The statements are public records and the original is filed with the municipal clerk."
+  },
+  "RF22": {
+   "id": "RF22",
+   "table": "resident-facts.csv",
+   "quote": "Belleville and Bloomfield have lower tax bills than Nutley. West Orange and Montclair have higher bills.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "",
+   "page": "",
+   "what": "The Township says two peer towns have lower bills and two have higher."
+  },
+  "RF53": {
+   "id": "RF53",
+   "table": "resident-facts.csv",
+   "quote": "Copies of agenda material may be downloaded from our website at www.nutleynj.org",
+   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "meetings",
+   "note": "",
+   "page": "",
+   "what": "Agenda material can be downloaded from the Township website and inquiries go to the Municipal Clerk."
+  },
+  "RF10": {
+   "id": "RF10",
+   "table": "resident-facts.csv",
+   "quote": "Service Area Share Avg/Yr Police, Fire, EMS & Courts 53.5% $2,502",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "The deck says all people costs (salary, health, pension) are included in each service area.",
+   "page": "",
+   "what": "Where the average $4,676 municipal tax goes: Police, Fire, EMS and Courts."
+  },
+  "FT01f": {
+   "id": "FT01f",
+   "table": "family-ties.csv",
+   "quote": "efficient operation of public works systems and programs such as water, sewers, streets and highways",
+   "url": "https://www.nutleynj.org/dpw",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works)",
+   "note": "So the job the Music Boosters page describes sits in the department the Commissioner directs. Whether he took part in the decision to give it is not in the files collected.",
+   "page": "",
+   "what": "The Department of Public Works page says the department runs the water system."
+  },
+  "RF05": {
+   "id": "RF05",
+   "table": "resident-facts.csv",
+   "quote": "County $1,960 $1",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "Set by Essex County, per the deck.",
+   "page": "",
+   "what": "Average 2026 bill, county part."
+  },
+  "RF03": {
+   "id": "RF03",
+   "table": "resident-facts.csv",
+   "quote": "Library $203 +$20",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "Average 2026 bill, library part."
+  },
+  "RF11": {
+   "id": "RF11",
+   "table": "resident-facts.csv",
+   "quote": "Parks, Bldgs & Recreation 8.7% $407 Reserve (Uncoll. Taxes)* 7.3% $341 Parks, Bldgs & Recreation 407 Reserve (Uncollected Taxes)* 341 Administrative Services 327 Admin Services 7.0% $327 Roads & Streetlighting 281 Roads & Streetlighting 6.0% $281 Garbage & Recycling 210 Garbage & Recycling 4.5% $210 Debt Service 182 Debt Service 3.9% $182 Insurance 168 Insurance, other than Med. 3.6% $168 Health & Veterans 150 Health & Veterans 3.2% $150 Planning & Zoning 1.3% $61",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "The twelfth line is capital improvements and municipal and school water and sewer use, 1.0%, $47; the total is 100%, $4,676.",
+   "page": "",
+   "what": "Where the average municipal tax goes: the other ten areas, in the deck's order."
+  },
+  "FT03d": {
+   "id": "FT03d",
+   "table": "family-ties.csv",
+   "quote": "Regional authority — rate not set by Nutley",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property)",
+   "note": "No Township vote chooses the Commission as a supplier; the charge is a formula bill. This is why the page treats the tie as background only.",
+   "page": "",
+   "what": "The Township's 2026 budget deck says the sewer charge is a regional authority's rate, not set by Nutley."
+  },
+  "RF17": {
+   "id": "RF17",
+   "table": "resident-facts.csv",
+   "quote": "$4,978,370,100.00",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "taxable property",
+   "note": "",
+   "page": "",
+   "what": "Total taxable valuation used for 2026 rates."
+  },
+  "RF23": {
+   "id": "RF23",
+   "table": "resident-facts.csv",
+   "quote": "Nutley receives $402 in school aid per resident — Belleville receives $1,788, Bloomfield $970 and West Orange $668. … $1,788 $970 $402 $668 $242",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "Order: Belleville, Bloomfield, Nutley, West Orange, Montclair.",
+   "page": "",
+   "what": "School aid per resident: Nutley receives much less than Belleville or Bloomfield, which the deck says explains part of the gap."
+  },
+  "RF14": {
+   "id": "RF14",
+   "table": "resident-facts.csv",
+   "quote": "posting a document is not the same as explaining it",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "how the Township describes itself",
+   "note": "In the deck's message from Commissioner Thomas J. Evans.",
+   "page": "",
+   "what": "The Commissioner of Revenue and Finance's budget message sets a standard for the Township's own documents."
+  },
+  "FT05c": {
+   "id": "FT05c",
+   "table": "family-ties.csv",
+   "quote": "",
+   "url": "",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Alphonse Petracco (Public Safety) · Petracco & Sons Deli",
+   "note": "Four payments, 2024 to 2026, ELEC filings: research/elec-expenses-nutley.csv X00186, X00205, X00262, X00276. The filings do not say whether the Commissioner owns the business, and no filing rule is claimed to be broken.",
+   "page": "",
+   "what": "His campaign committee paid 'PETRACCO & SONS DELI' $4,739."
+  },
+  "FT01d": {
+   "id": "FT01d",
+   "table": "family-ties.csv",
+   "quote": "serves as the Assistant Water Operator for the Township",
+   "url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
+   "grade": "B",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "A self-description. No Township document in the files collected names an Assistant Water Operator.",
+   "page": "",
+   "what": "The same Music Boosters biography says he holds a water-distribution license and serves as the Township's Assistant Water Operator."
+  },
+  "FT01h": {
+   "id": "FT01h",
+   "table": "family-ties.csv",
+   "quote": "His grandfather, Peter Scarpelli, Sr., was a respected community activist and his father, Peter C. Scarpelli, a former Mayor of Nutley, had over 39 years of service on the Nutley Board of Commissioners.",
+   "url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Peter C. Scarpelli (father); Peter Scarpelli, Sr. (grandfather)",
+   "note": "Context: a family with three generations in town affairs, by its own account.",
+   "page": "",
+   "what": "The Commissioner's bio says his father was a former Mayor with over 39 years on the Board of Commissioners and his grandfather was a community activist."
+  },
+  "RF41": {
+   "id": "RF41",
+   "table": "resident-facts.csv",
+   "quote": "“immediate relative” to include a “spouse or significant other, child, parent, stepchild, sibling, grandparents, daughter-in-law, son-in-law, grandchildren, niece, nephew, uncle, aunt, or any person related by blood or marriage”",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/758.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "nepotism",
+   "note": "",
+   "page": "",
+   "what": "The Township's policy defines 'immediate relative' far more widely than the State form."
+  },
+  "FT01k": {
+   "id": "FT01k",
+   "table": "family-ties.csv",
+   "quote": "The Library Board of Trustees consists of five citizens appointed by the Mayor for four –year terms … Salvatore Scarpelli Trustee 1/1/2025 to 12/31/2029",
+   "url": "https://www.nutleynj.org/library-board-of-trustees",
+   "grade": "A",
+   "date": "",
+   "who": "Mayor John V. Kelly III (Public Affairs and Health) · Salvatore Scarpelli",
+   "note": "Commissioner Scarpelli is not the appointing authority here; Mayor Kelly is.",
+   "page": "",
+   "what": "The Township's Library Board page says the Mayor appoints the trustees and lists Salvatore Scarpelli for 1/1/2025 to 12/31/2029."
   }
  },
  "network": {
@@ -4151,6 +5755,15 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
     "desc": "Regional sewer authority; Nutley's utility pays its annual charge."
    },
    {
+    "id": "TTUCCIJR",
+    "name": "Thomas Tucci Jr.",
+    "short": "Thomas Tucci Jr.",
+    "type": "person",
+    "tier": "3a",
+    "role": "regional official",
+    "desc": "PVSC chairman (elected chair 2015; re-elected May 2024). Brother of Comm. Mauro Tucci."
+   },
+   {
     "id": "ESSEX",
     "name": "Essex County",
     "short": "Essex County",
@@ -4302,6 +5915,15 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
     "tier": "3b",
     "role": "property",
     "desc": "Block 7400, Lots 1 and 13."
+   },
+   {
+    "id": "SSCARPELLI",
+    "name": "Salvatore Scarpelli",
+    "short": "Salvatore Scarpelli",
+    "type": "person",
+    "tier": "2",
+    "role": "board member and Township employee",
+    "desc": "Library Board trustee (2025-2029) and Senior Computer Service Technician in the Township IT office; his Music Boosters biography also says he is the Township's Assistant Water Operator and the Commissioner's son."
    }
   ],
   "links": [
@@ -5512,6 +7134,43 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
     "quote": "The subject property includes two, two story buildings attached with a one story corridor, which were used as a day care facility for the former Hoffman-La Roche campus."
    },
    {
+    "id": "R01",
+    "s": "TTUCCIJR",
+    "t": "PVSC",
+    "type": "chairs",
+    "label": "chairman 2015–May 2025 (former)",
+    "detail": "Elected PVSC chairman Nov 2015 (Observer); PVSC agenda of Apr 17, 2025 lists him as Chairman; from the May 6, 2025 reorganization Brendan Murphy is Chairman (May 15, 2025 agenda), and he is no longer listed as a commissioner by June 12, 2025.",
+    "amount": "",
+    "date": "2015-11/2025-05-06",
+    "authority": "",
+    "url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20250515.pdf",
+    "grade": "A",
+    "layers": [
+     4
+    ],
+    "note": "",
+    "quote": "BRENDAN MURPHY Chairman GREGORY A. TRAMONTOZZI Executive Director LUIS A. QUINTANA Vice Chairman ALBERT LUKIN Clerk ELIZABETH CALABRESE JOHN J. COSGROVE C. LAWRENCE CRUMP JAMES P. DORAN JOSEPH F. ISOLA HECTOR C. LORA THOMAS TUCCI, JR. Commissioners"
+   },
+   {
+    "id": "R02",
+    "s": "TTUCCIJR",
+    "t": "TUCCI",
+    "type": "related_to",
+    "label": "brother",
+    "detail": "The Observer (2015): 'brother of Nutley Township Councilman Dr. Mauro Tucci'.",
+    "amount": "",
+    "date": "",
+    "authority": "",
+    "url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/",
+    "grade": "C",
+    "layers": [
+     4,
+     5
+    ],
+    "note": "",
+    "quote": "Tucci Jr., brother of Nutley Township Councilman Dr. Mauro Tucci, was appointed to the PVSC board in 2014."
+   },
+   {
     "id": "R03",
     "s": "TUCCI",
     "t": "JIF",
@@ -5711,6 +7370,96 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
     "quote": "Introduced by: Commissioner Mauro G. Tucci Date: March 3, 2026 ... No. 43-26 WHEREAS, the Township of Nutley received sealed bids for surplus equipment no longer in use by the Township on February 24, 2026"
    },
    {
+    "id": "F04",
+    "s": "SSCARPELLI",
+    "t": "SCARPELLI",
+    "type": "related_to",
+    "label": "son",
+    "detail": "Comm. Scarpelli's official bio lists three children, one of them Salvatore (A). The Nutley Music Boosters' biography of Salvatore Scarpelli states he 'is the son of Commissioner Dr. Joseph Scarpelli and Suzanne Scarpelli' (B).",
+    "amount": "",
+    "date": "",
+    "authority": "",
+    "url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
+    "grade": "B",
+    "layers": [
+     5
+    ],
+    "note": "Two statements agree: the Commissioner's own bio names a son Salvatore, and an organization's biography of Salvatore says he is the Commissioner's son. No Township record states it.",
+    "quote": "Salvatore is the son of Commissioner Dr. Joseph Scarpelli and Suzanne Scarpelli."
+   },
+   {
+    "id": "F05",
+    "s": "CTO",
+    "t": "SSCARPELLI",
+    "type": "supervises",
+    "label": "IT office employs (Sr. Computer Service Technician)",
+    "detail": "IT directory: Salvatore Scarpelli, Senior Computer Service Technician, in the office headed by CTO Jason Kirk.",
+    "amount": "",
+    "date": "",
+    "authority": "",
+    "url": "https://www.nutleynj.org/departments/oit/office-of-information-technology-contact-information",
+    "grade": "A",
+    "layers": [
+     5
+    ],
+    "note": "",
+    "quote": "Jason M. Kirk Chief Technology Officer (973) 284-4951 x2113 ... Salvatore Scarpelli Senior Computer Service Technician A+ Certified"
+   },
+   {
+    "id": "F06",
+    "s": "KELLY",
+    "t": "SSCARPELLI",
+    "type": "appoints",
+    "label": "Library trustee 2025-2029",
+    "detail": "Library roster: Salvatore Scarpelli, Trustee 1/1/2025-12/31/2029 (library trustees are mayoral appointments).",
+    "amount": "",
+    "date": "2025-01-01",
+    "authority": "",
+    "url": "https://www.nutleynj.org/library-board-of-trustees",
+    "grade": "A",
+    "layers": [
+     5
+    ],
+    "note": "",
+    "quote": "The Library Board of Trustees consists of five citizens appointed by the Mayor for four –year terms ... Salvatore Scarpelli Trustee 1/1/2025 to 12/31/2029"
+   },
+   {
+    "id": "F11",
+    "s": "SSCARPELLI",
+    "t": "PW",
+    "type": "serves",
+    "label": "Assistant Water Operator (his own bio)",
+    "detail": "The Music Boosters biography says he 'serves as the Assistant Water Operator for the Township'. The water system is run by the Department of Public Works, which Comm. Scarpelli directs. No Township document in the files names an Assistant Water Operator.",
+    "amount": "",
+    "date": "",
+    "authority": "",
+    "url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
+    "grade": "B",
+    "layers": [
+     5
+    ],
+    "note": "A self-description; not confirmed by a Township record.",
+    "quote": "serves as the Assistant Water Operator for the Township"
+   },
+   {
+    "id": "F12",
+    "s": "BOC",
+    "t": "SSCARPELLI",
+    "type": "appoints",
+    "label": "Res. 372-24: Emergency Management Council 2025-2027",
+    "detail": "Res. 372-24 (Dec 17, 2024; introduced by Comm. Petracco, seconded by Comm. Scarpelli) appoints the Emergency Management Council and lists Salvatore Scarpelli as Emergency Operations Center / Deputy Alert and Warning Coordinator. The minutes of that meeting are not among the files collected, so the vote is not shown.",
+    "amount": "",
+    "date": "2024-12-17",
+    "authority": "Res. 372-24",
+    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf",
+    "grade": "A",
+    "layers": [
+     5
+    ],
+    "note": "The resolution is a list of about two dozen role holders.",
+    "quote": "Seconded by: Commissioner Joseph P. Scarpelli No. 372-24 ... Salvatore Scarpelli Emergency Operations Center/ Deputy Alert and Warning Coordinator"
+   },
+   {
     "id": "G35",
     "s": "ATTY",
     "t": "BRUNOFERRARO",
@@ -5760,8 +7509,6 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
   "excluded": [
    "BERRYJR",
    "GILL",
-   "SSCARPELLI",
-   "TTUCCIJR",
    "YEVANS"
   ]
  }
@@ -6136,10 +7883,94 @@ function renderCases() {
       h("p", { class: "note" }, "Tap a dot or a row for the record behind it."),
       h("details", { class: "tv" }, h("summary", null, "Show the timeline as tables"), h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Date", "Amount", "To", "Donor, as filed", "Record"].map((t, i) => h("th", { class: i === 1 ? "n" : "" }, t)))), h("tbody", null, gt))),
         h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Resolution", "Adopted", "By", "Ceiling", "Term", "Gifts, 12 months before", "Gifts in term"].map((t, i) => h("th", { class: i > 4 || i === 3 ? "n" : "" }, t)))), h("tbody", null, at)))));
-    if (card) art.append(pvCard(card, c));
+    if (card) art.append(plainLine(card), pvCard(card, c));
     else art.append(h("p", { class: "note" }, "Not one of the 19 cards: every award here is at or under $15,000, below the $17,500 line the 2023 rule uses, so the rule does not apply by its terms. It is shown because the firm appears on both lists."));
     root.append(art);
   });
+}
+
+/* ---------- plain-language layer: start here, tax bill, family, what you can do, words ---------- */
+const evs = (refs) => (refs || []).map((r) => [evBtn(r), " "]);
+function renderStart() {
+  const P = D.plain.start;
+  $("#h-start").textContent = P.title;
+  const q = P.quote;
+  $("#start-body").append(
+    h("ol", { class: "start-list" }, P.items.map((i) => h("li", null, h("b", null, i.k + ". "), i.t, " ", evs(i.refs)))),
+    h("blockquote", { class: "q start-q" }, "“…" + q.t + ".”", h("div", { class: "small" }, "— " + q.who + " ", evs(q.refs)), h("p", { class: "small", style: "margin:6px 0 0" }, q.after)));
+}
+function renderGuide() {
+  const g = D.plain.timeline_guide;
+  $("#tl-guide-h").textContent = g.title;
+  $("#tl-guide-list").append(...g.steps.map((s) => h("li", null, s)));
+}
+function barRows(rows, max) {
+  return h("div", { class: "bars cmp" }, rows.map((r) => h(r.on ? "button" : "div", { class: "bar-row" + (r.on ? " click" : ""), type: r.on ? "button" : null, on: r.on ? { click: r.on } : null },
+    h("span", null, r.label), h("div", { class: "track" }, h("div", { class: "fill" + (r.hot ? " hot" : ""), style: "width:" + (100 * r.value / max) + "%" })), h("span", { class: "val" }, r.text))));
+}
+function renderBill() {
+  const B = D.household, host = $("#bill-body");
+  $("#bill-lede").textContent = "The Township’s own 2026 budget presentation builds its examples on an average assessed home of " + f0(B.assessed) + ". The combined 2026 rate is $" + B.rate.toFixed(3) + " for every $100 of assessed value.";
+  const col = { school: ["var(--seg-dark)", "var(--on-seg-dark)"], muni: ["var(--blue)", "var(--on-blue)"], county: ["var(--seg-mid)", "var(--ink)"], library: ["var(--aqua)", "var(--ink)"] };
+  const bar = h("div", { class: "per100", role: "img", "aria-label": "The average 2026 bill of " + f0(B.total) + ": " + B.parts.map((p) => f0(p.amount) + " " + p.label).join("; ") },
+    B.parts.map((p) => h("div", { class: "seg", style: "flex:" + p.amount + " 1 0;background:" + col[p.id][0] + ";color:" + col[p.id][1] }, 100 * p.amount / B.total > 8 ? f0(p.amount) : "")));
+  const key = h("div", { class: "key" }, B.parts.map((p) => h("div", null, h("span", { class: "sw", style: "background:" + col[p.id][0] }),
+    h("span", { style: "min-width:0" }, h("b", null, f0(p.amount) + " "), p.label + " · " + p.who + " · up " + f0(p.change) + " from 2025 ", evBtn(p.ref)))));
+  host.append(h("h3", null, "The average home’s 2026 bill: " + f0(B.total)), bar, key,
+    h("p", { class: "small", style: "margin-top:10px" }, "Up " + f0(B.total_change) + " from 2025, about $" + B.per_month_change + " a month. The Township has no say over the school, county and library parts: its own deck says each is “set independently.” ", evBtn("RF06"), " ", evBtn("RF09"), " ", grades([["A", "Township budget presentation"]])));
+  // where the town's part goes
+  const top = B.muni_lines[0].dollars;
+  host.append(h("h3", { style: "margin-top:30px" }, "Where the town’s " + f0(B.muni_total) + " goes"),
+    h("p", { class: "small" }, "The deck says all people costs (salary, health, pension) are included in each area. ", evBtn("RF10"), " ", evBtn("RF11")),
+    barRows(B.muni_lines.map((l, i) => ({ label: l.label, value: l.dollars, hot: i === 0, text: f0(l.dollars) + " · " + l.pct.toFixed(1) + "%" })), top));
+  // rule of thumb with a small calculator
+  const out = h("output", { "aria-live": "polite" });
+  const inp = h("input", { type: "text", inputmode: "numeric", value: "1,000,000", "aria-label": "A dollar amount raised in property tax" });
+  const show = () => { const v = parseFloat(inp.value.replace(/[^0-9.]/g, "")) || 0; out.textContent = "If the town raised " + f0(v) + " in property tax in one year, the average home would pay about " + f0(v * B.per_million / 1e6) + " of it that year."; };
+  inp.addEventListener("input", show);
+  const chip = (t, v) => h("button", { class: "btn chipf", type: "button", "aria-pressed": "false", on: { click: () => { inp.value = v.toLocaleString("en-US"); show(); } } }, t);
+  host.append(h("div", { class: "callout rot" }, h("b", null, "A rule of thumb you can try"),
+    h("p", { style: "margin:0 0 8px" }, "Every $1 million the town raises in property tax adds about $" + Math.round(B.per_million) + " a year to the average home’s bill. ", grades([["C", "My arithmetic from the deck"]])),
+    h("div", { class: "calc" }, h("label", null, "Try an amount: ", inp), out),
+    h("div", { class: "xp-bar", style: "margin:8px 0 0" }, chip("$87,000 · the new “government relations” renewal", 87000), chip("$359,000 · total paid to that firm since 2022, over several years", 359000), chip("$3,147,989 · this year’s increase in the town levy (the deck says the bill rose $324)", 3147989)),
+    h("p", { class: "small", style: "margin:8px 0 0" }, "How: the average assessed value (" + f0(B.assessed) + ") divided by the town’s total taxable value (" + compactB(B.valuation) + "), times $1 million. The State requires a cushion for unpaid taxes, so the true figure is a little higher. ", evBtn("RF17"))));
+  show();
+  // the Township's own five-town comparison
+  const mx = Math.max(...B.peers.map((p) => p.bill));
+  host.append(h("h3", { style: "margin-top:30px" }, "How the bill compares with four nearby towns"),
+    h("p", { class: "small" }, "This is the Township’s own table of 2025 average bills. The Township chose the four towns, and says Belleville and Bloomfield are lower while West Orange and Montclair are higher. Bills depend on home values and State aid as well as on how a town spends. Tap a row. ", evBtn(B.peer_ref), " ", grades([["A", "Township budget presentation"]])),
+    barRows(B.peers.map((p) => ({ label: p.name, value: p.bill, hot: p.name === "Nutley", text: f0(p.bill), on: () => showDrawer(p.name, [kv([["Average 2025 tax bill", f0(p.bill)], ["Average assessed home", f0(p.home)], ["Median household income", f0(p.income)], ["Population", p.pop.toLocaleString("en-US")], ["School aid per resident", f0(p.aid)]]),
+      h("p", { class: "small" }, "From the Township’s 2026 budget presentation, which says it chose towns with similar incomes, home values and populations, and that Nutley gets less school aid per resident than Belleville or Bloomfield."), h("p", null, evBtn("RF20"), " ", evBtn("RF23"), " ", evBtn("RF24"))]) })), mx));
+}
+const compactB = (v) => "$" + (v / 1e9).toFixed(2) + " billion";
+function famBlock(b) {
+  return h("details", { class: "fam-block", id: "fam-" + b.id, open: innerWidth >= 760 },
+    h("summary", null, h("h3", null, b.title), h("span", { class: "tag" }, b.dept), h("span", { class: "small muted" }, b.facts.length + (b.facts.length === 1 ? " record" : " records"))),
+    h("ul", { class: "facts" }, b.facts.map((f) => h("li", null, gradeChip(f.grade), h("span", null, f.text + " ", evs(f.refs))))),
+    h("p", { class: "ns" }, h("b", null, "Not shown: "), b.not_shown), h("p", { class: "st" }, h("b", null, "What would settle it: "), b.settle));
+}
+function renderFamily() {
+  const Fm = D.family, host = $("#family-body"), d = Fm.definitions;
+  $("#family-lede").textContent = Fm.lede;
+  host.append(h("div", { class: "fam-def" }, h("h3", null, d.title),
+    h("div", { class: "two-col" },
+      h("div", { class: "panel" }, h("div", { class: "lab" }, d.state.label), h("p", { style: "margin:0 0 6px" }, d.state.text), evs(d.state.refs)),
+      h("div", { class: "panel" }, h("div", { class: "lab" }, d.town.label), h("p", { style: "margin:0 0 6px" }, d.town.text), evs(d.town.refs))),
+    h("p", { style: "margin-top:12px" }, d.so_what),
+    h("div", { class: "mynote2" }, h("b", null, d.example_title), h("p", { style: "margin:4px 0 6px" }, d.example), evs(d.example_refs))));
+  host.append(h("div", { class: "fam-blocks" }, Fm.blocks.map(famBlock)));
+  host.append(h("div", { class: "panel fam-others" }, h("h3", null, Fm.others.title), h("p", null, Fm.others.text), h("p", null, Fm.others.more), h("p", { class: "small", style: "margin:0" }, Fm.others.checked)));
+}
+function renderAct() {
+  const A = D.plain.actions, host = $("#act-body");
+  $("#h-act").textContent = A.title; $("#act-lede").textContent = A.intro;
+  host.append(h("ol", { class: "steps" }, A.steps.map((s) => h("li", null, h("b", null, s.k), h("p", null, s.t, " ", evs(s.refs))))),
+    h("div", { class: "panel qs" }, h("h3", null, A.questions_title), h("p", { class: "small" }, A.questions_note), h("ul", null, A.questions.map((q) => h("li", null, q)))));
+}
+function renderWords() {
+  const G = D.plain.glossary;
+  $("#h-words").textContent = G.title;
+  $("#words-body").append(...G.terms.flatMap((t) => [h("dt", null, t.t), h("dd", null, t.d, " ", evs(t.refs))]));
 }
 
 /* ---------- cards ---------- */
@@ -6150,6 +7981,9 @@ function side(s, card, c) {
   if (s.gifts && c) el.append(h("div", { class: "rows" }, c.gifts.map((g) => h("button", { class: "gift", type: "button", on: { click: () => openGift(g, c) } }, h("b", null, fd(g.date) + " · " + f0(g.amount)), h("br"), g.donor + " → Commissioner " + g.to))));
   if (s.caption) el.append(h("p", { class: "cap" }, s.caption));
   return el;
+}
+function plainLine(card) {
+  return h("div", { class: "plainline" }, h("p", { class: "pl" }, card.plain), card.sowhat ? h("p", { class: "sw" }, h("b", null, "Why it matters: "), card.sowhat) : null);
 }
 function pvCard(card, c) {
   const root = h("div", { class: "pv", id: c ? "pv-" + card.id : null }, h("h4", null, card.headline), h("div", { class: "two" }, side(card.left, card, c), side(card.right, card, c)));
@@ -6183,8 +8017,8 @@ function renderCards() {
     const list = h("div", { class: "cardlist" });
     D.cards.cards.filter((c) => c.kind === k.id).forEach((c) => {
       const cs = c.case ? D.cases.find((z) => z.id === c.case) : null;
-      list.append(h("details", { class: "ci", id: "card-" + c.id }, h("summary", null, h("span", { class: "id" }, c.id), h("span", { class: "hd" }, c.headline), h("span", { class: "sc" }, c.scale || "")),
-        c.kind === "paper" ? h("div", { class: "body" }, pvCard(c, cs), cs ? h("p", { class: "small" }, h("a", { href: "#case-" + cs.id }, "See the timeline for this case")) : null) : plainCard(c)));
+      list.append(h("details", { class: "ci", id: "card-" + c.id }, h("summary", null, h("span", { class: "id" }, c.id), h("span", { class: "hd" }, c.plain || c.headline), h("span", { class: "sc" }, c.sowhat || c.scale || "")),
+        c.kind === "paper" ? h("div", { class: "body" }, pvCard(c, cs), cs ? h("p", { class: "small" }, h("a", { href: "#case-" + cs.id }, "See the timeline for this case")) : null) : h("div", null, h("p", { class: "exact" }, h("b", null, "In exact terms: "), c.headline), plainCard(c))));
     });
     host.append(h("div", { class: "kind" }, h("h3", null, k.title), h("p", null, k.blurb), list));
   });
@@ -6200,10 +8034,10 @@ function openFromHash() {
 /* ---------- explorer ---------- */
 const TIER = { "1": "Township government", "2": "Boards, committees and the school board", "3a": "State, county and regional bodies", "3b": "Firms, owners and deals" };
 const SHAPE = (type) => (type === "person" || type === "role" ? "circle" : (type === "company" || type === "organization" || type === "agency" || type === "government") ? "square" : "diamond");
-const xs = { view: innerWidth < 760 ? "list" : "graph", layers: new Set([1, 2, 3, 4, 5, 6]), grades: new Set(["A", "C"]), q: "", sel: null };
+const xs = { view: innerWidth < 760 ? "list" : "graph", layers: new Set([1, 2, 3, 4, 5, 6]), grades: new Set(["A", "B", "C"]), q: "", sel: null };
 function renderExplorer() {
   const N = D.network, host = $("#explorer"), byId = Object.fromEntries(N.nodes.map((n) => [n.id, n]));
-  $("#explore-lede").textContent = N.nodes.length + " offices, boards, people and firms, and the " + N.links.length + " links between them that a document records. A solid line is documented (A); a dashed line is my inference (C). A few people were left out of this draft for privacy. Pick a name for its links and sources.";
+  $("#explore-lede").textContent = N.nodes.length + " offices, boards, people and firms, and the " + N.links.length + " links between them that a document records. A solid line is documented (A or B); a dashed line is my inference (C). A few people were left out of this draft for privacy. Pick a name for its links and sources.";
   host.replaceChildren();
   const bar = h("div", { class: "xp-bar" });
   bar.append(h("button", { class: "btn", type: "button", "aria-pressed": String(xs.view === "graph"), on: { click: () => { xs.view = "graph"; renderExplorer(); } } }, "Graph"),
@@ -6213,7 +8047,7 @@ function renderExplorer() {
   const chips = h("div", { class: "xp-bar", role: "group", "aria-label": "Show these kinds of links" });
   const SHORT = { 1: "Governance", 2: "Money", 3: "Property", 4: "Regional", 5: "Family ties", 6: "Pay-to-play" };
   Object.entries(N.layers).forEach(([k, t]) => chips.append(h("button", { class: "btn chipf", type: "button", title: t, "aria-pressed": String(xs.layers.has(+k)), on: { click: () => { xs.layers.has(+k) ? xs.layers.delete(+k) : xs.layers.add(+k); renderExplorer(); } } }, SHORT[k] || t)));
-  ["A", "C"].forEach((g) => chips.append(h("button", { class: "btn chipf", type: "button", "aria-pressed": String(xs.grades.has(g)), on: { click: () => { xs.grades.has(g) ? xs.grades.delete(g) : xs.grades.add(g); renderExplorer(); } } }, "Grade " + g)));
+  ["A", "B", "C"].forEach((g) => chips.append(h("button", { class: "btn chipf", type: "button", "aria-pressed": String(xs.grades.has(g)), on: { click: () => { xs.grades.has(g) ? xs.grades.delete(g) : xs.grades.add(g); renderExplorer(); } } }, "Grade " + g)));
   host.append(chips);
   const vis = N.links.filter((l) => xs.grades.has(l.grade) && l.layers.some((x) => xs.layers.has(x)));
   const q = xs.q.trim().toLowerCase();
@@ -6344,7 +8178,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph") renderExplorer(); }
 
 try {
-  renderTiles(); renderSchematic(); renderMoney(); renderCases(); renderCards(); renderNothing(); renderExplorer(); setupTheme(); setupNav();
+  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderCards(); renderNothing(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
   renderCharts();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
   addEventListener("hashchange", openFromHash);

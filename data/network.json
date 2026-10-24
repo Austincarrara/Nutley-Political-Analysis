@@ -519,7 +519,7 @@
    "type": "person",
    "tier": "2",
    "public_role": "board member and Township employee",
-   "description": "Library Board trustee (2025-2029) and Senior Computer Service Technician in the Township IT office.",
+   "description": "Library Board trustee (2025-2029) and Senior Computer Service Technician in the Township IT office; his Music Boosters biography also says he is the Township's Assistant Water Operator and the Commissioner's son.",
    "records": "25"
   },
   {
@@ -1854,14 +1854,14 @@
    "target": "SCARPELLI",
    "rel_type": "related_to",
    "label": "son",
-   "detail": "Comm. Scarpelli's official bio lists three children: Salvatore, Arielle and Gianna. The Nutley Music Boosters' bio of Salvatore Scarpelli (which says he works in the Township Office of Information Technology and is a library trustee) states he 'is the son of Commissioner Dr. Joseph Scarpelli'. The DPW employee the files call his son is not among the children listed.",
+   "detail": "Comm. Scarpelli's official bio lists three children, one of them Salvatore (A). The Nutley Music Boosters' biography of Salvatore Scarpelli states he 'is the son of Commissioner Dr. Joseph Scarpelli and Suzanne Scarpelli' (B).",
    "amount": "",
    "date": "",
    "authority": "",
    "records": "25",
    "evidence_url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
-   "grade": "C",
-   "note": ""
+   "grade": "B",
+   "note": "Two statements agree: the Commissioner's own bio names a son Salvatore, and an organization's biography of Salvatore says he is the Commissioner's son. No Township record states it."
   },
   {
    "rel_id": "F05",
@@ -1894,6 +1894,38 @@
    "evidence_url": "https://www.nutleynj.org/library-board-of-trustees",
    "grade": "A",
    "note": ""
+  },
+  {
+   "rel_id": "F11",
+   "layers": "5",
+   "source": "SSCARPELLI",
+   "target": "PW",
+   "rel_type": "serves",
+   "label": "Assistant Water Operator (his own bio)",
+   "detail": "The Music Boosters biography says he 'serves as the Assistant Water Operator for the Township'. The water system is run by the Department of Public Works, which Comm. Scarpelli directs. No Township document in the files names an Assistant Water Operator.",
+   "amount": "",
+   "date": "",
+   "authority": "",
+   "records": "",
+   "evidence_url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
+   "grade": "B",
+   "note": "A self-description; not confirmed by a Township record."
+  },
+  {
+   "rel_id": "F12",
+   "layers": "5",
+   "source": "BOC",
+   "target": "SSCARPELLI",
+   "rel_type": "appoints",
+   "label": "Res. 372-24: Emergency Management Council 2025-2027",
+   "detail": "Res. 372-24 (Dec 17, 2024; introduced by Comm. Petracco, seconded by Comm. Scarpelli) appoints the Emergency Management Council and lists Salvatore Scarpelli as Emergency Operations Center / Deputy Alert and Warning Coordinator. The minutes of that meeting are not among the files collected, so the vote is not shown.",
+   "amount": "",
+   "date": "2024-12-17",
+   "authority": "Res. 372-24",
+   "records": "",
+   "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf",
+   "grade": "A",
+   "note": "The resolution is a list of about two dozen role holders."
   },
   {
    "rel_id": "F07",

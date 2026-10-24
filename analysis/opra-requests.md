@@ -91,3 +91,19 @@ Background and dates are in `analysis/campaign-finance.md` section 4 and `resear
 1. Delgen Press ($103,452 paid, 2021 to 2026): the purchase orders, the quotes obtained, and any determination that the year's purchases are or are not one contract; who selects the printer for each department.
 2. Sign Explosion ($18,022 since April 2024) and The New Fun Services ($33,065 since September 2024): the quotes or other basis for choosing each vendor, by purchase order.
 3. Nutley Jr. Raider Booster Club (82 payments, $173,348, all Parks and Public Property): the agreement, resolution or fee schedule behind the payments, and what they buy.
+
+## I. Family ties, nepotism policy and recusals
+
+Added October 24, 2026. The State disclosure form counts only a spouse or dependent child in the same household; the Township's own policy lists many more relatives. These records show how a family tie is reviewed. Ask only for records, and for the policy and determinations, not for anyone's family tree.
+
+1. The Township Employee Handbook in force since January 2020, including its Nepotism and Conflicts of Interest Policy, and every amendment (Resolution of August 6, 2024 recites that the Handbook contains this policy and defines "immediate relative"). Any written determination, waiver, certification or recusal made under the policy since January 1, 2021, with the names of employees redacted if the custodian requires it.
+2. The Financial Disclosure Statements filed with the Municipal Clerk for 2021 to 2025 by the five commissioners, the Township Attorney, the Planning Board and Zoning Board members and attorneys, and the Library trustees (N.J.S.A. 40A:9-22.6 makes them public records), and any Municipal Ethics Board records if one exists.
+3. Any written conflict-of-interest, recusal or ethics advice given to a commissioner about a matter involving a relative, since January 1, 2021. (Commissioner Tucci said on September 16, 2025 that he recused himself from votes on the 777 Bloomfield Avenue building.)
+4. The roll-call tally sheets and approved minutes for the Board meeting of December 17, 2024 (Resolution 372-24, the Emergency Management Council appointments), showing how each commissioner voted.
+5. For the Senior Computer Service Technician position and the Assistant Water Operator designation: the job posting, the appointing resolution or personnel action and its date, and the title of the official who made the decision.
+6. The Zoning Board of Adjustment attorney appointment records for the years in which the Commissioner's late wife served as counsel.
+
+## J. How the Township chooses its bid limit
+
+1. The resolution that appointed the Township's Qualified Purchasing Agent and any resolution that set the Township's bid and quotation thresholds under N.J.S.A. 40A:11-3, including any change after the State's July 1, 2025 adjustment (Local Finance Notice 2025-08: $17,500 without a Qualified Purchasing Agent, up to $53,000 with one).
+2. The list of the Township's active contracts above $17,500 that were awarded without public bidding since July 1, 2025, with the exemption relied on.

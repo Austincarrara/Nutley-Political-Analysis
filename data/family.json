@@ -1,0 +1,73 @@
+{
+  "_about": "Wording for the 'Family and personal ties' section of the draft page. Every statement cites rows of research/family-ties.csv (FT.., CT..), research/vendor-owners.csv (O..), research/key-statements.csv (S..) or research/vote-log.csv (V..); build_graph.py fails if a cited ID does not resolve. Numbers about same-surname pairs come from scripts/family_leads.py. Rank-and-file employees are shown by job title only.",
+  "lede": "Nutley is a small town, and a shared last name often does mean a shared family. A last name is still not proof, and this page does not use it as proof. Below is every family tie that a document records, how solid each record is, and what the public cannot see.",
+  "definitions": {
+    "title": "What counts as “family”?",
+    "state": {"label": "State ethics law and the yearly disclosure form", "text": "“Immediate family” means a spouse or a dependent child who lives in the same household.", "refs": ["RF32"]},
+    "town": {"label": "The Township’s own nepotism policy", "text": "“Immediate relative” includes a spouse or significant other, child, parent, stepchild, sibling, grandparents, in-laws, grandchildren, niece, nephew, uncle, aunt, “or any person related by blood or marriage.” It governs hiring, promotion and transfer where a relative takes part in the decision or supervises the employee.", "refs": ["RF41", "RF40"]},
+    "so_what": "So the State disclosure form will not show a commissioner’s adult son, brother or parent. The Township’s policy reaches them, but the policy sits in an Employee Handbook that is not among the files collected. A resident cannot see from the filings whether a family tie was reviewed.",
+    "example_title": "How the question has been answered in public",
+    "example": "In April 2022 a resident asked the then-Mayor whether appointing a Township vendor to the Zoning Board was nepotism. He answered that the man was a vendor through public bid and “not related to anyone in my department.” Asked if the man was related to anyone, he said: “No, sir. Not to my knowledge.”",
+    "example_refs": ["CT01a", "CT01b"]
+  },
+  "blocks": [
+    {
+      "id": "scarpelli", "title": "Commissioner Scarpelli", "dept": "Public Works",
+      "facts": [
+        {"grade": "B", "text": "The Commissioner’s official biography lists three children, one named Salvatore. The Nutley Music Boosters’ biography of Salvatore Scarpelli says he is the Commissioner’s son.", "refs": ["FT01a", "FT01b"]},
+        {"grade": "A", "text": "The Township’s IT directory lists Salvatore Scarpelli as Senior Computer Service Technician. That is a Township job.", "refs": ["FT01c"]},
+        {"grade": "A", "text": "The Library’s page lists him as a trustee for 2025 to 2029. The Township’s page says the Mayor appoints library trustees. Mayor Kelly made that appointment; the Commissioner did not.", "refs": ["FT01g", "FT01k"]},
+        {"grade": "B", "text": "His own biography also says he serves as the Township’s Assistant Water Operator. The water system is run by the Public Works department that his father directs. No Township document in the files collected names an Assistant Water Operator.", "refs": ["FT01d", "FT01e", "FT01f"]},
+        {"grade": "A", "text": "Resolution 372-24 (December 17, 2024) lists him as an Emergency Operations Center coordinator for 2025 to 2027. The resolution shows his father seconded it. The minutes of that meeting are not among the files collected, so the vote is not shown.", "refs": ["FT01i"]},
+        {"grade": "C", "text": "The bill lists show 14 small payments, $2,184 in all, to a payee named Salvatore Scarpelli between 2021 and 2026. This is a name match only, and the lists do not say what the payments were for.", "refs": ["FT01j"]},
+        {"grade": "A", "text": "The Commissioner’s biography says his father was a Mayor with over 39 years on the Board and his grandfather was a community activist.", "refs": ["FT01h"]}
+      ],
+      "not_shown": "The Commissioner’s only recorded abstention (May 17, 2022) was on his own election as Mayor. No recorded abstention or recusal concerns his son. How the IT and water-operator jobs were filled is not in the files.",
+      "settle": "The hiring and appointment files, any review under the Township’s nepotism policy, the Commissioner’s Financial Disclosure Statement, and the December 17, 2024 minutes with the roll call."
+    },
+    {
+      "id": "tucci", "title": "Commissioner Tucci", "dept": "Parks and Public Property",
+      "facts": [
+        {"grade": "A", "text": "At the September 16, 2025 meeting the Commissioner said he has “a brother who is part of an investment group” that bought the 777 Bloomfield Avenue property. He also said he “recused myself from every vote that had anything to do with any of that building.”", "refs": ["FT02a", "FT02b"]},
+        {"grade": "A", "text": "Planning Board minutes (August 27, 2025) name Gerard Tucci as the owners’ representative and as one of four named owners of four of the six condominium units. The Township agreed to buy the property for $9.8 million and paid $9.03 million to 777 Nutley, LLC in 2025.", "refs": ["FT02c", "O003"]},
+        {"grade": "A", "text": "The minutes record the Commissioner seconding and voting Aye on three bill lists that carried $3.18 million of those payments. See card P5.", "refs": ["V007", "V009", "V014"]},
+        {"grade": "A", "text": "In March 2026, Resolution 43-26 sold a surplus 2020 Can-Am vehicle to Gerard Tucci on a $200 bid. It appears in the Commissioner’s own agenda section. The notice does not say whether anyone else bid.", "refs": ["FT02d"]},
+        {"grade": "B", "text": "A 2021 obituary for their father lists his children, including Tom, Mauro and Gerard Tucci.", "refs": ["O009"]},
+        {"grade": "B", "text": "Thomas Tucci Jr. chaired the Passaic Valley Sewerage Commission from 2015 to 2025, according to The Observer (2015) and the Commission’s agendas. The Observer calls him the Commissioner’s brother. Nutley budgets about $5 million a year for the Commission’s sewer charge, and the Township’s budget says that rate is not set by Nutley. By April 2026 the chair was someone else.", "refs": ["FT03a", "FT03b", "FT03c", "FT03d"]}
+      ],
+      "not_shown": "Whether anyone else bid on the Can-Am vehicle. Which votes he skipped, beyond his own statement.",
+      "settle": "The bid file for Resolution 43-26, the Clerk’s tally sheets for the three bill lists, any ethics advice he received, and his Financial Disclosure Statement."
+    },
+    {
+      "id": "evans", "title": "Deputy Mayor Evans", "dept": "Revenue and Finance",
+      "facts": [
+        {"grade": "A", "text": "The Commissioner’s official biography says his late wife, Yolanda Perrotta Evans, was an attorney who served as counsel to the Zoning Board of Adjustment.", "refs": ["FT04a"]}
+      ],
+      "not_shown": "The biography gives no dates and does not say who appointed her. I found no relative of the Commissioner in a current Township role, vendor or deal.",
+      "settle": "The Board of Adjustment’s attorney appointments for the years she served."
+    },
+    {
+      "id": "petracco", "title": "Commissioner Petracco", "dept": "Public Safety",
+      "facts": [
+        {"grade": "A", "text": "The Commissioner’s official biography says he is married with three sons and that he built the store now called Petracco and Sons.", "refs": ["FT05a", "FT05b"]},
+        {"grade": "A", "text": "His campaign committee paid “Petracco & Sons Deli” $4,739 in four payments from 2024 to 2026 (fundraising food, a senior luncheon, catering donations). The State filings do not say who owns the business now.", "refs": ["FT05c"]}
+      ],
+      "not_shown": "The Township’s bill lists show no payment to a business with that name.",
+      "settle": "His Financial Disclosure Statement (business interests over 10%) and the State business registry."
+    },
+    {
+      "id": "kelly", "title": "Mayor Kelly", "dept": "Public Affairs and Health",
+      "facts": [
+        {"grade": "A", "text": "The Mayor appoints the Library trustees. He appointed Commissioner Scarpelli’s son to the Library Board for 2025 to 2029.", "refs": ["FT01k", "FT01g"]}
+      ],
+      "not_shown": "I found no family tie between the Mayor and a Township role, vendor or deal. That is not proof there is none, because the State form asks only about a spouse or dependent child.",
+      "settle": "The Mayor’s Financial Disclosure Statement."
+    }
+  ],
+  "others": {
+    "title": "Other pairs of public roles with the same last name",
+    "text": "Across the {people} people on the Township roster and the vendor-principal list, {shared} last names are shared by two or more people. In {pairs} of those, two or more people hold roles that can be named. {documented} are ties that a document records (the Scarpelli and Tucci families above, and one pair at grade C in research/family-ties.csv). The other {leads} are shared names and nothing more: the list, with each person’s role, is in research/family-leads.csv, graded D. This page does not treat them as relatives. A shared name in a town this size may mean kinship, or may not.",
+    "more": "{one_only} more last names pair one person in a named role with rank-and-file staff. Those are counted and not listed.",
+    "checked": "I also searched the roster, the vendor lists, the payees and the Board’s documents for the last names of the documented relatives (the Tucci siblings’ married names, the Commissioner’s late wife’s maiden name) and found no public role or vendor."
+  }
+}

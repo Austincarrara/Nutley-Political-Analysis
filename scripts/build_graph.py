@@ -7,6 +7,10 @@ numbers, the money split, the five committees, the featured cases with their gif
 their verified quotations, and the tie network) and a short report of counts and checks. Every number on the page comes from
 the tables; the curated files hold wording and the choice of rows only. Exits 1 if a check fails.
 
+Also reads research/resident-facts.csv (the tax bill and rules, from the Township's 2026 budget documents and State texts), research/family-ties.csv with
+data/family.json (documented family ties) and data/plain.json (start-here panel, glossary, what-you-can-do). The household figures are cross-checked here: the four
+parts of the average bill add to the total, the eleven municipal-tax lines add to the municipal tax, and assessed value x rate reproduces the total.
+
 Checks: every evidence ID a card cites resolves to a verified row; every card's text avoids the words the page does not use
 about named parties; the case payments add up to the vendor ledger; the gifts-before/inside counts recomputed here agree with
 research/elec-award-windows.csv; the money split adds up to the ledger total.
@@ -105,6 +109,12 @@ def load_evidence():
         ev[i] = dict(id=i, table="salary-ordinances.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date=r["adopted"], who="Ordinance " + r["ordinance_id"],
                      note=f"Adopted {r['adopted']}; effective {r['effective_from']}" + (f" through {r['effective_through']}" if r["effective_through"] else "") +
                           f"; {r['months_after_effective_date']} months after the effective date.", page="")
+    for r in rows("family-ties.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="family-ties.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=r["grade"], date="",
+                                who=" · ".join(x for x in (r["official"], r["relative"]) if x), note=r["note"], page="", what=r["claim"])
+    for r in rows("resident-facts.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="resident-facts.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
     return ev
 
 
@@ -369,11 +379,139 @@ def summary_bundle(money, comm, cases):
     return tiles, facts
 
 
+# ---------------------------------------------------------------- household numbers (the tax bill, from the Township's own 2026 budget documents)
+MUNI_LABELS = {"Parks": "Parks, buildings and recreation", "Reserve": "Cushion for unpaid taxes (State-required)", "Admin": "Administration", "Roads": "Roads and streetlights",
+               "Garbage": "Garbage and recycling", "Debt": "Debt payments", "Insurance": "Insurance (other than health)", "Health": "Health and veterans",
+               "Planning": "Planning and zoning", "Capital/water": "Capital projects; town and school water use"}
+
+
+def household_bundle(used):
+    F = {r["fact_id"]: r for r in rows("resident-facts.csv")}
+
+    def pair(fid):
+        m = re.match(r"\s*(\d+)\s*\(up (\d+)\)", F[fid]["value"])
+        check(m, f"{fid}: value {F[fid]['value']!r} is not 'amount (up change)'")
+        used.add(fid)
+        return (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+
+    assessed = int(F["RF01"]["value"]); used.add("RF01")
+    school, muni, county, library = pair("RF04"), pair("RF02"), pair("RF05"), pair("RF03")
+    total, total_chg = pair("RF06")
+    parts = [dict(id="school", label="Schools", who="set by the Board of Education", amount=school[0], change=school[1], ref="RF04"),
+             dict(id="muni", label="Town (the five commissioners)", who="set by the Board of Commissioners", amount=muni[0], change=muni[1], ref="RF02"),
+             dict(id="county", label="Essex County", who="set by the county", amount=county[0], change=county[1], ref="RF05"),
+             dict(id="library", label="Library", who="set by a State formula", amount=library[0], change=library[1], ref="RF03")]
+    check(sum(p["amount"] for p in parts) == total, "the four parts of the average bill do not add to the total")
+    check(sum(p["change"] for p in parts) == total_chg, "the four changes do not add to the total change")
+    rate = float(F["RF07"]["value"]); used.add("RF07")
+    check(abs(assessed / 100 * rate - total) < 5, f"assessed value x rate = {assessed / 100 * rate:.0f}, deck total is {total}")
+    # where the average municipal tax goes
+    m1 = re.match(r"([\d.]+)% / (\d+)", F["RF10"]["value"])
+    lines = [dict(label="Police, fire, EMS and courts", pct=float(m1.group(1)), dollars=int(m1.group(2)), ref="RF10")]
+    for lab, pc, dl in re.findall(r"([A-Za-z/]+) ([\d.]+)% (\d+)", F["RF11"]["value"]):
+        check(lab in MUNI_LABELS, f"unknown municipal-tax line {lab}")
+        lines.append(dict(label=MUNI_LABELS.get(lab, lab), pct=float(pc), dollars=int(dl), ref="RF11"))
+    used.update(["RF10", "RF11"])
+    check(sum(l["dollars"] for l in lines) == muni[0], f"municipal lines add to {sum(l['dollars'] for l in lines)}, not {muni[0]}")
+    check(abs(sum(l["pct"] for l in lines) - 100) < 0.35, "municipal percentages do not add to 100")
+    check(len(lines) == 11, "expected eleven municipal-tax lines")
+    valuation = float(F["RF17"]["value"]); used.add("RF17")
+    per_million = assessed / valuation * 1e6
+    check(95 < per_million < 105, f"per-million rule of thumb is {per_million:.1f}")
+    # the Township's own five-town comparison
+    q = F["RF20"]["quote"]
+    nums = re.findall(r"\$?[\d,]+", q.split("Home Value", 1)[1])
+    nums = [int(n.replace("$", "").replace(",", "")) for n in nums]
+    check(len(nums) == 20, f"peer table has {len(nums)} numbers, expected 20")
+    names = ["Belleville", "Bloomfield", "Nutley", "West Orange", "Montclair"]
+    aid = [int(x) for x in F["RF23"]["value"].split(";")]
+    peers = [dict(name=n, bill=nums[i], income=nums[5 + i], pop=nums[10 + i], home=nums[15 + i], aid=aid[i]) for i, n in enumerate(names)]
+    check(peers[2]["bill"] == 13316 and peers[2]["home"] == 493362, "Nutley row of the peer table does not match the 2025 post")
+    used.update(["RF20", "RF21", "RF22", "RF23", "RF24"])
+    parcels = re.match(r"(\d+); ([\d.]+)%", F["RF16"]["value"]); used.add("RF16")
+    return dict(year=2026, assessed=assessed, valuation=valuation, rate=rate, parts=parts, total=total, total_change=total_chg, per_month_change=round(total_chg / 12),
+                muni_lines=lines, muni_total=muni[0], per_million=round(per_million, 1), residential_parcels=int(parcels.group(1)), residential_share=float(parcels.group(2)),
+                peers=peers, peer_ref="RF20", refs=dict(rate="RF07", formula="RF08", levies="RF09", deck="RF14", bid="RF30", users="RF15"))
+
+
+# ---------------------------------------------------------------- family section
+def family_bundle(ev, used):
+    spec = json.load(open(path("data", "family.json"), encoding="utf-8"))
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from family_leads import scan  # noqa: E402
+    _, s = scan()
+    nums = dict(people=s["people"], shared=s["shared_surnames"], pairs=s["nameable_pairs"], documented=s["documented"], leads=s["leads"], one_only=s["one_nameable_only"])
+
+    def res(refs, where):
+        out = []
+        for r in refs:
+            if check(r in ev, f"family section {where}: evidence ID {r} not found"):
+                used.add(r); out.append(r)
+        return out
+
+    blocks = []
+    for b in spec["blocks"]:
+        facts = [dict(grade=f["grade"], text=f["text"], refs=res(f["refs"], b["id"])) for f in b["facts"]]
+        for f in facts:
+            check(not BANNED.search(f["text"]), f"family block {b['id']} uses a banned word")
+            check(f["grade"] in "ABCD", f"family block {b['id']}: bad grade")
+            lowest = max("ABCD".index(ev[r]["grade"]) for r in f["refs"]) if f["refs"] else 0
+            check("ABCD".index(f["grade"]) >= lowest, f"family block {b['id']}: stated grade {f['grade']} is stronger than its weakest source")
+        blocks.append(dict(id=b["id"], title=b["title"], dept=b["dept"], facts=facts, not_shown=b["not_shown"], settle=b["settle"]))
+        for k in ("not_shown", "settle"):
+            check(not BANNED.search(b[k]), f"family block {b['id']} {k} uses a banned word")
+    d = spec["definitions"]
+    defs = dict(title=d["title"], state=dict(d["state"], refs=res(d["state"]["refs"], "definitions")), town=dict(d["town"], refs=res(d["town"]["refs"], "definitions")),
+                so_what=d["so_what"], example_title=d["example_title"], example=d["example"], example_refs=res(d["example_refs"], "definitions"))
+    o = spec["others"]
+    others = dict(title=o["title"], text=o["text"].format_map(nums), more=o["more"].format_map(nums), checked=o["checked"], counts=nums, lead_surnames_n=len(s["lead_surnames"]))
+    for t in (spec["lede"], defs["so_what"], defs["example"], others["text"], others["more"], others["checked"]):
+        check(not BANNED.search(t), "family section text uses a banned word")
+    return dict(lede=spec["lede"], definitions=defs, blocks=blocks, others=others)
+
+
+# ---------------------------------------------------------------- plain-language layer
+def plain_bundle(ev, used, nums):
+    spec = json.load(open(path("data", "plain.json"), encoding="utf-8"))
+
+    def res(refs, where):
+        out = []
+        for r in refs:
+            if check(r in ev, f"plain layer {where}: evidence ID {r} not found"):
+                used.add(r); out.append(r)
+        return out
+
+    def fill(t, where):
+        try:
+            t = t.format_map(nums)
+        except (KeyError, ValueError) as e:
+            check(False, f"plain layer {where}: {e}")
+        check(not BANNED.search(t), f"plain layer {where} uses a banned word")
+        return t
+
+    st = spec["start"]
+    start = dict(title=st["title"], items=[dict(k=i["k"], t=fill(i["t"], "start"), refs=res(i["refs"], "start")) for i in st["items"]],
+                 quote=dict(t=st["quote"]["t"], who=st["quote"]["who"], after=st["quote"]["after"], refs=res(st["quote"]["refs"], "start quote")))
+    tg = spec["timeline_guide"]
+    for s in tg["steps"]:
+        fill(s, "timeline guide")
+    gl = spec["glossary"]
+    glossary = dict(title=gl["title"], terms=[dict(t=x["t"], d=fill(x["d"], "glossary"), refs=res(x["refs"], "glossary " + x["t"])) for x in gl["terms"]])
+    ac = spec["actions"]
+    actions = dict(title=ac["title"], intro=ac["intro"], steps=[dict(k=x["k"], t=fill(x["t"], "actions"), refs=res(x["refs"], "actions " + x["k"])) for x in ac["steps"]],
+                   questions_title=ac["questions_title"], questions_note=ac["questions_note"], questions=[fill(q, "questions") for q in ac["questions"]])
+    return dict(start=start, timeline_guide=tg, glossary=glossary, actions=actions)
+
+
 # ---------------------------------------------------------------- network
-EXCLUDE_ENTITIES = {"BERRYJR", "YEVANS", "SSCARPELLI", "TTUCCIJR", "GILL"}  # rank-and-file or deceased relatives, a county candidate, and a same-surname employee: not drawn
+EXCLUDE_ENTITIES = {"BERRYJR", "YEVANS", "GILL"}  # a rank-and-file employee, a deceased relative, and a county candidate: not drawn. People with a documented board seat or public office elsewhere are drawn.
 EXCLUDE_TYPES = {"endorses"}
 LAYER_TITLES = {1: "Governance and appointments", 2: "Money flows", 3: "Property and redevelopment", 4: "Regional, county and State links",
                 5: "Family ties where an official’s decision touched a relative", 6: "Pay-to-play rules and no-bid contracts"}
+
+
+COMMISSIONER_SURNAMES = {"kelly", "evans", "petracco", "scarpelli", "tucci"}
+COMMISSIONER_IDS = {"KELLY", "EVANS", "PETRACCO", "SCARPELLI", "TUCCI"}
 
 
 def short_name(e):
@@ -387,6 +525,8 @@ def short_name(e):
             role = name.split(",", 1)[1].strip()
             return role if len(role) <= 26 else role[:25].rstrip() + "…"
         toks = [t for t in re.sub(r"^(Mayor|Deputy Mayor|Comm\.|Commissioner|Dr\.|Mr\.|Ms\.)\s+", "", name).split() if t.strip(".").lower() not in ("jr", "sr", "ii", "iii")]
+        if toks and toks[-1].lower() in COMMISSIONER_SURNAMES and e["entity_id"] not in COMMISSIONER_IDS:
+            return " ".join(name.split())  # a relative or namesake: full name, so it is never mistaken for the commissioner
         return toks[-1] if toks else name
     s = re.sub(r"^Dept\. of ", "", name.replace("Department", "Dept."))
     return s if len(s) <= 28 else s[:27].rstrip() + "…"
@@ -420,8 +560,16 @@ def main():
     cases = case_bundle(ev)
     cards, evidence = cards_bundle(ev, cases)
     tiles, facts = summary_bundle(money, comm, cases)
-    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-24"), summary=tiles, money=money, committees=comm,
-                  cases=cases, cards=cards, evidence=evidence, network=network_bundle())
+    used = set()
+    household = household_bundle(used)
+    family = family_bundle(ev, used)
+    nums = dict(assessed=usd(household["assessed"]), bill_total=usd(household["total"]), bill_muni=usd(household["muni_total"]),
+                muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
+                sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
+    plain = plain_bundle(ev, used, nums)
+    evidence.update({i: ev[i] for i in used})
+    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-24"), summary=tiles, plain=plain, household=household,
+                  money=money, committees=comm, cases=cases, cards=cards, family=family, evidence=evidence, network=network_bundle())
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     size = os.path.getsize(a.out)
@@ -435,8 +583,18 @@ def main():
                      ("itemized gifts to them", comm["gifts"]), ("cases", len(cases)), ("gifts in cases (2021 on)", sum(len(c["gifts"]) for c in cases)), ("awards in cases", sum(len(c["awards"]) for c in cases)),
                      ("cards", len(cards["cards"])), ("evidence rows cited", len(evidence)), ("awards over $17,500 with a gift in the prior year or term", facts["nine"]),
                      ("firms behind them (first 12 letters of name)", facts["nine_firms"]), ("suppliers $150,000+ named in no document", facts["unnamed"]),
-                     ("salary ordinances 6+ months late", f"{facts['late']} of {facts['ordinances']}"), ("no-bid share of new awards", f"{facts['nobid']} of {facts['items']}")]:
+                     ("salary ordinances 6+ months late", f"{facts['late']} of {facts['ordinances']}"), ("no-bid share of new awards", f"{facts['nobid']} of {facts['items']}"),
+                     ("family blocks / documented statements", f"{len(family['blocks'])} / {sum(len(b['facts']) for b in family['blocks'])}"),
+                     ("same-surname leads / documented pairs", f"{family['others']['counts']['leads']} / {family['others']['counts']['documented']}"),
+                     ("average-bill lines checked (parts add to total; 11 municipal lines add to the municipal tax)", "yes" if not problems else "see checks"),
+                     ("glossary terms / action steps", f"{len(plain['glossary']['terms'])} / {len(plain['actions']['steps'])}")]:
             f.write(f"| {k} | {v} |\n")
+        from readability import blocks as rd_blocks, stats as rd_stats  # noqa: E402
+        f.write("\n## Reading level of the resident-facing wording (approximate Flesch-Kincaid grade; scripts/readability.py)\n\n| Block | Words | Grade |\n|---|---:|---:|\n")
+        for name, texts in rd_blocks(bundle).items():
+            st = rd_stats(texts)
+            if st:
+                f.write(f"| {name} | {st['words']} | {st['grade']} |\n")
         f.write("\n## Checks\n\n")
         f.write("All checks passed.\n" if not problems else "\n".join(f"- FAILED: {p}" for p in problems) + "\n")
     print(f"wrote {a.out} ({size:,} bytes) and {a.report}")

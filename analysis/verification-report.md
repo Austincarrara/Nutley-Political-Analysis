@@ -22,13 +22,13 @@ The spreadsheet's 1,100 citation cells point to **390 unique URLs**. Each was do
 
 ## 2. Relationships kept in the dataset
 
-**90 relationships** among **61 entities**, each tied to the document that supports it:
+**92 relationships** among **61 entities**, each tied to the document that supports it:
 
 | Grade | Meaning | Count |
 |---|---|---|
-| A | confirmed in an official document | 82 |
-| B | official record exists; specific point not confirmed | 0 |
-| C | press report, or strongly implied by official records | 8 |
+| A | confirmed in an official document | 83 |
+| B | official record exists; specific point not confirmed | 2 |
+| C | press report, or strongly implied by official records | 7 |
 
 Claims that are contradicted or unsupported are **not** mapped. They are listed below.
 

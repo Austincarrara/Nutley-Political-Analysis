@@ -10,6 +10,8 @@
   "cards": [
     {
       "id": "P1", "kind": "paper", "case": "A",
+      "plain": "Town resolutions say a law firm made no reportable campaign gift in the past year. State filings show two gifts under the firm’s name to the commissioner who introduced the contracts.",
+      "sowhat": "State law bars a no-bid contract over $17,500 if the firm gave a reportable gift in the year before, so the sentence matters. The signed form and the firm’s State report would show whether it is accurate.",
       "headline": "The resolutions say the labor-counsel firm made no reportable gift in the past year. ELEC lists two gifts under the firm’s name to the committee of the commissioner who introduced them.",
       "left": {"label": "The paper says", "refs": ["S053"], "caption": "Resolution 294-24, adopted October 15, 2024", "until": "in the previous one year"},
       "right": {"label": "The record shows", "gifts": true, "caption": "ELEC filings, Commissioner Petracco’s committee"},
@@ -24,6 +26,8 @@
     },
     {
       "id": "P2", "kind": "paper", "case": "B",
+      "plain": "Four contracts for an outside law firm say it made no disqualifying gift. State filings show two of its named partners each gave a commissioner’s campaign $1,000 on June 4, 2024.",
+      "sowhat": "Whether a partner’s gift counts as the firm’s depends on the partner’s ownership share, which the public cannot see. Two of the resolutions also cite a local rule that Nutley repealed in January 2024.",
       "headline": "Outside counsel: four awards recite no disqualifying gift. Two of the firm’s named partners each gave a commissioner’s committee $1,000 on June 4, 2024, inside the term of the first award and 182 to 217 days before the other three. Two of the resolutions still cite a local ordinance repealed in January 2024.",
       "left": {"label": "The paper says", "refs": ["S057"], "caption": "Resolution 361-24, adopted December 3, 2024", "until": "disclosure requirements"},
       "right": {"label": "The record shows", "gifts": true, "caption": "ELEC filings, Commissioner Tucci’s committee"},
@@ -38,6 +42,8 @@
     },
     {
       "id": "P3", "kind": "paper", "case": "C",
+      "plain": "A tax-appeals law firm gave $200, and two of its lawyers gave $1,000 each, all during the year of the firm’s Township contract.",
+      "sowhat": "The State rule looks at the year before an award, so what matters is each renewal date and what the firm signed. The signed forms and the Tax Assessor’s value for the contract would settle it.",
       "headline": "Tax-appeals counsel: the firm gave $200 and two of its lawyers gave $1,000 each, all inside the contract year.",
       "left": {"label": "The paper says", "refs": ["S060"], "caption": "Resolution 323-23, adopted December 19, 2023", "until": ""},
       "right": {"label": "The record shows", "gifts": true, "caption": "ELEC filings, Commissioners Petracco and Tucci"},
@@ -52,6 +58,8 @@
     },
     {
       "id": "P4", "kind": "paper", "case": "D",
+      "plain": "An architect and its owner each gave $250, 231 days before a contract was awarded. The resolution names a different company as the one barred from giving.",
+      "sowhat": "A paperwork mix-up is not proof of a problem. It does mean a resident cannot tell from the resolution which firm was checked.",
       "headline": "Architect: the firm and its principal gave $250 each, 231 days before an award whose recital names a different company as the one barred from giving.",
       "left": {"label": "The paper says", "refs": ["S061"], "caption": "Resolution 323-24, adopted November 7, 2024", "until": ""},
       "right": {"label": "The record shows", "gifts": true, "caption": "ELEC filings, Commissioner Tucci’s committee"},
@@ -66,6 +74,8 @@
     },
     {
       "id": "P5", "kind": "paper",
+      "plain": "A commissioner said his brother is part of the group behind a building the Township is buying for $9.8 million, and that he stepped aside from every vote on it. The minutes show him voting Aye on three bill lists that carried $3.18 million of the payments.",
+      "sowhat": "A bill list holds hundreds of payments, so a vote on the whole list can include one he meant to skip. The Clerk’s tally sheets and any ethics advice would show what was intended.",
       "headline": "A commissioner said a brother is part of the investment group behind the building the Township is buying, and that he recused himself from every vote about it. The posted minutes record him seconding and voting Aye, with no exception, on three bill lists that carried $3,180,000 of the payments.",
       "left": {"label": "The paper says", "refs": ["V019"], "caption": "Commissioner Tucci, public comment, September 16, 2025", "until": ""},
       "right": {"label": "The record shows", "votes": ["V007", "V009", "V014"], "caption": "Posted minutes of the bill-list votes, 2025"},
@@ -80,6 +90,8 @@
     },
     {
       "id": "P6", "kind": "paper",
+      "plain": "Three public contract notices do not match the resolutions they report. Two give a different bidding process. One gives a different job and amount.",
+      "sowhat": "The notices are what most residents would see. When one differs from the resolution, only the contract file shows what happened.",
       "headline": "Three of the Clerk’s published notices do not match the resolutions they report: two on the process (the resolution says “non-fair and open”, the notice says “FAIR AND OPEN”) and one on the work and amount.",
       "left": {"label": "The resolution says", "refs": ["S033"], "caption": "Resolution 111-21 (ambulance billing), May 4, 2021", "until": ""},
       "right": {"label": "The Clerk’s notice says", "refs": ["S034"], "caption": "Notice of award for the same resolution", "until": ""},
@@ -94,6 +106,8 @@
     },
     {
       "id": "P7", "kind": "paper",
+      "plain": "Two tables in the Township’s own budget disagree. One line prints $3,588 where the matching active-employee rate is $35,888, which leaves a printed total about $2 million low.",
+      "sowhat": "This may be a typing error. The adopted budget is the document that sets your tax, so the Chief Financial Officer’s worksheets are the way to check.",
       "headline": "The budget’s own tables disagree: a retiree line prints $3,588 where the active rate is $35,888 (the total is about $2.03 million low), and the governing-body health line shows $65,560 where the sheet shows $86,138 (2024) and $103,747 (2025).",
       "left": {"label": "The personnel table says", "refs": ["F029"], "caption": "2024 adopted budget, governing body", "until": ""},
       "right": {"label": "The health-benefits sheet says", "refs": ["F027"], "caption": "2024 adopted budget, sheet UFB-7", "until": ""},
@@ -108,6 +122,8 @@
     },
     {
       "id": "G1", "kind": "gap",
+      "plain": "Fourteen suppliers were paid $150,000 or more since 2021, and no Board agenda, resolution or set of minutes names them.",
+      "sowhat": "Many are probably purchases through State or cooperative contracts, which the Board approves in general terms. A resident still cannot see from the Board’s papers who was paid or why.",
       "headline": "The Board’s documents never name 14 suppliers paid $150,000 or more.",
       "shows": "Together they received $3.87 million from January 2021 to October 2026. None appears in any agenda, resolution, ordinance or set of minutes I could search, and the Clerk’s notices do not name them. Many are probably purchases through cooperative or State contracts, which the Board approves in general terms without naming vendors; the bill lists cannot say which.",
       "scale": "$3.87 million across 14 suppliers. The largest are Advanced Enterprises Recycling ($674,000) and Mobile Techtronics ($523,000).",
@@ -119,6 +135,8 @@
     },
     {
       "id": "G2", "kind": "gap",
+      "plain": "Most pay ordinances are passed long after the pay took effect, and the newest lists ranges, not actual pay.",
+      "sowhat": "From the ordinance alone, a resident cannot tell what a department head earns. Payroll records would show it.",
       "headline": "Salary ordinances come after the year they cover and give ranges, not pay.",
       "shows": "Of 18 salary ordinances in the posted files, 13 were adopted at least six months after their effective date and 5 within a month. Ordinances 3530 and 3532 (November 9, 2023) fixed salaries “effective January 1, 2021 through December 31, 2025”, 34 months after the start. The 2026 ordinance (3620, adopted August 18, 2026) sets ranges: Township Attorney $55,000 to $150,000; Chief Financial Officer $125,000 to $185,000. A resident cannot learn from an ordinance what anyone is paid, or when a raise was authorized.",
       "scale": "13 of 18 ordinances adopted six or more months after their effective date.",
@@ -130,6 +148,8 @@
     },
     {
       "id": "G3", "kind": "gap",
+      "plain": "The Township pays a Nutley firm for “government relations” without bidding: $359,000 so far, and a new $87,000 renewal. No public document says who owns the firm or what it delivers.",
+      "sowhat": "A retainer this size for work no one can see is a fair thing to ask about. The contract and what it requires would show the work.",
       "headline": "A no-bid “government relations” retainer: $359,000 paid since 2022, an $87,000 renewal awarded October 20, 2026, and no document says who owns the firm or what it delivers.",
       "shows": "Since November 2021 the Township has retained a Nutley firm, Thomas Greco Publishing, for “government relations and support primarily related to the ongoing redevelopments” of the former Roche site, each year as a no-bid award (introduced for the whole Board in the minutes I read), with each term split equally across the five commissioners’ departments. The monthly rate rose from $5,000 to $7,000. Mr. Greco, who gives the firm as his employer, gave four $500 gifts to three commissioners’ committees in 2019 and 2020, 20 to 32 months before the first award, and none since.",
       "scale": "$359,000 paid since 2022; renewal up to $87,000 for 2026–27.",
@@ -141,6 +161,8 @@
     },
     {
       "id": "G4", "kind": "gap",
+      "plain": "The Township’s auditors said it had no copy of a signed tax-break agreement, and its records could not total payments by category to check bid limits.",
+      "sowhat": "The auditors found nothing clear-cut in the payments they tested, and the Township promised a quarterly check. The signed agreement is the key document.",
       "headline": "The auditors say the Township had no copy of an executed tax-abatement agreement, and its records could not total payments by category to test bid limits.",
       "shows": "The 2024 audit’s Comments and Recommendations say so in plain words. The opinion on the funds is unmodified, the auditors reviewed disbursements and found nothing clear-cut, and the Township’s response commits to a quarterly abatement reconciliation.",
       "scale": "Two findings in the 2024 audit.",
@@ -152,6 +174,8 @@
     },
     {
       "id": "G5", "kind": "gap",
+      "plain": "One printing company was paid by all five commissioners’ campaigns and is also paid by the Township. No Board paper names it.",
+      "sowhat": "Nothing says this is improper. It shows how the same few local suppliers can serve both campaigns and government. The Township’s purchase records would show how it was chosen.",
       "headline": "The printer all five campaigns used is also a Township supplier that no Board document names.",
       "shows": "Delgen Press was paid $69,578 by the five commissioners’ committees (Petracco $25,967, Kelly $15,582, Evans $14,030, Scarpelli $13,817, Tucci $181) and $103,452 by the Township (180 lines, 2021 to August 2026). No agenda, resolution, ordinance or set of minutes in the 981 Board documents searched names it, and neither do the Clerk’s notices. One printer serving every campaign and the Township is common in a small town; it is also the kind of overlap a quotes file would show.",
       "scale": "$69,578 from the committees; $103,452 from the Township.",
@@ -163,6 +187,8 @@
     },
     {
       "id": "L1", "kind": "lawful",
+      "plain": "About half of new contracts since 2021 (111 of 228) were awarded without bidding, under the professional-services rules.",
+      "sowhat": "The law allows it for work like legal and engineering services. Whether half is high or normal needs a comparison with nearby towns, which has not been done yet.",
       "headline": "About half of new awards (111 of 228) were made without bidding, under the professional-services rules.",
       "shows": "Of 228 new-award agenda items since 2021: 35 by competitive bid, 21 fair and open, 111 no-bid professional services or other (each with a pay-to-play certification), 16 through cooperative contracts, 8 sole-source, 3 emergency, and the rest quotations, utilities, shared services or not stated. By stated dollars the no-bid awards are about 15% of $29.8 million. No-bid professional awards are permitted by State law.",
       "scale": "49% of awards by count; about 15% by dollars.",
@@ -174,6 +200,8 @@
     },
     {
       "id": "L2", "kind": "lawful",
+      "plain": "In 2023 the State changed its campaign-gift rule for contracts. In January 2024 Nutley repealed its own stricter rule. The same commissioner introduced both.",
+      "sowhat": "The State changes voided stricter local rules, so Nutley’s repeal followed the State’s change. Today the State rule is the only one that applies.",
       "headline": "The 2023 State changes loosened the pay-to-play rules, and Nutley repealed its own stricter ordinance.",
       "shows": "Since P.L. 2023, c. 30: a gift to a municipal party committee no longer bars a no-bid award; the line for a “reportable” gift fell from $300 to $200; and the State voided stricter local rules. Nutley’s Ordinance 3403 (introduced by Commissioner Evans in 2018) was repealed by Ordinance 3539 (introduced by Commissioner Evans, adopted January 16, 2024), which the Township said followed the change in State law.",
       "scale": "Both ordinances were introduced by the same commissioner.",
@@ -185,6 +213,8 @@
     },
     {
       "id": "L3", "kind": "lawful",
+      "plain": "Some campaign money is reported only as lump sums of small gifts, with no donor names. For Commissioner Evans’s committee that is 40% of the money.",
+      "sowhat": "Reporting this way is legal. It means that for those gifts a resident cannot check whether a donor also does business with the Township.",
       "headline": "Lump sums hide donors: 40% of one committee’s itemized money arrives as unnamed small-gift totals.",
       "shows": "Commissioner Evans’s committee reports $33,300 of its $82,500 as six lump-sum rows (“contributors giving less than $300”, “check less than $200”); Commissioner Tucci’s reports 12% that way. Those donors cannot be identified from the filings. Reporting this way is lawful.",
       "scale": "$33,300 of $82,500 (Evans); 12% (Tucci).",
@@ -196,6 +226,8 @@
     },
     {
       "id": "L4", "kind": "lawful",
+      "plain": "71 gifts to the commissioners’ campaigns came from people who list the Township as their employer.",
+      "sowhat": "Giving is lawful. The filings do not show whether anyone was asked, so this is a starting point for a question, not an answer.",
       "headline": "71 gifts to the commissioners’ committees came from people who list the Township as their employer.",
       "shows": "$16,280 from 54 donors (Tucci 30 gifts, Petracco 27, Scarpelli 11, Evans 2, Kelly 1). These are the donors’ own statements; I have not tied them to individuals on the staff roster. Giving is lawful, and the filings do not say whether anyone was asked.",
       "scale": "71 gifts, $16,280, 54 donors.",
@@ -207,6 +239,8 @@
     },
     {
       "id": "L5", "kind": "lawful",
+      "plain": "About 80 people, including a sitting commissioner, get Medicare premium refunds from the Township twice a year, about $270,000 a year.",
+      "sowhat": "A section of the Township Code allows it. A resident can ask who qualifies and how eligibility is decided; the Township Attorney’s opinion would show.",
       "headline": "About 80 people, including a sitting commissioner, get Medicare premium refunds twice a year.",
       "shows": "The bill lists show about 80 individuals a year receiving two refunds, each June and December, charged to Parks & Public Property: about $270,000 a year, $1.55 million from 2021 to October 2026 (my totals). The authority is Township Code § 127-32. One payee has the same name as the commissioner who directs that department ($6,550.80 in June and again in December 2021), and he described the benefit in public (S015). Whether a sitting commissioner counts as an “active employee” under the Code is a legal question for the Township Attorney.",
       "scale": "About $270,000 a year.",
@@ -218,6 +252,8 @@
     },
     {
       "id": "L6", "kind": "lawful",
+      "plain": "One trade-association political committee gave a commissioner’s campaign $32,800, about a quarter of the money that campaign reports.",
+      "sowhat": "Large gifts from a group outside Nutley are lawful. I found no Township contract tied to this group.",
       "headline": "One trade-association PAC gave a commissioner’s committee $32,800, about a quarter of that committee’s itemized money.",
       "shows": "The ATU Special Holding Account (Silver Spring, Maryland) gave Commissioner Petracco’s committee $1,000 on October 19, 2023, $15,400 on April 4, 2024 and $16,400 on June 2, 2026. That is 7% of the five committees’ itemized money. I found no Township contract or other tie to it.",
       "scale": "$32,800 of $137,680 (Petracco’s committee).",
@@ -229,6 +265,8 @@
     },
     {
       "id": "R1", "kind": "overlap",
+      "plain": "The Township’s engineer works for its largest engineering firm. Its forester and purchasing agent are hired through their own companies. The school board’s lawyer is a law firm the Township also pays $1.75 million.",
+      "sowhat": "Nothing here is shown to be improper. It means the same people or firms sit on both sides of some decisions. Conflict waivers and engagement letters show how that is handled.",
       "headline": "The Township’s engineer works for its largest engineering vendor; its forester and purchasing agent are bought as contracts from their own firms; the school board’s counsel is also a law firm the Township pays $1.75 million.",
       "shows": "The Municipal Engineer appears in Township and board records as an employee of Pennoni, the Township’s largest engineering vendor ($1.16 million). The staff directory lists a Township Forester and a Qualified Purchasing Agent; the Clerk’s notices show each function is bought from the person’s own firm. Inglesino Taylor ($1.75 million from the Township) is also counsel to the Board of Education, the Township’s tenant at 777 Bloomfield Avenue.",
       "scale": "Pennoni $1.16 million; Inglesino $1.75 million; Shade Tree Department LLC $139,182.",

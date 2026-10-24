@@ -43,6 +43,16 @@ Category labels in `actions.csv` are keyword guesses. Titles and amounts are the
 
 Run order: `parse_actions.py`, `vendor_awards.py`, `award_process.py`, `award_notices.py`, `notice_check.py --merge`, `vendor_ledger.py`, then `procurement_summary.py`, `vendor_summary.py`, `owner_worklist.py`, `vendor_mentions.py` (`--min 150000`). The ELEC tables are built separately, below.
 
+## Family ties and resident facts (added Oct 24, 2026)
+
+| File | What it holds |
+|---|---|
+| `family-ties.csv` | Every documented family tie that touches town government or town business, one claim per row with its grade, source URL and exact words (FT01 Scarpelli, FT02 and FT03 Tucci, FT04 Evans, FT05 Petracco, FT06 and FT07 context, CT01 the then-Mayor's 2022 answer). 28 rows; 26 quotations verified (the other two rows rest on the project's own tables and say so). |
+| `family-leads.csv` | Surnames shared by two or more people in roles the naming policy allows to be named, graded D unless a document ties them. Made by `scripts/family_leads.py`. Rank-and-file staff are counted, never named; the 233 people scanned are the roster plus vendors' named principals. A shared surname is never stated as kinship. |
+| `resident-facts.csv` | The household numbers and rules the page uses, each with its URL and exact words: the 2026 average bill and its four parts, where the municipal tax goes, the Township's five-town comparison, the State bid limits (Local Finance Notice 2025-08), the Local Government Ethics Law's definition of immediate family and its disclosure and complaint provisions, the Township's nepotism policy as quoted in a 2024 resolution, and the meeting, comment and records-request rules. 44 rows, 44 quotations verified. |
+
+`python3 scripts/check_quotes.py research/family-ties.csv --work WORKDIR` and the same for `resident-facts.csv` run the quotation check; `relationships-review.csv` is checked with `--url-col evidence_url` (80 of 90 found; the ten that are not are Planning Board attachment pages whose scanned text does not match, unchanged by this update). `scripts/family_leads.py` regenerates `family-leads.csv`.
+
 ## Campaign finance (added Oct 24, 2026)
 
 Pulled from the Election Law Enforcement Commission's public e-file site (`scripts/elec_pull.py`), cross-matched to the Township's payees and awards (`scripts/elec_crossmatch.py`) and re-checked record by record (`scripts/elec_verify.py`). Analysis: `analysis/campaign-finance.md`; how the data was obtained: `analysis/campaign-finance-request.md`. An ELEC row is a filing (grade A). The step from a donor to a Township supplier is a name or employer match (grade C). Individuals' street addresses are not in the tables. Run order: `elec_pull.py recipients`, `received`, `expenses`, `search`; then `elec_crossmatch.py`; then `elec_verify.py`.

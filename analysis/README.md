@@ -10,10 +10,12 @@
 | [vendors-and-owners.md](vendors-and-owners.md) | Where the supplier money goes by department and vendor, how work was awarded (checked against the Clerk's published contract notices), who owns the businesses (what the record establishes and what it does not). |
 | [campaign-finance.md](campaign-finance.md) | Campaign money: who gives to the five commissioners' committees, where it goes, which donors are also Township suppliers, and how gifts line up with no-bid awards (timelines, not findings). Built from ELEC's public filings (`research/elec-*.csv`). |
 | [areas-of-concern.md](areas-of-concern.md) | Thirteen areas where the record is thin or inconsistent (the 777 purchase, redevelopment deals including Diamond Spring, audit gaps, dual roles, salary ordinances, Medicare refunds, finance turnover, Township and school entanglement, unnamed payees, governing-body pay and benefits, documents that disagree, gifts to the commissioners' committees and no-bid awards), each with grade, what is missing and what to ask. |
-| [opra-requests.md](opra-requests.md) | Ready-to-adapt public records requests that would settle the open questions. |
+| [opra-requests.md](opra-requests.md) | Ready-to-adapt public records requests that would settle the open questions (A to J; I covers family ties and the nepotism policy, J the bid limit). |
 | [verification-report.md](verification-report.md) | How the source links were checked, and the 30 claims that did not hold up. |
 | [campaign-finance-request.md](campaign-finance-request.md) | How the ELEC data was obtained, and the records still to request (Business Entity reports, the Township's certifications). |
 | [connections-map-plan.md](connections-map-plan.md) | Plan for showing residents how Nutley is run, where the money goes and where the records disagree: the views, the 19 ready cards, the data model, writing rules and the checks before publishing. |
+| [family-connections.md](family-connections.md) | The second review of family ties: the ties a record documents (Scarpelli, Tucci, Evans, Petracco), what the State's disclosure form and the Township's nepotism policy cover, four same-surname leads that are not findings, and what could not be checked. |
+| [plain-language-guide.md](plain-language-guide.md) | What was added to the draft page so a reader who does not follow local politics can use it (tax bill in household terms, glossary, timeline guide, what you can do, plain card lines), how it was checked, and what is still open. |
 | [site-plan.md](site-plan.md) | Organization plan for the finished site (home map, filters, detail pages, build pipeline, phases, risks); amended by the connections map plan. |
 | [mapping-plan.md](mapping-plan.md) | The plan this work followed. |
 

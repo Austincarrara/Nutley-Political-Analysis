@@ -1,6 +1,6 @@
 # Connections map plan: how to show residents how Nutley is run, where the money goes and where the records disagree
 
-Status: planning, with a first draft built. A one-file draft of the page (phases 2 and 3 in section 10, plus the money, committee and explorer views) is in `site/`; see `site/README.md`. Everything else below is still plan. Written October 24, 2026. This answers task 13 ("plan the single connections map") and changes `site-plan.md` only where section 9 says so. Row IDs (S, F, V, O, DR) point to the evidence tables in `research/`. Grades: **A** official record, **B** company or press statement, **C** inference, **D** weak.
+Status: planning, with a first draft built. A one-file draft of the page (phases 2 and 3 in section 10, plus the money, committee and explorer views) is in `site/`; see `site/README.md`. Everything else below is still plan, except one addition made later on October 24: a plain-language layer and a family section (a start-here panel, the household tax bill from the Township's own 2026 budget, a glossary, a timeline guide, a what-you-can-do section, plain lines on every card, and a family section built on `research/family-ties.csv`); see `plain-language-guide.md` and `family-connections.md`. Written October 24, 2026. This answers task 13 ("plan the single connections map") and changes `site-plan.md` only where section 9 says so. Row IDs (S, F, V, O, DR) point to the evidence tables in `research/`. Grades: **A** official record, **B** company or press statement, **C** inference, **D** weak.
 
 ## 1. The short version
 

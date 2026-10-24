@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 207,154 bytes.
+Bundle `site/data/site-data.json`: 281,868 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,12 +13,30 @@ Bundle `site/data/site-data.json`: 207,154 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 68 |
+| evidence rows cited | 134 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
 | salary ordinances 6+ months late | 13 of 18 |
 | no-bid share of new awards | 111 of 228 |
+| family blocks / documented statements | 5 / 17 |
+| same-surname leads / documented pairs | 4 / 3 |
+| average-bill lines checked (parts add to total; 11 municipal lines add to the municipal tax) | yes |
+| glossary terms / action steps | 22 / 6 |
+
+## Reading level of the resident-facing wording (approximate Flesch-Kincaid grade; scripts/readability.py)
+
+| Block | Words | Grade |
+|---|---:|---:|
+| Start here (seven points) | 254 | 6.7 |
+| Cards: plain sentence | 497 | 8.0 |
+| Cards: why it matters | 516 | 6.2 |
+| Cards: exact wording (for comparison) | 490 | 10.9 |
+| Glossary definitions | 491 | 6.0 |
+| What you can do | 311 | 7.4 |
+| Timeline guide | 114 | 2.8 |
+| Family: framing | 257 | 7.5 |
+| Family: statements | 539 | 8.7 |
 
 ## Checks
 
