@@ -98,3 +98,19 @@ Still to run:
 - documented kinship
 
 The organization plan for the finished site is `analysis/site-plan.md`.
+
+## Taxes, budgets and audits (added Oct 24, 2026)
+
+Read from the Township's Budget page (adopted budgets 2008 to 2026, audits 2009 to 2025, user-friendly budgets) and described in `analysis/budget-and-tax-history.md`. Dollar figures are as printed; where a text layer is cut off or garbled, the figure was read from the page image and the `read_from` column says so.
+
+| File | What it holds |
+|---|---|
+| `budget-history.csv` | One row per year, 2008 to 2026: the cap sheet line by line (prior-year amount, base, exclusions, new ratables, bank applied, printed maximum, levy on the sheet), the levy actually raised and the library tax, surplus anticipated, and the reserve for uncollected taxes with the rate used. No sheet is posted for 2011 or 2018. |
+| `audit-history.csv` | Audit figures, 2009 to 2025: total levy and its split (school, county, municipal, library), cash collected, assessed valuation, and the Current Fund's January 1 balance, amount used in the budget, amount added and December 31 balance. |
+| `tax-bill-history.csv` | Average-home figures from the user-friendly budgets (calendar 2014, 2015, 2016 and 2021 to 2025): assessment, municipal, library, school and county tax. |
+| `reserve-history.csv` | The reserve for uncollected taxes in the user-friendly budgets: the amount to be raised before it, the rate used, the prior year's actual collection rate, and the reserve at that rate (grade C). |
+| `pilot-history.csv` | Long-term tax-exemption agreements in the user-friendly budgets (2022 to 2025): PILOT billing, assessed value and taxes if billed in full. |
+| `budget-facts.csv` | 42 quoted facts (BF01 to BF71): cap lines, the sewer move, the reserve, the surplus, State aid, PILOTs, and the places where the Township's documents disagree. Same columns as `resident-facts.csv`. |
+
+`python3 -I scripts/check_budget_history.py --work WORKDIR` checks that every figure in the first five tables occurs in the cached text of its source, that the cap arithmetic and the fund-balance roll-forward hold, and that each year's levy equals the next sheet's prior-year amount (0 failures; 18 notes for figures read from page images or from noisy older text layers). `python3 -I scripts/check_quotes.py --work WORKDIR research/budget-facts.csv` checks the quotations (42 of 42). `python3 -I scripts/budget_charts.py` redraws `analysis/charts/`.
+

@@ -107,3 +107,18 @@ Added October 24, 2026. The State disclosure form counts only a spouse or depend
 
 1. The resolution that appointed the Township's Qualified Purchasing Agent and any resolution that set the Township's bid and quotation thresholds under N.J.S.A. 40A:11-3, including any change after the State's July 1, 2025 adjustment (Local Finance Notice 2025-08: $17,500 without a Qualified Purchasing Agent, up to $53,000 with one).
 2. The list of the Township's active contracts above $17,500 that were awarded without public bidding since July 1, 2025, with the exemption relied on.
+
+## K. The levy, the cap, the surplus and the sewer fee
+
+Added October 24, 2026. Background and figures are in `analysis/budget-and-tax-history.md`; fact numbers (BF) are in `research/budget-facts.csv`. These ask for worksheets and workpapers, not explanations.
+
+1. The Chief Financial Officer's levy-cap calculation workpapers for 2024, 2025 and 2026, including the support for the "Assumption of Service/Function" amount of $2,679,858.40 (2024), the unlabeled "Less:" line of $2,982,834.00 in the 2025 calculation, and the exclusions of $3,088,530 (2025) and $3,993,666 (2026) (BF04, BF05, BF07, BF08).
+2. Every schedule, letter or e-mail between the Township and the Division of Local Government Services about the Township's levy-cap bank for 2019 to 2026, and the Township's own record of the bank balance by year and the amount used each year.
+3. The support for the 2021 levy shown in the cap-bank tables of the 2022, 2023 and 2024 budgets ($41,344,648; $414,344,648 in 2024) against the $40,344,648.08 in the 2021 budget, the 2021 audit and the 2022 cap calculation (BF09, BF10).
+4. The workpapers for the 2024 user-friendly budget's "2023 Calendar Year" levy of $43,162,332.94 and its comparison with 2024, and for the 2023 user-friendly budget's prior-year average-home figures ($6,200.72 municipal; $18,970.39 total) (BF11, BF14).
+5. The calculation of the reserve for uncollected taxes for 2022 to 2026, the collection percentage used each year (96.38% to 96.64%), who set it and why, and any correspondence with the Division of Local Government Services about it (BF30 to BF32).
+6. For the 2024, 2025 and 2026 budgets: the introduced budget, each amendment adopted before final adoption, the resolution and roll call for each, and the amount of surplus applied at introduction and at adoption (the 2025 audit says $5,250,000 was in the introduced 2026 budget; the adopted budget has $5,500,000, BF34).
+7. The Township's policy, if any, on the size of the surplus (fund balance) it keeps, and any report to the Board of Commissioners on the year-end balance of $8,905,489.03.
+8. The sewer rate study, consultant report or cost-allocation analysis behind Ordinances 3552, 3553, 3581 and 3606/3607; the utility's 2024 and 2025 billing and collection reports by customer class; the schedule of sewer-related costs removed from the municipal budget in 2024 and 2025; and the average residential sewer bill the Township projected.
+9. For each long-term tax exemption listed in the user-friendly budget (Hackensack Meridian Med School, 100 and 200 Metro Boulevard, the NJ Transit Big Tree Garage, Nutley Episcopal Senior Housing): the executed financial agreement, the annual project statement and audit each owner files, and the Township's PILOT billing and receipt schedule by year.
+

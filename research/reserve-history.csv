@@ -1,0 +1,8 @@
+budget_year,source_url,amount_before_reserve,reserve_amount,pct_used,prior_year_label,prior_year_collected_pct,reserve_at_prior_year_pct_C,difference_C,note
+2016,https://evogov.s3.amazonaws.com/media/20/media/11351.pdf,104307437.00,4085323.13,96.23,2015,98.62,1459584.90,2625738.23,"The adopted 2016 budget lists the reserve as $4,224,953; the user-friendly budget shows $4,085,323.13."
+2017,https://evogov.s3.amazonaws.com/media/20/media/74250.pdf,108698623.73,4305455.42,96.19,2016,98.45,1711354.67,2594100.75,
+2022,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2022%20Adopted%20User%20Friendly%20Budget.pdf,123570457.16,4641000.00,96.38,2021,98.88,1399665.37,3241334.63,
+2023,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2023%20Adopted%20User%20Friendly%20Budget.pdf,124094354.72,4483820.00,96.51,2022,98.41,2004979.41,2478840.59,
+2024,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2024%20Adopted%20User%20Friendly%20Budget.pdf,129228078.30,4573496.40,96.58,2023,98.75,1635798.46,2937697.94,
+2025,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2025%20Adopted%20User%20Friendly%20Budget.pdf,130178871.11,4664966.33,96.54,2024,98.97,1354796.78,3310169.55,
+2026,https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf,137195658.26,4764966.33,96.64,2025,98.77,1708521.41,3056444.92,
