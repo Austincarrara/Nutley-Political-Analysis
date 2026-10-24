@@ -39,7 +39,24 @@ Category labels in `actions.csv` are keyword guesses. Titles and amounts are the
 | `salary-ordinances.csv` | Adoption date against effective date for every salary ordinance in the posted files. |
 | `owner-lookup-worklist.csv` | The 60 largest contracted suppliers, with the award items, the legal name and address in the Clerk's notices where one exists, and the records to request to learn their owners. |
 
-`python3 scripts/check_quotes.py FILE --work WORKDIR` checks that every quotation in an evidence file occurs in the cached source document. All evidence files verify as of this commit (`money-flows.csv` row F014 is a computed total with no quotation). Run order for the award tables: `vendor_awards.py`, `award_process.py`, `award_notices.py`, `notice_check.py --merge`, then `procurement_summary.py`, `vendor_summary.py`, `owner_worklist.py`, `vendor_mentions.py`.
+`python3 scripts/check_quotes.py FILE --work WORKDIR` checks that every quotation in an evidence file occurs in the cached source document. As of Oct 24, 2026: `key-statements.csv` 66 of 66, `money-flows.csv` 53 of 54 (row F014 is a computed total with no quotation), `vendor-owners.csv` 41 of 41, `vote-log.csv` 19 of 19, `salary-ordinances.csv` 18 of 18, `elec-vendor-contributions.csv` 86 of 86 (`--url-col record_link --quote-col record_text`; see below). `dual-roles.csv` holds several URLs and quotations in one row, which the script does not split; each of its 28 quotations was checked against the cached sources of its own row, and all are found.
+
+Run order: `parse_actions.py`, `vendor_awards.py`, `award_process.py`, `award_notices.py`, `notice_check.py --merge`, `vendor_ledger.py`, then `procurement_summary.py`, `vendor_summary.py`, `owner_worklist.py`, `vendor_mentions.py` (`--min 150000`). The ELEC tables are built separately, below.
+
+## Campaign finance (added Oct 24, 2026)
+
+Pulled from the Election Law Enforcement Commission's public e-file site (`scripts/elec_pull.py`), cross-matched to the Township's payees and awards (`scripts/elec_crossmatch.py`) and re-checked record by record (`scripts/elec_verify.py`). Analysis: `analysis/campaign-finance.md`; how the data was obtained: `analysis/campaign-finance-request.md`. An ELEC row is a filing (grade A). The step from a donor to a Township supplier is a name or employer match (grade C). Individuals' street addresses are not in the tables. Run order: `elec_pull.py recipients`, `received`, `expenses`, `search`; then `elec_crossmatch.py`; then `elec_verify.py`.
+
+| File | What it is |
+|---|---|
+| `elec-recipients.csv` | The 129 committees located in Nutley (candidate, school-board, joint-candidate and party) with their ELEC entity IDs |
+| `elec-contributions-nutley.csv` | Their 993 itemized contributions ($493,990, March 2013 to June 2026), with recipient group, donor class, employer class and the ELEC record link |
+| `elec-record-check.csv` | Each of the 993 rows compared with ELEC's own per-record endpoint: 993 of 993 match |
+| `elec-expenses-nutley.csv` | Their 1,130 expenditures ($689,417) with a spending category |
+| `elec-donor-summary.csv`, `elec-top-donors.csv`, `elec-expense-summary.csv`, `elec-expense-payees.csv` | Roll-ups by recipient group and donor class, the largest donors, spending by category, and payees (with the Township's payments to the same name where one matches) |
+| `elec-vendor-contributions.csv` | The 86 rows (85 gifts) from donors whose name, or stated employer, matches a name the Township pays or awards, with the matching rule and strength and the Township's payments around the gift. `record_text` is a one-line rendering of the ELEC record, checked against the snapshot the verifier stores |
+| `elec-award-windows.csv` | For each of 201 no-bid, sole-source or professional-services awards: gifts from matched donors in the 12 months before, the 12 months after and inside the stated term |
+| `elec-name-matches.csv` | Statewide search rows for those donor names (752), to show how large Nutley is in each donor's giving |
 
 ## Review results
 

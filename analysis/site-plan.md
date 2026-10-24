@@ -2,6 +2,8 @@
 
 Status: planning only. Nothing below has been built yet. Written Oct 17, 2026.
 
+**Update, Oct 24, 2026.** `connections-map-plan.md` amends this plan in seven places (its section 9): the home page opens with a 60-second summary and a schematic, with the branches map as step 2; the ELEC data is in hand, so Phase 8 is no longer blocked and its guardrail on gifts and awards is reworded; the deal-page template is reused for the pay-to-play cases; same-name-only ties are dotted and off by default; the site is meant to be public, which requires that plan's pre-publication checks; the legacy explorer is replaced by a rebuilt network; and there are new summary, "What you can do" and optional "Our view" pages. Where the two differ, the newer plan governs.
+
 **At a glance**
 - **One home map, fixed in place:** voters → the Board of Commissioners (the "roof") → five department "pillars" → appointed boards → the separately elected Board of Education → outside bodies → a tray of private parties.
 - **A "Show" control** switches what the map displays: ordinances, resolutions, contracts, payments, appointments, land use, PILOTs, votes and abstentions, or documented ties. A Year control narrows the years. Boxes never move; only counts, bars and a few sourced arrows change.

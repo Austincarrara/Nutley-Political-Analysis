@@ -8,10 +8,13 @@
 | [government-web.html](government-web.html) | A web of every current area of Nutley government: the five departments and what sits in each, the Mayor's portfolio, boards, appointed professionals and outside bodies, with 2026 budget lines. Built by `scripts/build_web.py` from `data/government-web.json`; every quote is matched word for word against its cached source. |
 | [case-777-bloomfield.md](case-777-bloomfield.md) | Case file on the $9.8 million purchase of 777–789 Bloomfield Avenue and 413 Kingsland Street: price, financing, payments, the sellers, and the recorded votes. |
 | [vendors-and-owners.md](vendors-and-owners.md) | Where the supplier money goes by department and vendor, how work was awarded (checked against the Clerk's published contract notices), who owns the businesses (what the record establishes and what it does not). |
-| [areas-of-concern.md](areas-of-concern.md) | Twelve areas where the record is thin or inconsistent (the 777 purchase, redevelopment deals including Diamond Spring, audit gaps, dual roles, salary ordinances, Medicare refunds, finance turnover, Township and school entanglement, unnamed payees, governing-body pay and benefits, documents that disagree), each with grade, what is missing and what to ask. |
+| [campaign-finance.md](campaign-finance.md) | Campaign money: who gives to the five commissioners' committees, where it goes, which donors are also Township suppliers, and how gifts line up with no-bid awards (timelines, not findings). Built from ELEC's public filings (`research/elec-*.csv`). |
+| [areas-of-concern.md](areas-of-concern.md) | Thirteen areas where the record is thin or inconsistent (the 777 purchase, redevelopment deals including Diamond Spring, audit gaps, dual roles, salary ordinances, Medicare refunds, finance turnover, Township and school entanglement, unnamed payees, governing-body pay and benefits, documents that disagree, gifts to the commissioners' committees and no-bid awards), each with grade, what is missing and what to ask. |
 | [opra-requests.md](opra-requests.md) | Ready-to-adapt public records requests that would settle the open questions. |
 | [verification-report.md](verification-report.md) | How the source links were checked, and the 30 claims that did not hold up. |
-| [campaign-finance-request.md](campaign-finance-request.md) | The NJ ELEC exports needed for donation data (ELEC blocks automated access). |
+| [campaign-finance-request.md](campaign-finance-request.md) | How the ELEC data was obtained, and the records still to request (Business Entity reports, the Township's certifications). |
+| [connections-map-plan.md](connections-map-plan.md) | Plan for showing residents how Nutley is run, where the money goes and where the records disagree: the views, the 19 ready cards, the data model, writing rules and the checks before publishing. |
+| [site-plan.md](site-plan.md) | Organization plan for the finished site (home map, filters, detail pages, build pipeline, phases, risks); amended by the connections map plan. |
 | [mapping-plan.md](mapping-plan.md) | The plan this work followed. |
 
 ## Data and scripts
