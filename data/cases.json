@@ -1,0 +1,72 @@
+{
+  "_about": "Curated definitions of the five featured cases. Names and keys select rows from research/elec-vendor-contributions.csv, research/elec-award-windows.csv and research/vendor-ledger.csv; every number on the page comes from those tables, not from this file.",
+  "domain": {"start": "2021-01-01", "end": "2026-12-31"},
+  "threshold": 17500,
+  "cases": [
+    {
+      "id": "A",
+      "card": "P1",
+      "title": "Antonelli, Kantor and Rivera",
+      "role": "Labor counsel for Public Safety",
+      "sponsors": "Every resolution introduced by Commissioner Petracco",
+      "gift_keys": ["ANTONELLI"],
+      "award_keys": ["ANTONELLI"],
+      "ledger_payee": "ANTONELLI KANTOR P C",
+      "statewide_key": "ANTONELLI KANTOR P C",
+      "recital_refs": {"350-22": "S051", "305-23": "S052", "294-24": "S053", "322-25": "S054"},
+      "earlier_note": ""
+    },
+    {
+      "id": "B",
+      "card": "P2",
+      "title": "O’Toole Scrivo",
+      "role": "Outside counsel: employment, tax and the ON3 redevelopment",
+      "sponsors": "Introduced by Commissioner Evans (one by Commissioner Kelly)",
+      "gift_keys": ["SCRIVO"],
+      "award_keys": ["SCRIVO"],
+      "ledger_payee": "O TOOLE SCRIVO",
+      "statewide_key": "",
+      "recital_refs": {"296-23": "S056", "361-24": "S057", "8-25": "S058", "9-25": "S059"},
+      "earlier_note": "Before 2021: Kevin O’Toole gave Commissioner Tucci’s committee $2,000 in May 2016 and $1,000 in March 2020, and Thomas Scrivo gave $1,000 in 2020 (ELEC)."
+    },
+    {
+      "id": "C",
+      "card": "P3",
+      "title": "Iacullo, Martino & Reinitz",
+      "role": "Municipal tax-appeals counsel",
+      "sponsors": "Introduced by Commissioner Evans",
+      "gift_keys": ["IACULLO"],
+      "award_keys": ["IACULLO"],
+      "ledger_payee": "IACULLO MARTINO & REINITZ",
+      "statewide_key": "",
+      "recital_refs": {"323-23": "S060"},
+      "earlier_note": "Before 2021: the two lawyers gave Commissioner Tucci $1,000 each in 2016 and $500 each in 2020 (ELEC)."
+    },
+    {
+      "id": "D",
+      "card": "P4",
+      "title": "Dassa-Haines Architectural Group",
+      "role": "Architect for Parks and Public Property",
+      "sponsors": "Introduced by Commissioner Tucci (the 2021 award by Commissioner Petracco)",
+      "gift_keys": ["DASSA"],
+      "award_keys": ["DASSA"],
+      "ledger_payee": "DASSA HAINES ARCHITECTS",
+      "statewide_key": "",
+      "recital_refs": {"323-24": "S061"},
+      "earlier_note": ""
+    },
+    {
+      "id": "E",
+      "card": "E1",
+      "title": "Bruno and Ferraro",
+      "role": "Outside litigation counsel (every award is below the $17,500 line)",
+      "sponsors": "Introduced by Commissioners Scarpelli and Kelly",
+      "gift_keys": ["BRUNO"],
+      "award_keys": ["BRUNO"],
+      "ledger_payee": "BRUNO AND FERRARO ESQUIRES",
+      "statewide_key": "BRUNO & FERRARO",
+      "recital_refs": {},
+      "earlier_note": ""
+    }
+  ]
+}

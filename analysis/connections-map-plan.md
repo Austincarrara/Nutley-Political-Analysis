@@ -1,6 +1,6 @@
 # Connections map plan: how to show residents how Nutley is run, where the money goes and where the records disagree
 
-Status: planning only. Nothing below is built. Written October 24, 2026. This answers task 13 ("plan the single connections map") and changes `site-plan.md` only where section 9 says so. Row IDs (S, F, V, O, DR) point to the evidence tables in `research/`. Grades: **A** official record, **B** company or press statement, **C** inference, **D** weak.
+Status: planning, with a first draft built. A one-file draft of the page (phases 2 and 3 in section 10, plus the money, committee and explorer views) is in `site/`; see `site/README.md`. Everything else below is still plan. Written October 24, 2026. This answers task 13 ("plan the single connections map") and changes `site-plan.md` only where section 9 says so. Row IDs (S, F, V, O, DR) point to the evidence tables in `research/`. Grades: **A** official record, **B** company or press statement, **C** inference, **D** weak.
 
 ## 1. The short version
 

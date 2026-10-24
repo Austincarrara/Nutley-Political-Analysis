@@ -1,0 +1,451 @@
+"""Build the data bundle behind the draft site from the research tables.
+
+usage: python3 -I scripts/build_graph.py [--out site/data/site-data.json] [--report build/report.md]
+
+Reads research/*.csv and the curated data/cases.json, data/cards.json and data/network.json. Writes one JSON bundle (summary
+numbers, the money split, the five committees, the featured cases with their gifts, awards and payments, the 19 cards with
+their verified quotations, and the tie network) and a short report of counts and checks. Every number on the page comes from
+the tables; the curated files hold wording and the choice of rows only. Exits 1 if a check fails.
+
+Checks: every evidence ID a card cites resolves to a verified row; every card's text avoids the words the page does not use
+about named parties; the case payments add up to the vendor ledger; the gifts-before/inside counts recomputed here agree with
+research/elec-award-windows.csv; the money split adds up to the ledger total.
+"""
+import argparse, collections, csv, datetime as dt, json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from elec_crossmatch import parse_term, nkey  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BANNED = re.compile(r"\b(corrupt\w*|brib\w*|kickback\w*|illegal\w*|violat\w*|scheme\w*|cover-?up)\b", re.I)
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+SEATS = [("Kelly", "Public Affairs & Health", "Mayor"), ("Evans", "Revenue & Finance", "Deputy Mayor"), ("Petracco", "Public Safety", ""),
+         ("Scarpelli", "Public Works", ""), ("Tucci", "Parks & Public Property", "")]
+SECTIONS = [("dept_public_affairs_health", "Public Affairs & Health"), ("dept_revenue_finance", "Revenue & Finance"), ("dept_public_safety", "Public Safety"),
+            ("dept_public_works", "Public Works"), ("dept_parks_public_property", "Parks & Public Property"), ("dept_water_utility", "Water Utility")]
+problems = []
+
+
+def path(*p):
+    return os.path.join(ROOT, *p)
+
+
+def rows(name):
+    return list(csv.DictReader(open(path("research", name), encoding="utf-8", newline="")))
+
+
+def num(x, default=0.0):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return default
+
+
+def day(s):
+    try:
+        return dt.date.fromisoformat((s or "")[:10])
+    except ValueError:
+        return None
+
+
+def usd(x, cents=False):
+    return ("${:,.2f}" if cents else "${:,.0f}").format(x)
+
+
+ALIASES = {"777NUTLEY": "777 Nutley, LLC", "INGLESINO WEBSTER WYCISKALA": "Inglesino Taylor (billed as Inglesino Webster Wyciskala)",
+           "F BASSO JR RUBBISH REMOVAL": "F. Basso Jr. Rubbish Removal", "D L S CONTRACTING": "D.L.S. Contracting", "CIFELLI & SON GENERAL CONTRACT": "Cifelli & Son General Contracting"}
+
+
+def nice(name):
+    """Readable form of an upper-case bill-list payee name."""
+    if name in ALIASES:
+        return ALIASES[name]
+    keep = {"LLC", "INC", "PC", "NJ", "DLS", "II", "III", "JR", "SR", "PMC", "FAR", "DMR", "USA", "HVAC", "AT", "P", "S", "E", "G", "N", "F", "A", "L", "C", "V"}
+    out = []
+    for w in re.split(r"(\s+)", name.strip()):
+        if not w.strip():
+            out.append(w); continue
+        u = w.upper()
+        if u in keep or "&" in u or any(c.isdigit() for c in u):
+            out.append(u if len(u) <= 3 or any(c.isdigit() for c in u) else u.title())
+        else:
+            out.append(u.title())
+    s = "".join(out)
+    return re.sub(r"\bOf\b", "of", re.sub(r"\bAnd\b", "and", s))
+
+
+def check(cond, msg):
+    if not cond:
+        problems.append(msg)
+    return cond
+
+
+# ---------------------------------------------------------------- evidence
+def load_evidence():
+    ev = {}
+    for r in rows("key-statements.csv"):
+        ev[r["statement_id"]] = dict(id=r["statement_id"], table="key-statements.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date=r["meeting_date"],
+                                     who=r["speaker"], note=r["why_it_matters"], page=r["page"])
+    for r in rows("money-flows.csv"):
+        ev[r["flow_id"]] = dict(id=r["flow_id"], table="money-flows.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date=r["period"],
+                                who=(r["payer"] + " to " + r["payee"]).strip(), note=r["note"], page="", what=r["mechanism"], amount=r["amount"])
+    for r in rows("vote-log.csv"):
+        ev[r["vote_id"]] = dict(id=r["vote_id"], table="vote-log.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date=r["meeting_date"],
+                                who=r["commissioner"], note=r["note"], page=r["page"], what=r["item"], vote=r["recorded_vote"])
+    for r in rows("vendor-owners.csv"):
+        ev[r["owner_id"]] = dict(id=r["owner_id"], table="vendor-owners.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                 who=r["person"] or r["entity"], note=r["note"], page="", what=r["role"])
+    for r in rows("dual-roles.csv"):
+        urls = [u.strip() for u in r["source_urls"].split(" | ") if u.strip()]
+        quotes = [q.strip() for q in r["key_quotes"].split(" | ") if q.strip()]
+        ev[r["id"]] = dict(id=r["id"], table="dual-roles.csv", quote=" … ".join(quotes), url=urls[0] if urls else "", urls=urls, grade=r["grade"], date="",
+                           who=r["person"], note=r["assessment_and_open_question"], page="", what=r["role_a"] + " / " + r["role_b"])
+    for r in rows("salary-ordinances.csv"):
+        i = "SO" + r["ordinance_id"]
+        ev[i] = dict(id=i, table="salary-ordinances.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date=r["adopted"], who="Ordinance " + r["ordinance_id"],
+                     note=f"Adopted {r['adopted']}; effective {r['effective_from']}" + (f" through {r['effective_through']}" if r["effective_through"] else "") +
+                          f"; {r['months_after_effective_date']} months after the effective date.", page="")
+    return ev
+
+
+def cut(quote, until):
+    """The part of a quotation up to and including `until` (the full quotation if `until` is empty or absent)."""
+    if until and until in quote:
+        return quote[:quote.index(until) + len(until)]
+    return quote
+
+
+# ---------------------------------------------------------------- money
+def money_bundle():
+    L = rows("vendor-ledger.csv")
+    total = sum(num(r["total"]) for r in L)
+    school_county = sum(num(r["total"]) for r in L if r["pass_through"] in ("school tax levy", "county tax levy"))
+    pt_all = sum(num(r["total"]) for r in L if r["payee_kind"] == "pass-through")
+    rest = sum(num(r["total"]) for r in L if r["payee_kind"] != "pass-through")
+    check(abs(total - (pt_all + rest)) < 1, "money split does not add to the ledger total")
+    split = [dict(id="taxes", label="School and county taxes", amount=school_county, per100=round(100 * school_county / total)),
+             dict(id="other", label="Other pass-through: benefits, pensions, debt, utilities, insurance", amount=pt_all - school_county, per100=round(100 * (pt_all - school_county) / total)),
+             dict(id="suppliers", label="Suppliers and individuals", amount=rest, per100=round(100 * rest / total))]
+    check(sum(s["per100"] for s in split) == 100, "per-$100 figures do not add to 100")
+    sections = []
+    for col, label in SECTIONS:
+        sections.append(dict(label=label, amount=sum(num(r[col]) for r in L if r["payee_kind"] != "pass-through")))
+    check(abs(sum(s["amount"] for s in sections) - rest) < 1, "section totals do not add to the supplier-and-individual total")
+    # top suppliers and how they were chosen
+    S = {r["payee"]: r for r in rows("vendor-summary.csv")}
+    label_map = {"competitive bid": "Competitive bid", "fair and open": "Fair and open", "no-bid": "No-bid", "cooperative/state": "Cooperative or State contract",
+                 "process not stated": "Process not stated", "sole source": "Sole source", "emergency": "Emergency", "quotes": "Quotations", "shared": "Shared service"}
+    sup = sorted([r for r in L if r["payee_kind"] == "supplier or service provider"], key=lambda r: -num(r["total"]))
+    top = []
+    for r in sup[:20]:
+        s = S.get(r["payee"], {})
+        mix = []
+        for part in (s.get("award_mix_new_awards") or "").split(";"):
+            m = re.match(r"\s*(.+?)\s+(\d+)\s*$", part)
+            if m:
+                mix.append([label_map.get(m.group(1), m.group(1).capitalize()), int(m.group(2))])
+        items = int(num(s.get("award_items_unique", r.get("award_items", 0))))
+        if r["payee"] == "777NUTLEY":
+            how = [["Property purchase by ordinance and resolutions", 0]]
+        elif mix:
+            how = mix
+        elif items == 0:
+            how = [["No award item found", 0]]
+        else:
+            how = [["Only extensions or change orders", 0]]
+        top.append(dict(name=nice(r["payee"]), total=num(r["total"]), first=r["first"], last=r["last"], section=r["top_department"], how=how, award_items=items,
+                        sponsors=s.get("sponsors", ""), owner=s.get("owner_status", "")))
+    big = [r for r in sup if num(r["total"]) >= 100000]
+    with_item = [r for r in big if int(num(r["award_items"])) > 0]
+    coverage = dict(suppliers_100k=len(big), dollars_100k=sum(num(r["total"]) for r in big), with_award_item=len(with_item),
+                    dollars_with_award_item=sum(num(r["total"]) for r in with_item), without=len(big) - len(with_item),
+                    dollars_without=sum(num(r["total"]) for r in big if r not in with_item))
+    first = min(r["first"] for r in L if r["first"]); last = max(r["last"] for r in L if r["last"])
+    return dict(total=total, first=first, last=last, split=split, sections=sections, suppliers=top, coverage=coverage,
+                payees=len(L), suppliers_n=len(sup), individuals_n=sum(1 for r in L if r["payee_kind"] == "individual payee"))
+
+
+# ---------------------------------------------------------------- committees
+def committees_bundle():
+    D = rows("elec-donor-summary.csv")
+    X = rows("elec-expense-summary.csv")
+    in_map = {"individual": "Individuals", "business entity": "Businesses", "trade, professional or regulated-industry PAC": "PACs and unions", "other PAC": "PACs and unions",
+              "union or union PAC": "PACs and unions", "party committee": "Party and other candidates’ funds", "other candidate's committee or fund": "Party and other candidates’ funds",
+              "the candidate (same name as recipient)": "The candidate’s own money", "lump sum of small gifts": "Lump sums, type not stated", "type not stated": "Lump sums, type not stated"}
+    in_order = ["Individuals", "Businesses", "PACs and unions", "Party and other candidates’ funds", "The candidate’s own money", "Lump sums, type not stated"]
+    out_map = {"printing, mail and postage": "Printing, mail, postage", "media and advertising": "Media and ads", "fundraising events (food, hall, entertainment)": "Fundraising events",
+               "charitable gifts, sponsorships and event tickets": "Gifts, sponsorships, tickets", "transfers, loan repayments and reimbursements to the candidate": "Transfers and repayments to the candidate"}
+    out_order = ["Printing, mail, postage", "Media and ads", "Fundraising events", "Gifts, sponsorships, tickets", "Transfers and repayments to the candidate", "Other"]
+    res = []
+    for surname, dept, tag in SEATS:
+        g = f"sitting commissioner: {surname}"
+        cls = collections.OrderedDict((k, 0.0) for k in in_order); n = 0; donors = 0
+        for r in D:
+            if r["recipient_group"] == g:
+                cls[in_map[r["donor_class"]]] += num(r["dollars"]); n += int(num(r["rows"])); donors += int(num(r["distinct_donors"]))
+        out = collections.OrderedDict((k, 0.0) for k in out_order); m = 0
+        for r in X:
+            if r["committee_group"] == g:
+                out[out_map.get(r["category"], "Other")] += num(r["dollars"]); m += int(num(r["rows"]))
+        res.append(dict(surname=surname, dept=dept, tag=tag, gifts=n, money_in=sum(cls.values()), classes=cls, payments=m, money_out=sum(out.values()), uses=out))
+    fives = {f"sitting commissioner: {x[0]}" for x in SEATS}
+    pool = sum(num(r["dollars"]) for r in D if r["recipient_group"] in fives and r["donor_class"] not in ("the candidate (same name as recipient)", "lump sum of small gifts"))
+    shares = {k: sum(num(r["dollars"]) for r in D if r["recipient_group"] in fives and in_map[r["donor_class"]] == k) for k in in_order}
+    return dict(in_order=in_order, out_order=out_order, committees=res, gifts=sum(c["gifts"] for c in res), money_in=sum(c["money_in"] for c in res),
+                payments=sum(c["payments"] for c in res), money_out=sum(c["money_out"] for c in res), pool=pool, class_totals=shares)
+
+
+# ---------------------------------------------------------------- cases
+def case_bundle(ev):
+    spec = json.load(open(path("data", "cases.json"), encoding="utf-8"))
+    dom0, dom1 = day(spec["domain"]["start"]), day(spec["domain"]["end"])
+    thr = spec["threshold"]
+    V = rows("elec-vendor-contributions.csv")
+    W = rows("elec-award-windows.csv")
+    A = {r["action_id"]: r for r in rows("actions.csv")}
+    Lg = {r["payee"]: r for r in rows("vendor-ledger.csv")}
+    SW = rows("elec-name-matches.csv")
+    pay = collections.defaultdict(list)
+    for p in rows("payments.csv"):
+        pay[nkey(p["vendor"])].append((day(p["meeting_date"]), num(p["amount"])))
+    cases = []
+    for c in spec["cases"]:
+        keys = [k.upper() for k in c["gift_keys"]]
+        gifts, seen = [], set()
+        for r in V:
+            if any(k in r["township_name_matched"].upper() for k in keys) and r["contrib_id"] not in seen:
+                seen.add(r["contrib_id"])
+                gifts.append(dict(id=r["contrib_id"], date=r["date"], amount=num(r["amount"]), to=r["recipient_group"].split(": ")[-1], donor=r["donor_as_filed"], donor_type=r["donor_type"],
+                                  employer=r["donor_employer"], basis=r["match_basis"], strength=r["match_strength"], link=r["record_link"], text=r["record_text"]))
+        gifts.sort(key=lambda g: g["date"])
+        awards = []
+        for r in W:
+            if any(k in r["awardee_names"].upper() for k in [x.upper() for x in c["award_keys"]]):
+                vote = day(r["meeting_date"])
+                start, end = parse_term(r["term_wording"])
+                if not start and re.search(r"twelve \(12\) months", r["term_wording"], re.I):
+                    start, end = vote, vote + dt.timedelta(days=365)
+                amt = num(r["stated_amount"], None) if r["stated_amount"] else None
+                act = A.get("R-" + r["number"], {})
+                before = [g for g in gifts if vote - dt.timedelta(days=365) <= day(g["date"]) < vote]
+                inside = [g for g in gifts if start and end and start <= day(g["date"]) <= end]
+                # the table's own counts must agree with the recomputation
+                check(len(before) == int(num(r["gifts_in_12_months_before"])), f"case {c['id']} R-{r['number']}: gifts before differ ({len(before)} vs {r['gifts_in_12_months_before']})")
+                check(len(inside) == int(num(r["gifts_inside_stated_term"])) or not (start and end), f"case {c['id']} R-{r['number']}: gifts inside term differ ({len(inside)} vs {r['gifts_inside_stated_term']})")
+                ref = c["recital_refs"].get(r["number"], "")
+                awards.append(dict(id="R-" + r["number"], res=r["number"], vote=r["meeting_date"], start=start.isoformat() if start else "", end=end.isoformat() if end else "",
+                                   amount=amt, sponsor=r["sponsor"], dept=r["department"], process=r["process_as_labelled"], over=(amt or 0) > thr,
+                                   title=act.get("title", ""), doc=act.get("document_url", "") or r["document_url"], agenda=act.get("agenda_url", "") or r["agenda_url"],
+                                   gifts_before=[g["id"] for g in before], gifts_inside=[g["id"] for g in inside], recital=ref))
+        awards.sort(key=lambda a: a["vote"])
+        # payments by month; must add up to the ledger
+        lp = Lg[c["ledger_payee"]]
+        mp = collections.Counter()
+        pkeys = {nkey(c["ledger_payee"])} | {nkey(v) for v in re.split(r"\s*[;|]\s*", lp["variants"]) if v.strip()}
+        for k in pkeys:
+            for d, a in pay[k]:
+                if d:
+                    mp[d.strftime("%Y-%m")] += a
+        check(abs(sum(mp.values()) - num(lp["total"])) < 1, f"case {c['id']}: monthly payments {sum(mp.values()):.2f} differ from ledger {lp['total']}")
+        # statewide giving context
+        sw = None
+        if c["statewide_key"]:
+            rr = [r for r in SW if r["matched_to"] == c["statewide_key"]]
+            tot = sum(num(r["amount"]) for r in rr)
+            nut = [r for r in rr if r["recipient_scope"] == "Nutley committee"]
+            sw = dict(gifts=len(rr), dollars=tot, since=min(r["date"] for r in rr)[:4], nutley_gifts=len(nut), nutley_dollars=sum(num(r["amount"]) for r in nut))
+        window = [g for g in gifts if day(g["date"]) >= dom0]
+        earlier = [g for g in gifts if day(g["date"]) < dom0]
+        e_note = ""
+        if earlier:
+            parts = collections.OrderedDict()
+            for g in earlier:
+                parts.setdefault((g["date"][:4], g["to"]), 0.0)
+                parts[(g["date"][:4], g["to"])] += g["amount"]
+            e_note = "Before 2021 (ELEC): " + "; ".join(f"{usd(v)} to Commissioner {k[1]} in {k[0]}" for k, v in parts.items()) + "."
+        cases.append(dict(id=c["id"], card=c["card"], title=c["title"], role=c["role"], sponsors=c["sponsors"], gifts=window, awards=awards, earlier_note=e_note,
+                          payments=[dict(m=k, a=round(v, 2)) for k, v in sorted(mp.items())], paid_total=num(lp["total"]), paid_first=lp["first"], paid_last=lp["last"],
+                          gifts_total=sum(g["amount"] for g in window), statewide=sw, domain=[dom0.isoformat(), dom1.isoformat()], threshold=thr))
+    return cases
+
+
+def case_numbers(c):
+    sw = c["statewide"]
+    d = dict(gifts_total=usd(c["gifts_total"]), paid_total=usd(c["paid_total"]), statewide_dollars="", statewide_gifts="", nutley_share="")
+    if sw:
+        d.update(statewide_dollars=usd(sw["dollars"]), statewide_gifts=str(sw["gifts"]), nutley_share="{:.1f}%".format(100 * sw["nutley_dollars"] / sw["dollars"]))
+    return d
+
+
+# ---------------------------------------------------------------- cards
+def cards_bundle(ev, cases):
+    spec = json.load(open(path("data", "cards.json"), encoding="utf-8"))
+    byid = {c["id"]: c for c in cases}
+    used = set()
+    cards = []
+
+    def resolve(ref):
+        if not check(ref in ev, f"evidence ID {ref} not found"):
+            return None
+        used.add(ref)
+        return ev[ref]
+
+    for c in spec["cards"]:
+        nums = case_numbers(byid[c["case"]]) if c.get("case") else {}
+        out = {k: v for k, v in c.items() if k not in ("left", "right")}
+        for k in ("headline", "scale", "also", "shows"):
+            if k in out:
+                try:
+                    out[k] = out[k].format_map(collections.defaultdict(str, nums))
+                except (KeyError, ValueError) as e:
+                    check(False, f"card {c['id']} field {k}: {e}")
+        out["refs"] = [r for r in c.get("refs", []) if resolve(r)]
+        for side in ("left", "right"):
+            if side not in c:
+                continue
+            s = dict(c[side])
+            if "refs" in s:
+                s["quotes"] = []
+                for ref in s["refs"]:
+                    e = resolve(ref)
+                    if e:
+                        s["quotes"].append(dict(id=ref, text=cut(e["quote"], s.get("until", "")), what=e.get("what", ""), grade=e["grade"], url=e["url"], date=e["date"]))
+            if "votes" in s:
+                s["lines"] = []
+                for ref in s["votes"]:
+                    e = resolve(ref)
+                    if e:
+                        s["lines"].append(dict(id=ref, date=e["date"], what=e["what"], vote=e["vote"], who=e["who"], grade=e["grade"], url=e["url"], text=e["quote"]))
+            if s.get("gifts") and c.get("case"):
+                s["gift_ids"] = [g["id"] for g in byid[c["case"]]["gifts"]]
+            out[side] = s
+        cards.append(out)
+        # banned words in the page's own wording (not in quotations)
+        for k in ("headline", "scale", "also", "shows", "settle", "ask"):
+            check(not BANNED.search(out.get(k, "") or ""), f"card {c['id']} field {k} uses a word the page does not use about named parties")
+        for r in out.get("reconcile", []):
+            check(not BANNED.search(r), f"card {c['id']} reconcile uses a banned word")
+    for n in spec["nothing_found"]:
+        check(not BANNED.search(n["text"]), "nothing_found text uses a banned word")
+    evidence = {i: ev[i] for i in sorted(used)}
+    return dict(kinds=spec["kinds"], base_rate=spec["base_rate"], cards=cards, nothing_found=spec["nothing_found"]), evidence
+
+
+# ---------------------------------------------------------------- summary tiles
+def summary_bundle(money, comm, cases):
+    P = [r for r in rows("procurement-summary.csv") if r["year"] == "2021-2026"]
+    d = {}
+    for r in P:
+        d[r["process"]] = d.get(r["process"], 0) + int(num(r["items"]))
+    total_items = sum(d.values())
+    nobid = sum(v for k, v in d.items() if k.lower().startswith("no-bid"))
+    check(total_items == 228, f"procurement summary has {total_items} items, expected 228")
+    W = rows("elec-award-windows.csv")
+    nine = [r for r in W if r["over_17500"] == "yes" and (int(num(r["gifts_in_12_months_before"])) > 0 or int(num(r["gifts_inside_stated_term"])) > 0)]
+    firms = {re.sub(r"\W+", " ", r["awardee_names"].split("|")[0]).strip().upper()[:12] for r in nine}
+    M = rows("vendor-mentions.csv")
+    unnamed = [r for r in M if all(int(num(r[c])) == 0 for c in ("docs_resolution", "docs_agenda", "docs_minutes", "docs_ordinance"))]
+    SO = rows("salary-ordinances.csv")
+    late = [r for r in SO if int(num(r["months_after_effective_date"])) >= 6]
+    ind = comm["class_totals"]["Individuals"]; bus = comm["class_totals"]["Businesses"]; pool = comm["pool"]
+    check(abs(pool - 353659) < 2, f"pool of named-donor money is {pool:.0f}, expected about 353,659")
+    tiles = [
+        dict(id="paid", value="$%.1fM" % (money["total"] / 1e6), label="paid out in the bill lists, January 2021 to October 2026",
+             sub="%d of every $100 passes through to school and county taxes, benefits, pensions and debt; $%d went to suppliers and individuals." % (money["split"][0]["per100"] + money["split"][1]["per100"], money["split"][2]["per100"]),
+             grades=[["A", "Bill lists"], ["C", "My grouping"]], to="money"),
+        dict(id="nobid", value="%d%%" % round(100 * nobid / total_items), label="of new awards were made without bidding", sub="%d of %d agenda items since 2021. State law permits this for professional services." % (nobid, total_items),
+             grades=[["A", "Resolution text"], ["C", "My classification"]], to="cards"),
+        dict(id="gifts", value=usd(comm["money_in"]), label="in itemized gifts to the five commissioners’ committees", sub="%d gifts. Of the money from named donors, individuals gave %d%% and businesses %d%%." % (comm["gifts"], round(100 * ind / pool), round(100 * bus / pool)),
+             grades=[["A", "ELEC filings"]], to="committees"),
+        dict(id="nine", value=str(len(nine)), label="no-bid awards over $17,500 have a same-name gift in the prior year or term",
+             sub="%d of the %d no-bid awards since 2021 are in this group, all to four firms. Each resolution recites that the firm made no reportable gift." % (len(nine), len(W)),
+             grades=[["A", "Both records"], ["C", "Same entity"]], to="names"),
+        dict(id="unnamed", value=str(len(unnamed)), label="suppliers paid $150,000 or more are named in no Board document", sub="$%.2f million together. Many are probably cooperative-contract purchases." % (sum(num(r["paid_total"]) for r in unnamed) / 1e6),
+             grades=[["A", "The gap"], ["C", "The reason"]], to="cards"),
+        dict(id="salary", value="%d of %d" % (len(late), len(SO)), label="salary ordinances were adopted six or more months after they took effect", sub="The 2026 ordinance gives ranges, not pay.", grades=[["A", "Ordinances"]], to="cards"),
+    ]
+    facts = dict(nine=len(nine), nine_firms=len(firms), unnamed=len(unnamed), unnamed_dollars=sum(num(r["paid_total"]) for r in unnamed), late=len(late), ordinances=len(SO),
+                 nobid=nobid, items=total_items, windows=len(W))
+    return tiles, facts
+
+
+# ---------------------------------------------------------------- network
+EXCLUDE_ENTITIES = {"BERRYJR", "YEVANS", "SSCARPELLI", "TTUCCIJR", "GILL"}  # rank-and-file or deceased relatives, a county candidate, and a same-surname employee: not drawn
+EXCLUDE_TYPES = {"endorses"}
+LAYER_TITLES = {1: "Governance and appointments", 2: "Money flows", 3: "Property and redevelopment", 4: "Regional, county and State links",
+                5: "Family ties where an official’s decision touched a relative", 6: "Pay-to-play rules and no-bid contracts"}
+
+
+def short_name(e):
+    name, typ = e["name"], e["type"]
+    if e["entity_id"] == "ELEC":
+        return "State pay-to-play law"
+    if typ == "person":
+        if e["public_role"] == "private counterparty":
+            return " ".join(name.split())  # full name, so it is never mistaken for an official who shares a surname
+        if "," in name:
+            role = name.split(",", 1)[1].strip()
+            return role if len(role) <= 26 else role[:25].rstrip() + "…"
+        toks = [t for t in re.sub(r"^(Mayor|Deputy Mayor|Comm\.|Commissioner|Dr\.|Mr\.|Ms\.)\s+", "", name).split() if t.strip(".").lower() not in ("jr", "sr", "ii", "iii")]
+        return toks[-1] if toks else name
+    s = re.sub(r"^Dept\. of ", "", name.replace("Department", "Dept."))
+    return s if len(s) <= 28 else s[:27].rstrip() + "…"
+
+
+def network_bundle():
+    j = json.load(open(path("data", "network.json"), encoding="utf-8"))
+    review = {r["rel_id"]: r for r in rows("relationships-review.csv")}
+    ents = {e["entity_id"]: e for e in j["entities"] if e["entity_id"] not in EXCLUDE_ENTITIES}
+    links = [r for r in j["relationships"] if r["source"] in ents and r["target"] in ents and r["rel_type"] not in EXCLUDE_TYPES]
+    linked = {r["source"] for r in links} | {r["target"] for r in links}
+    nodes = [dict(id=e["entity_id"], name=e["name"], short=short_name(e), type=e["type"], tier=str(e["tier"]), role=e["public_role"], desc=e["description"]) for e in ents.values() if e["entity_id"] in linked]
+    out = []
+    for r in links:
+        lay = [int(x) for x in re.split(r"\|", r["layers"]) if x.strip().isdigit()]
+        out.append(dict(id=r["rel_id"], s=r["source"], t=r["target"], type=r["rel_type"], label=r["label"], detail=r["detail"], amount=r["amount"], date=r["date"], authority=r["authority"],
+                        url=r["evidence_url"], grade=r["grade"], layers=lay, note=r["note"], quote=review.get(r["rel_id"], {}).get("quote", "")))
+    for l in out:
+        check(not BANNED.search((l["label"] or "") + " " + (l["detail"] or "")), f"network link {l['id']} uses a banned word")
+    return dict(nodes=nodes, links=out, layers=LAYER_TITLES, excluded=sorted(EXCLUDE_ENTITIES))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default=path("site", "data", "site-data.json"))
+    ap.add_argument("--report", default=path("build", "report.md"))
+    a = ap.parse_args()
+    ev = load_evidence()
+    money = money_bundle()
+    comm = committees_bundle()
+    cases = case_bundle(ev)
+    cards, evidence = cards_bundle(ev, cases)
+    tiles, facts = summary_bundle(money, comm, cases)
+    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-24"), summary=tiles, money=money, committees=comm,
+                  cases=cases, cards=cards, evidence=evidence, network=network_bundle())
+    os.makedirs(os.path.dirname(a.out), exist_ok=True)
+    json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    size = os.path.getsize(a.out)
+    check(size < 1_000_000, f"data bundle is {size} bytes (limit 1 MB)")
+    os.makedirs(os.path.dirname(a.report), exist_ok=True)
+    with open(a.report, "w", encoding="utf-8") as f:
+        f.write("# Build report\n\n")
+        f.write(f"Bundle `{os.path.relpath(a.out, ROOT)}`: {size:,} bytes.\n\n")
+        f.write("| What | Count |\n|---|---:|\n")
+        for k, v in [("ledger payees", money["payees"]), ("suppliers", money["suppliers_n"]), ("individual payees (not named)", money["individuals_n"]), ("committees shown", len(comm["committees"])),
+                     ("itemized gifts to them", comm["gifts"]), ("cases", len(cases)), ("gifts in cases (2021 on)", sum(len(c["gifts"]) for c in cases)), ("awards in cases", sum(len(c["awards"]) for c in cases)),
+                     ("cards", len(cards["cards"])), ("evidence rows cited", len(evidence)), ("awards over $17,500 with a gift in the prior year or term", facts["nine"]),
+                     ("firms behind them (first 12 letters of name)", facts["nine_firms"]), ("suppliers $150,000+ named in no document", facts["unnamed"]),
+                     ("salary ordinances 6+ months late", f"{facts['late']} of {facts['ordinances']}"), ("no-bid share of new awards", f"{facts['nobid']} of {facts['items']}")]:
+            f.write(f"| {k} | {v} |\n")
+        f.write("\n## Checks\n\n")
+        f.write("All checks passed.\n" if not problems else "\n".join(f"- FAILED: {p}" for p in problems) + "\n")
+    print(f"wrote {a.out} ({size:,} bytes) and {a.report}")
+    for k in ("nine", "nine_firms", "unnamed", "unnamed_dollars", "late", "nobid", "items", "windows"):
+        print(f"  {k}: {facts[k]}")
+    if problems:
+        print("PROBLEMS:"); [print("  -", p) for p in problems]
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

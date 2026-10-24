@@ -1,0 +1,583 @@
+(function () {
+"use strict";
+const D = JSON.parse(document.getElementById("site-data").textContent);
+const $ = (sel, root) => (root || document).querySelector(sel);
+const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+const SVGNS = "http://www.w3.org/2000/svg";
+
+/* ---------- DOM helpers (all text goes in through textContent) ---------- */
+function build(el, attrs, kids) {
+  if (attrs) for (const [k, v] of Object.entries(attrs)) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.setAttribute("class", v);
+    else if (k === "on") for (const [ev, fn] of Object.entries(v)) el.addEventListener(ev, fn);
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const kid of kids.flat(Infinity)) {
+    if (kid == null || kid === false) continue;
+    el.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+  }
+  return el;
+}
+const h = (tag, attrs, ...kids) => build(document.createElement(tag), attrs, kids);
+const sv = (tag, attrs, ...kids) => build(document.createElementNS(SVGNS, tag), attrs, kids);
+
+/* ---------- formatting ---------- */
+const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const f0 = (v) => "$" + Math.round(v).toLocaleString("en-US");
+const usdM = (v) => "$" + (v / 1e6).toFixed(1) + "M";
+const compact = (v) => v >= 1e6 ? "$" + (v / 1e6).toFixed(v >= 1e7 ? 0 : 1) + "M" : v >= 1e3 ? "$" + (v / 1e3).toFixed(v >= 1e4 ? 0 : 1).replace(/\.0$/, "") + "k" : "$" + Math.round(v);
+const fd = (iso) => { if (!iso) return ""; const [y, m, d] = iso.slice(0, 10).split("-").map(Number); return MON[m - 1] + " " + d + ", " + y; };
+const fm = (ym) => { const [y, m] = ym.split("-"); return MON[+m - 1] + " " + y; };
+const pct = (v) => Math.round(v) + "%";
+const day = (iso) => new Date(iso.slice(0, 10) + "T00:00:00");
+const GT = { A: "A: official record", B: "B: company or press statement", C: "C: my inference", D: "D: weak" };
+const gradeChip = (g) => h("span", { class: "grade g-" + g, title: GT[g] || g }, g);
+const grades = (list) => h("span", { class: "grades" }, list.map(([g, what]) => h("span", { class: "g" }, gradeChip(g), what)));
+const evBtn = (id) => h("button", { class: "ev", type: "button", "data-ev": id, "aria-label": "Open the record " + id }, id);
+const dayDiff = (a, b) => Math.round((day(a) - day(b)) / 86400000);
+
+/* ---------- tooltip ---------- */
+const tip = $("#tip");
+function showTip(clientX, clientY, nodes) {
+  tip.replaceChildren(...nodes.flat().map((n) => (n.nodeType ? n : document.createTextNode(String(n)))));
+  tip.classList.add("on");
+  const r = tip.getBoundingClientRect(), pad = 14;
+  let x = clientX + pad, y = clientY + pad;
+  if (x + r.width > innerWidth - 8) x = clientX - r.width - pad;
+  if (y + r.height > innerHeight - 8) y = clientY - r.height - pad;
+  tip.style.left = Math.max(8, x) + "px"; tip.style.top = Math.max(8, y) + "px";
+}
+const hideTip = () => tip.classList.remove("on");
+function tipOn(el, makeNodes) {
+  el.addEventListener("pointermove", (e) => showTip(e.clientX, e.clientY, makeNodes(e)));
+  el.addEventListener("pointerleave", hideTip);
+  el.addEventListener("focus", () => { const r = el.getBoundingClientRect(); showTip(r.left + r.width / 2, r.top + r.height, makeNodes()); });
+  el.addEventListener("blur", hideTip);
+}
+
+/* ---------- drawer ---------- */
+const drawer = $("#drawer"), dBody = $("#drawer-body"), dTitle = $("#drawer-title"), dBack = $("#drawer-back"), scrim = $("#scrim");
+let dStack = [], lastFocus = null;
+function showDrawer(title, nodes, push) {
+  if (push !== false) dStack.push({ title, nodes });
+  dTitle.textContent = title;
+  dBody.replaceChildren(...nodes);
+  dBody.scrollTop = 0;
+  dBack.hidden = dStack.length < 2;
+  if (!drawer.classList.contains("open")) { lastFocus = document.activeElement; }
+  drawer.classList.add("open"); drawer.setAttribute("aria-hidden", "false"); scrim.classList.add("on");
+  hideTip();
+  $("#drawer-close").focus({ preventScroll: true });
+}
+function closeDrawer() {
+  drawer.classList.remove("open"); drawer.setAttribute("aria-hidden", "true"); scrim.classList.remove("on"); dStack = [];
+  if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true });
+}
+dBack.addEventListener("click", () => { dStack.pop(); const t = dStack[dStack.length - 1]; if (t) showDrawer(t.title, t.nodes, false); });
+$("#drawer-close").addEventListener("click", closeDrawer);
+scrim.addEventListener("click", closeDrawer);
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && drawer.classList.contains("open")) closeDrawer(); });
+const kv = (pairs) => h("dl", { class: "kv" }, pairs.filter((p) => p[1] != null && p[1] !== "").map(([k, v]) => [h("dt", null, k), h("dd", null, v)]));
+const extLink = (href, text) => h("a", { href, target: "_blank", rel: "noopener noreferrer" }, text + " ↗");
+
+function evidenceNodes(e) {
+  const k = [h("div", { class: "grades" }, gradeChip(e.grade), h("span", null, [e.date, e.who].filter(Boolean).join(" · ")))];
+  if (e.what) k.push(h("p", { class: "small" }, e.what));
+  if (e.quote) k.push(h("blockquote", { class: "q" }, "“" + e.quote + "”"));
+  if (e.vote) k.push(h("p", null, h("b", null, "Recorded: "), e.vote));
+  if (e.url) k.push(h("p", null, extLink(e.url, "Open the source document")));
+  if (e.note) k.push(h("div", { class: "mynote" }, h("b", null, "My note"), e.note));
+  k.push(h("p", { class: "small muted" }, "Row " + e.id + " in research/" + e.table));
+  return k;
+}
+function openEvidence(id) {
+  const e = D.evidence[id];
+  if (e) showDrawer("Record " + id, evidenceNodes(e));
+}
+document.addEventListener("click", (ev) => {
+  const b = ev.target.closest("[data-ev]");
+  if (b) { ev.preventDefault(); openEvidence(b.getAttribute("data-ev")); }
+});
+
+/* ---------- section 1: six numbers ---------- */
+function renderTiles() {
+  const host = $("#tiles");
+  D.summary.forEach((t) => host.append(h("a", { class: "tile", href: "#" + t.to },
+    h("div", { class: "v" }, t.value), h("div", { class: "l" }, t.label), h("div", { class: "s" }, t.sub), grades(t.grades))));
+  $("#through").textContent = "Data through " + fd(D.meta.through) + ". Bill lists run " + fd(D.meta.bill_lists[0]) + " to " + fd(D.meta.bill_lists[1]) + ".";
+}
+
+/* ---------- section 2: how it fits together ---------- */
+function renderSchematic() {
+  const box = (x, y, w, hh, t1, t2, main) => {
+    const g = sv("g", null, sv("rect", { class: "sch-box" + (main ? " main" : ""), x, y, width: w, height: hh, rx: 8 }));
+    const lines = [].concat(t1), sub = t2 ? [].concat(t2) : [];
+    const total = lines.length + sub.length, lh = 15, y0 = y + hh / 2 - ((total - 1) * lh) / 2 + 4;
+    lines.forEach((t, i) => g.append(sv("text", { class: "sch-t", x: x + w / 2, y: y0 + i * lh, "text-anchor": "middle" }, t)));
+    sub.forEach((t, i) => g.append(sv("text", { class: "sch-s", x: x + w / 2, y: y0 + (lines.length + i) * lh - 1, "text-anchor": "middle" }, t)));
+    return g;
+  };
+  const svg = sv("svg", { viewBox: "0 0 360 426", role: "img", "aria-labelledby": "sch-t sch-d" },
+    sv("title", { id: "sch-t" }, "How Nutley’s government and its money fit together"),
+    sv("desc", { id: "sch-d" }, "Voters elect five commissioners who vote together as the Board. Each commissioner runs a department that pays suppliers, and has a campaign committee that receives gifts from donors. The Board votes each award to a supplier. A State rule links a firm that is on both the donor list and the supplier list."),
+    sv("defs", null,
+      sv("marker", { id: "ah", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto-start-reverse" }, sv("path", { d: "M0,0 L10,5 L0,10 z", fill: "var(--ink2)" })),
+      sv("marker", { id: "ao", viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto-start-reverse" }, sv("path", { d: "M0,0 L10,5 L0,10 z", fill: "var(--orange)" }))),
+    box(115, 6, 130, 32, "Nutley voters"),
+    sv("path", { class: "sch-arrow", d: "M180,38 V76", "marker-end": "url(#ah)" }),
+    sv("text", { class: "sch-l", x: 188, y: 62 }, "elect"),
+    box(40, 76, 304, 56, "The Board = five commissioners", "vote together on awards, ordinances and bills", true),
+    sv("path", { class: "sch-arrow", d: "M112,132 V176", "marker-end": "url(#ah)" }),
+    sv("path", { class: "sch-arrow", d: "M272,132 V176", "marker-end": "url(#ah)" }),
+    box(40, 176, 144, 56, ["Each commissioner", "runs a department"]),
+    box(200, 176, 144, 56, ["Each has a", "campaign committee"]),
+    sv("path", { class: "sch-arrow", d: "M112,232 V300", "marker-end": "url(#ah)" }),
+    sv("text", { class: "sch-l", x: 120, y: 270 }, "pays the bills"),
+    sv("path", { class: "sch-arrow", d: "M272,300 V232", "marker-end": "url(#ah)" }),
+    sv("text", { class: "sch-l", x: 280, y: 270 }, "give to"),
+    box(40, 300, 144, 52, ["Suppliers and", "professionals"]),
+    box(200, 300, 144, 52, ["Donors:", "people, firms, unions"]),
+    sv("path", { class: "sch-arrow", d: "M40,104 H26 V326 H40", "marker-end": "url(#ah)" }),
+    sv("text", { class: "sch-l", x: 14, y: 215, transform: "rotate(-90 14 215)", "text-anchor": "middle" }, "the Board votes each award"),
+    sv("path", { class: "sch-rule", d: "M272,352 V388 H112 V352", "marker-start": "url(#ao)", "marker-end": "url(#ao)" }),
+    sv("text", { class: "sch-t", x: 192, y: 410, "text-anchor": "middle" }, "A State rule links a firm on both lists"));
+  $("#schematic").append(svg);
+  const seats = $("#seats");
+  D.committees.committees.forEach((c) => seats.append(h("div", { class: "seat" }, h("b", null, c.surname), c.dept, c.tag ? h("div", null, h("span", { class: "tag" }, c.tag)) : null)));
+}
+
+/* ---------- section 3: money out ---------- */
+function bars(host, rows, max, fmt) {
+  host.replaceChildren(h("div", { class: "bars" }, rows.map((r) => h("div", { class: "bar-row" },
+    h("span", null, r.label), h("div", { class: "track" }, h("div", { class: "fill", style: "width:" + (100 * r.value / max) + "%" })), h("span", { class: "val" }, fmt(r.value))))));
+}
+function renderMoney() {
+  const M = D.money;
+  $("#money-lede").textContent = "The Township’s bill lists show " + usdM(M.total) + " paid out between " + fd(M.first) + " and " + fd(M.last) + ". Most of it passes straight through to someone else.";
+  const colors = ["var(--seg-dark)", "var(--seg-mid)", "var(--blue)"], ink = ["var(--on-seg-dark)", "var(--ink)", "var(--on-blue)"];
+  const bar = h("div", { class: "per100", role: "img", "aria-label": "Of every $100 paid out: " + M.split.map((s) => "$" + s.per100 + " " + s.label).join("; ") },
+    M.split.map((s, i) => h("div", { class: "seg", style: "flex:" + s.amount + " 1 0;background:" + colors[i] + ";color:" + ink[i] }, "$" + s.per100)));
+  const key = h("div", { class: "key" }, M.split.map((s, i) => h("div", null, h("span", { class: "sw", style: "background:" + colors[i] }),
+    h("b", null, "$" + s.per100 + " of every $100"), s.label + " · " + usdM(s.amount))));
+  $("#per100").append(h("h3", null, "Of every $100 paid out"), bar, key);
+  const sup = M.split[2];
+  $("#sections-h").textContent = "Where the " + usdM(sup.amount) + " to suppliers and individuals was booked";
+  const rows = M.sections.slice().sort((a, b) => b.amount - a.amount).map((s) => ({ label: s.label, value: s.amount }));
+  bars($("#sections"), rows, rows[0].value, usdM);
+  const list = $("#suppliers"), maxS = M.suppliers[0].total;
+  M.suppliers.forEach((p, i) => list.append(h("li", null, h("button", { type: "button", on: { click: () => openSupplier(p) } },
+    h("div", { class: "r1" }, h("span", { class: "nm" }, (i + 1) + ". " + p.name), h("span", { class: "amt" }, f0(p.total))),
+    h("div", { class: "bar" }, h("i", { style: "width:" + (100 * p.total / maxS) + "%" })),
+    h("div", { class: "r3" }, h("span", null, p.section), p.how.map(([t, n]) => h("span", { class: "chip" + (t.startsWith("No award") ? " warn" : "") }, n ? t + " " + n : t)))))));
+  const c = M.coverage;
+  $("#coverage").textContent = c.with_award_item + " of the " + c.suppliers_100k + " suppliers paid $100,000 or more (" + usdM(c.dollars_with_award_item) + " of " + usdM(c.dollars_100k) + ") have an award item in the Board’s agendas. " +
+    c.without + " (" + usdM(c.dollars_without) + ", including the $9.03M building purchase, which has its own ordinance) do not. Many of those are probably vehicle and equipment purchases under cooperative or State contracts, which the Board approves in general terms; the bill lists cannot say which.";
+}
+function openSupplier(p) {
+  const k = [kv([["Paid", f0(p.total) + " from " + fd(p.first) + " to " + fd(p.last)], ["Booked mostly under", p.section], ["Award items found", String(p.award_items)],
+    ["How chosen", p.how.map(([t, n]) => (n ? t + " " + n : t)).join("; ")], ["Introduced by", p.sponsors || "no award item found"], ["Owner", p.owner || "not looked up"]]),
+    h("p", { class: "small" }, "From the Township’s bill lists and my reading of the agenda and resolution wording (research/vendor-summary.csv). “How chosen” is a count of new award items, not a finding about any one of them.")];
+  showDrawer(p.name, k);
+}
+
+/* ---------- section 4: campaign money ---------- */
+const CLASS_COLOR = { "Individuals": "var(--blue)", "Businesses": "var(--orange)", "PACs and unions": "var(--aqua)", "Party and other candidates’ funds": "var(--yellow)", "The candidate’s own money": "var(--seg-dark)", "Lump sums, type not stated": "var(--seg-mid)" };
+const LABEL_COLOR = { "Individuals": "var(--on-blue)", "Businesses": "#14130f", "PACs and unions": "#14130f", "Party and other candidates’ funds": "#14130f", "The candidate’s own money": "var(--on-seg-dark)", "Lump sums, type not stated": "var(--ink)" };
+function renderCommittees() {
+  const C = D.committees, host = $("#comm-in"), max = Math.max(...C.committees.map((c) => c.money_in));
+  const legend = $("#comm-legend");
+  legend.replaceChildren(); $("#comm-callouts").replaceChildren();
+  C.in_order.forEach((k) => legend.append(h("span", null, h("i", { class: "sw", style: "background:" + CLASS_COLOR[k] }), k)));
+  host.replaceChildren();
+  const W = host.getBoundingClientRect().width || 320;
+  C.committees.forEach((c) => {
+    const segs = C.in_order.filter((k) => c.classes[k] > 0);
+    const top = segs.reduce((a, k) => (c.classes[k] > c.classes[a] ? k : a), segs[0]);
+    const stack = h("div", { class: "stack", style: "width:" + (100 * c.money_in / max) + "%", role: "group", "aria-label": c.surname + " committee, money in" },
+      segs.map((k) => {
+        const v = c.classes[k], px = (W * v) / max;
+        const seg = h("div", { class: "seg", tabindex: "0", style: "flex:" + v + " 1 0;background:" + CLASS_COLOR[k], "aria-label": c.surname + ": " + k + " " + f0(v) + ", " + pct(100 * v / c.money_in) + " of " + f0(c.money_in) },
+          (k === top && px > 74) ? h("span", { style: "position:absolute;inset:0;display:flex;align-items:center;padding-left:8px;font:600 .75rem var(--sans);color:" + LABEL_COLOR[k] }, compact(v)) : null);
+        tipOn(seg, () => [h("b", null, f0(v)), " " + k, h("br"), c.surname + ": " + pct(100 * v / c.money_in) + " of " + f0(c.money_in)]);
+        return seg;
+      }));
+    host.append(h("div", { class: "cm-row" }, h("div", { class: "cap" }, h("b", null, c.surname + " · " + c.dept + (c.tag ? " (" + c.tag + ")" : "")), h("span", null, f0(c.money_in) + " in " + c.gifts + " gifts")), stack));
+  });
+  // table twin
+  const th = ["Committee", "Gifts", "Total"].concat(C.in_order);
+  $("#comm-in-table").replaceChildren(h("table", null, h("thead", null, h("tr", null, th.map((t, i) => h("th", { class: i ? "n" : "" }, t)))),
+    h("tbody", null, C.committees.map((c) => h("tr", null, h("td", null, c.surname), h("td", { class: "n" }, String(c.gifts)), h("td", { class: "n" }, f0(c.money_in)), C.in_order.map((k) => h("td", { class: "n" }, c.classes[k] ? f0(c.classes[k]) : "–")))))));
+  // money out
+  const out = $("#comm-out");
+  const oh = ["Committee", "Spent"].concat(C.out_order);
+  out.replaceChildren(h("table", null, h("thead", null, h("tr", null, oh.map((t, i) => h("th", { class: i ? "n" : "" }, t)))),
+    h("tbody", null, C.committees.map((c) => h("tr", null, h("td", null, c.surname), h("td", { class: "n" }, f0(c.money_out)),
+      C.out_order.map((k) => h("td", { class: "n cell-bar", style: "--p:" + (100 * c.uses[k] / c.money_out).toFixed(1) + "%" }, c.uses[k] ? f0(c.uses[k]) : "–")))))));
+  if (!$("#comm-out-hint")) out.after(h("p", { class: "hint", id: "comm-out-hint" }, "Swipe the table sideways to see every use."));
+  const call = $("#comm-callouts");
+  const cards = D.cards.cards, find = (id) => cards.find((c) => c.id === id);
+  [["L3", "Lump sums hide donors"], ["L4", "Township employees as donors"], ["L6", "One PAC, one committee"], ["G5", "One printer, five campaigns and the Township"]].forEach(([id, t]) =>
+    call.append(h("div", { class: "callout" }, h("b", null, t), find(id).scale + " ", h("a", { href: "#card-" + id }, "See the card"))));
+}
+
+/* ---------- section 5: names on both lists ---------- */
+function openGift(g, c) {
+  const k = [kv([["Date", fd(g.date)], ["Amount", f0(g.amount)], ["Recipient", "Commissioner " + g.to + "’s campaign committee"], ["Donor, as filed", g.donor], ["Donor type", g.donor_type],
+    ["Employer, as filed", g.employer], ["Tied to this firm by", g.basis + " (" + g.strength + "): grade C"]]),
+    h("blockquote", { class: "q" }, g.text), h("p", null, extLink(g.link, "Open the ELEC record")),
+    h("p", { class: "small" }, "The ELEC row is a filing (A). The step from this donor name to the Township’s supplier is a name or employer match (C); the record cannot say whether they are the same legal entity.")];
+  showDrawer("Gift: " + f0(g.amount) + " to " + g.to, k);
+}
+function openAward(c, a) {
+  const giftsById = Object.fromEntries(c.gifts.map((g) => [g.id, g]));
+  const gl = (ids) => ids.length ? h("div", { class: "rows", style: "display:grid;gap:6px" }, ids.map((i) => { const g = giftsById[i]; return h("button", { class: "btn", type: "button", on: { click: () => openGift(g, c) } }, fd(g.date) + " · " + f0(g.amount) + " · " + g.donor); })) : "none in the data";
+  const k = [kv([["Adopted", fd(a.vote)], ["Introduced by", "Commissioner " + a.sponsor + " (" + a.dept + ")"],
+    ["Ceiling", a.amount == null ? "not stated in the item I read" : f0(a.amount) + (a.over ? ", over the $17,500 line" : ", at or under the $17,500 line")],
+    ["Term", a.start ? fd(a.start) + " to " + fd(a.end) : "not stated in the item I read"], ["Process, as labelled", a.process],
+    ["Gifts in the 12 months before the vote", gl(a.gifts_before)], ["Gifts inside the term", a.start ? gl(a.gifts_inside) : "term not known"]])];
+  if (a.title) k.push(h("p", { class: "small" }, h("b", null, "Agenda title: "), a.title));
+  if (a.recital && D.evidence[a.recital]) { const e = D.evidence[a.recital]; k.push(h("div", null, h("p", { class: "small" }, h("b", null, "What the resolution says about gifts "), evBtn(a.recital)), h("blockquote", { class: "q" }, "“" + e.quote + "”"))); }
+  const links = [a.doc ? extLink(a.doc, "Resolution document") : null, a.agenda ? extLink(a.agenda, "Meeting agenda") : null].filter(Boolean);
+  if (links.length) k.push(h("p", null, links.map((l, i) => [i ? "  ·  " : "", l])));
+  showDrawer("Resolution " + a.res, k);
+}
+function drawTimeline(host, c) {
+  host.replaceChildren();
+  const W = Math.max(300, Math.floor(host.getBoundingClientRect().width || 340)), narrow = W < 520;
+  const m = { l: narrow ? 64 : 108, r: 12, t: 8, b: 26 };
+  const d0 = day(c.domain[0]), d1 = day(c.domain[1]), cutoff = day(D.meta.through);
+  const x = d3.scaleTime().domain([d0, d1]).range([m.l, W - m.r]);
+  const rowH = 32, giftH = 58, payH = 50, n = c.awards.length;
+  const yG = m.t, yA = yG + giftH, yP = yA + n * rowH + 10, H = yP + payH + m.b, yEnd = yP + payH;
+  const svg = sv("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, role: "group", "aria-label": "Timeline for " + c.title + ": gifts, awards and payments, 2021 to 2026" });
+  if (cutoff < d1) {
+    svg.append(sv("rect", { class: "tl-future", x: x(cutoff), y: m.t, width: x(d1) - x(cutoff), height: yEnd - m.t }));
+    if (x(d1) - x(cutoff) > 64) svg.append(sv("text", { class: "tl-axis", x: x(cutoff) + 5, y: m.t + 11 }, "no data yet"));
+  }
+  d3.timeYear.range(d0, d1).forEach((yr) => {
+    svg.append(sv("line", { class: "tl-grid", x1: x(yr), x2: x(yr), y1: m.t, y2: yEnd }));
+    svg.append(sv("text", { class: "tl-axis", x: x(yr) + 4, y: H - 8 }, String(yr.getFullYear())));
+  });
+  svg.append(sv("line", { class: "tl-grid", x1: m.l, x2: W - m.r, y1: yEnd, y2: yEnd }));
+  svg.append(sv("text", { class: "tl-lab", x: m.l - 8, y: yG + giftH / 2 + 5, "text-anchor": "end" }, "Gifts"));
+  svg.append(sv("text", { class: "tl-lab", x: m.l - 8, y: yP + payH / 2 - 2, "text-anchor": "end" }, "Paid"));
+  svg.append(sv("text", { class: "tl-lab2", x: m.l - 8, y: yP + payH / 2 + 11, "text-anchor": "end" }, "by month"));
+  // award rows
+  c.awards.forEach((a, i) => {
+    const y = yA + i * rowH, mid = rowH / 2;
+    const g = sv("g", { class: "tl-row", transform: "translate(0," + y + ")", tabindex: "0", role: "button", "aria-label": "Resolution " + a.res + ", " + fd(a.vote) + ", introduced by Commissioner " + a.sponsor + ", " + (a.amount == null ? "amount not stated" : "up to " + f0(a.amount)) + ". Open details." },
+      sv("rect", { class: "tl-hit", x: 0, y: 0, width: W, height: rowH }));
+    const bx0 = Math.max(d0, new Date(day(a.vote) - 365 * 86400000));
+    g.append(sv("rect", { class: "tl-band", x: x(bx0), y: 4, width: Math.max(0, x(day(a.vote)) - x(bx0)), height: rowH - 8 }));
+    if (a.start && a.end) {
+      const x1 = x(Math.max(day(a.start), d0)), x2 = x(Math.min(day(a.end), d1));
+      g.append(sv("rect", { class: "tl-term", x: x1, y: mid - 5, width: Math.max(3, x2 - x1), height: 10, rx: 4 }));
+    }
+    const vx = x(day(a.vote));
+    g.append(sv("path", { class: "tl-vote", d: "M" + vx + "," + (mid - 7) + " l6,7 l-6,7 l-6,-7 z", stroke: "var(--surface)", "stroke-width": 1.5 }));
+    g.append(sv("text", { class: "tl-lab", x: m.l - 8, y: mid - 1, "text-anchor": "end" }, (narrow ? "" : "R-") + a.res));
+    g.append(sv("text", { class: "tl-lab2", x: m.l - 8, y: mid + 11, "text-anchor": "end" }, a.amount == null ? "not stated" : (narrow ? compact(a.amount) : f0(a.amount))));
+    const open = () => openAward(c, a);
+    g.addEventListener("click", open);
+    g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    tipOn(g, () => [h("b", null, "R-" + a.res), " · " + fd(a.vote), h("br"), "Introduced by " + a.sponsor, h("br"), a.amount == null ? "amount not stated" : "up to " + f0(a.amount) + (a.over ? " (over $17,500)" : " (at or under $17,500)"),
+      h("br"), a.gifts_before.length + " gift(s) in the year before" + (a.start ? ", " + a.gifts_inside.length + " inside the term" : "")]);
+    svg.append(g);
+  });
+  // gifts
+  const groups = d3.rollups(c.gifts, (v) => v, (g) => g.date + "|" + g.to).map(([k, v]) => ({ date: v[0].date, to: v[0].to, items: v, total: d3.sum(v, (z) => z.amount) })).sort((a, b) => a.date.localeCompare(b.date));
+  const cy = yG + giftH / 2 + 6;
+  groups.forEach((gr, i) => {
+    const cx = x(day(gr.date)), r = Math.min(11, Math.max(5.5, 4 + Math.sqrt(gr.total) / 6));
+    svg.append(sv("line", { class: "tl-guide", x1: cx, x2: cx, y1: cy, y2: yA + n * rowH }));
+    const near = i > 0 && cx - x(day(groups[i - 1].date)) < 70;
+    const cnt = gr.items.length > 1 ? " ×" + gr.items.length : "";
+    const lab = narrow ? f0(gr.total) + cnt : f0(gr.total) + cnt + " → " + gr.to;
+    const anchor = cx > W - 90 ? "end" : cx < m.l + 30 ? "start" : "middle";
+    const ly = near ? cy + r + 14 : cy - r - 7;
+    const g = sv("g", { class: "tl-giftg", tabindex: "0", role: "button", "aria-label": f0(gr.total) + " in " + gr.items.length + " gift(s) to Commissioner " + gr.to + " on " + fd(gr.date) + ". Open details." },
+      sv("circle", { class: "hit", cx, cy, r: 18 }), sv("circle", { class: "tl-gift", cx, cy, r }), sv("circle", { class: "ring", cx, cy, r: r + 3 }),
+      sv("text", { class: "tl-giftlab", x: cx, y: ly, "text-anchor": anchor }, lab));
+    const open = () => (gr.items.length === 1 ? openGift(gr.items[0], c) : showDrawer(f0(gr.total) + " to " + gr.to + ", " + fd(gr.date), [h("p", { class: "small" }, gr.items.length + " gifts on the same day. Pick one."),
+      h("div", { style: "display:grid;gap:6px" }, gr.items.map((it) => h("button", { class: "btn", type: "button", on: { click: () => openGift(it, c) } }, f0(it.amount) + " · " + it.donor)))]));
+    g.addEventListener("click", open);
+    g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    tipOn(g, () => [h("b", null, f0(gr.total)), " to Commissioner " + gr.to, h("br"), fd(gr.date) + " · " + gr.items.length + " gift(s)", h("br"), gr.items.map((z) => z.donor).join("; ")]);
+    svg.append(g);
+  });
+  // payments
+  const first = c.payments.length ? day(c.payments[0].m + "-01") : null;
+  if (first) {
+    const byM = new Map(c.payments.map((p) => [p.m, p.a]));
+    const series = []; const endM = new Date(Math.min(day(c.payments[c.payments.length - 1].m + "-01"), cutoff));
+    for (let t = new Date(first); t <= endM; t = new Date(t.getFullYear(), t.getMonth() + 1, 1)) {
+      const key = t.getFullYear() + "-" + String(t.getMonth() + 1).padStart(2, "0");
+      series.push({ t: new Date(t), key, a: byM.get(key) || 0 });
+    }
+    const ymax = d3.max(series, (d) => d.a) || 1, y = d3.scaleLinear().domain([0, ymax]).range([yEnd, yP + 6]);
+    const area = d3.area().x((d) => x(d.t)).y0(yEnd).y1((d) => y(d.a)).curve(d3.curveStepAfter);
+    const closed = series.concat([{ t: new Date(endM.getFullYear(), endM.getMonth() + 1, 1), a: 0 }]);
+    svg.append(sv("path", { class: "tl-pay", d: area(closed) }));
+    const peak = series.reduce((p, d) => (d.a > p.a ? d : p), series[0]);
+    const px = x(peak.t);
+    svg.append(sv("text", { class: "tl-axis halo", x: px > W - 110 ? px : px + 5, y: yP + 12, "text-anchor": px > W - 110 ? "end" : "start" }, "peak " + compact(peak.a) + " (" + fm(peak.key) + ")"));
+    const overlay = sv("rect", { x: m.l, y: yP, width: W - m.r - m.l, height: payH, fill: "transparent" });
+    overlay.addEventListener("pointermove", (e) => {
+      const bb = svg.getBoundingClientRect(), sx = (e.clientX - bb.left) * (W / bb.width), t = x.invert(sx);
+      const d = series.reduce((p, q) => (Math.abs(q.t - t) < Math.abs(p.t - t) ? q : p), series[0]);
+      showTip(e.clientX, e.clientY, [h("b", null, f0(d.a)), " paid in " + fm(d.key)]);
+    });
+    overlay.addEventListener("pointerleave", hideTip);
+    svg.append(overlay);
+  } else {
+    svg.append(sv("text", { class: "tl-axis", x: m.l + 6, y: yP + payH / 2 + 4 }, "no payments in the bill lists"));
+  }
+  host.append(svg);
+}
+function tlLegend() {
+  const ico = (inner) => sv("svg", { viewBox: "0 0 22 14", "aria-hidden": "true" }, inner);
+  return h("div", { class: "tl-legend" },
+    h("span", null, ico(sv("circle", { cx: 11, cy: 7, r: 5.5, fill: "var(--orange)", stroke: "var(--surface)", "stroke-width": 2 })), "Gift to a commissioner’s committee"),
+    h("span", null, ico(sv("rect", { x: 1, y: 3, width: 20, height: 8, rx: 4, fill: "var(--blue)" })), "Term of the award"),
+    h("span", null, ico(sv("path", { d: "M11,1 l6,6 l-6,6 l-6,-6 z", fill: "var(--ink)" })), "The Board’s vote"),
+    h("span", null, ico(sv("rect", { x: 1, y: 1, width: 20, height: 12, fill: "var(--band)" })), "The 12 months before the vote"),
+    h("span", null, ico(sv("path", { d: "M1,13 V8 H6 V4 H11 V9 H16 V6 H21 V13 z", fill: "var(--blue)", "fill-opacity": ".25", stroke: "var(--blue)" })), "Township payments by month"));
+}
+const hosts = [];
+function renderCases() {
+  $("#base-rate").textContent = D.cards.base_rate;
+  const root = $("#cases");
+  D.cases.forEach((c) => {
+    const card = D.cards.cards.find((k) => k.id === c.card);
+    const tl = h("div", { class: "tl" });
+    hosts.push([tl, c]);
+    const facts = h("div", { class: "facts" },
+      h("span", null, "Gifts since 2021: ", h("b", null, f0(c.gifts_total)), " (" + c.gifts.length + ")"), h("span", null, "Awards in the table: ", h("b", null, String(c.awards.length))),
+      h("span", null, "Township paid: ", h("b", null, f0(c.paid_total)), " (" + fd(c.paid_first) + " to " + fd(c.paid_last) + ")"),
+      c.statewide ? h("span", null, "Gave ", h("b", null, f0(c.statewide.dollars)), " in " + c.statewide.gifts + " gifts statewide since " + c.statewide.since) : null);
+    const gt = c.gifts.map((g) => h("tr", null, h("td", null, fd(g.date)), h("td", { class: "n" }, f0(g.amount)), h("td", null, "Commissioner " + g.to), h("td", null, g.donor), h("td", null, h("a", { href: g.link, target: "_blank", rel: "noopener noreferrer" }, "ELEC ↗"))));
+    const at = c.awards.map((a) => h("tr", null, h("td", null, "R-" + a.res), h("td", null, fd(a.vote)), h("td", null, a.sponsor), h("td", { class: "n" }, a.amount == null ? "not stated" : f0(a.amount)), h("td", null, a.start ? fd(a.start) + " to " + fd(a.end) : "not stated"),
+      h("td", { class: "n" }, String(a.gifts_before.length)), h("td", { class: "n" }, a.start ? String(a.gifts_inside.length) : "–")));
+    const art = h("article", { class: "case", id: "case-" + c.id },
+      h("header", null, h("h3", null, c.title), h("div", { class: "meta" }, c.role + ". " + c.sponsors + "."), facts),
+      tl, tlLegend(),
+      c.earlier_note ? h("p", { class: "note" }, c.earlier_note) : null,
+      h("p", { class: "note" }, "Tap a dot or a row for the record behind it."),
+      h("details", { class: "tv" }, h("summary", null, "Show the timeline as tables"), h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Date", "Amount", "To", "Donor, as filed", "Record"].map((t, i) => h("th", { class: i === 1 ? "n" : "" }, t)))), h("tbody", null, gt))),
+        h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Resolution", "Adopted", "By", "Ceiling", "Term", "Gifts, 12 months before", "Gifts in term"].map((t, i) => h("th", { class: i > 4 || i === 3 ? "n" : "" }, t)))), h("tbody", null, at)))));
+    if (card) art.append(pvCard(card, c));
+    else art.append(h("p", { class: "note" }, "Not one of the 19 cards: every award here is at or under $15,000, below the $17,500 line the 2023 rule uses, so the rule does not apply by its terms. It is shown because the firm appears on both lists."));
+    root.append(art);
+  });
+}
+
+/* ---------- cards ---------- */
+function side(s, card, c) {
+  const el = h("div", { class: "side" }, h("div", { class: "lab" }, s.label));
+  (s.quotes || []).forEach((q) => el.append(h("blockquote", { class: "q" }, "“" + q.text + "”", " ", evBtn(q.id))));
+  (s.lines || []).forEach((l) => el.append(h("p", { style: "margin:0 0 8px" }, h("b", null, fd(l.date) + ": "), l.what, h("br"), h("span", { class: "small" }, l.who + ": " + l.vote + " "), evBtn(l.id))));
+  if (s.gifts && c) el.append(h("div", { class: "rows" }, c.gifts.map((g) => h("button", { class: "gift", type: "button", on: { click: () => openGift(g, c) } }, h("b", null, fd(g.date) + " · " + f0(g.amount)), h("br"), g.donor + " → Commissioner " + g.to))));
+  if (s.caption) el.append(h("p", { class: "cap" }, s.caption));
+  return el;
+}
+function pvCard(card, c) {
+  const root = h("div", { class: "pv", id: c ? "pv-" + card.id : null }, h("h4", null, card.headline), h("div", { class: "two" }, side(card.left, card, c), side(card.right, card, c)));
+  const dl = [];
+  const add = (k, v) => { if (v) { dl.push(h("dt", null, k)); dl.push(h("dd", null, v)); } };
+  add("Scale", card.scale);
+  if (c) add("Base rate", D.cards.base_rate);
+  add("Also", card.also);
+  if (card.reconcile && card.reconcile.length) add("What could explain it", h("ul", null, card.reconcile.map((r) => h("li", null, r))));
+  add("What would settle it", card.settle);
+  add("Ask for it", card.ask ? card.ask + " (analysis/opra-requests.md)" : "");
+  root.append(h("dl", null, dl));
+  root.append(h("p", { class: "small", style: "margin:0;padding:10px 16px 0;border-top:1px solid var(--hair)" }, h("b", null, "Response from the named party: "), "none yet. They have not been asked."));
+  root.append(h("div", { class: "foot", style: "border-top:0" }, grades(card.grades), card.refs.length ? h("span", { class: "small" }, "Records: ", card.refs.map((r) => [evBtn(r), " "])) : null, h("span", { class: "small muted" }, card.detail)));
+  return root;
+}
+function plainCard(card) {
+  const rows = [["What the record shows", card.shows], ["Scale", card.scale], ["What would settle it", card.settle], ["Ask for it", card.ask ? card.ask + " (analysis/opra-requests.md)" : ""]].filter((r) => r[1]);
+  return h("div", { class: "body" }, h("div", { class: "row2" }, rows.map(([k, v]) => [h("b", null, k), h("span", null, v)])),
+    h("div", { class: "foot", style: "display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center" }, grades(card.grades), card.refs.length ? h("span", { class: "small" }, "Records: ", card.refs.map((r) => [evBtn(r), " "])) : null, h("span", { class: "small muted" }, card.detail)));
+}
+let cardFilter = "all";
+function renderCards() {
+  const filt = $("#card-filters");
+  filt.replaceChildren();
+  const kinds = [{ id: "all", title: "All 19" }].concat(D.cards.kinds);
+  kinds.forEach((k) => filt.append(h("button", { class: "btn", type: "button", "aria-pressed": String(cardFilter === k.id), on: { click: () => { cardFilter = k.id; renderCards(); } } },
+    k.title + (k.id === "all" ? "" : " (" + D.cards.cards.filter((c) => c.kind === k.id).length + ")"))));
+  const host = $("#card-list"); host.replaceChildren();
+  D.cards.kinds.filter((k) => cardFilter === "all" || cardFilter === k.id).forEach((k) => {
+    const list = h("div", { class: "cardlist" });
+    D.cards.cards.filter((c) => c.kind === k.id).forEach((c) => {
+      const cs = c.case ? D.cases.find((z) => z.id === c.case) : null;
+      list.append(h("details", { class: "ci", id: "card-" + c.id }, h("summary", null, h("span", { class: "id" }, c.id), h("span", { class: "hd" }, c.headline), h("span", { class: "sc" }, c.scale || "")),
+        c.kind === "paper" ? h("div", { class: "body" }, pvCard(c, cs), cs ? h("p", { class: "small" }, h("a", { href: "#case-" + cs.id }, "See the timeline for this case")) : null) : plainCard(c)));
+    });
+    host.append(h("div", { class: "kind" }, h("h3", null, k.title), h("p", null, k.blurb), list));
+  });
+  openFromHash();
+}
+function renderNothing() { $("#nothing-list").append(...D.cards.nothing_found.map((n) => h("li", null, n.text, " ", h("span", { class: "small muted" }, n.detail)))); }
+function openFromHash() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const el = id && document.getElementById(id);
+  if (el && el.tagName === "DETAILS") { el.open = true; setTimeout(() => el.scrollIntoView({ block: "start" }), 0); }
+}
+
+/* ---------- explorer ---------- */
+const TIER = { "1": "Township government", "2": "Boards, committees and the school board", "3a": "State, county and regional bodies", "3b": "Firms, owners and deals" };
+const SHAPE = (type) => (type === "person" || type === "role" ? "circle" : (type === "company" || type === "organization" || type === "agency" || type === "government") ? "square" : "diamond");
+const xs = { view: innerWidth < 760 ? "list" : "graph", layers: new Set([1, 2, 3, 4, 5, 6]), grades: new Set(["A", "C"]), q: "", sel: null };
+function renderExplorer() {
+  const N = D.network, host = $("#explorer"), byId = Object.fromEntries(N.nodes.map((n) => [n.id, n]));
+  $("#explore-lede").textContent = N.nodes.length + " offices, boards, people and firms, and the " + N.links.length + " links between them that a document records. A solid line is documented (A); a dashed line is my inference (C). A few people were left out of this draft for privacy. Pick a name for its links and sources.";
+  host.replaceChildren();
+  const bar = h("div", { class: "xp-bar" });
+  bar.append(h("button", { class: "btn", type: "button", "aria-pressed": String(xs.view === "graph"), on: { click: () => { xs.view = "graph"; renderExplorer(); } } }, "Graph"),
+    h("button", { class: "btn", type: "button", "aria-pressed": String(xs.view === "list"), on: { click: () => { xs.view = "list"; renderExplorer(); } } }, "List"),
+    h("input", { type: "search", placeholder: "Search a name", "aria-label": "Search a name", value: xs.q, on: { input: (e) => { xs.q = e.target.value; clearTimeout(renderExplorer.t); renderExplorer.t = setTimeout(() => { renderExplorer(); const i = $("#explorer input[type=search]"); if (i) { i.focus(); i.setSelectionRange(xs.q.length, xs.q.length); } }, 250); } } }));
+  host.append(bar);
+  const chips = h("div", { class: "xp-bar", role: "group", "aria-label": "Show these kinds of links" });
+  const SHORT = { 1: "Governance", 2: "Money", 3: "Property", 4: "Regional", 5: "Family ties", 6: "Pay-to-play" };
+  Object.entries(N.layers).forEach(([k, t]) => chips.append(h("button", { class: "btn chipf", type: "button", title: t, "aria-pressed": String(xs.layers.has(+k)), on: { click: () => { xs.layers.has(+k) ? xs.layers.delete(+k) : xs.layers.add(+k); renderExplorer(); } } }, SHORT[k] || t)));
+  ["A", "C"].forEach((g) => chips.append(h("button", { class: "btn chipf", type: "button", "aria-pressed": String(xs.grades.has(g)), on: { click: () => { xs.grades.has(g) ? xs.grades.delete(g) : xs.grades.add(g); renderExplorer(); } } }, "Grade " + g)));
+  host.append(chips);
+  const vis = N.links.filter((l) => xs.grades.has(l.grade) && l.layers.some((x) => xs.layers.has(x)));
+  const q = xs.q.trim().toLowerCase();
+  const match = (n) => !q || (n.name + " " + n.short + " " + n.role).toLowerCase().includes(q);
+  const deg = {}; vis.forEach((l) => { deg[l.s] = (deg[l.s] || 0) + 1; deg[l.t] = (deg[l.t] || 0) + 1; });
+  const nodes = N.nodes.filter((n) => deg[n.id]);
+  if (xs.view === "list") renderList(host, nodes, vis, byId, match);
+  else renderGraph(host, nodes, vis, byId, match, deg);
+  host.append(h("div", { class: "xp-legend" }, h("span", null, h("i", { class: "sw", style: "background:var(--blue)" }), TIER["1"]), h("span", null, h("i", { class: "sw", style: "background:var(--aqua)" }), TIER["2"]),
+    h("span", null, h("i", { class: "sw", style: "background:var(--seg-dark)" }), TIER["3a"]), h("span", null, h("i", { class: "sw", style: "background:var(--surface);border:2px solid var(--ink)" }), TIER["3b"]),
+    h("span", null, "Circle: person · Square: firm or agency · Diamond: office, board, place")));
+}
+function nodeDetail(n, vis, byId) {
+  const mine = vis.filter((l) => l.s === n.id || l.t === n.id);
+  const k = [h("p", { class: "small" }, n.role), h("p", null, n.desc),
+    h("p", { class: "small" }, h("b", null, mine.length + (mine.length === 1 ? " documented link" : " documented links"))),
+    h("div", { style: "display:grid;gap:6px" }, mine.map((l) => { const o = byId[l.s === n.id ? l.t : l.s]; return h("button", { class: "btn", type: "button", style: "justify-content:flex-start;text-align:left;border-radius:10px;min-height:44px", on: { click: () => openLink(l, vis, byId) } },
+      gradeChip(l.grade), (l.s === n.id ? " " : " ← ") + l.type.replace(/_/g, " ") + (l.s === n.id ? " → " : " ") + o.short); }))];
+  showDrawer(n.name, k);
+}
+function openLink(l, vis, byId) {
+  const a = byId[l.s], b = byId[l.t];
+  const k = [h("div", { class: "grades" }, gradeChip(l.grade), h("span", null, GT[l.grade])), h("p", null, h("b", null, a.name), " " + l.type.replace(/_/g, " ") + " ", h("b", null, b.name)),
+    kv([["What it says", l.label], ["Detail", l.detail], ["Amount", l.amount], ["Date", l.date], ["Authority", l.authority], ["Kind of link", l.layers.map((x) => D.network.layers[x]).join("; ")]])];
+  if (l.quote) k.push(h("blockquote", { class: "q" }, "“" + l.quote + "”"));
+  if (l.url) k.push(h("p", null, extLink(l.url, "Open the source document")));
+  if (l.note) k.push(h("div", { class: "mynote" }, h("b", null, "My note"), l.note));
+  k.push(h("p", { class: "small muted" }, "Link " + l.id + " in data/relationships.csv"));
+  showDrawer("Link " + l.id, k);
+}
+function renderList(host, nodes, vis, byId, match) {
+  const list = h("div", { class: "xp-list" });
+  Object.entries(TIER).forEach(([t, title]) => {
+    const ns = nodes.filter((n) => n.tier === t && match(n));
+    if (!ns.length) return;
+    list.append(h("div", { style: "padding:10px 14px;background:var(--bg);font-weight:600;font-size:.875rem;color:var(--ink2)" }, title + " (" + ns.length + ")"));
+    ns.forEach((n) => {
+      const mine = vis.filter((l) => l.s === n.id || l.t === n.id);
+      list.append(h("details", null, h("summary", null, h("span", null, h("b", null, n.name)), h("span", { class: "small" }, mine.length + (mine.length === 1 ? " link" : " links"))),
+        h("div", { class: "links" }, h("div", { class: "small" }, n.role), mine.map((l) => { const o = byId[l.s === n.id ? l.t : l.s]; return h("button", { type: "button", on: { click: () => openLink(l, vis, byId) } }, gradeChip(l.grade), (l.s === n.id ? " " : " ← ") + l.type.replace(/_/g, " ") + (l.s === n.id ? " → " : " ") + o.name); }))));
+    });
+  });
+  host.append(list);
+}
+function renderGraph(host, nodes, vis, byId, match, deg) {
+  const frame = h("div", { class: "xp-frame" });
+  host.append(frame);
+  const W = Math.max(320, Math.floor(frame.getBoundingClientRect().width || host.getBoundingClientRect().width || 640)), H = W < 560 ? 760 : 680;
+  const order = ["KELLY", "EVANS", "PETRACCO", "SCARPELLI", "TUCCI"], dep = { KELLY: "PAH", EVANS: "RF", PETRACCO: "PS", SCARPELLI: "PW", TUCCI: "PPP" };
+  const nd = nodes.map((n) => Object.assign({}, n));
+  const idx = Object.fromEntries(nd.map((n) => [n.id, n]));
+  order.forEach((id, i) => { const n = idx[id]; if (n) { n.fx = W * (0.1 + 0.2 * i); n.fy = 56; } const d = idx[dep[id]]; if (d) { d.fx = W * (0.1 + 0.2 * i); d.fy = 200; } });
+  if (idx.BOC) { idx.BOC.fx = W / 2; idx.BOC.fy = 128; }
+  const links = vis.filter((l) => idx[l.s] && idx[l.t]).map((l) => Object.assign({}, l, { source: l.s, target: l.t }));
+  const tY = { "1": 340, "2": 450, "3a": 590, "3b": 560 }, tX = (n) => (n.tier === "3a" ? W * 0.84 : n.tier === "3b" ? W * 0.34 : W * 0.5);
+  nd.forEach((n, i) => { if (n.fx == null) { n.x = tX(n) + ((i * 37) % 160) - 80; n.y = (tY[n.tier] || 450) + ((i * 53) % 80) - 40; } });
+  const rOf = (n) => (n.id === "BOC" ? 14 : order.includes(n.id) ? 11 : n.tier === "1" ? 8 : 7);
+  const sim = d3.forceSimulation(nd).force("link", d3.forceLink(links).id((d) => d.id).distance(78).strength(0.45)).force("charge", d3.forceManyBody().strength(-300))
+    .force("collide", d3.forceCollide((n) => rOf(n) + 16)).force("y", d3.forceY((n) => tY[n.tier] || 450).strength(0.06)).force("x", d3.forceX(tX).strength(0.03)).stop();
+  for (let i = 0; i < 500; i++) sim.tick();
+  nd.forEach((n) => { n.x = Math.max(28, Math.min(W - 28, n.x)); n.y = Math.max(24, Math.min(H - 30, n.y)); });
+  // labels: place each where it collides with no other label and no node; the rest show on hover or selection
+  const rects = nd.map((n) => ({ n, x: n.x - rOf(n) - 3, y: n.y - rOf(n) - 3, w: 2 * rOf(n) + 6, h: 2 * rOf(n) + 6 })), placed = [];
+  const hit = (a, b) => a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
+  nd.slice().sort((a, b) => (a.tier === "1" ? 0 : 1) - (b.tier === "1" ? 0 : 1) || (deg[b.id] || 0) - (deg[a.id] || 0)).forEach((n) => {
+    const r = rOf(n), w = n.short.length * 5.8 + 6, t = 13;
+    const cands = [{ dx: -w / 2, dy: r + 3, a: "middle", tx: 0, ty: r + 13 }, { dx: -w / 2, dy: -r - 3 - t, a: "middle", tx: 0, ty: -r - 6 }, { dx: r + 4, dy: -t / 2, a: "start", tx: r + 5, ty: 4 }, { dx: -r - 4 - w, dy: -t / 2, a: "end", tx: -r - 5, ty: 4 }];
+    n.lab = null;
+    for (const c of cands) {
+      const q = { x: n.x + c.dx, y: n.y + c.dy, w, h: t };
+      if (q.x < 2 || q.x + q.w > W - 2 || q.y < 2 || q.y + q.h > H - 2) continue;
+      if (placed.some((p) => hit(p, q)) || rects.some((p) => p.n !== n && hit(p, q))) continue;
+      placed.push(q); n.lab = c; break;
+    }
+  });
+  const svg = sv("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, role: "group", "aria-label": "Network of documented ties. A list of the same links is under the List button." });
+  const g = sv("g");
+  svg.append(g);
+  const lg = sv("g"), ng = sv("g"); g.append(lg, ng);
+  const lEls = links.map((l) => { const e = sv("line", { class: "xp-link" + (l.grade === "C" ? " c" : ""), x1: l.source.x, y1: l.source.y, x2: l.target.x, y2: l.target.y }); lg.append(e); return [l, e]; });
+  const nEls = new Map();
+  const select = (id) => {
+    xs.sel = id;
+    const nb = new Set([id]); links.forEach((l) => { if (l.source.id === id || l.target.id === id) { nb.add(l.source.id); nb.add(l.target.id); } });
+    nEls.forEach((el, nid) => { el.g.classList.toggle("dim", !!id && !nb.has(nid)); el.lab.style.display = (!id ? el.always : nb.has(nid)) ? "" : "none"; });
+    lEls.forEach(([l, e]) => { const on = id && (l.source.id === id || l.target.id === id); e.classList.toggle("on", !!on); e.classList.toggle("dim", !!id && !on); });
+  };
+  nd.forEach((n) => {
+    const r = rOf(n), shape = SHAPE(n.type), dimMatch = !!xs.q && !match(n);
+    const sh = shape === "circle" ? sv("circle", { class: "shape", r }) : shape === "square" ? sv("rect", { class: "shape", x: -r, y: -r, width: 2 * r, height: 2 * r, rx: 2 }) : sv("path", { class: "shape", d: "M0," + (-r - 2) + " L" + (r + 2) + ",0 L0," + (r + 2) + " L" + (-r - 2) + ",0 z" });
+    const c = n.lab || { a: "middle", tx: 0, ty: r + 13 }, always = !!n.lab;
+    const lab = sv("text", { class: "xp-lab", x: c.tx, y: c.ty, "text-anchor": c.a, style: always ? "" : "display:none" }, n.short);
+    const el = sv("g", { class: "xp-node t" + n.tier + (dimMatch ? " dim" : ""), transform: "translate(" + n.x + "," + n.y + ")", tabindex: "0", role: "button", "aria-label": n.name + ", " + (deg[n.id] || 0) + ((deg[n.id] || 0) === 1 ? " link" : " links") + ". Open details." }, sh, lab);
+    nEls.set(n.id, { g: el, lab, always });
+    const open = () => { select(n.id); nodeDetail(byId[n.id], vis, byId); };
+    el.addEventListener("click", (e) => { e.stopPropagation(); open(); });
+    el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    el.addEventListener("pointerenter", () => { if (!xs.sel) lab.style.display = ""; });
+    el.addEventListener("pointerleave", () => { if (!xs.sel && !always) lab.style.display = "none"; });
+    ng.append(el);
+  });
+  lEls.forEach(([l, e]) => { e.style.cursor = "pointer"; e.setAttribute("stroke-width", 1.4); e.addEventListener("click", (ev) => { ev.stopPropagation(); openLink(l, vis, byId); }); tipOn(e, () => [h("b", null, l.type.replace(/_/g, " ")), " (" + l.grade + ")", h("br"), l.label]); });
+  svg.addEventListener("click", () => select(null));
+  const zoom = d3.zoom().scaleExtent([0.6, 4]).on("zoom", (ev) => g.setAttribute("transform", ev.transform.toString()));
+  d3.select(svg).call(zoom).on("dblclick.zoom", null);
+  frame.append(svg);
+  if (xs.sel && nEls.has(xs.sel)) select(xs.sel);
+}
+
+/* ---------- theme, nav, resize ---------- */
+function setupTheme() {
+  const btn = $("#theme"), modes = ["auto", "light", "dark"];
+  let i = 0;
+  try { const v = localStorage.getItem("theme"); if (modes.includes(v)) i = modes.indexOf(v); } catch (e) { /* storage blocked */ }
+  const apply = () => { const m = modes[i]; if (m === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", m); btn.textContent = "Theme: " + m; try { localStorage.setItem("theme", m); } catch (e) { /* ignore */ } };
+  btn.addEventListener("click", () => { i = (i + 1) % 3; apply(); });
+  apply();
+}
+function setupNav() {
+  const links = $$("nav.sec a"), secs = links.map((a) => $(a.getAttribute("href"))).filter(Boolean);
+  if (!("IntersectionObserver" in window)) return;
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a) => a.setAttribute("aria-current", String(a.getAttribute("href") === "#" + e.target.id))); }), { rootMargin: "-20% 0px -70% 0px" });
+  secs.forEach((s) => io.observe(s));
+}
+/* the stacked bars label their largest segment only when it fits, so they redraw with the timelines on resize */
+function renderCharts() { hosts.forEach(([host, c]) => drawTimeline(host, c)); renderCommittees(); }
+let lastW = innerWidth;
+function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph") renderExplorer(); }
+
+try {
+  renderTiles(); renderSchematic(); renderMoney(); renderCases(); renderCards(); renderNothing(); renderExplorer(); setupTheme(); setupNav();
+  renderCharts();
+  let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
+  addEventListener("hashchange", openFromHash);
+  window.__ready = true;
+} catch (err) { window.__error = String(err && err.stack || err); console.error(err); }
+})();
