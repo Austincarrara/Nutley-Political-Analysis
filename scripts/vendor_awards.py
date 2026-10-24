@@ -105,8 +105,16 @@ AWARD_START = re.compile(r"^\W*(amended\s+)?(award|awarded|awarding|contract\s+a
 NOT_AWARD = re.compile(r"plenary|licen[cs]e|redevelop|developer|surplus|sale\s+of|salute|proclaim|rescind|\bgrant\b|liquor|raffle|honoree|body[\s-]*worn|executive session|closed session|temporary budget|appropriation|bond|ambulance transport", re.I)
 
 
+REDEV_PROF = re.compile(r"professional\s+services?|counsel|consult(ant|ing)|engineer|planner|attorney|architect|appraisal", re.I)
+
+
 def is_award(t):
-    return bool(AWARD_START.search(t)) and not NOT_AWARD.search(t)
+    """A contract-type item that is not a license, sale, grant, bond, proclamation and so on. 'Redevelopment' alone does not disqualify a
+    professional-services award (counsel, planner, architect, consultant) for a redevelopment area."""
+    if not AWARD_START.search(t):
+        return False
+    hits = {m.group(0).lower() for m in NOT_AWARD.finditer(t)}
+    return not hits or (hits <= {"redevelop", "developer"} and bool(REDEV_PROF.search(t)))
 
 
 def action_kind(t):

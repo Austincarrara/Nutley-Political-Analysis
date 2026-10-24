@@ -1,0 +1,45 @@
+recipient_group,donor_class,rows,dollars,distinct_donors,share_of_group_dollars
+joint candidates committee,other PAC,1,1000.00,1,0.417
+joint candidates committee,union or union PAC,1,500.00,1,0.208
+joint candidates committee,business entity,1,500.00,1,0.208
+joint candidates committee,individual,2,400.00,2,0.167
+other municipal candidate,individual,35,12372.81,32,0.448
+other municipal candidate,union or union PAC,1,8200.00,1,0.297
+other municipal candidate,the candidate (same name as recipient),12,6567.31,3,0.238
+other municipal candidate,business entity,2,490.00,2,0.018
+school board candidate,individual,21,9755.00,19,0.416
+school board candidate,the candidate (same name as recipient),18,5547.10,2,0.236
+school board candidate,business entity,2,4100.00,2,0.175
+school board candidate,lump sum of small gifts,2,3555.21,2,0.152
+school board candidate,other candidate's committee or fund,1,500.00,1,0.021
+sitting commissioner: Evans,lump sum of small gifts,6,33300.00,6,0.404
+sitting commissioner: Evans,the candidate (same name as recipient),5,21000.00,1,0.255
+sitting commissioner: Evans,individual,24,15825.00,19,0.192
+sitting commissioner: Evans,business entity,14,10975.00,12,0.133
+sitting commissioner: Evans,party committee,1,1000.00,1,0.012
+sitting commissioner: Evans,"trade, professional or regulated-industry PAC",2,400.00,1,0.005
+sitting commissioner: Kelly,individual,83,24715.00,55,0.464
+sitting commissioner: Kelly,the candidate (same name as recipient),15,15211.63,1,0.285
+sitting commissioner: Kelly,business entity,20,9175.00,16,0.172
+sitting commissioner: Kelly,union or union PAC,1,1000.00,1,0.019
+sitting commissioner: Kelly,lump sum of small gifts,1,987.00,1,0.019
+sitting commissioner: Kelly,type not stated,2,750.00,2,0.014
+sitting commissioner: Kelly,other candidate's committee or fund,1,738.98,1,0.014
+sitting commissioner: Kelly,party committee,2,425.00,1,0.008
+sitting commissioner: Kelly,"trade, professional or regulated-industry PAC",1,300.00,1,0.006
+sitting commissioner: Petracco,individual,320,68730.00,258,0.499
+sitting commissioner: Petracco,"trade, professional or regulated-industry PAC",4,33300.00,2,0.242
+sitting commissioner: Petracco,business entity,47,28250.00,38,0.205
+sitting commissioner: Petracco,type not stated,3,4100.00,2,0.030
+sitting commissioner: Petracco,union or union PAC,5,3100.00,4,0.023
+sitting commissioner: Petracco,other PAC,1,200.00,1,0.001
+sitting commissioner: Scarpelli,individual,92,29290.00,73,0.973
+sitting commissioner: Scarpelli,union or union PAC,1,500.00,1,0.017
+sitting commissioner: Scarpelli,other candidate's committee or fund,1,300.00,1,0.010
+sitting commissioner: Tucci,individual,195,87610.00,124,0.640
+sitting commissioner: Tucci,business entity,31,23400.00,21,0.171
+sitting commissioner: Tucci,lump sum of small gifts,3,16345.00,2,0.119
+sitting commissioner: Tucci,other candidate's committee or fund,8,7500.00,3,0.055
+sitting commissioner: Tucci,"trade, professional or regulated-industry PAC",3,1050.00,1,0.008
+sitting commissioner: Tucci,type not stated,1,525.00,1,0.004
+sitting commissioner: Tucci,union or union PAC,1,500.00,1,0.004

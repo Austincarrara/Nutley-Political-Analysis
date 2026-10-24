@@ -53,7 +53,7 @@ def section(text, num, yy):
         if "seconded" in pre or "introduced" in pre:
             heads.append((m.start(), m.group(1), m.group(2)))
     for i, (pos, n, y) in enumerate(heads):
-        if n == num and y == yy:
+        if int(n) == int(num) and y == yy:
             end = heads[i + 1][0] if i + 1 < len(heads) else pos + 9000
             return text[pos:min(end, pos + 9000)]
     return None

@@ -74,4 +74,20 @@ For the fourteen payees of $150,000 or more that no Board agenda, resolution or 
 - Essex County Register of Deeds: the deeds, consideration and mortgages for Block 2304, Lots 17 and 18 (777 and 413 Nutley, LLC: what the sellers paid, and when) and for Block 7400, Lots 1 and 13 (the Diamond Spring sale to Soho Park Realty Urban Renewal, LLC).
 - New Jersey Division of Revenue and Enterprise Services (business records): formation documents, registered agents and annual reports for the LLCs and corporations named in `research/vendor-owners.csv` and `research/owner-lookup-worklist.csv`.
 - Division of Local Government Services, Department of Community Affairs: the Local Government Ethics Law financial disclosure statements filed by local officers and board members (for the Zoning Board and Planning Board members named in `research/dual-roles.csv`), and the Local Finance Board's records of any ethics complaint or advisory opinion about the 777 transaction.
-- Election Law Enforcement Commission: contribution records for the owners and firms above (see `analysis/campaign-finance-request.md`).
+- Election Law Enforcement Commission: the annual Business Entity Disclosure (Form BE) filings for 2023, 2024 and 2025 for Antonelli, Kantor and Rivera; O'Toole Scrivo; Iacullo, Martino & Reinitz; Dassa-Haines Architectural Group; and Bruno and Ferraro, and any amended report, refund or complaint record for the gifts in `research/elec-vendor-contributions.csv`. The contribution records themselves are already pulled (`analysis/campaign-finance.md`); ELEC's main site was not reachable from here.
+
+## G. Pay-to-play certifications for awards that line up with campaign gifts
+
+Background and dates are in `analysis/campaign-finance.md` section 4 and `research/elec-award-windows.csv`. For each of Resolutions 350-22, 305-23, 294-24 and 322-25 (Antonelli, Kantor and Rivera); 296-23, 361-24, 8-25 and 9-25, with Change Orders 214-24 and 193-25 (O'Toole Scrivo); 323-23 (Iacullo, Martino & Reinitz); 323-24 (Dassa-Haines Architectural Group); and 259-23 and 300-24 (Bruno and Ferraro):
+
+1. The signed Business Entity Disclosure Certification, with its date, and the list of owners holding more than 10% that goes with it.
+2. The Political Contribution Disclosure form (N.J.S.A. 19:44A-20.26) that the firm submitted with its proposal, listing contributions in the preceding 12 months.
+3. The written determination of anticipated value (the Tax Assessor's, the Qualified Purchasing Agent's or the Chief Financial Officer's), and the executed contract with its clause barring contributions during the term.
+4. Any record that the Township checked ELEC for contributions before the award (checklist, printout, memo), and any letter, e-mail or refund between the Township, a commissioner's campaign committee and the firm about a political contribution.
+5. The proposal letters actually received. Resolution 294-24 recites a proposal "dated December 1, 2024", after the meeting; Resolution 305-23 recites December 1, 2023.
+
+## H. Vendors that also work for the commissioners' campaigns
+
+1. Delgen Press ($103,452 paid, 2021 to 2026): the purchase orders, the quotes obtained, and any determination that the year's purchases are or are not one contract; who selects the printer for each department.
+2. Sign Explosion ($18,022 since April 2024) and The New Fun Services ($33,065 since September 2024): the quotes or other basis for choosing each vendor, by purchase order.
+3. Nutley Jr. Raider Booster Club (82 payments, $173,348, all Parks and Public Property): the agreement, resolution or fee schedule behind the payments, and what they buy.

@@ -327,7 +327,12 @@ def main():
     for m in sorted((x for x in boc if x["kind"] == "agenda"), key=lambda x: x["date"]):
         for kind, number, sponsor, title, stage in parse_agenda(text_of(work, m)):
             st = "adopted" if stage == "second reading" else ("introduced" if stage == "introduced" else stage)
-            if kind == "resolution" and number.split("-")[1] != m["date"][2:4] and m["date"][5:7] != "01":
+            stray = False
+            if kind == "resolution" and number.split("-")[1] != m["date"][2:4]:
+                # a January agenda may carry a December number; a number already used earlier in its own year is a misprint
+                prior = actions.get(f"R-{number}")
+                stray = m["date"][5:7] != "01" or bool(prior and prior["meeting_date"][:4] == "20" + number.split("-")[1] and prior["meeting_date"][5:7] != "12")
+            if stray:
                 # e.g. "No. 52-25" printed on the 2026-03-03 agenda: keep it apart from the real 52-25
                 r = row_for(kind, f"{number}@{m['date']}", "on agenda")
                 r["number"] = number
@@ -353,6 +358,19 @@ def main():
             if not r["title"]:
                 resolved = re.search(r"(?:NOW,? THEREFORE,? )?BE IT (?:FURTHER )?RESOLVED,?(.*?)(?:BE IT FURTHER|$)", d["text"])
                 r["title"] = (resolved.group(1) if resolved else d["text"])[:400].strip()
+    # 2b. a misprinted number whose corrected form is in the same meeting's packet: fold the agenda line into the real resolution
+    for aid in [a for a in actions if "@" in a]:
+        r = actions[aid]
+        n = r["number"].split("-")[0]
+        tgt = actions.get(f"R-{n}-{r['meeting_date'][2:4]}")
+        if tgt and tgt is not r and tgt["meeting_date"] == r["meeting_date"]:
+            tgt["note"] = (tgt["note"] + "; " if tgt["note"] else "") + f"the {r['meeting_date']} agenda prints this item as {r['number']}"
+            tgt["sponsor"] = tgt["sponsor"] or r["sponsor"]
+            tgt["agenda_url"] = tgt["agenda_url"] or r["agenda_url"]
+            if r["title"]:
+                # the agenda line has the scope and term, the packet's wording has the firm's name: keep both
+                tgt["title"] = r["title"] + (" | resolution: " + tgt["title"] if tgt["title"] else "")
+            del actions[aid]
     # 3. ordinance PDFs: introducer and dates
     for m in sorted((x for x in boc if x["kind"] == "ordinance"), key=lambda x: x["date"]):
         o = parse_ordinance(text_of(work, m))

@@ -460,7 +460,7 @@ Five resolutions were printed with the wrong number. They keep the corrected ID,
 
 | File | Holds | Columns added by the build (written to `build/`) |
 |---|---|---|
-| `actions.csv` | 2,275 Board actions | lens_tags, topic (keyword guess), status, amount_kind, redacted_title, reviewed_fields |
+| `actions.csv` | 2,360 Board actions | lens_tags, topic (keyword guess), status, amount_kind, redacted_title, reviewed_fields |
 | `payments.csv` | 27,836 bill-list lines | pay_id, payee_id, payee_class, pass_through, pillar (from sections.csv), award_ref (only a PO or an explicit reference) |
 | `abstentions.csv` | 48 remarks | abstention_type (routine / item / stated recusal / unclear), action_id, reason_quote, meeting_id |
 | `land_use.csv` (new) | Applications from the board-files sweep | app_id, body, meeting_ids, site_id, applicant_id or residential, representative_ids, relief, decision, decision_date, doc_id, grade |
