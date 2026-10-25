@@ -72,6 +72,7 @@ Scored on four questions: how much money or how many households it touches, how 
 ## 7. What to do next, in order
 
 1. **Board of Education round (done)**: the district's budget decks, State summaries, audit reports and the 2024 audit were read and checked; the board minutes, forensic report and monitor material are not public in the files read and are in OPRA section L.
+1a. **One Nutley and the 18-family file (done, Oct 25)**: `analysis/one-nutley.md` and `analysis/family-file-audit.md`. The first sets out the Township-district partnership and what it has spent; the second checks the 91 claims of the family chart and finds relationships documented for two clusters of eighteen.
 2. **Land-use round**: parse the 851 files into applicants, attorneys and block/lot; match against vendors, donors and the 777 and PILOT deals; read recusals.
 3. **Benchmark** (task #28): the Township's own 2026 table compares Nutley with Belleville, Bloomfield, West Orange and Montclair (chosen by the Township, RF24), and its 2025 deck groups nine Essex County towns as most comparable (Newark, Irvington, East Orange, Belleville, Bloomfield, Orange, West Orange, Montclair, Millburn). I need a list of towns you accept as fair comparisons before comparing no-bid shares, levies against caps and sewer fees.
 4. **The page**: add Taxes and School sections only after the presentation plan (`analysis/presentation-plan.md`) is settled. The page's text assumes 19 cards in several places, so this is a short build, not a one-line change.
@@ -92,4 +93,7 @@ Scored on four questions: how much money or how many households it touches, how 
 | Why the levy is cut after introduction in 7 of 10 years, and why the 2025 base deduction grew by $2,200,000 | New, open | CFO explanation and DLGS correspondence (OPRA K-6, K-10) |
 | The district's side of the crossing guard payments, and the 2024 and 2026 gaps | New, open | Agreements and payment records (OPRA L-6) |
 | The 2026-27 school levy (+9.2%, benefits +33%) and how it reaches the bill | New, open | Adopted budget and levy worksheet (OPRA L-4, L-5) |
-| Owners of Thomas Greco Publishing and Gabriele Roofing | Blocked: the State business registry is behind a verification wall | Registry search by a person, or OPRA to the Township for disclosure statements |
+| Owners of Thomas Greco Publishing and Gabriele Roofing | Blocked: the State business registry is behind a verification wall | Registry search by a person, or OPRA to the Township for disclosure statements (OPRA M-3) |
+| Whether the Board of Education President and the Township's Assistant Director of Public Works are one person | Open (C) | School Ethics Act disclosure (OPRA L-9) |
+| The Shared Service/Use Agreement behind One Nutley and the lease for the 777 building | Open | The agreement, committee records and lease (OPRA L-10, L-7) |
+| Whether Ordinances 3606 and 3607 (water and sewer rates) were later adopted | Tabled Apr 7, 2026; no later action in the files | Minutes and tally (OPRA M-7) |

@@ -1,5 +1,7 @@
 # Family connections: what the records show and what they do not
 
+> Update, Oct 25, 2026: `analysis/family-file-audit.md` checks the attached 18-family chart against the record (91 claims). It confirms the Tucci and Scarpelli ties documented here, adds no new documented relationship, and lists the claims that should not be repeated.
+
 Prepared October 24, 2026. This is the second review of family ties. It was prompted by the point that in a small town people who share a last name are often related. That is a fair instinct, and this note treats it as a reason to look, not as evidence.
 
 ## Short answer

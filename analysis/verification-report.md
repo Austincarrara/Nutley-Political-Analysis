@@ -1,5 +1,7 @@
 # Verification Report
 
+> Update, Oct 25, 2026: the Word visual file ("18-Family Patronage Network") was read claim by claim in `analysis/family-file-audit.md`; its results are in `research/family-file-claims.csv`. Claims C01 to C30 below remain in force.
+
 How the claims in the source files were checked, and what did not hold up.
 
 ## 1. Source links
