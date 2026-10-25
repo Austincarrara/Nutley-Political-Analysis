@@ -69,5 +69,43 @@
     "text": "Across the {people} people on the Township roster and the vendor-principal list, {shared} last names are shared by two or more people. In {pairs} of those, two or more people hold roles that can be named. {documented} are ties that a document records (the Scarpelli and Tucci families above, and one pair at grade C in research/family-ties.csv). The other {leads} are shared names and nothing more: the list, with each person’s role, is in research/family-leads.csv, graded D. This page does not treat them as relatives. A shared name in a town this size may mean kinship, or may not.",
     "more": "{one_only} more last names pair one person in a named role with rank-and-file staff. Those are counted and not listed.",
     "checked": "I also searched the roster, the vendor lists, the payees and the Board’s documents for the last names of the documented relatives (the Tucci siblings’ married names, the Commissioner’s late wife’s maiden name) and found no public role or vendor."
+  },
+  "chart": {
+    "title": "The “18 families” chart, checked",
+    "intro": "One chart sorts Township and board staff into 18 “families” by last name and says they trade jobs and contracts. I checked its {total} claims against the record. Each claim, with its source and quotation, is in research/family-file-claims.csv.",
+    "bar_label": "How the {total} claims came out",
+    "keys": {
+      "holds": ["Hold up", "The record says the same."],
+      "part": ["Hold in part", "The core is right, but a figure or a label is not."],
+      "fails": ["Do not hold", "The record says otherwise, the chart misreads a document, or nothing supports it."],
+      "open": ["Cannot be checked", "Shared last names with no stated tie, legal opinions, and pay or private facts that are not in public files."]
+    },
+    "holds_title": "What holds up",
+    "holds": [
+      {"grade": "A", "text": "The roles are mostly right. People with those last names do hold the Township and board posts the chart lists.", "refs": ["F03a", "F07a", "F09a"]},
+      {"grade": "B", "text": "Two of the 18 sets are documented relatives: the Tucci brothers, and Commissioner Scarpelli and his son (both above).", "refs": ["FT02a", "FT03a", "FT01a", "FT01b"]},
+      {"grade": "C", "text": "In the other 16 sets no document states a relationship in so many words. Two of them look like relatives from the record (a husband and wife, and a father and son), at grade C.", "refs": ["FT06a", "FT07a"]},
+      {"grade": "A", "text": "The 777 Bloomfield Avenue purchase is real: $9.8 million, financed with up to $8 million in bonds or notes; a building the Township plans to rent to the school district for $220,000 a year; and a seller group that includes the Commissioner’s brother. See finding P5.", "refs": ["BN03", "BN04", "F01b"]},
+      {"grade": "A", "text": "The Township did repeal its own strict pay-to-play ordinance in January 2024, four months before the May election. It did so because the State repealed the law that let towns have one. The State’s own notice also says a town may now give a no-bid contract to a business that gave to a party committee. That gap is in State law. See finding L2.", "refs": ["BN07", "T1-13", "T4-08"]},
+      {"grade": "A", "text": "An analysis by the State’s election commission in 2023 found that engineers and law firms gave 70 percent of contractors’ political money across New Jersey. That is a State figure, not a Nutley one.", "refs": ["T4-09"]}
+    ],
+    "fails_title": "What does not hold",
+    "fails_note": "These are the claims most likely to be repeated. The record does not support any of them.",
+    "fails": [
+      {"grade": "B", "text": "Thomas Tucci Jr., who chaired the sewer commission (PVSC) until 2025, is the Commissioner’s brother, not his son.", "refs": ["T1-01", "T1-02"]},
+      {"grade": "A", "text": "The chart gives four commissioners outside jobs with salaries, at the sewer commission, a county office and a school district. I found no record of any of them, and the Township’s biographies describe other careers.", "refs": ["T1-03", "T1-04", "T1-07", "T1-11"]},
+      {"grade": "A", "text": "It names two relatives of the Commissioner as the sellers of the 777 building, through a company called “777 Partners LLC.” No document names that company or those two people as sellers. The sellers are two Nutley LLCs, and the owners’ representative is Gerard Tucci (see Commissioner Tucci above).", "refs": ["F01a"]},
+      {"grade": "A", "text": "It puts a Tucci and a Scarpelli on the Zoning Board. The Board’s roster lists neither.", "refs": ["T1-06", "F02b"]},
+      {"grade": "A", "text": "It says a Planning Board member held an “unlawful” seat while on the Township payroll. That member held the seat set aside for municipal staff while employed, and moved to a citizen seat only after retiring.", "refs": ["T2-07", "DR01"]},
+      {"grade": "A", "text": "It calls the $802,000 Chambers renovation contract no-bid. It was awarded on sealed bids to the lowest responsible bidder.", "refs": ["BN06"]},
+      {"grade": "A", "text": "It says the 2026 water-rate increase was enacted. The ordinance was tabled on April 7, 2026, and no later vote is in the files.", "refs": ["T2-17"]},
+      {"grade": "A", "text": "It counts $14.81 million of PILOT income. The Township’s budget shows $2.96 million billed in 2025.", "refs": ["BN05"]},
+      {"grade": "A", "text": "Some titles and numbers are misread. The Planning Board’s attorney does not chair the Board, and Ordinance 3566 is about parking meters, not the $9.8 million bond.", "refs": ["F14a", "BN03"]}
+    ],
+    "main": {
+      "title": "The chart’s main claim is not shown",
+      "text": "The chart says commissioners hire each other’s relatives to get around the anti-nepotism rules. No document I can reach shows that. Hiring files are not posted online, and a shared last name is not a relationship. The Township holds the records that would test it: its nepotism policy, the officials’ disclosure statements, the list of police hires since August 2024 and the appointment records. The requests are written (analysis/opra-requests.md, sections I and M).",
+      "refs": ["RF40", "RF41"]
+    }
   }
 }

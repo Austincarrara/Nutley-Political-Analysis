@@ -443,6 +443,28 @@ function renderFamily() {
     h("div", { class: "mynote2" }, h("b", null, d.example_title), h("p", { style: "margin:4px 0 6px" }, d.example), evs(d.example_refs))));
   host.append(h("div", { class: "fam-blocks" }, Fm.blocks.map(famBlock)));
   host.append(h("div", { class: "panel fam-others" }, h("h3", null, Fm.others.title), h("p", null, Fm.others.text), h("p", null, Fm.others.more), h("p", { class: "small", style: "margin:0" }, Fm.others.checked)));
+  renderChartCheck(Fm.chart, host);
+}
+/* the "18 families" chart, checked: one bar of the verdict counts, then what holds and what does not */
+function renderChartCheck(C, host) {
+  const n = C.counts;
+  const seg = [["holds", "var(--blue)", "var(--on-blue)"], ["part", "var(--aqua)", "var(--ink)"], ["fails", "var(--orange)", "var(--on-orange)"], ["open", "var(--seg-mid)", "var(--ink)"]];
+  const bar = h("div", { class: "per100", role: "img", "aria-label": C.bar_label + ": " + seg.map(([k]) => n[k] + " " + C.keys[k][0].toLowerCase()).join("; ") },
+    seg.map(([k, bg, fg]) => h("div", { class: "seg", style: "flex:" + n[k] + " 1 0;background:" + bg + ";color:" + fg }, 100 * n[k] / n.total > 7 ? String(n[k]) : "")));
+  const key = h("div", { class: "key" }, seg.map(([k, bg]) => h("div", null, h("span", { class: "sw", style: "background:" + bg }),
+    h("span", { style: "min-width:0" }, h("b", null, n[k] + " " + C.keys[k][0] + ". "), C.keys[k][1]))));
+  const list = (items) => h("ul", { class: "facts" }, items.map((f) => h("li", null, gradeChip(f.grade), h("span", null, f.text + " ", evs(f.refs)))));
+  host.append(h("div", { class: "panel fam-chart", id: "fam-chart" }, h("h3", null, C.title), h("p", null, C.intro), h("div", { class: "lab", style: "margin-top:14px" }, C.bar_label), bar, key,
+    h("div", { class: "two-col chart-cols" },
+      h("div", null, h("h4", null, C.holds_title), list(C.holds)),
+      h("div", null, h("h4", null, C.fails_title), h("p", { class: "small", style: "margin:0 0 8px" }, C.fails_note), list(C.fails))),
+    h("div", { class: "mynote2" }, h("b", null, C.main.title), h("p", { style: "margin:4px 0 6px" }, C.main.text), evs(C.main.refs))));
+}
+function renderOneNutley() {
+  const O = D.one_nutley;
+  $("#h-on").textContent = O.title; $("#on-lede").textContent = O.lede;
+  $("#on-body").append(h("div", { class: "mynote2" }, h("b", null, "In short"), h("p", { style: "margin:4px 0 0" }, O.short)),
+    h("div", { class: "fam-blocks" }, O.blocks.map(famBlock)));
 }
 function renderAct() {
   const A = D.plain.actions, host = $("#act-body");
@@ -661,7 +683,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph") renderExplorer(); }
 
 try {
-  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderCards(); renderNothing(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
+  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
   renderCharts();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
   addEventListener("hashchange", openFromHash);

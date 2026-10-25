@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 281,868 bytes.
+Bundle `site/data/site-data.json`: 334,512 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 281,868 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 134 |
+| evidence rows cited | 188 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -21,6 +21,8 @@ Bundle `site/data/site-data.json`: 281,868 bytes.
 | no-bid share of new awards | 111 of 228 |
 | family blocks / documented statements | 5 / 17 |
 | same-surname leads / documented pairs | 4 / 3 |
+| chart check: claims / hold / hold in part / do not hold / cannot be checked | 91 / 17 / 28 / 29 / 17 |
+| One Nutley blocks / statements | 4 / 19 |
 | average-bill lines checked (parts add to total; 11 municipal lines add to the municipal tax) | yes |
 | glossary terms / action steps | 22 / 6 |
 
@@ -37,6 +39,8 @@ Bundle `site/data/site-data.json`: 281,868 bytes.
 | Timeline guide | 114 | 2.8 |
 | Family: framing | 257 | 7.5 |
 | Family: statements | 539 | 8.7 |
+| Family: chart check | 592 | 7.4 |
+| One Nutley | 830 | 9.2 |
 
 ## Checks
 

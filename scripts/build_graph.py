@@ -115,6 +115,15 @@ def load_evidence():
     for r in rows("resident-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="resident-facts.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("family-file-claims.csv"):
+        # the claim file grades the claim; a claim nothing supports is graded X, but the passage it quotes is an official page, so it is shown as A
+        g = r["grade"] if r["grade"] and r["grade"] in "ABCD" else ("A" if r["quote"] else "")
+        if g:
+            ev[r["claim_id"]] = dict(id=r["claim_id"], table="family-file-claims.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=g, date="",
+                                     who=r["subject"], note=r["records_show"], page="", what="The chart says: " + r["file_says"])
+    for r in rows("one-nutley-facts.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="one-nutley-facts.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
     return ev
 
 
@@ -435,6 +444,22 @@ def household_bundle(used):
 
 
 # ---------------------------------------------------------------- family section
+def checked_facts(ev, used, items, where):
+    """Statements with a stated grade and evidence IDs: every ID must resolve, no banned word, and the stated grade may not be stronger than the weakest source."""
+    out = []
+    for f in items:
+        refs = []
+        for r in f["refs"]:
+            if check(r in ev, f"{where}: evidence ID {r} not found"):
+                used.add(r); refs.append(r)
+        check(not BANNED.search(f["text"]), f"{where} uses a banned word")
+        check(f["grade"] in "ABCD", f"{where}: bad grade")
+        lowest = max("ABCD".index(ev[r]["grade"]) for r in refs) if refs else 0
+        check("ABCD".index(f["grade"]) >= lowest, f"{where}: stated grade {f['grade']} is stronger than its weakest source")
+        out.append(dict(grade=f["grade"], text=f["text"], refs=refs))
+    return out
+
+
 def family_bundle(ev, used):
     spec = json.load(open(path("data", "family.json"), encoding="utf-8"))
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -467,7 +492,36 @@ def family_bundle(ev, used):
     others = dict(title=o["title"], text=o["text"].format_map(nums), more=o["more"].format_map(nums), checked=o["checked"], counts=nums, lead_surnames_n=len(s["lead_surnames"]))
     for t in (spec["lede"], defs["so_what"], defs["example"], others["text"], others["more"], others["checked"]):
         check(not BANNED.search(t), "family section text uses a banned word")
-    return dict(lede=spec["lede"], definitions=defs, blocks=blocks, others=others)
+    # the chart check: verdict counts come from research/family-file-claims.csv, so the page and the table cannot disagree
+    ch = spec["chart"]
+    tally = collections.Counter(r["verdict"] for r in rows("family-file-claims.csv"))
+    counts = dict(total=sum(tally.values()), holds=tally["confirmed"], part=tally["partly confirmed"], fails=tally["contradicted"] + tally["misread"] + tally["unsupported"],
+                  open=tally["unverified"] + tally["lead only"] + tally["legal reading"])
+    check(counts["holds"] + counts["part"] + counts["fails"] + counts["open"] == counts["total"], "chart check: the four verdict groups do not add to the total")
+    m = ch["main"]
+    main_refs = []
+    for r in m["refs"]:
+        if check(r in ev, f"chart check main: evidence ID {r} not found"):
+            used.add(r); main_refs.append(r)
+    chart = dict(title=ch["title"], intro=ch["intro"].format_map(counts), bar_label=ch["bar_label"].format_map(counts), counts=counts, keys=ch["keys"],
+                 holds_title=ch["holds_title"], holds=checked_facts(ev, used, ch["holds"], "chart check holds"), fails_title=ch["fails_title"], fails_note=ch["fails_note"],
+                 fails=checked_facts(ev, used, ch["fails"], "chart check fails"), main=dict(title=m["title"], text=m["text"], refs=main_refs))
+    for t in (chart["title"], chart["intro"], m["title"], m["text"], ch["fails_note"], *[v for k in ch["keys"].values() for v in k]):
+        check(not BANNED.search(t), "chart check text uses a banned word")
+    return dict(lede=spec["lede"], definitions=defs, blocks=blocks, others=others, chart=chart)
+
+
+# ---------------------------------------------------------------- One Nutley section
+def one_nutley_bundle(ev, used):
+    spec = json.load(open(path("data", "one_nutley.json"), encoding="utf-8"))
+    blocks = []
+    for b in spec["blocks"]:
+        blocks.append(dict(id=b["id"], title=b["title"], dept=b["dept"], facts=checked_facts(ev, used, b["facts"], "One Nutley " + b["id"]), not_shown=b["not_shown"], settle=b["settle"]))
+        for k in ("not_shown", "settle", "title", "dept"):
+            check(not BANNED.search(b[k]), f"One Nutley {b['id']} {k} uses a banned word")
+    for k in ("title", "lede", "short"):
+        check(not BANNED.search(spec[k]), f"One Nutley {k} uses a banned word")
+    return dict(title=spec["title"], lede=spec["lede"], short=spec["short"], blocks=blocks)
 
 
 # ---------------------------------------------------------------- plain-language layer
@@ -563,13 +617,14 @@ def main():
     used = set()
     household = household_bundle(used)
     family = family_bundle(ev, used)
+    one_nutley = one_nutley_bundle(ev, used)
     nums = dict(assessed=usd(household["assessed"]), bill_total=usd(household["total"]), bill_muni=usd(household["muni_total"]),
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
     plain = plain_bundle(ev, used, nums)
     evidence.update({i: ev[i] for i in used})
-    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-24"), summary=tiles, plain=plain, household=household,
-                  money=money, committees=comm, cases=cases, cards=cards, family=family, evidence=evidence, network=network_bundle())
+    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-25"), summary=tiles, plain=plain, household=household,
+                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, evidence=evidence, network=network_bundle())
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     size = os.path.getsize(a.out)
@@ -586,6 +641,8 @@ def main():
                      ("salary ordinances 6+ months late", f"{facts['late']} of {facts['ordinances']}"), ("no-bid share of new awards", f"{facts['nobid']} of {facts['items']}"),
                      ("family blocks / documented statements", f"{len(family['blocks'])} / {sum(len(b['facts']) for b in family['blocks'])}"),
                      ("same-surname leads / documented pairs", f"{family['others']['counts']['leads']} / {family['others']['counts']['documented']}"),
+                     ("chart check: claims / hold / hold in part / do not hold / cannot be checked", " / ".join(str(family["chart"]["counts"][k]) for k in ("total", "holds", "part", "fails", "open"))),
+                     ("One Nutley blocks / statements", f"{len(one_nutley['blocks'])} / {sum(len(b['facts']) for b in one_nutley['blocks'])}"),
                      ("average-bill lines checked (parts add to total; 11 municipal lines add to the municipal tax)", "yes" if not problems else "see checks"),
                      ("glossary terms / action steps", f"{len(plain['glossary']['terms'])} / {len(plain['actions']['steps'])}")]:
             f.write(f"| {k} | {v} |\n")

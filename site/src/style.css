@@ -17,6 +17,7 @@
   --yellow: #eda100;
   --link: #1c5cab;
   --on-blue: #ffffff;
+  --on-orange: #14130f;
   --seg-dark: #6f6e68;
   --seg-mid: #c3c2b7;
   --seg-light: #e1e0d9;
@@ -36,7 +37,7 @@
     color-scheme: dark;
     --bg: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #a3a29a;
     --hair: #2c2c2a; --axis: #4a4945; --ring: rgba(255, 255, 255, .10);
-    --blue: #3987e5; --orange: #d95926; --aqua: #199e70; --yellow: #c98500; --link: #86b6ef; --on-blue: #0d0d0d;
+    --blue: #3987e5; --orange: #d95926; --aqua: #199e70; --yellow: #c98500; --link: #86b6ef; --on-blue: #0d0d0d; --on-orange: #0d0d0d;
     --seg-dark: #8b8a83; --seg-mid: #4a4945; --seg-light: #2c2c2a; --on-seg-dark: #0d0d0d;
     --band: rgba(255, 255, 255, .09); --future: rgba(255, 255, 255, .05); --sel: rgba(57, 135, 229, .22);
     --note-bg: #2a2418; --note-line: #5b4a22; --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 30px rgba(0, 0, 0, .6);
@@ -46,7 +47,7 @@
   color-scheme: dark;
   --bg: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #a3a29a;
   --hair: #2c2c2a; --axis: #4a4945; --ring: rgba(255, 255, 255, .10);
-  --blue: #3987e5; --orange: #d95926; --aqua: #199e70; --yellow: #c98500; --link: #86b6ef; --on-blue: #0d0d0d;
+  --blue: #3987e5; --orange: #d95926; --aqua: #199e70; --yellow: #c98500; --link: #86b6ef; --on-blue: #0d0d0d; --on-orange: #0d0d0d;
   --seg-dark: #8b8a83; --seg-mid: #4a4945; --seg-light: #2c2c2a; --on-seg-dark: #0d0d0d;
   --band: rgba(255, 255, 255, .09); --future: rgba(255, 255, 255, .05); --sel: rgba(57, 135, 229, .22);
   --note-bg: #2a2418; --note-line: #5b4a22; --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 30px rgba(0, 0, 0, .6);
@@ -394,6 +395,13 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 .facts li .grade { margin-top: 3px; }
 .fam-block .ns, .fam-block .st { margin: 4px 0 0; font-size: .9rem; color: var(--ink2); }
 .fam-others { margin-top: 22px; max-width: 78ch; }
+.fam-chart { margin-top: 22px; }
+.fam-chart h3 { margin-bottom: 8px; }
+.fam-chart h4 { margin: 0 0 8px; font: 700 1rem/1.3 var(--sans); }
+.chart-cols { margin-top: 18px; align-items: start; }
+.fam-chart .mynote2 { margin-top: 16px; }
+.fam-chart .key > div { flex-wrap: nowrap; }
+.fam-chart .key > div > span:last-child { flex: 1 1 0; min-width: 0; }
 .fam-others h3 { margin-bottom: 8px; }
 .qs { margin-top: 18px; max-width: 78ch; }
 .qs h3 { margin-bottom: 4px; }

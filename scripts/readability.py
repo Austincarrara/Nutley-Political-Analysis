@@ -3,7 +3,7 @@
 usage: python3 -I scripts/readability.py [site/data/site-data.json]
 
 Prints the Flesch-Kincaid grade level and Flesch reading ease for each block of plain-language text in the data bundle: the start-here
-panel, the card headlines and why-it-matters lines, the glossary, the what-you-can-do steps and the family section. The syllable count is
+panel, the card headlines and why-it-matters lines, the glossary, the what-you-can-do steps, the family section (including the chart check) and the One Nutley section. The syllable count is
 a vowel-group heuristic, so scores are approximate (within about a grade). Numbers, dollar amounts and dates are removed first because
 they inflate the grade without making a sentence harder to follow. Exits 1 if any block averages above grade 11.
 """
@@ -64,6 +64,8 @@ def blocks(d):
         "Timeline guide": p["timeline_guide"]["steps"],
         "Family: framing": [f["lede"], f["definitions"]["so_what"], f["definitions"]["example"], f["others"]["text"]],
         "Family: statements": [x["text"] for b in f["blocks"] for x in b["facts"]],
+        "Family: chart check": [f["chart"]["intro"], f["chart"]["fails_note"], f["chart"]["main"]["text"]] + [x["text"] for x in f["chart"]["holds"] + f["chart"]["fails"]],
+        "One Nutley": [d["one_nutley"]["lede"], d["one_nutley"]["short"]] + [x["text"] for b in d["one_nutley"]["blocks"] for x in b["facts"]],
     }
     return out
 

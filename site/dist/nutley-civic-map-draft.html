@@ -26,6 +26,7 @@
   --yellow: #eda100;
   --link: #1c5cab;
   --on-blue: #ffffff;
+  --on-orange: #14130f;
   --seg-dark: #6f6e68;
   --seg-mid: #c3c2b7;
   --seg-light: #e1e0d9;
@@ -45,7 +46,7 @@
     color-scheme: dark;
     --bg: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #a3a29a;
     --hair: #2c2c2a; --axis: #4a4945; --ring: rgba(255, 255, 255, .10);
-    --blue: #3987e5; --orange: #d95926; --aqua: #199e70; --yellow: #c98500; --link: #86b6ef; --on-blue: #0d0d0d;
+    --blue: #3987e5; --orange: #d95926; --aqua: #199e70; --yellow: #c98500; --link: #86b6ef; --on-blue: #0d0d0d; --on-orange: #0d0d0d;
     --seg-dark: #8b8a83; --seg-mid: #4a4945; --seg-light: #2c2c2a; --on-seg-dark: #0d0d0d;
     --band: rgba(255, 255, 255, .09); --future: rgba(255, 255, 255, .05); --sel: rgba(57, 135, 229, .22);
     --note-bg: #2a2418; --note-line: #5b4a22; --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 30px rgba(0, 0, 0, .6);
@@ -55,7 +56,7 @@
   color-scheme: dark;
   --bg: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #a3a29a;
   --hair: #2c2c2a; --axis: #4a4945; --ring: rgba(255, 255, 255, .10);
-  --blue: #3987e5; --orange: #d95926; --aqua: #199e70; --yellow: #c98500; --link: #86b6ef; --on-blue: #0d0d0d;
+  --blue: #3987e5; --orange: #d95926; --aqua: #199e70; --yellow: #c98500; --link: #86b6ef; --on-blue: #0d0d0d; --on-orange: #0d0d0d;
   --seg-dark: #8b8a83; --seg-mid: #4a4945; --seg-light: #2c2c2a; --on-seg-dark: #0d0d0d;
   --band: rgba(255, 255, 255, .09); --future: rgba(255, 255, 255, .05); --sel: rgba(57, 135, 229, .22);
   --note-bg: #2a2418; --note-line: #5b4a22; --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 30px rgba(0, 0, 0, .6);
@@ -403,6 +404,13 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 .facts li .grade { margin-top: 3px; }
 .fam-block .ns, .fam-block .st { margin: 4px 0 0; font-size: .9rem; color: var(--ink2); }
 .fam-others { margin-top: 22px; max-width: 78ch; }
+.fam-chart { margin-top: 22px; }
+.fam-chart h3 { margin-bottom: 8px; }
+.fam-chart h4 { margin: 0 0 8px; font: 700 1rem/1.3 var(--sans); }
+.chart-cols { margin-top: 18px; align-items: start; }
+.fam-chart .mynote2 { margin-top: 16px; }
+.fam-chart .key > div { flex-wrap: nowrap; }
+.fam-chart .key > div > span:last-child { flex: 1 1 0; min-width: 0; }
 .fam-others h3 { margin-bottom: 8px; }
 .qs { margin-top: 18px; max-width: 78ch; }
 .qs h3 { margin-bottom: 4px; }
@@ -445,6 +453,7 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
   <li><a href="#committees">Campaign money</a></li>
   <li><a href="#names">Gifts and contracts</a></li>
   <li><a href="#family">Family ties</a></li>
+  <li><a href="#onenutley">One Nutley</a></li>
   <li><a href="#cards">The 19 findings</a></li>
   <li><a href="#nothing">Not found</a></li>
   <li><a href="#act">What you can do</a></li>
@@ -538,6 +547,14 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
   <div id="family-body"></div>
 </section>
 
+<section id="onenutley" aria-labelledby="h-on">
+  <header>
+    <h2 id="h-on"></h2>
+    <p class="lede" id="on-lede"></p>
+  </header>
+  <div id="on-body"></div>
+</section>
+
 <section id="cards" aria-labelledby="h-cards">
   <header>
     <h2 id="h-cards">The 19 findings</h2>
@@ -581,13 +598,13 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 <footer class="about" id="about">
   <h2>About this draft</h2>
   <ul>
-    <li><b>Sources.</b> Township agendas, resolutions, ordinances, minutes and bill lists (January 2021 to October 2026); the Clerk’s contract notices; the 2024 audit and the 2025 and 2026 budget documents; State law and guidance; and the Election Law Enforcement Commission’s public filings. Every quotation on this page was checked word for word against the cached source document.</li>
+    <li><b>Sources.</b> Township agendas, resolutions, ordinances, minutes and bill lists (January 2021 to October 2026); the Clerk’s contract notices; the 2024 audit and the 2025 and 2026 budget documents; State law and guidance; the Township’s newsletter and news posts; the school district’s minutes and budget papers; the Sewerage Commission’s agendas; and the Election Law Enforcement Commission’s public filings. Every quotation on this page was checked word for word against the cached source document.</li>
     <li><b>Grades.</b> A is an official record. B is a company or press statement. C is my inference, including every step from a donor’s name to a Township supplier. D is weak. Where a link is C the page says so.</li>
     <li><b>What it cannot show.</b> Whether a certification was true, who owns a firm, whether a gift was refunded, why a vendor was chosen, or whether two people who share a last name are related. The Township holds the records that settle those; the records requests are drafted in the repository.</li>
     <li><b>Still to do before anything is public.</b> Give each named firm and official time to respond; a legal read by a New Jersey attorney (I am not one); a privacy pass; and an accessibility check.</li>
     <li><b>Names.</b> Officials, appointed professionals, board members, firms paid by the Township and their named partners are named. Rank-and-file employees appear by job title. Individual donors are counted, not named. No street addresses of private people appear. A shared last name is never treated as a family tie.</li>
     <li><b>Tax figures.</b> The household numbers are the Township’s own, from its 2026 budget presentation and user-friendly budget. The $99-per-million rule of thumb is my arithmetic from them. The five-town comparison is the Township’s table, with towns the Township chose.</li>
-    <li><b>Where the work lives.</b> The tables, scripts and notes are in the repository under <code>research/</code>, <code>analysis/</code> and <code>scripts/</code>. The plan for this page is <code>analysis/connections-map-plan.md</code>; the family review is <code>analysis/family-connections.md</code>.</li>
+    <li><b>Where the work lives.</b> The tables, scripts and notes are in the repository under <code>research/</code>, <code>analysis/</code> and <code>scripts/</code>. The plan for this page is <code>analysis/connections-map-plan.md</code>; the family review is <code>analysis/family-connections.md</code>; the “18 families” chart check is <code>analysis/family-file-audit.md</code>; One Nutley is <code>analysis/one-nutley.md</code>.</li>
   </ul>
 </footer>
 </main>
@@ -604,12 +621,12 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 
 <script id="site-data" type="application/json">{
  "meta": {
-  "built": "2026-10-24",
+  "built": "2026-10-25",
   "bill_lists": [
    "2021-01-05",
    "2026-10-06"
   ],
-  "through": "2026-10-24"
+  "through": "2026-10-25"
  },
  "summary": [
   {
@@ -3804,7 +3821,362 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
     "one_only": 5
    },
    "lead_surnames_n": 4
+  },
+  "chart": {
+   "title": "The “18 families” chart, checked",
+   "intro": "One chart sorts Township and board staff into 18 “families” by last name and says they trade jobs and contracts. I checked its 91 claims against the record. Each claim, with its source and quotation, is in research/family-file-claims.csv.",
+   "bar_label": "How the 91 claims came out",
+   "counts": {
+    "total": 91,
+    "holds": 17,
+    "part": 28,
+    "fails": 29,
+    "open": 17
+   },
+   "keys": {
+    "holds": [
+     "Hold up",
+     "The record says the same."
+    ],
+    "part": [
+     "Hold in part",
+     "The core is right, but a figure or a label is not."
+    ],
+    "fails": [
+     "Do not hold",
+     "The record says otherwise, the chart misreads a document, or nothing supports it."
+    ],
+    "open": [
+     "Cannot be checked",
+     "Shared last names with no stated tie, legal opinions, and pay or private facts that are not in public files."
+    ]
+   },
+   "holds_title": "What holds up",
+   "holds": [
+    {
+     "grade": "A",
+     "text": "The roles are mostly right. People with those last names do hold the Township and board posts the chart lists.",
+     "refs": [
+      "F03a",
+      "F07a",
+      "F09a"
+     ]
+    },
+    {
+     "grade": "B",
+     "text": "Two of the 18 sets are documented relatives: the Tucci brothers, and Commissioner Scarpelli and his son (both above).",
+     "refs": [
+      "FT02a",
+      "FT03a",
+      "FT01a",
+      "FT01b"
+     ]
+    },
+    {
+     "grade": "C",
+     "text": "In the other 16 sets no document states a relationship in so many words. Two of them look like relatives from the record (a husband and wife, and a father and son), at grade C.",
+     "refs": [
+      "FT06a",
+      "FT07a"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "The 777 Bloomfield Avenue purchase is real: $9.8 million, financed with up to $8 million in bonds or notes; a building the Township plans to rent to the school district for $220,000 a year; and a seller group that includes the Commissioner’s brother. See finding P5.",
+     "refs": [
+      "BN03",
+      "BN04",
+      "F01b"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "The Township did repeal its own strict pay-to-play ordinance in January 2024, four months before the May election. It did so because the State repealed the law that let towns have one. The State’s own notice also says a town may now give a no-bid contract to a business that gave to a party committee. That gap is in State law. See finding L2.",
+     "refs": [
+      "BN07",
+      "T1-13",
+      "T4-08"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "An analysis by the State’s election commission in 2023 found that engineers and law firms gave 70 percent of contractors’ political money across New Jersey. That is a State figure, not a Nutley one.",
+     "refs": [
+      "T4-09"
+     ]
+    }
+   ],
+   "fails_title": "What does not hold",
+   "fails_note": "These are the claims most likely to be repeated. The record does not support any of them.",
+   "fails": [
+    {
+     "grade": "B",
+     "text": "Thomas Tucci Jr., who chaired the sewer commission (PVSC) until 2025, is the Commissioner’s brother, not his son.",
+     "refs": [
+      "T1-01",
+      "T1-02"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "The chart gives four commissioners outside jobs with salaries, at the sewer commission, a county office and a school district. I found no record of any of them, and the Township’s biographies describe other careers.",
+     "refs": [
+      "T1-03",
+      "T1-04",
+      "T1-07",
+      "T1-11"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "It names two relatives of the Commissioner as the sellers of the 777 building, through a company called “777 Partners LLC.” No document names that company or those two people as sellers. The sellers are two Nutley LLCs, and the owners’ representative is Gerard Tucci (see Commissioner Tucci above).",
+     "refs": [
+      "F01a"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "It puts a Tucci and a Scarpelli on the Zoning Board. The Board’s roster lists neither.",
+     "refs": [
+      "T1-06",
+      "F02b"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "It says a Planning Board member held an “unlawful” seat while on the Township payroll. That member held the seat set aside for municipal staff while employed, and moved to a citizen seat only after retiring.",
+     "refs": [
+      "T2-07",
+      "DR01"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "It calls the $802,000 Chambers renovation contract no-bid. It was awarded on sealed bids to the lowest responsible bidder.",
+     "refs": [
+      "BN06"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "It says the 2026 water-rate increase was enacted. The ordinance was tabled on April 7, 2026, and no later vote is in the files.",
+     "refs": [
+      "T2-17"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "It counts $14.81 million of PILOT income. The Township’s budget shows $2.96 million billed in 2025.",
+     "refs": [
+      "BN05"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "Some titles and numbers are misread. The Planning Board’s attorney does not chair the Board, and Ordinance 3566 is about parking meters, not the $9.8 million bond.",
+     "refs": [
+      "F14a",
+      "BN03"
+     ]
+    }
+   ],
+   "main": {
+    "title": "The chart’s main claim is not shown",
+    "text": "The chart says commissioners hire each other’s relatives to get around the anti-nepotism rules. No document I can reach shows that. Hiring files are not posted online, and a shared last name is not a relationship. The Township holds the records that would test it: its nepotism policy, the officials’ disclosure statements, the list of police hires since August 2024 and the appointment records. The requests are written (analysis/opra-requests.md, sections I and M).",
+    "refs": [
+     "RF40",
+     "RF41"
+    ]
+   }
   }
+ },
+ "one_nutley": {
+  "title": "One Nutley: the Township and the schools",
+  "lede": "One Nutley is the Township’s name for its partnership with the Board of Education. The Board of Commissioners does not run the schools. The district has its own elected board. This section shows what the documents say about how the partnership began, what the Township has committed, who pays, and what has not been published.",
+  "short": "Since 2023 the Township has set aside $1.75 million of its capital money for school buildings and fields. It is also buying a $9.8 million building to rent to the district for $220,000 a year. It says tax-break payments from business properties and State aid cover the cost. The agreement behind all this, the lease and the appraisal have not been published.",
+  "blocks": [
+   {
+    "id": "on-start",
+    "title": "How it began",
+    "dept": "2022 and 2023",
+    "facts": [
+     {
+      "grade": "A",
+      "text": "The Township says the One Nutley Committee was set up in 2022 under a shared-services agreement between the Board of Commissioners and the Board of Education.",
+      "refs": [
+       "ON01"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "On June 8, 2023 the Board of Commissioners authorized a Shared Service/Use Agreement with the school district (Resolution 138-23). It rests on the State’s shared-services law and covers “the funding and development of Board buildings, facilities and fields.” The agreement itself is not among the files collected.",
+      "refs": [
+       "ON02"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "On January 7, 2025 the school board’s president, Salvatore Ferraro, spoke at a Commissioners’ meeting. The president thanked Commissioner Scarpelli, then Mayor, for forming the first ad-hoc committee, and named Commissioners Tucci and Evans as its members. The Mayor later kept it going and added Commissioner Petracco.",
+      "refs": [
+       "ON03",
+       "ON04",
+       "ON33"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The Township’s newsletter calls One Nutley a “historic and strategic partnership” between the two boards. It was formed to upgrade aging buildings and remove the trailers at the elementary schools.",
+      "refs": [
+       "ON05"
+      ]
+     }
+    ],
+    "not_shown": "Who sits on the committee now, what it decides, and whether it meets in public. No agenda or minutes of the committee are in the files.",
+    "settle": "The agreement, the committee’s roster, agendas and minutes (records request L-10)."
+   },
+   {
+    "id": "on-spent",
+    "title": "What the Township has committed",
+    "dept": "Capital money and a building",
+    "facts": [
+     {
+      "grade": "A",
+      "text": "Three ordinances set aside Township capital money for school buildings and fields. Ordinance 3519 gave $600,000 (adopted August 1, 2023). Ordinance 3527 gave $450,000 (September 5, 2023). Ordinance 3592 gave $700,000 (August 5, 2025). The 2025 amount is read from the meeting agenda; the ordinance was introduced at $650,000.",
+      "refs": [
+       "ON07",
+       "ON08",
+       "ON09"
+      ]
+     },
+     {
+      "grade": "C",
+      "text": "Those three add to $1,750,000. They are amounts set aside, not payments.",
+      "refs": [
+       "ON10"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The Township is also buying the building at 777 Bloomfield Avenue for $9.8 million, with a bond ordinance for up to $8 million in bonds or notes. It plans to rent the building to the school district for $220,000 a year, which the Deputy Mayor said is about the interest on the debt. See finding P5.",
+      "refs": [
+       "ON11",
+       "ON12"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The Board’s December 3, 2024 agenda had a resolution to pay $116,850 toward the school district’s Rutgers University bill for mental-health services (Resolution 362-24). The July 15, 2025 bill list shows a payment of the same amount to the Board of Education.",
+      "refs": [
+       "ON22",
+       "ON32"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "In August 2025 the Board authorized a grant application to the State for about $250,000. It would pay for school renovations and for “a forensic investigation of the Nutley School District.” In May 2025 the Mayor had told residents that an investigation and audit of the district “will be done” once the State’s process ends.",
+      "refs": [
+       "ON23",
+       "ON31"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The Township says it put $550,000 toward a $1.9 million renovation at the middle school. It says State aid paid $150,000 and the school district about $1.2 million.",
+      "refs": [
+       "ON21"
+      ]
+     }
+    ],
+    "not_shown": "The amounts overlap in places, so this page does not add them into one total. What each one paid for is not itemized in the files. No report of the district investigation is among them.",
+    "settle": "The agreement, the lease, the appraisal and the capital fund ledger (records requests A-2, A-6, L-7, L-10, L-11)."
+   },
+   {
+    "id": "on-pays",
+    "title": "Who pays",
+    "dept": "What the Township says, and what the files show",
+    "facts": [
+     {
+      "grade": "A",
+      "text": "The Township says State law limits it from paying the district’s day-to-day costs but lets it invest in school buildings, improvements and planning.",
+      "refs": [
+       "ON16"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "It says its funding sources “do not add to residential property tax bills.” They are tax-break payments (PILOTs) from business properties, for capital projects, and State aid, for the Pre-K expansion.",
+      "refs": [
+       "ON20"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "It says this avoided a $70 to $80 million school referendum that voters had turned down for a decade. The referendum proposals and their cost are not in the files. The figure is the Township’s.",
+      "refs": [
+       "ON18",
+       "ON19"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The Township’s 2025 levy-cap sheet counted a $1,862,161 “capital improvements increase” outside the 2% limit. The same year’s budget presentation booked the first payment on the building, $1,774,028, against a one-time release of reserves.",
+      "refs": [
+       "ON15",
+       "ON14"
+      ]
+     },
+     {
+      "grade": "C",
+      "text": "The rent and the district’s share of the middle-school work are paid from the school budget, which the school tax funds. PILOT money is not part of the school tax, but it is not free either: if it were not spent on school work, it could lower the town’s own levy. This is my reading.",
+      "refs": [
+       "ON12",
+       "ON21",
+       "ON20"
+      ]
+     }
+    ],
+    "not_shown": "How much of the 2025 and 2026 increase in the town levy went to school buildings. Whether residents’ bills are unaffected, as the Township says, can be neither confirmed nor refuted from what is posted.",
+    "settle": "The capital fund ledger, the Chief Financial Officer’s breakdown of the cap exclusion, the lease and the payment record (records requests K and L-7)."
+   },
+   {
+    "id": "on-district",
+    "title": "The school district’s side",
+    "dept": "Board of Education",
+    "facts": [
+     {
+      "grade": "A",
+      "text": "At the same meeting the school board’s president said the two boards had worked together “to turn dialogue into action.” The president named “sub-committees and a shared service agreement under the theme of One Nutley.”",
+      "refs": [
+       "ON24",
+       "ON33"
+      ]
+     },
+     {
+      "grade": "A",
+      "text": "The district’s August 2023 minutes record that it is working with the Board of Commissioners on district projects and is thankful for the relationship.",
+      "refs": [
+       "ON25"
+      ]
+     },
+     {
+      "grade": "C",
+      "text": "In the district’s own budget decks, FAQ, audits and State summaries that I read, the words “One Nutley” do not appear. A resident reading the district’s finances would not find the arrangement described there.",
+      "refs": [
+       "ON27"
+      ]
+     },
+     {
+      "grade": "C",
+      "text": "A Salvatore Ferraro is the school board’s president, and a Salvatore Ferraro is the Township’s Assistant Director of Public Works. The files cannot say whether they are one person. A school-ethics disclosure would settle it.",
+      "refs": [
+       "ON28"
+      ]
+     }
+    ],
+    "not_shown": "What the district has agreed to pay the Township, and how the school board voted on the lease and on joint use of buildings. In the same period the district reported a shortfall of about $7 million and took a State aid advance (see the school district’s own papers in analysis/board-of-education.md).",
+    "settle": "The school board’s minutes and resolutions on the lease, and the school board president’s disclosure statement (records requests L-7, L-9, L-10)."
+   }
+  ]
  },
  "evidence": {
   "DR08": {
@@ -4616,642 +4988,6 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
    "what": "Public comment answer (statement, not a vote)",
    "vote": "Statement: recused from every vote about the building; brother is one of the investors"
   },
-  "FT01j": {
-   "id": "FT01j",
-   "table": "family-ties.csv",
-   "quote": "",
-   "url": "",
-   "grade": "C",
-   "date": "",
-   "who": "Commissioner Joseph P. Scarpelli (Public Works) · a payee named Salvatore Scarpelli",
-   "note": "Same name only (research/vendor-ledger.csv, research/payments.csv). The bill lists do not say what the payments were for; amounts of this size are typical of reimbursements. Not shown to be the same person.",
-   "page": "",
-   "what": "The bill lists show 14 reimbursement-sized payments, $42.40 to $963.49 and $2,184.27 in all, to a payee named Salvatore Scarpelli (April 2021 to July 2026), charged to Public Works, the Water Utility, Parks and Public Property and Public Safety."
-  },
-  "O003": {
-   "id": "O003",
-   "table": "vendor-owners.csv",
-   "quote": "The current owners, (Gerard Tucci, Robert Grogan ... own four (4) of the six",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "Gerard Tucci",
-   "note": "The minutes do not say whether the units are held personally or through 777 Nutley, LLC / 413 Nutley, LLC.",
-   "page": "",
-   "what": "one of four named 'current owners' of four of the six condominiums"
-  },
-  "RF37": {
-   "id": "RF37",
-   "table": "resident-facts.csv",
-   "quote": "upon receipt of a signed written complaint by any person alleging that the conduct of any local government officer or employee, not regulated by a county or municipal code of ethics, is in conflict with the provisions of this act, shall acknowledge receipt of the complaint within 30 days of receipt",
-   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "ethics law",
-   "note": "Section 40A:9-22.9. Whether a municipal ethics board has jurisdiction instead is a legal question.",
-   "page": "",
-   "what": "Anyone may send the Local Finance Board a signed written complaint; the Board must acknowledge it within 30 days."
-  },
-  "RF32": {
-   "id": "RF32",
-   "table": "resident-facts.csv",
-   "quote": "means the spouse or dependent child of a local government officer or employee residing in the same household",
-   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "ethics law",
-   "note": "Text as printed by the Division of Local Government Services (current to 3/15/91).",
-   "page": "",
-   "what": "The State Local Government Ethics Law counts only a spouse or a dependent child living in the same household as 'immediate family'."
-  },
-  "RF30": {
-   "id": "RF30",
-   "table": "resident-facts.csv",
-   "quote": "LPCL Units without QPAs $17,500 $2,625 PSCL Units without QPAs $39,000 $5,850 LPCL & PSCL Units with QPAs $53,000 $7,950",
-   "url": "https://nj.gov/dca/dlgs/lfns/2025/2025-08.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "bidding",
-   "note": "The Township has a Qualified Purchasing Agent (staff directory). Which limit it has adopted is a question for its resolution.",
-   "page": "",
-   "what": "Without a Qualified Purchasing Agent a town must bid contracts above $17,500; with one the limit is $53,000 (since July 1, 2025)."
-  },
-  "RF52": {
-   "id": "RF52",
-   "table": "resident-facts.csv",
-   "quote": "The next Board of Commissioners meeting is scheduled for Tuesday, July 7, 2026 at 7:00 P.M., at the Nutley Parks & Recreation Building, 44 Park Avenue, Room 201.",
-   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "meetings",
-   "note": "",
-   "page": "",
-   "what": "The meeting place varies: Commission Chambers at 1 Kennedy Drive, or the Parks and Recreation Building."
-  },
-  "RF38": {
-   "id": "RF38",
-   "table": "resident-facts.csv",
-   "quote": "List when more than 10% of profits, assets, or stocks are held by you or members of the immediate family.",
-   "url": "https://www.nj.gov/dca/divisions/dlgs/resources/fds_docs/fds_general_form_instructions.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "ethics law",
-   "note": "",
-   "page": "",
-   "what": "The form asks about business interests of more than 10% held by the officer or immediate family."
-  },
-  "FT01a": {
-   "id": "FT01a",
-   "table": "family-ties.csv",
-   "quote": "Dr. Scarpelli is married to the former Suzanne Kent and have three grown children: Salvatore, Arielle, and Gianna, and five grandchildren.",
-   "url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "A first name in a child list; the bio does not say which Salvatore holds which job.",
-   "page": "",
-   "what": "The Commissioner's own official biography lists three children, one of them Salvatore."
-  },
-  "O009": {
-   "id": "O009",
-   "table": "vendor-owners.csv",
-   "quote": "Tucci Sr.’s children Tom Tucci, Michele Pucci, Cathie Soriano, Mauro Tucci and Gerard Tucci",
-   "url": "https://essexnewsdaily.com/news/cedar-grove/cedar-grove-playground-renamed-in-honor-of-nutley-mayors-father",
-   "grade": "B",
-   "date": "",
-   "who": "Gerard Tucci",
-   "note": "Press caption (Essex County photo credit). Kinship is documented for Gerard; that he is 'the brother' in O008 is an inference from the two documents.",
-   "page": "",
-   "what": "listed as a child of Thomas J. Tucci Sr. with Mauro Tucci"
-  },
-  "FT04a": {
-   "id": "FT04a",
-   "table": "family-ties.csv",
-   "quote": "His wife, the late Yolanda Perrotta Evans, was an attorney and proudly served as counsel to Nutley’s Zoning Board of Adjustment.",
-   "url": "https://www.nutleynj.org/commissioner-thomas-j-evans",
-   "grade": "A",
-   "date": "",
-   "who": "Deputy Mayor Thomas J. Evans (Revenue and Finance) · Yolanda Perrotta Evans (late)",
-   "note": "Dates and appointing authority are not stated. Included because the Board of Adjustment Attorney portfolio is assigned to the Mayor in the reorganization resolution.",
-   "page": "",
-   "what": "The Commissioner's official bio says his late wife was an attorney who served as counsel to the Zoning Board of Adjustment."
-  },
-  "RF09": {
-   "id": "RF09",
-   "table": "resident-facts.csv",
-   "quote": "Each is set independently — the Township has no authority over the other three.",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "",
-   "page": "",
-   "what": "Four levies, each set by a different body; the Township has no authority over the other three."
-  },
-  "FT02b": {
-   "id": "FT02b",
-   "table": "family-ties.csv",
-   "quote": "recused myself from every vote that had anything to do with any of that building",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Mauro G. Tucci (Parks and Public Property)",
-   "note": "His statement. The vote records for Ord. 3575 and Res. 01-25 show an abstention (see analysis/maps/5-family.md F02).",
-   "page": "",
-   "what": "In the same answer the Commissioner said he recused himself from every vote that had anything to do with the building."
-  },
-  "RF21": {
-   "id": "RF21",
-   "table": "resident-facts.csv",
-   "quote": "$90,140 $103,604 $119,734 $129,753 $151,075 38,200 53,100 30,100 48,800 40,900",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "peer towns",
-   "note": "Columns follow the town order Belleville, Bloomfield, Nutley, West Orange, Montclair.",
-   "page": "",
-   "what": "Median household income and population of Nutley in that table."
-  },
-  "CT01a": {
-   "id": "CT01a",
-   "table": "family-ties.csv",
-   "quote": "He's not related to anyone in my department",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11017.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "then-Mayor Mauro G. Tucci",
-   "note": "A resident asked; the Mayor answered. The vendor's name is in the minutes (research/new-ties.csv T0107).",
-   "page": "",
-   "what": "Asked in public on April 5, 2022 whether appointing a Township vendor to the Zoning Board was nepotism, the then-Mayor said the man was a vendor through public bid and 'not related to anyone in my department'."
-  },
-  "FT01e": {
-   "id": "FT01e",
-   "table": "family-ties.csv",
-   "quote": "Commissioner Dr. Joseph P. Scarpelli - Bio Director, Department of Public Works",
-   "url": "https://www.nutleynj.org/board-of-commissioners",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Joseph P. Scarpelli (Public Works)",
-   "note": "",
-   "page": "",
-   "what": "The Board's page lists Commissioner Scarpelli as Director of the Department of Public Works."
-  },
-  "FT03c": {
-   "id": "FT03c",
-   "table": "family-ties.csv",
-   "quote": "BRENDAN MURPHY Chairman",
-   "url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20260416.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
-   "note": "So the tie is historical. Why the change was made is not stated in the agenda.",
-   "page": "",
-   "what": "By the Commission's April 16, 2026 agenda the Chairman is Brendan Murphy and Thomas Tucci, Jr. is not on the roll."
-  },
-  "RF51": {
-   "id": "RF51",
-   "table": "resident-facts.csv",
-   "quote": "PUBLIC COMMENT ON AGENDA ITEMS ONLY: (3 MINUTES)",
-   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "meetings",
-   "note": "The minutes of the June 16 and July 7, 2026 meetings show the same wording from the Mayor.",
-   "page": "",
-   "what": "The agenda lists public comment 'on agenda items only', three minutes."
-  },
-  "RF54": {
-   "id": "RF54",
-   "table": "resident-facts.csv",
-   "quote": "All requests for public records under the Open Public Records Act (OPRA) are processed through the Municipal Clerk’s Office.",
-   "url": "https://www.nutleynj.org/municipalclerk",
-   "grade": "A",
-   "date": "",
-   "who": "records",
-   "note": "",
-   "page": "",
-   "what": "The Municipal Clerk is the records custodian and handles all OPRA requests."
-  },
-  "FT01c": {
-   "id": "FT01c",
-   "table": "family-ties.csv",
-   "quote": "Salvatore Scarpelli Senior Computer Service Technician A+ Certified",
-   "url": "https://www.nutleynj.org/office-of-information-technology-contact-information",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "Township employee, shown by job title on the resident page. How he was hired is not in the files collected.",
-   "page": "",
-   "what": "The Township's Office of Information Technology directory lists Salvatore Scarpelli as Senior Computer Service Technician."
-  },
-  "FT02d": {
-   "id": "FT02d",
-   "table": "family-ties.csv",
-   "quote": "Bid award for surplus equipment: 2020 CAN-AM Defender … Awarded to: Gerard Tucci … Amount to be Received from Bidder: $200.00",
-   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
-   "note": "Listed in the Commissioner's own agenda section. The Township notice also prints a street address, which is not reproduced here. Whether others bid is not stated in the notice.",
-   "page": "",
-   "what": "Resolution 43-26 (March 2026) awarded a surplus 2020 Can-Am vehicle to Gerard Tucci on a $200 bid."
-  },
-  "FT05a": {
-   "id": "FT05a",
-   "table": "family-ties.csv",
-   "quote": "Al is married to Fran with three sons; Alphonse (Sonny), Vincent, and Salvatore.",
-   "url": "https://www.nutleynj.org/commissioner-alphonse-petracco",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Alphonse Petracco (Public Safety) · three sons",
-   "note": "",
-   "page": "",
-   "what": "The Commissioner's bio says he is married with three sons."
-  },
-  "RF50": {
-   "id": "RF50",
-   "table": "resident-facts.csv",
-   "quote": "BOARD OF COMMISSIONERS PUBLIC MEETING AGENDA Tuesday, June 16, 2026 / 7:00 P.M.",
-   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "meetings",
-   "note": "",
-   "page": "",
-   "what": "Regular Board meetings are on Tuesdays at 7:00 p.m. (agenda for June 16, 2026)."
-  },
-  "RF01": {
-   "id": "RF01",
-   "table": "resident-facts.csv",
-   "quote": "For the average assessed home of $494,786",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "The 2025 figure in the Township's July 2025 news post is $493,362.",
-   "page": "",
-   "what": "The Township's 2026 deck builds its examples on an average assessed home of $494,786."
-  },
-  "FT02a": {
-   "id": "FT02a",
-   "table": "family-ties.csv",
-   "quote": "I have a brother who is part of an investment group who actually purchased that property",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
-   "note": "Case file: analysis/case-777-bloomfield.md. Card P5.",
-   "page": "",
-   "what": "At the Sept 16, 2025 Board meeting the Commissioner said a brother is part of the investment group that bought the 777 Bloomfield Ave property."
-  },
-  "RF26": {
-   "id": "RF26",
-   "table": "resident-facts.csv",
-   "quote": "The total amount raised from local property taxes to fund the budget after all other revenues are subtracted.",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "glossary",
-   "note": "",
-   "page": "",
-   "what": "The deck's own definition of tax levy."
-  },
-  "RF55": {
-   "id": "RF55",
-   "table": "resident-facts.csv",
-   "quote": "Office hours are 8:00 a.m. to 4:00 p.m. Monday through Friday.",
-   "url": "https://www.nutleynj.org/municipalclerk",
-   "grade": "A",
-   "date": "",
-   "who": "records",
-   "note": "Clerk's office phone (973) 284-4955 appears on the Board agenda.",
-   "page": "",
-   "what": "Clerk's office hours are 8:00 a.m. to 4:00 p.m., Monday to Friday, in the Municipal Building."
-  },
-  "FT03a": {
-   "id": "FT03a",
-   "table": "family-ties.csv",
-   "quote": "Tucci Jr., brother of Nutley Township Councilman Dr. Mauro Tucci, was appointed to the PVSC board in 2014.",
-   "url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/",
-   "grade": "B",
-   "date": "",
-   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
-   "note": "The paper gives the Commissioner's office as 'Councilman'. Grade C on its own; B with the sibling list in R02/F01.",
-   "page": "",
-   "what": "The Observer (2015) calls Thomas Tucci Jr. a brother of 'Nutley Township Councilman Dr. Mauro Tucci' and says he was appointed to the Passaic Valley Sewerage Commission in 2014."
-  },
-  "RF34": {
-   "id": "RF34",
-   "table": "resident-facts.csv",
-   "quote": "Each source of income, earned or unearned, exceeding $2,000 received by the local government officer or a member of his immediate family during the preceding calendar year",
-   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "ethics law",
-   "note": "Section 40A:9-22.6(a)(1).",
-   "page": "",
-   "what": "The annual Financial Disclosure Statement lists income sources over $2,000 of the officer or a member of the immediate family."
-  },
-  "RF07": {
-   "id": "RF07",
-   "table": "resident-facts.csv",
-   "quote": "The combined 2026 property tax rate is $2.844 is now certified by the Essex County Board of Taxation. An increase of 14.5 cents over 2025.",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "",
-   "page": "",
-   "what": "The combined 2026 rate is $2.844 per $100 of assessed value, 14.5 cents above 2025."
-  },
-  "RF15": {
-   "id": "RF15",
-   "table": "resident-facts.csv",
-   "quote": "Each Commissioner directs their own department and prepares their own budget.",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "how the Township describes itself",
-   "note": "",
-   "page": "",
-   "what": "Five commissioners, each directing a department and preparing its budget."
-  },
-  "RF06": {
-   "id": "RF06",
-   "table": "resident-facts.csv",
-   "quote": "TOTAL Average Residential Increase $14,073 +$756",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "The deck also says this is $63 per month.",
-   "page": "",
-   "what": "Average 2026 bill, all four parts."
-  },
-  "FT03b": {
-   "id": "FT03b",
-   "table": "family-ties.csv",
-   "quote": "THOMAS TUCCI, JR. Chairman",
-   "url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20250417.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
-   "note": "The Township paid the Commission $17,499,957.36 in 26 payments from Jan 19, 2021 to Oct 6, 2026 (research/vendor-ledger.csv).",
-   "page": "",
-   "what": "The Sewerage Commission's April 17, 2025 agenda names Thomas Tucci, Jr. as its Chairman."
-  },
-  "RF27": {
-   "id": "RF27",
-   "table": "resident-facts.csv",
-   "quote": "annual payments from certain properties (e.g. 777 Building) instead of standard taxes",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "glossary",
-   "note": "",
-   "page": "",
-   "what": "The deck's own definition of PILOT."
-  },
-  "FT01b": {
-   "id": "FT01b",
-   "table": "family-ties.csv",
-   "quote": "Salvatore is the son of Commissioner Dr. Joseph Scarpelli and Suzanne Scarpelli.",
-   "url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
-   "grade": "B",
-   "date": "",
-   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "An organization's statement, not a Township record. With FT01a it fixes the tie.",
-   "page": "",
-   "what": "The Nutley Music Boosters' executive-board page, in Salvatore Scarpelli's biography, says he is the Commissioner's son."
-  },
-  "RF20": {
-   "id": "RF20",
-   "table": "resident-facts.csv",
-   "quote": "Avg Tax Bill Median Income Population Avg Assessed Home Value $11,635 $12,381 $13,316 $16,168 $22,489 $90,140 $103,604 $119,734 $129,753 $151,075 38,200 53,100 30,100 48,800 40,900 $279,899 $354,872 $493,362 $615,472 $639,628",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "peer towns",
-   "note": "The Township chose the five towns; its deck says why. Columns follow the town order Belleville, Bloomfield, Nutley, West Orange, Montclair; the deck's school-aid and municipal-aid columns come after these.",
-   "page": "",
-   "what": "The Township's own five-town comparison (2025 bills): Belleville $11,635; Bloomfield $12,381; Nutley $13,316; West Orange $16,168; Montclair $22,489."
-  },
-  "FT05b": {
-   "id": "FT05b",
-   "table": "family-ties.csv",
-   "quote": "he consolidated both stores to what is now known as Petracco and Sons",
-   "url": "https://www.nutleynj.org/commissioner-alphonse-petracco",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Alphonse Petracco (Public Safety) · Petracco & Sons (business)",
-   "note": "The bio does not say who owns the business now.",
-   "page": "",
-   "what": "The bio says he built the store now known as Petracco and Sons."
-  },
-  "RF40": {
-   "id": "RF40",
-   "table": "resident-facts.csv",
-   "quote": "the Employee Handbook contains a Nepotism and Conflicts of Interest Policy, which establishes specific procedures and provisions governing and/or prohibiting the hiring, promotion, or transfer of employees where an immediate relative would be a part of the decision-making process and/or have supervisory authority over the subordinate employee",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/758.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "nepotism",
-   "note": "From a 2024 resolution on police hiring. The Handbook was last updated January 2020, per the same resolution. It is not among the files collected.",
-   "page": "",
-   "what": "The Township's Employee Handbook has a Nepotism and Conflicts of Interest Policy covering hiring, promotion and transfer."
-  },
-  "CT01b": {
-   "id": "CT01b",
-   "table": "family-ties.csv",
-   "quote": "No, sir. Not to my knowledge.",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11017.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "then-Mayor Mauro G. Tucci",
-   "note": "",
-   "page": "",
-   "what": "Asked whether the vendor was related to anyone, the then-Mayor answered that he was not, to his knowledge."
-  },
-  "RF08": {
-   "id": "RF08",
-   "table": "resident-facts.csv",
-   "quote": "Your assessed home value ÷ 100 × the municipal tax rate = your municipal tax.",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "",
-   "page": "",
-   "what": "How the municipal tax is computed."
-  },
-  "RF36": {
-   "id": "RF36",
-   "table": "resident-facts.csv",
-   "quote": "the original statement shall be filed with the municipal clerk in the municipality in which the local government officer serves",
-   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "ethics law",
-   "note": "",
-   "page": "",
-   "what": "The original statement is filed with the clerk of the municipality the officer serves."
-  },
-  "RF04": {
-   "id": "RF04",
-   "table": "resident-facts.csv",
-   "quote": "School District $7,234 +$411",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "Set by the Board of Education, per the deck.",
-   "page": "",
-   "what": "Average 2026 bill, school part."
-  },
-  "RF24": {
-   "id": "RF24",
-   "table": "resident-facts.csv",
-   "quote": "We selected towns with median household incomes, average assessed home values, and population sizes in a reasonable range of Nutley's.",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "peer towns",
-   "note": "A selection by the Township, not an independent benchmark.",
-   "page": "",
-   "what": "How the Township chose the five towns."
-  },
-  "FT01g": {
-   "id": "FT01g",
-   "table": "family-ties.csv",
-   "quote": "Salvatore Scarpelli Member at Large",
-   "url": "https://nutleypubliclibrary.org/board-of-trustees/",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "Appointing authority and term: analysis/maps/5-family.md F06 and research/staff-roster.csv S0010.",
-   "page": "",
-   "what": "The Library's own page lists Salvatore Scarpelli as a trustee (member at large); the Township roster gives the term as 2025 to 2029 and the Mayor appoints trustees."
-  },
-  "RF16": {
-   "id": "RF16",
-   "table": "resident-facts.csv",
-   "quote": "2 Residential 8,212 $4,063,185,500.00 81.62%",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "taxable property",
-   "note": "Total taxable parcels 8,856.",
-   "page": "",
-   "what": "Taxable residential parcels in the 2026 user-friendly budget: 8,212, which carry 81.62% of assessed value."
-  },
-  "RF56": {
-   "id": "RF56",
-   "table": "resident-facts.csv",
-   "quote": "Contribution By Candidate or Committee",
-   "url": "https://www.njelecefilesearch.com/",
-   "grade": "A",
-   "date": "",
-   "who": "records",
-   "note": "Also 'Expense By Candidate or Committee' on the same page.",
-   "page": "",
-   "what": "The State's campaign-finance search lets anyone look up a committee's contributions and expenses."
-  },
-  "FT01i": {
-   "id": "FT01i",
-   "table": "family-ties.csv",
-   "quote": "Seconded by: Commissioner Joseph P. Scarpelli No. 372-24 … Salvatore Scarpelli Emergency Operations Center/ Deputy Alert and Warning Coordinator",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "The resolution is a list of about two dozen role holders, introduced by Commissioner Petracco. The minutes of that meeting are not among the files collected, so his vote is not shown. The State definition of 'immediate family' (spouse or dependent child in the same household) may not reach an adult son who lives elsewhere.",
-   "page": "",
-   "what": "Res. 372-24 (Dec 17, 2024) appointed the Emergency Management Council for 2025 to 2027 and lists Salvatore Scarpelli as Emergency Operations Center / Deputy Alert and Warning Coordinator; the resolution shows Commissioner Scarpelli as the seconder."
-  },
-  "FT02c": {
-   "id": "FT02c",
-   "table": "family-ties.csv",
-   "quote": "introduced Mr. Gerard Tucci as the representative for the owners",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
-   "note": "",
-   "page": "",
-   "what": "A Planning Board attorney introduced Gerard Tucci as the owners' representative at the Aug 27, 2025 hearing on the property."
-  },
-  "RF02": {
-   "id": "RF02",
-   "table": "resident-facts.csv",
-   "quote": "Municipal $4,676 +$324",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "",
-   "page": "",
-   "what": "Average 2026 bill, municipal part."
-  },
-  "RF31": {
-   "id": "RF31",
-   "table": "resident-facts.csv",
-   "quote": "the maximum bid threshold has been increased from $44,000 to $53,000",
-   "url": "https://nj.gov/dca/dlgs/lfns/2025/2025-08.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "bidding",
-   "note": "",
-   "page": "",
-   "what": "The State notice: the threshold rose from $44,000 to $53,000 for towns with a Qualified Purchasing Agent."
-  },
-  "RF35": {
-   "id": "RF35",
-   "table": "resident-facts.csv",
-   "quote": "All financial disclosure statements filed shall be public records.",
-   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "ethics law",
-   "note": "",
-   "page": "",
-   "what": "The statements are public records and the original is filed with the municipal clerk."
-  },
-  "RF22": {
-   "id": "RF22",
-   "table": "resident-facts.csv",
-   "quote": "Belleville and Bloomfield have lower tax bills than Nutley. West Orange and Montclair have higher bills.",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "peer towns",
-   "note": "",
-   "page": "",
-   "what": "The Township says two peer towns have lower bills and two have higher."
-  },
-  "RF53": {
-   "id": "RF53",
-   "table": "resident-facts.csv",
-   "quote": "Copies of agenda material may be downloaded from our website at www.nutleynj.org",
-   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "meetings",
-   "note": "",
-   "page": "",
-   "what": "Agenda material can be downloaded from the Township website and inquiries go to the Municipal Clerk."
-  },
-  "RF10": {
-   "id": "RF10",
-   "table": "resident-facts.csv",
-   "quote": "Service Area Share Avg/Yr Police, Fire, EMS & Courts 53.5% $2,502",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "The deck says all people costs (salary, health, pension) are included in each service area.",
-   "page": "",
-   "what": "Where the average $4,676 municipal tax goes: Police, Fire, EMS and Courts."
-  },
   "FT01f": {
    "id": "FT01f",
    "table": "family-ties.csv",
@@ -5264,113 +5000,17 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
    "page": "",
    "what": "The Department of Public Works page says the department runs the water system."
   },
-  "RF05": {
-   "id": "RF05",
-   "table": "resident-facts.csv",
-   "quote": "County $1,960 $1",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
+  "ON28": {
+   "id": "ON28",
+   "table": "one-nutley-facts.csv",
+   "quote": "Salvatore Ferraro, CPWM, CFM, CRP, SRMP Assistant Director of Public Works",
+   "url": "https://www.nutleynj.org/public-works-contact-information",
+   "grade": "C",
    "date": "",
-   "who": "tax bill",
-   "note": "Set by Essex County, per the deck.",
+   "who": "people",
+   "note": "Same-person status not confirmed (dual-roles DR04). If the same person, the district's president would be employed by the department that is a counterparty to the shared-services work; the School Ethics Act disclosure would settle it (OPRA L-9).",
    "page": "",
-   "what": "Average 2026 bill, county part."
-  },
-  "RF03": {
-   "id": "RF03",
-   "table": "resident-facts.csv",
-   "quote": "Library $203 +$20",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "",
-   "page": "",
-   "what": "Average 2026 bill, library part."
-  },
-  "RF11": {
-   "id": "RF11",
-   "table": "resident-facts.csv",
-   "quote": "Parks, Bldgs & Recreation 8.7% $407 Reserve (Uncoll. Taxes)* 7.3% $341 Parks, Bldgs & Recreation 407 Reserve (Uncollected Taxes)* 341 Administrative Services 327 Admin Services 7.0% $327 Roads & Streetlighting 281 Roads & Streetlighting 6.0% $281 Garbage & Recycling 210 Garbage & Recycling 4.5% $210 Debt Service 182 Debt Service 3.9% $182 Insurance 168 Insurance, other than Med. 3.6% $168 Health & Veterans 150 Health & Veterans 3.2% $150 Planning & Zoning 1.3% $61",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "tax bill",
-   "note": "The twelfth line is capital improvements and municipal and school water and sewer use, 1.0%, $47; the total is 100%, $4,676.",
-   "page": "",
-   "what": "Where the average municipal tax goes: the other ten areas, in the deck's order."
-  },
-  "FT03d": {
-   "id": "FT03d",
-   "table": "family-ties.csv",
-   "quote": "Regional authority — rate not set by Nutley",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Mauro G. Tucci (Parks and Public Property)",
-   "note": "No Township vote chooses the Commission as a supplier; the charge is a formula bill. This is why the page treats the tie as background only.",
-   "page": "",
-   "what": "The Township's 2026 budget deck says the sewer charge is a regional authority's rate, not set by Nutley."
-  },
-  "RF17": {
-   "id": "RF17",
-   "table": "resident-facts.csv",
-   "quote": "$4,978,370,100.00",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "taxable property",
-   "note": "",
-   "page": "",
-   "what": "Total taxable valuation used for 2026 rates."
-  },
-  "RF23": {
-   "id": "RF23",
-   "table": "resident-facts.csv",
-   "quote": "Nutley receives $402 in school aid per resident — Belleville receives $1,788, Bloomfield $970 and West Orange $668. … $1,788 $970 $402 $668 $242",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "peer towns",
-   "note": "Order: Belleville, Bloomfield, Nutley, West Orange, Montclair.",
-   "page": "",
-   "what": "School aid per resident: Nutley receives much less than Belleville or Bloomfield, which the deck says explains part of the gap."
-  },
-  "RF14": {
-   "id": "RF14",
-   "table": "resident-facts.csv",
-   "quote": "posting a document is not the same as explaining it",
-   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "how the Township describes itself",
-   "note": "In the deck's message from Commissioner Thomas J. Evans.",
-   "page": "",
-   "what": "The Commissioner of Revenue and Finance's budget message sets a standard for the Township's own documents."
-  },
-  "FT05c": {
-   "id": "FT05c",
-   "table": "family-ties.csv",
-   "quote": "",
-   "url": "",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Alphonse Petracco (Public Safety) · Petracco & Sons Deli",
-   "note": "Four payments, 2024 to 2026, ELEC filings: research/elec-expenses-nutley.csv X00186, X00205, X00262, X00276. The filings do not say whether the Commissioner owns the business, and no filing rule is claimed to be broken.",
-   "page": "",
-   "what": "His campaign committee paid 'PETRACCO & SONS DELI' $4,739."
-  },
-  "FT01d": {
-   "id": "FT01d",
-   "table": "family-ties.csv",
-   "quote": "serves as the Assistant Water Operator for the Township",
-   "url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
-   "grade": "B",
-   "date": "",
-   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "A self-description. No Township document in the files collected names an Assistant Water Operator.",
-   "page": "",
-   "what": "The same Music Boosters biography says he holds a water-distribution license and serves as the Township's Assistant Water Operator."
+   "what": "Two people share a name across the two Boards: a Salvatore Ferraro is the Board of Education President and a Salvatore Ferraro is the Township's Assistant Director of Public Works."
   },
   "FT01h": {
    "id": "FT01h",
@@ -5384,6 +5024,1128 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
    "page": "",
    "what": "The Commissioner's bio says his father was a former Mayor with over 39 years on the Board of Commissioners and his grandfather was a community activist."
   },
+  "RF50": {
+   "id": "RF50",
+   "table": "resident-facts.csv",
+   "quote": "BOARD OF COMMISSIONERS PUBLIC MEETING AGENDA Tuesday, June 16, 2026 / 7:00 P.M.",
+   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "meetings",
+   "note": "",
+   "page": "",
+   "what": "Regular Board meetings are on Tuesdays at 7:00 p.m. (agenda for June 16, 2026)."
+  },
+  "RF51": {
+   "id": "RF51",
+   "table": "resident-facts.csv",
+   "quote": "PUBLIC COMMENT ON AGENDA ITEMS ONLY: (3 MINUTES)",
+   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "meetings",
+   "note": "The minutes of the June 16 and July 7, 2026 meetings show the same wording from the Mayor.",
+   "page": "",
+   "what": "The agenda lists public comment 'on agenda items only', three minutes."
+  },
+  "RF01": {
+   "id": "RF01",
+   "table": "resident-facts.csv",
+   "quote": "For the average assessed home of $494,786",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "The 2025 figure in the Township's July 2025 news post is $493,362.",
+   "page": "",
+   "what": "The Township's 2026 deck builds its examples on an average assessed home of $494,786."
+  },
+  "T1-11": {
+   "id": "T1-11",
+   "table": "family-file-claims.csv",
+   "quote": "A full-time Commissioner, Tom recently retired as a senior Partner and Chief Learning Officer at PricewaterhouseCoopers LLP.",
+   "url": "https://www.nutleynj.org/commissioner-thomas-j-evans",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Evans's job",
+   "note": "The Township biography says he is a full-time Commissioner who retired from PricewaterhouseCoopers. Belleville's audit management report lists someone else as business administrator.",
+   "page": "",
+   "what": "The chart says: Thomas J. Evans: $191,920 Belleville BOE Business Administrator"
+  },
+  "ON22": {
+   "id": "ON22",
+   "table": "one-nutley-facts.csv",
+   "quote": "Rutgers, The State University of New Jersey (“Rutgers”) has contracted to provide mental health services to The Nutley Public School District",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/854.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "who pays",
+   "note": "Authorized under the Uniform Shared Services and Consolidation Act; the Township recites that it also benefited from the services. The minutes of Dec 3, 2024 are not posted; ON32 shows the payment.",
+   "page": "",
+   "what": "On its Dec 3, 2024 agenda the Board had Resolution 362-24, authorizing the Township to pay $116,850 toward a mental-health services bill between the school district and Rutgers."
+  },
+  "T1-07": {
+   "id": "T1-07",
+   "table": "family-file-claims.csv",
+   "quote": "has cared for his patients in the same location for the last 27 years",
+   "url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Scarpelli's County job",
+   "note": "His Township biography describes a chiropractic practice in the same location for 27 years and past service as a Freeholder. No County payroll record is cited or found.",
+   "page": "",
+   "what": "The chart says: Dr. Joseph P. Scarpelli: Essex County DPW payroll, $75,551 a year"
+  },
+  "F01a": {
+   "id": "F01a",
+   "table": "family-file-claims.csv",
+   "quote": "introduced Mr. Gerard Tucci as the representative for the owners of the property … The current owners, (Gerard Tucci, Robert Grogan, lohn Canella, and Charles Gambino",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Tucci: the sellers",
+   "note": "Ordinance 3575 names 777 Nutley, LLC and 413 Nutley, LLC as the collective seller. At the Aug 27, 2025 Planning Board meeting the owners' representative is Gerard Tucci, one of four named owners of four of the six condominiums. Commissioner Tucci said a brother is one of the investors. No document names '777 Partners LLC', a Frank Tucci or a sister-in-law as a seller.",
+   "page": "",
+   "what": "The chart says: Sellers: 777 Partners LLC (a Frank Tucci and the Commissioner's sister-in-law, a school teacher)"
+  },
+  "ON01": {
+   "id": "ON01",
+   "table": "one-nutley-facts.csv",
+   "quote": "The One Nutley Committee was established in 2022 through a shared-services agreement between the Township Board of Commissioners and the Nutley Board of Education",
+   "url": "https://www.nutleynj.org/news/post/23287/",
+   "grade": "A",
+   "date": "",
+   "who": "formation",
+   "note": "The Township's own account, published Sept 28, 2026. The authorizing resolution in the files is dated June 2023 (ON02); the 2022 date matches the ad-hoc committee (ON03).",
+   "page": "",
+   "what": "The Township says the One Nutley Committee was established in 2022 through a shared-services agreement between the Board of Commissioners and the Board of Education."
+  },
+  "ON33": {
+   "id": "ON33",
+   "table": "one-nutley-facts.csv",
+   "quote": "Mr. Salvatore Ferraro, President",
+   "url": "https://www.nutleyschools.org/district/boe/members",
+   "grade": "A",
+   "date": "",
+   "who": "people",
+   "note": "Ties the speaker named in the Jan 7, 2025 minutes (ON03, ON24) to the office; the minutes give the name, not the title.",
+   "page": "",
+   "what": "The district's website lists Salvatore Ferraro as President of the Board of Education."
+  },
+  "RF23": {
+   "id": "RF23",
+   "table": "resident-facts.csv",
+   "quote": "Nutley receives $402 in school aid per resident — Belleville receives $1,788, Bloomfield $970 and West Orange $668. … $1,788 $970 $402 $668 $242",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "Order: Belleville, Bloomfield, Nutley, West Orange, Montclair.",
+   "page": "",
+   "what": "School aid per resident: Nutley receives much less than Belleville or Bloomfield, which the deck says explains part of the gap."
+  },
+  "FT01g": {
+   "id": "FT01g",
+   "table": "family-ties.csv",
+   "quote": "Salvatore Scarpelli Member at Large",
+   "url": "https://nutleypubliclibrary.org/board-of-trustees/",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "Appointing authority and term: analysis/maps/5-family.md F06 and research/staff-roster.csv S0010.",
+   "page": "",
+   "what": "The Library's own page lists Salvatore Scarpelli as a trustee (member at large); the Township roster gives the term as 2025 to 2029 and the Mayor appoints trustees."
+  },
+  "RF06": {
+   "id": "RF06",
+   "table": "resident-facts.csv",
+   "quote": "TOTAL Average Residential Increase $14,073 +$756",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "The deck also says this is $63 per month.",
+   "page": "",
+   "what": "Average 2026 bill, all four parts."
+  },
+  "CT01a": {
+   "id": "CT01a",
+   "table": "family-ties.csv",
+   "quote": "He's not related to anyone in my department",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11017.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "then-Mayor Mauro G. Tucci",
+   "note": "A resident asked; the Mayor answered. The vendor's name is in the minutes (research/new-ties.csv T0107).",
+   "page": "",
+   "what": "Asked in public on April 5, 2022 whether appointing a Township vendor to the Zoning Board was nepotism, the then-Mayor said the man was a vendor through public bid and 'not related to anyone in my department'."
+  },
+  "RF07": {
+   "id": "RF07",
+   "table": "resident-facts.csv",
+   "quote": "The combined 2026 property tax rate is $2.844 is now certified by the Essex County Board of Taxation. An increase of 14.5 cents over 2025.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "The combined 2026 rate is $2.844 per $100 of assessed value, 14.5 cents above 2025."
+  },
+  "RF11": {
+   "id": "RF11",
+   "table": "resident-facts.csv",
+   "quote": "Parks, Bldgs & Recreation 8.7% $407 Reserve (Uncoll. Taxes)* 7.3% $341 Parks, Bldgs & Recreation 407 Reserve (Uncollected Taxes)* 341 Administrative Services 327 Admin Services 7.0% $327 Roads & Streetlighting 281 Roads & Streetlighting 6.0% $281 Garbage & Recycling 210 Garbage & Recycling 4.5% $210 Debt Service 182 Debt Service 3.9% $182 Insurance 168 Insurance, other than Med. 3.6% $168 Health & Veterans 150 Health & Veterans 3.2% $150 Planning & Zoning 1.3% $61",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "The twelfth line is capital improvements and municipal and school water and sewer use, 1.0%, $47; the total is 100%, $4,676.",
+   "page": "",
+   "what": "Where the average municipal tax goes: the other ten areas, in the deck's order."
+  },
+  "FT03b": {
+   "id": "FT03b",
+   "table": "family-ties.csv",
+   "quote": "THOMAS TUCCI, JR. Chairman",
+   "url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20250417.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
+   "note": "The Township paid the Commission $17,499,957.36 in 26 payments from Jan 19, 2021 to Oct 6, 2026 (research/vendor-ledger.csv).",
+   "page": "",
+   "what": "The Sewerage Commission's April 17, 2025 agenda names Thomas Tucci, Jr. as its Chairman."
+  },
+  "ON03": {
+   "id": "ON03",
+   "table": "one-nutley-facts.csv",
+   "quote": "On behalf of the Nutley Board of Education, I extend my sincere thanks to Commissioner Scarpelli for his vision in forming the initial ad-hoc committee that got our two Boards together during his tenure as Mayor.",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "formation",
+   "note": "Commissioner Scarpelli's biography says he was Mayor 2016 to 2020 and 2022 to 2024.",
+   "page": "",
+   "what": "At the Jan 7, 2025 Board meeting the Board of Education's President credited Commissioner Scarpelli, as Mayor, with forming the initial ad-hoc committee."
+  },
+  "FT02d": {
+   "id": "FT02d",
+   "table": "family-ties.csv",
+   "quote": "Bid award for surplus equipment: 2020 CAN-AM Defender … Awarded to: Gerard Tucci … Amount to be Received from Bidder: $200.00",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
+   "note": "Listed in the Commissioner's own agenda section. The Township notice also prints a street address, which is not reproduced here. Whether others bid is not stated in the notice.",
+   "page": "",
+   "what": "Resolution 43-26 (March 2026) awarded a surplus 2020 Can-Am vehicle to Gerard Tucci on a $200 bid."
+  },
+  "RF17": {
+   "id": "RF17",
+   "table": "resident-facts.csv",
+   "quote": "$4,978,370,100.00",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "taxable property",
+   "note": "",
+   "page": "",
+   "what": "Total taxable valuation used for 2026 rates."
+  },
+  "FT01e": {
+   "id": "FT01e",
+   "table": "family-ties.csv",
+   "quote": "Commissioner Dr. Joseph P. Scarpelli - Bio Director, Department of Public Works",
+   "url": "https://www.nutleynj.org/board-of-commissioners",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works)",
+   "note": "",
+   "page": "",
+   "what": "The Board's page lists Commissioner Scarpelli as Director of the Department of Public Works."
+  },
+  "ON23": {
+   "id": "ON23",
+   "table": "one-nutley-facts.csv",
+   "quote": "to complete a forensic investigation of the Nutley School District for multiple years as deemed necessary",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1232.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "who pays",
+   "note": "The forensic report is not in the files (OPRA L-1).",
+   "page": "",
+   "what": "Resolution 217-25 (Aug 19, 2025) authorizes an application for a State Department of Community Affairs grant of about $250,000 for school renovations and a forensic investigation of the school district."
+  },
+  "ON25": {
+   "id": "ON25",
+   "table": "one-nutley-facts.csv",
+   "quote": "We are working collaboratively with our town Board of Commissioners on these district projects and the district is thankful for the continued relationship with the Commissioners.",
+   "url": "https://boe.nutleyschools.org/sites/default/files/boeminutes/2023-08-08.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "the district's side",
+   "note": "",
+   "page": "",
+   "what": "In August 2023 the district's minutes record that it is working with the Board of Commissioners on district projects and is thankful for the relationship."
+  },
+  "O003": {
+   "id": "O003",
+   "table": "vendor-owners.csv",
+   "quote": "The current owners, (Gerard Tucci, Robert Grogan ... own four (4) of the six",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Gerard Tucci",
+   "note": "The minutes do not say whether the units are held personally or through 777 Nutley, LLC / 413 Nutley, LLC.",
+   "page": "",
+   "what": "one of four named 'current owners' of four of the six condominiums"
+  },
+  "BN07": {
+   "id": "BN07",
+   "table": "family-file-claims.csv",
+   "quote": "WHEREAS, the Act repeals local authority to impose more restrictive pay-to-play provisions than those in State Law, retroactive to January 1, 2023",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/238.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Pay-to-play repeal",
+   "note": "Ordinance 3539, introduced by Commissioner Evans on behalf of the Board on Dec 19, 2023 and adopted Jan 16, 2024, repeals the Township's stricter Ordinance 3403. The ordinance itself says State law ended local authority to keep it. The 168-vote figure is the 2024 election margin and has no connection to the ordinance.",
+   "page": "",
+   "what": "The chart says: Pay-to-Play Repeal Ord. #3539 (168-Vote Margin)"
+  },
+  "FT01d": {
+   "id": "FT01d",
+   "table": "family-ties.csv",
+   "quote": "serves as the Assistant Water Operator for the Township",
+   "url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
+   "grade": "B",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "A self-description. No Township document in the files collected names an Assistant Water Operator.",
+   "page": "",
+   "what": "The same Music Boosters biography says he holds a water-distribution license and serves as the Township's Assistant Water Operator."
+  },
+  "RF21": {
+   "id": "RF21",
+   "table": "resident-facts.csv",
+   "quote": "$90,140 $103,604 $119,734 $129,753 $151,075 38,200 53,100 30,100 48,800 40,900",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "Columns follow the town order Belleville, Bloomfield, Nutley, West Orange, Montclair.",
+   "page": "",
+   "what": "Median household income and population of Nutley in that table."
+  },
+  "ON12": {
+   "id": "ON12",
+   "table": "one-nutley-facts.csv",
+   "quote": "the school district will pay the municipality the equivalent of $220,000, which is about the amount of the interest cost on the debt",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 building",
+   "note": "",
+   "page": "",
+   "what": "Deputy Mayor Evans said the district would pay the Township $220,000 a year, about the interest cost on the debt."
+  },
+  "ON15": {
+   "id": "ON15",
+   "table": "one-nutley-facts.csv",
+   "quote": "Allowable Capital Improvements Increase … 1,862,161.00",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2025%20Adopted%20Municipal%20Budget.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "cap and referendum",
+   "note": "Budget-facts BF08. Linking the exclusion to the school-building payment is my inference (grade C): the same year's presentation (ON14) books the first payment on the building.",
+   "page": "",
+   "what": "The 2025 levy-cap sheet counts $1,862,161 as an 'allowable capital improvements increase', an exclusion from the 2% limit."
+  },
+  "RF37": {
+   "id": "RF37",
+   "table": "resident-facts.csv",
+   "quote": "upon receipt of a signed written complaint by any person alleging that the conduct of any local government officer or employee, not regulated by a county or municipal code of ethics, is in conflict with the provisions of this act, shall acknowledge receipt of the complaint within 30 days of receipt",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "Section 40A:9-22.9. Whether a municipal ethics board has jurisdiction instead is a legal question.",
+   "page": "",
+   "what": "Anyone may send the Local Finance Board a signed written complaint; the Board must acknowledge it within 30 days."
+  },
+  "RF24": {
+   "id": "RF24",
+   "table": "resident-facts.csv",
+   "quote": "We selected towns with median household incomes, average assessed home values, and population sizes in a reasonable range of Nutley's.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "A selection by the Township, not an independent benchmark.",
+   "page": "",
+   "what": "How the Township chose the five towns."
+  },
+  "BN03": {
+   "id": "BN03",
+   "table": "family-file-claims.csv",
+   "quote": "APPROPRIATING $9,800,000 THEREFOR AND AUTHORIZING THE ISSUANCE OF $8,000,000 BONDS OR NOTES",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/353.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "The $9.8 million bond",
+   "note": "Ordinance 3574 appropriates $9,800,000 and authorizes $8,000,000 in bonds or notes. The file's ordinance number (3566) is the parking-meter ordinance.",
+   "page": "",
+   "what": "The chart says: Tucci Brother Building: $9.80M bond"
+  },
+  "FT07a": {
+   "id": "FT07a",
+   "table": "family-ties.csv",
+   "quote": "an employee of the Department of Revenue & Finance, is desirous of transferring a total TEN (10) days of his accumulated sick leave to",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1272.pdf",
+   "grade": "C",
+   "date": "",
+   "who": "Construction and Zoning Official · Public Works employee",
+   "note": "No document states the relationship. Rank-and-file employee shown by title only.",
+   "page": "",
+   "what": "Res. 245-25 let an employee in Revenue and Finance transfer ten sick days to a Public Works employee with the same name and the suffix Jr."
+  },
+  "F03a": {
+   "id": "F03a",
+   "table": "family-file-claims.csv",
+   "quote": "Paul Cafone Fire Chief / Fire Official",
+   "url": "https://www.nutleynj.org/fire-department-contact-information",
+   "grade": "A",
+   "date": "",
+   "who": "Cafone: the posts",
+   "note": "All three posts are on Township pages. The purchasing agent is engaged as a contractor (Dynamic Municipal Consulting, LLC, $1,500 a month, Res. 247-25).",
+   "page": "",
+   "what": "The chart says: Fire Chief Paul Cafone, Qualified Purchasing Agent Denise D. Cafone, Zoning Board member John Cafone"
+  },
+  "FT03a": {
+   "id": "FT03a",
+   "table": "family-ties.csv",
+   "quote": "Tucci Jr., brother of Nutley Township Councilman Dr. Mauro Tucci, was appointed to the PVSC board in 2014.",
+   "url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/",
+   "grade": "B",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
+   "note": "The paper gives the Commissioner's office as 'Councilman'. Grade C on its own; B with the sibling list in R02/F01.",
+   "page": "",
+   "what": "The Observer (2015) calls Thomas Tucci Jr. a brother of 'Nutley Township Councilman Dr. Mauro Tucci' and says he was appointed to the Passaic Valley Sewerage Commission in 2014."
+  },
+  "RF14": {
+   "id": "RF14",
+   "table": "resident-facts.csv",
+   "quote": "posting a document is not the same as explaining it",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "how the Township describes itself",
+   "note": "In the deck's message from Commissioner Thomas J. Evans.",
+   "page": "",
+   "what": "The Commissioner of Revenue and Finance's budget message sets a standard for the Township's own documents."
+  },
+  "FT05a": {
+   "id": "FT05a",
+   "table": "family-ties.csv",
+   "quote": "Al is married to Fran with three sons; Alphonse (Sonny), Vincent, and Salvatore.",
+   "url": "https://www.nutleynj.org/commissioner-alphonse-petracco",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Alphonse Petracco (Public Safety) · three sons",
+   "note": "",
+   "page": "",
+   "what": "The Commissioner's bio says he is married with three sons."
+  },
+  "FT01c": {
+   "id": "FT01c",
+   "table": "family-ties.csv",
+   "quote": "Salvatore Scarpelli Senior Computer Service Technician A+ Certified",
+   "url": "https://www.nutleynj.org/office-of-information-technology-contact-information",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "Township employee, shown by job title on the resident page. How he was hired is not in the files collected.",
+   "page": "",
+   "what": "The Township's Office of Information Technology directory lists Salvatore Scarpelli as Senior Computer Service Technician."
+  },
+  "T1-04": {
+   "id": "T1-04",
+   "table": "family-file-claims.csv",
+   "quote": "After law school, John clerked in Essex County for the Honorable Christine Farrington, J.S.C. before going into private practice.",
+   "url": "https://www.nutleynj.org/Mayor-John-V-Kelly-III",
+   "grade": "A",
+   "date": "",
+   "who": "Mayor Kelly at PVSC",
+   "note": "The Mayor's Township biography and his law-firm profile describe a lawyer in private practice and an Army National Guard officer. The Commission's Vice Chairman is Luis A. Quintana. The Commission's Oct 6, 2022 agenda lists a different Kelly as its Clerk, which may be the source of the confusion.",
+   "page": "",
+   "what": "The chart says: Mayor John V. Kelly III: $155,000+ PVSC Vice President"
+  },
+  "ON05": {
+   "id": "ON05",
+   "table": "one-nutley-facts.csv",
+   "quote": "One Nutley is the recent historic and strategic partnership between the Board of Commissioners and the Board of Education.",
+   "url": "https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "formation",
+   "note": "",
+   "page": "",
+   "what": "The Township's Winter 2024 newsletter defines One Nutley as a partnership between the two Boards formed to upgrade facilities and end the elementary-school trailers."
+  },
+  "RF05": {
+   "id": "RF05",
+   "table": "resident-facts.csv",
+   "quote": "County $1,960 $1",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "Set by Essex County, per the deck.",
+   "page": "",
+   "what": "Average 2026 bill, county part."
+  },
+  "ON02": {
+   "id": "ON02",
+   "table": "one-nutley-facts.csv",
+   "quote": "RESOLUTION AUTHORIZING THE NUTLEY BOARD OF COMMISSIONERS TO ENTER INTO A SHARED SERVICE/USE AGREEMENT WITH THE NUTLEY BOARD OF EDUCATION TO ACHIEVE EDUCATIONAL AND FACILITY EXCELLENCE … in accordance with the Uniform Shared Services and Consolidation Act, N.J.S.A. 40A:65-1, et seq., to provide for, among other things, the funding and development of Board buildings, facilities and fields",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/543.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "formation",
+   "note": "The agreement itself is not in the files collected (OPRA L-10).",
+   "page": "",
+   "what": "On June 8, 2023 the Board adopted Resolution 138-23 authorizing a Shared Service/Use Agreement with the Board of Education under the Uniform Shared Services and Consolidation Act."
+  },
+  "ON04": {
+   "id": "ON04",
+   "table": "one-nutley-facts.csv",
+   "quote": "To Commission Tucci and Commissioner Evans, who served on that ad-hoc committee, for all of their hard work and collaboration and the One Nutley initiative.",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "formation",
+   "note": "Commissioner Tucci is the Commissioner whose brother is among the owners of the building (case-777-bloomfield.md).",
+   "page": "",
+   "what": "The same statement says Commissioners Tucci and Evans served on the ad-hoc committee, and the Mayor continued its work with Commissioner Petracco added."
+  },
+  "O009": {
+   "id": "O009",
+   "table": "vendor-owners.csv",
+   "quote": "Tucci Sr.’s children Tom Tucci, Michele Pucci, Cathie Soriano, Mauro Tucci and Gerard Tucci",
+   "url": "https://essexnewsdaily.com/news/cedar-grove/cedar-grove-playground-renamed-in-honor-of-nutley-mayors-father",
+   "grade": "B",
+   "date": "",
+   "who": "Gerard Tucci",
+   "note": "Press caption (Essex County photo credit). Kinship is documented for Gerard; that he is 'the brother' in O008 is an inference from the two documents.",
+   "page": "",
+   "what": "listed as a child of Thomas J. Tucci Sr. with Mauro Tucci"
+  },
+  "RF03": {
+   "id": "RF03",
+   "table": "resident-facts.csv",
+   "quote": "Library $203 +$20",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "Average 2026 bill, library part."
+  },
+  "FT02b": {
+   "id": "FT02b",
+   "table": "family-ties.csv",
+   "quote": "recused myself from every vote that had anything to do with any of that building",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property)",
+   "note": "His statement. The vote records for Ord. 3575 and Res. 01-25 show an abstention (see analysis/maps/5-family.md F02).",
+   "page": "",
+   "what": "In the same answer the Commissioner said he recused himself from every vote that had anything to do with the building."
+  },
+  "ON24": {
+   "id": "ON24",
+   "table": "one-nutley-facts.csv",
+   "quote": "through sub-committees and a shared service agreement under the theme of One Nutley, our Boards have worked together to turn dialogue into action",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "the district's side",
+   "note": "",
+   "page": "",
+   "what": "The Board of Education's President thanked the Commissioners for the shared-service work and described the building plan as the culmination of it."
+  },
+  "BN05": {
+   "id": "BN05",
+   "table": "family-file-claims.csv",
+   "quote": "Total Long Term Exemptions - Column Tota … 2,962,017.44 165,464,400.00 4,465,884.16",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "PILOT total",
+   "note": "The 2026 user-friendly budget shows five long-term exemptions billing $2,962,017.44 for 2025; the 2025 presentation counts $2,162,000 of PILOT revenue in the municipal budget. No cached document contains $14.8M.",
+   "page": "",
+   "what": "The chart says: $14.81M unshared PILOTs"
+  },
+  "ON31": {
+   "id": "ON31",
+   "table": "one-nutley-facts.csv",
+   "quote": "I did see a lot of comments online about, where's the investigation and audit, and that hasn't been forgotten. We -- that will be done. The process is still in the state's court.",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15459.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "who pays",
+   "note": "The forensic investigation the district said in May 2024 was commencing is not reported as complete in any file collected (OPRA L-1, L-11).",
+   "page": "",
+   "what": "In May 2025 the Mayor told residents that the investigation and audit of the district had not been forgotten and would be done after the State's process ends."
+  },
+  "FT01b": {
+   "id": "FT01b",
+   "table": "family-ties.csv",
+   "quote": "Salvatore is the son of Commissioner Dr. Joseph Scarpelli and Suzanne Scarpelli.",
+   "url": "https://www.nutleymusicboosters.org/executive-board/executive-board",
+   "grade": "B",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "An organization's statement, not a Township record. With FT01a it fixes the tie.",
+   "page": "",
+   "what": "The Nutley Music Boosters' executive-board page, in Salvatore Scarpelli's biography, says he is the Commissioner's son."
+  },
+  "F01b": {
+   "id": "F01b",
+   "table": "family-file-claims.csv",
+   "quote": "I have no interest whatsoever in that building, okay? I have not profited from it. I had no participation in it.",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Tucci: his own words",
+   "note": "On Sept 16, 2025 Commissioner Tucci said a brother is part of the investment group, and that he had no interest, did not profit and did not participate.",
+   "page": "",
+   "what": "The chart says: Tucci has a brother among the sellers"
+  },
+  "RF40": {
+   "id": "RF40",
+   "table": "resident-facts.csv",
+   "quote": "the Employee Handbook contains a Nepotism and Conflicts of Interest Policy, which establishes specific procedures and provisions governing and/or prohibiting the hiring, promotion, or transfer of employees where an immediate relative would be a part of the decision-making process and/or have supervisory authority over the subordinate employee",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/758.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "nepotism",
+   "note": "From a 2024 resolution on police hiring. The Handbook was last updated January 2020, per the same resolution. It is not among the files collected.",
+   "page": "",
+   "what": "The Township's Employee Handbook has a Nepotism and Conflicts of Interest Policy covering hiring, promotion and transfer."
+  },
+  "FT01i": {
+   "id": "FT01i",
+   "table": "family-ties.csv",
+   "quote": "Seconded by: Commissioner Joseph P. Scarpelli No. 372-24 … Salvatore Scarpelli Emergency Operations Center/ Deputy Alert and Warning Coordinator",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "The resolution is a list of about two dozen role holders, introduced by Commissioner Petracco. The minutes of that meeting are not among the files collected, so his vote is not shown. The State definition of 'immediate family' (spouse or dependent child in the same household) may not reach an adult son who lives elsewhere.",
+   "page": "",
+   "what": "Res. 372-24 (Dec 17, 2024) appointed the Emergency Management Council for 2025 to 2027 and lists Salvatore Scarpelli as Emergency Operations Center / Deputy Alert and Warning Coordinator; the resolution shows Commissioner Scarpelli as the seconder."
+  },
+  "DR01": {
+   "id": "DR01",
+   "table": "dual-roles.csv",
+   "quote": "Kathleen Rempusheski — Class II Member … Kathy Rempusheski, who has been our custodian and is our qualified purchasing agent, will be retiring this summer … Kathryn Rempusheski was custodian of the Revenue & Finance Department Petty Cash Fund … Kathy Rempusheski Class IV Member, Alternate # 2",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/14827.pdf",
+   "urls": [
+    "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/14827.pdf",
+    "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15708.pdf",
+    "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1097.pdf",
+    "https://www.nutleynj.org/planning-board"
+   ],
+   "grade": "A",
+   "date": "",
+   "who": "Kathy Rempusheski",
+   "note": "No conflict shown: while she was a Township employee she sat in the employee-eligible Class II seat; Class IV (citizens who hold no other municipal position) came only in 2026, after the retirement the Board of Commissioners announced. Spreadsheet records 349 and 502 ('unlawful Class IV seat') are not supported for 2025.",
+   "page": "",
+   "what": "Township Qualified Purchasing Agent and petty-cash custodian (retired summer 2025) / Planning Board: Class II member (2025), then Class IV alternate #2 (2026)"
+  },
+  "RF35": {
+   "id": "RF35",
+   "table": "resident-facts.csv",
+   "quote": "All financial disclosure statements filed shall be public records.",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "",
+   "page": "",
+   "what": "The statements are public records and the original is filed with the municipal clerk."
+  },
+  "RF02": {
+   "id": "RF02",
+   "table": "resident-facts.csv",
+   "quote": "Municipal $4,676 +$324",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "Average 2026 bill, municipal part."
+  },
+  "ON08": {
+   "id": "ON08",
+   "table": "one-nutley-facts.csv",
+   "quote": "MAKING AN APPROPRIATION OF $450,000 THEREFOR FROM THE CAPITAL IMPROVEMENT FUND OF THE TOWNSHIP",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/205.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "school-building money",
+   "note": "",
+   "page": "",
+   "what": "Ordinance 3527 (introduced Aug 15, 2023, adopted Sept 5, 2023) appropriates $450,000 from the capital improvement fund for the same purpose."
+  },
+  "F14a": {
+   "id": "F14a",
+   "table": "family-file-claims.csv",
+   "quote": "Barry Kozyra, Esq. Attorney 1/1/2026 to 12/31/2026",
+   "url": "https://www.nutleynj.org/planning-board",
+   "grade": "A",
+   "date": "",
+   "who": "Kozyra",
+   "note": "Barry Kozyra is the Planning Board's attorney, not its chair; he drafted the approving resolution. The Shade Tree member's trustee biography names her husband Barry (grade C).",
+   "page": "",
+   "what": "The chart says: Barry Kozyra, Esq. is Chairman of the Planning Board and presided over the 777 approval; Cheryl Kozyra is on the Shade Tree Committee"
+  },
+  "T1-06": {
+   "id": "T1-06",
+   "table": "family-file-claims.csv",
+   "quote": "Frank Graziano Chairman 1/1/2024 to 12/31/2027 Daniel Tolve Vice-Chairman 1/1/2023 to 12/31/2026",
+   "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+   "grade": "A",
+   "date": "",
+   "who": "Frank Tucci at PVSC and the Zoning Board",
+   "note": "The Zoning Board roster lists Daniel Tolve as Vice-Chairman and has no Tucci. No cached document names a Frank Tucci anywhere.",
+   "page": "",
+   "what": "The chart says: Frank Tucci: $69,628 PVSC supervisor and Zoning Board Vice Chair"
+  },
+  "RF04": {
+   "id": "RF04",
+   "table": "resident-facts.csv",
+   "quote": "School District $7,234 +$411",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "Set by the Board of Education, per the deck.",
+   "page": "",
+   "what": "Average 2026 bill, school part."
+  },
+  "F09a": {
+   "id": "F09a",
+   "table": "family-file-claims.csv",
+   "quote": "Frank Gabriele Building Inspector",
+   "url": "https://www.nutleynj.org/code-enforcement-contact-information",
+   "grade": "A",
+   "date": "",
+   "who": "Gabriele: the building inspector",
+   "note": "A Building Inspector named Gabriele is in Code Enforcement. Gabriele Roofing & Siding has been paid $755,800 in bill lists since 2021 ($482,950 in 2026), under two competitive bids and one emergency award. No document links the inspector to the company, and whether the post is salaried or part-time is not shown.",
+   "page": "",
+   "what": "The chart says: Frank Gabriele, salaried Building Inspector, while Gabriele Roofing gets $485k"
+  },
+  "RF16": {
+   "id": "RF16",
+   "table": "resident-facts.csv",
+   "quote": "2 Residential 8,212 $4,063,185,500.00 81.62%",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "taxable property",
+   "note": "Total taxable parcels 8,856.",
+   "page": "",
+   "what": "Taxable residential parcels in the 2026 user-friendly budget: 8,212, which carry 81.62% of assessed value."
+  },
+  "FT06a": {
+   "id": "FT06a",
+   "table": "family-ties.csv",
+   "quote": "Cheryl is a life-long resident of Nutley, where she and her husband, Barry, have raised two daughters.",
+   "url": "https://www.nutleyfamily.org/about-us/board-of-trustees/",
+   "grade": "C",
+   "date": "",
+   "who": "Planning Board Attorney (appointed professional) · spouse of a Nutley Family Service Bureau trustee",
+   "note": "Context only. The Township paid the Bureau $277,557.17 in 13 payments (Public Affairs and Health). The match rests on a shared first name and surname, so it is an inference, and no Township decision is known to touch the trustee.",
+   "page": "",
+   "what": "A Nutley Family Service Bureau trustee's bio says she and her husband, Barry, have raised two daughters; the Planning Board Attorney is Barry A. Kozyra."
+  },
+  "ON09": {
+   "id": "ON09",
+   "table": "one-nutley-facts.csv",
+   "quote": "MAKING AN APPROPRIATION OF $700,000 THEREFOR FROM THE CAPITAL IMPROVEMENT FUND OF THE T",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/34489.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "school-building money",
+   "note": "Introduction text: ordinances/445.pdf ('appropriated therefore the sum of $650,000'). The adopted ordinance file was not retrieved, so the $50,000 change between introduction and adoption is read from the agenda title only.",
+   "page": "",
+   "what": "Ordinance 3592 was introduced July 1, 2025 at $650,000 and appears on the Aug 5, 2025 agenda for adoption at $700,000, again from the capital improvement fund."
+  },
+  "ON21": {
+   "id": "ON21",
+   "table": "one-nutley-facts.csv",
+   "quote": "$550,000 from the municipality $150,000 in state aid, secured by Commissioner Evans Approximately $1.2 million provided by the school district",
+   "url": "https://www.nutleynj.org/news/post/23287/",
+   "grade": "A",
+   "date": "",
+   "who": "who pays",
+   "note": "The district's $1.2 million comes from the school levy.",
+   "page": "",
+   "what": "The Township says the $1.9 million middle-school renovation was funded $550,000 by the municipality, $150,000 by State aid and about $1.2 million by the school district."
+  },
+  "ON19": {
+   "id": "ON19",
+   "table": "one-nutley-facts.csv",
+   "quote": "eliminated a need for a potential $80 million referendum",
+   "url": "https://www.nutleynj.org/news/post/22824/",
+   "grade": "A",
+   "date": "",
+   "who": "cap and referendum",
+   "note": "",
+   "page": "",
+   "what": "In June 2026 the Mayor's address says the plan eliminated the need for a potential $80 million referendum."
+  },
+  "T1-01": {
+   "id": "T1-01",
+   "table": "family-file-claims.csv",
+   "quote": "THOMAS TUCCI, JR. Chairman GREGORY A. TRAMONTOZZI Executive Director LUIS A. QUINTANA Vice Chairman",
+   "url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20250417.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Thomas Tucci Jr., PVSC chairman",
+   "note": "The Commission's April 17, 2025 agenda lists Thomas Tucci, Jr. as Chairman. By the April 16, 2026 agenda the Chairman is Brendan Murphy and Mr. Tucci is not on the roll.",
+   "page": "",
+   "what": "The chart says: Chairman Thomas Tucci Jr. of PVSC (2015 to 2025)"
+  },
+  "ON27": {
+   "id": "ON27",
+   "table": "one-nutley-facts.csv",
+   "quote": "",
+   "url": "",
+   "grade": "C",
+   "date": "",
+   "who": "the district's side",
+   "note": "Search of 3,574 cached documents for 'One Nutley' (7 documents: the Winter 2024 newsletter, three Township news posts and three sets of Board minutes). Absence from a deck is not evidence of anything; it means a resident reading the district's finances would not find the arrangement described there.",
+   "page": "",
+   "what": "The phrase 'One Nutley' appears in no cached Board of Education budget deck, FAQ, audit or State summary; in the files it appears only in Township documents and in Board of Commissioners minutes, including the district President's remarks (ON24)."
+  },
+  "F07a": {
+   "id": "F07a",
+   "table": "family-file-claims.csv",
+   "quote": "Jason M. Kirk Chief Technology Officer",
+   "url": "https://www.nutleynj.org/office-of-information-technology-contact-information",
+   "grade": "A",
+   "date": "",
+   "who": "Kirk: the posts",
+   "note": "A Chief Technology Officer named Kirk (also a Rent Leveling Board alternate) and a clerk in the Tax Assessor's Office are on Township pages; a Michael Kirk is the Debris Management Coordinator on the emergency-management resolution. No Matthew Kirk was found and no pay is in any document.",
+   "page": "",
+   "what": "The chart says: Jason Kirk (CTO), Sarah Kirk (Assessing clerk), Michael Kirk (Shade Tree, $87,315), Matthew Kirk (DPW laborer, $62,566)"
+  },
+  "ON10": {
+   "id": "ON10",
+   "table": "one-nutley-facts.csv",
+   "quote": "AN APPROPRIATION OF $600,000 THEREFOR FROM THE CAPITAL FUND OF THE TOWNSHIP",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/193.pdf",
+   "grade": "C",
+   "date": "",
+   "who": "school-building money",
+   "note": "$600,000 + $450,000 + $700,000. Appropriated amounts, not payments.",
+   "page": "",
+   "what": "The three ordinances total $1,750,000 of Township capital money for school buildings, facilities and fields (arithmetic)."
+  },
+  "T2-17": {
+   "id": "T2-17",
+   "table": "family-file-claims.csv",
+   "quote": "Forty-nine dollars and sixty-two cents ($49.62) per 1,000 cubic feet per billing period",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/538.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "The 2026 water ordinance",
+   "note": "Ordinance 3606 (introduced Mar 3, 2026 by Commissioners Scarpelli and Evans) sets $49.62 against the $45.94 adopted in 2024: +8.0 percent, and the minimum charge rises from $22.97 to $30.00 (+30.6 percent). The monthly maintenance fee is not new: it was in the 2024 ordinance, and for the common 5/8 to 1 inch meters the amounts are unchanged. The April 7, 2026 agenda marks Ordinances 3606 and 3607 as tabled, and no later adoption is in the files, so 'enacted' is not shown.",
+   "page": "",
+   "what": "The chart says: Scarpelli enacted a 2026 water rate hike to $49.62 per 1,000 cu. ft. plus a new monthly fee (Ord. 3606)"
+  },
+  "RF54": {
+   "id": "RF54",
+   "table": "resident-facts.csv",
+   "quote": "All requests for public records under the Open Public Records Act (OPRA) are processed through the Municipal Clerk’s Office.",
+   "url": "https://www.nutleynj.org/municipalclerk",
+   "grade": "A",
+   "date": "",
+   "who": "records",
+   "note": "",
+   "page": "",
+   "what": "The Municipal Clerk is the records custodian and handles all OPRA requests."
+  },
+  "FT02a": {
+   "id": "FT02a",
+   "table": "family-ties.csv",
+   "quote": "I have a brother who is part of an investment group who actually purchased that property",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
+   "note": "Case file: analysis/case-777-bloomfield.md. Card P5.",
+   "page": "",
+   "what": "At the Sept 16, 2025 Board meeting the Commissioner said a brother is part of the investment group that bought the 777 Bloomfield Ave property."
+  },
+  "RF31": {
+   "id": "RF31",
+   "table": "resident-facts.csv",
+   "quote": "the maximum bid threshold has been increased from $44,000 to $53,000",
+   "url": "https://nj.gov/dca/dlgs/lfns/2025/2025-08.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "bidding",
+   "note": "",
+   "page": "",
+   "what": "The State notice: the threshold rose from $44,000 to $53,000 for towns with a Qualified Purchasing Agent."
+  },
+  "FT02c": {
+   "id": "FT02c",
+   "table": "family-ties.csv",
+   "quote": "introduced Mr. Gerard Tucci as the representative for the owners",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
+   "note": "",
+   "page": "",
+   "what": "A Planning Board attorney introduced Gerard Tucci as the owners' representative at the Aug 27, 2025 hearing on the property."
+  },
+  "T4-08": {
+   "id": "T4-08",
+   "table": "family-file-claims.csv",
+   "quote": "Likewise, a municipality (or any agency or instrumentality thereof) may now award a non-fair and open contract over $17,500 to a business entity making reportable contributions under N.J.S.A. 19:44A-8 toward any municipal committee of a political par",
+   "url": "https://www.nj.gov/dca/dlgs/lfns/2023/2023-14.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "The party and PAC route",
+   "note": "State guidance says so: a municipality may now award a non-fair-and-open contract over $17,500 to a business making reportable contributions to a municipal party committee. The statute bars only gifts to the candidate committees of the municipality's elected officials. This is State law, which Nutley could not keep stricter after 2023; it is a fair point about the law's design, not about a Nutley choice.",
+   "page": "",
+   "what": "The chart says: Gifts to county and municipal parties and PACs are exempt from pay-to-play disqualification, so repealing 3403 opened a loophole"
+  },
+  "ON20": {
+   "id": "ON20",
+   "table": "one-nutley-facts.csv",
+   "quote": "using funding sources that do not add to residential property tax bills … Commercially sourced PILOT tax revenue — ratables generated by business and commercial properties, not homeowners — is funding capital projects, including school facility improvements and renovations.",
+   "url": "https://www.nutleynj.org/news/post/23287/",
+   "grade": "A",
+   "date": "",
+   "who": "who pays",
+   "note": "A PILOT payment replaces tax on a commercial building; the Township keeps it instead of it being spread over all taxpayers' rates. Whether using it for schools rather than lowering the municipal levy is a choice residents would make the same way is a question, not a finding.",
+   "page": "",
+   "what": "The Township says commercial PILOT revenue funds school capital projects and State aid funds the Pre-K expansion."
+  },
+  "CT01b": {
+   "id": "CT01b",
+   "table": "family-ties.csv",
+   "quote": "No, sir. Not to my knowledge.",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11017.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "then-Mayor Mauro G. Tucci",
+   "note": "",
+   "page": "",
+   "what": "Asked whether the vendor was related to anyone, the then-Mayor answered that he was not, to his knowledge."
+  },
+  "T1-13": {
+   "id": "T1-13",
+   "table": "family-file-claims.csv",
+   "quote": "Section 37 of the Act repealed N.J.S.A. 40A:11-51, the law that previously authorized counties, municipalities, independent authorities, fire districts, and boards of education to adopt additional local pay-to-play restrictions",
+   "url": "https://www.nj.gov/dca/dlgs/lfns/2023/2023-14.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Repeal of Ordinance 3403",
+   "note": "Adopted Jan 16, 2024, four months before the May 14 election. The State's Local Finance Notice says the Act repealed N.J.S.A. 40A:11-51, the law that had allowed towns to set stricter local rules, retroactive to Jan 1, 2023. The repeal was not optional.",
+   "page": "",
+   "what": "The chart says: Ord. 3539 repealed local pay-to-play ahead of the May 2024 election"
+  },
+  "RF20": {
+   "id": "RF20",
+   "table": "resident-facts.csv",
+   "quote": "Avg Tax Bill Median Income Population Avg Assessed Home Value $11,635 $12,381 $13,316 $16,168 $22,489 $90,140 $103,604 $119,734 $129,753 $151,075 38,200 53,100 30,100 48,800 40,900 $279,899 $354,872 $493,362 $615,472 $639,628",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "The Township chose the five towns; its deck says why. Columns follow the town order Belleville, Bloomfield, Nutley, West Orange, Montclair; the deck's school-aid and municipal-aid columns come after these.",
+   "page": "",
+   "what": "The Township's own five-town comparison (2025 bills): Belleville $11,635; Bloomfield $12,381; Nutley $13,316; West Orange $16,168; Montclair $22,489."
+  },
+  "ON07": {
+   "id": "ON07",
+   "table": "one-nutley-facts.csv",
+   "quote": "ORDINANCE PROVIDING FOR THE IMPROVEMENT OF NUTLEY BOARD OF EDUCATION BUILDINGS, FACILITIES AND FIELDS IN THE TOWNSHIP OF NUTLEY, IN THE COUNTY OF ESSEX, NEW JERSEY, AND MAKING AN APPROPRIATION OF $600,000 THEREFOR FROM THE CAPITAL FUND OF THE TOWNSHIP.",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/193.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "school-building money",
+   "note": "",
+   "page": "",
+   "what": "Ordinance 3519 (introduced July 6, 2023 by Commissioner Evans, adopted Aug 1, 2023) appropriates $600,000 for Board of Education buildings, facilities and fields from the Township's capital fund."
+  },
+  "RF52": {
+   "id": "RF52",
+   "table": "resident-facts.csv",
+   "quote": "The next Board of Commissioners meeting is scheduled for Tuesday, July 7, 2026 at 7:00 P.M., at the Nutley Parks & Recreation Building, 44 Park Avenue, Room 201.",
+   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "meetings",
+   "note": "",
+   "page": "",
+   "what": "The meeting place varies: Commission Chambers at 1 Kennedy Drive, or the Parks and Recreation Building."
+  },
+  "RF32": {
+   "id": "RF32",
+   "table": "resident-facts.csv",
+   "quote": "means the spouse or dependent child of a local government officer or employee residing in the same household",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "Text as printed by the Division of Local Government Services (current to 3/15/91).",
+   "page": "",
+   "what": "The State Local Government Ethics Law counts only a spouse or a dependent child living in the same household as 'immediate family'."
+  },
+  "T4-09": {
+   "id": "T4-09",
+   "table": "family-file-claims.csv",
+   "quote": "An ELEC analysis in 2023 found that 70 percent of contractor contributions came from engineers and law firms.",
+   "url": "https://www.elec.nj.gov/pdffiles/elec_tronic/elec_tronic_2024/elec_tronic_issue174_042024.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Statewide contractor giving",
+   "note": "ELEC's April 2024 newsletter gives the 70 percent figure and Table 4 gives the 2023 municipal-officials total. These are statewide numbers for 2023, not Nutley numbers.",
+   "page": "",
+   "what": "The chart says: 70 percent of contractor money comes from engineers and law firms; municipal officials get 32 percent ($3,341,562)"
+  },
+  "RF27": {
+   "id": "RF27",
+   "table": "resident-facts.csv",
+   "quote": "annual payments from certain properties (e.g. 777 Building) instead of standard taxes",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "glossary",
+   "note": "",
+   "page": "",
+   "what": "The deck's own definition of PILOT."
+  },
+  "T2-07": {
+   "id": "T2-07",
+   "table": "family-file-claims.csv",
+   "quote": "Kathy Rempusheski Class IV Member, Alternate # 2 1/1/2026 to 12/31/2026",
+   "url": "https://www.nutleynj.org/planning-board",
+   "grade": "A",
+   "date": "",
+   "who": "Class IV seat",
+   "note": "While she was a Township employee she held the Class II seat reserved for a municipal official. The Class IV alternate seat on the 2026 roster began after she retired in summer 2025.",
+   "page": "",
+   "what": "The chart says: Mayor Kelly appointed Kathy Rempusheski to a Class IV Planning Board seat (an unlawful employee seat)"
+  },
+  "BN06": {
+   "id": "BN06",
+   "table": "family-file-claims.csv",
+   "quote": "sealed bids for the Improvements to the Town Hall Commission Chambers were received and opened on Wednesday, December 17, 2025 … funds are available from Capital Improvements Ordinance No. 3605, in the amount of $299,520.32, and from the American Rescue Plan Grant in the amount of $502,479.68",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1431.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Chambers renovation",
+   "note": "Resolution 389-25 awards the $802,000 contract to the lowest responsible bidder after sealed bids, paid $299,520.32 from Ordinance 3605 and $502,479.68 from the American Rescue Plan grant. The $302,000 ordinance is the capital share of that same contract, so adding it to the $802,000 counts it twice.",
+   "page": "",
+   "what": "The chart says: Chambers Renovation 502k ARPA; $1.16M+ across three items"
+  },
+  "ON11": {
+   "id": "ON11",
+   "table": "one-nutley-facts.csv",
+   "quote": "APPROPRIATING $9,800,000 THEREFOR AND AUTHORIZING THE ISSUANCE OF $8,000,000 BONDS OR NOTES",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/353.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 building",
+   "note": "Full case file: analysis/case-777-bloomfield.md.",
+   "page": "",
+   "what": "Ordinance 3574 appropriates $9,800,000 and authorizes $8,000,000 in bonds or notes to buy the building the Township plans to lease to the district."
+  },
+  "FT01a": {
+   "id": "FT01a",
+   "table": "family-ties.csv",
+   "quote": "Dr. Scarpelli is married to the former Suzanne Kent and have three grown children: Salvatore, Arielle, and Gianna, and five grandchildren.",
+   "url": "https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
+   "note": "A first name in a child list; the bio does not say which Salvatore holds which job.",
+   "page": "",
+   "what": "The Commissioner's own official biography lists three children, one of them Salvatore."
+  },
+  "RF36": {
+   "id": "RF36",
+   "table": "resident-facts.csv",
+   "quote": "the original statement shall be filed with the municipal clerk in the municipality in which the local government officer serves",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "",
+   "page": "",
+   "what": "The original statement is filed with the clerk of the municipality the officer serves."
+  },
+  "RF10": {
+   "id": "RF10",
+   "table": "resident-facts.csv",
+   "quote": "Service Area Share Avg/Yr Police, Fire, EMS & Courts 53.5% $2,502",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "The deck says all people costs (salary, health, pension) are included in each service area.",
+   "page": "",
+   "what": "Where the average $4,676 municipal tax goes: Police, Fire, EMS and Courts."
+  },
+  "ON32": {
+   "id": "ON32",
+   "table": "one-nutley-facts.csv",
+   "quote": "25-02142 NUTLEY BOARD OF EDUCATION 116,850.00 116,850.00",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/bill_list/221.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "who pays",
+   "note": "Same amount as Resolution 362-24 (ON22). The bill list does not state the purpose.",
+   "page": "",
+   "what": "The July 15, 2025 bill list shows a payment of $116,850.00 to the Nutley Board of Education."
+  },
+  "RF09": {
+   "id": "RF09",
+   "table": "resident-facts.csv",
+   "quote": "Each is set independently — the Township has no authority over the other three.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "Four levies, each set by a different body; the Township has no authority over the other three."
+  },
+  "ON16": {
+   "id": "ON16",
+   "table": "one-nutley-facts.csv",
+   "quote": "State law limits the Township’s ability to pay for the school district’s day-to-day expenses. However, it allows the Township to invest in school buildings, improvements, and long-term planning.",
+   "url": "https://www.nutleynj.org/news/post/23287/",
+   "grade": "A",
+   "date": "",
+   "who": "cap and referendum",
+   "note": "",
+   "page": "",
+   "what": "The Township says State law limits it from paying the district's day-to-day costs but allows it to invest in school buildings, improvements and planning."
+  },
   "RF41": {
    "id": "RF41",
    "table": "resident-facts.csv",
@@ -5396,6 +6158,42 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
    "page": "",
    "what": "The Township's policy defines 'immediate relative' far more widely than the State form."
   },
+  "RF30": {
+   "id": "RF30",
+   "table": "resident-facts.csv",
+   "quote": "LPCL Units without QPAs $17,500 $2,625 PSCL Units without QPAs $39,000 $5,850 LPCL & PSCL Units with QPAs $53,000 $7,950",
+   "url": "https://nj.gov/dca/dlgs/lfns/2025/2025-08.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "bidding",
+   "note": "The Township has a Qualified Purchasing Agent (staff directory). Which limit it has adopted is a question for its resolution.",
+   "page": "",
+   "what": "Without a Qualified Purchasing Agent a town must bid contracts above $17,500; with one the limit is $53,000 (since July 1, 2025)."
+  },
+  "RF56": {
+   "id": "RF56",
+   "table": "resident-facts.csv",
+   "quote": "Contribution By Candidate or Committee",
+   "url": "https://www.njelecefilesearch.com/",
+   "grade": "A",
+   "date": "",
+   "who": "records",
+   "note": "Also 'Expense By Candidate or Committee' on the same page.",
+   "page": "",
+   "what": "The State's campaign-finance search lets anyone look up a committee's contributions and expenses."
+  },
+  "FT03d": {
+   "id": "FT03d",
+   "table": "family-ties.csv",
+   "quote": "Regional authority — rate not set by Nutley",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property)",
+   "note": "No Township vote chooses the Commission as a supplier; the charge is a formula bill. This is why the page treats the tie as background only.",
+   "page": "",
+   "what": "The Township's 2026 budget deck says the sewer charge is a regional authority's rate, not set by Nutley."
+  },
   "FT01k": {
    "id": "FT01k",
    "table": "family-ties.csv",
@@ -5407,6 +6205,234 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
    "note": "Commissioner Scarpelli is not the appointing authority here; Mayor Kelly is.",
    "page": "",
    "what": "The Township's Library Board page says the Mayor appoints the trustees and lists Salvatore Scarpelli for 1/1/2025 to 12/31/2029."
+  },
+  "RF34": {
+   "id": "RF34",
+   "table": "resident-facts.csv",
+   "quote": "Each source of income, earned or unearned, exceeding $2,000 received by the local government officer or a member of his immediate family during the preceding calendar year",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "Section 40A:9-22.6(a)(1).",
+   "page": "",
+   "what": "The annual Financial Disclosure Statement lists income sources over $2,000 of the officer or a member of the immediate family."
+  },
+  "FT03c": {
+   "id": "FT03c",
+   "table": "family-ties.csv",
+   "quote": "BRENDAN MURPHY Chairman",
+   "url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20260416.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
+   "note": "So the tie is historical. Why the change was made is not stated in the agenda.",
+   "page": "",
+   "what": "By the Commission's April 16, 2026 agenda the Chairman is Brendan Murphy and Thomas Tucci, Jr. is not on the roll."
+  },
+  "BN04": {
+   "id": "BN04",
+   "table": "family-file-claims.csv",
+   "quote": "we, in turn, are going to lease to the school district for $220,000 a year, or $11 a square foot, for a 20,000-square-foot building",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "The school rent",
+   "note": "Deputy Mayor Evans said the Township would lease the building to the school district for $220,000 a year, and the 2026 budget counts $220,000 of lease revenue. No lease document appears in the files.",
+   "page": "",
+   "what": "The chart says: $220k BOE rent"
+  },
+  "RF55": {
+   "id": "RF55",
+   "table": "resident-facts.csv",
+   "quote": "Office hours are 8:00 a.m. to 4:00 p.m. Monday through Friday.",
+   "url": "https://www.nutleynj.org/municipalclerk",
+   "grade": "A",
+   "date": "",
+   "who": "records",
+   "note": "Clerk's office phone (973) 284-4955 appears on the Board agenda.",
+   "page": "",
+   "what": "Clerk's office hours are 8:00 a.m. to 4:00 p.m., Monday to Friday, in the Municipal Building."
+  },
+  "FT05c": {
+   "id": "FT05c",
+   "table": "family-ties.csv",
+   "quote": "",
+   "url": "",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Alphonse Petracco (Public Safety) · Petracco & Sons Deli",
+   "note": "Four payments, 2024 to 2026, ELEC filings: research/elec-expenses-nutley.csv X00186, X00205, X00262, X00276. The filings do not say whether the Commissioner owns the business, and no filing rule is claimed to be broken.",
+   "page": "",
+   "what": "His campaign committee paid 'PETRACCO & SONS DELI' $4,739."
+  },
+  "RF38": {
+   "id": "RF38",
+   "table": "resident-facts.csv",
+   "quote": "List when more than 10% of profits, assets, or stocks are held by you or members of the immediate family.",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/resources/fds_docs/fds_general_form_instructions.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "ethics law",
+   "note": "",
+   "page": "",
+   "what": "The form asks about business interests of more than 10% held by the officer or immediate family."
+  },
+  "F02b": {
+   "id": "F02b",
+   "table": "family-file-claims.csv",
+   "quote": "Robin LePre Alternate # 3 1/1/2026 to 12/31/2027",
+   "url": "https://www.nutleynj.org/zoning-board-of-adjustment",
+   "grade": "A",
+   "date": "",
+   "who": "Scarpelli: other relatives",
+   "note": "The Zoning Board roster's Alternate #3 is Robin LePre. No cached document names a Michelle or Patricia Scarpelli in any Township post.",
+   "page": "",
+   "what": "The chart says: Michelle Scarpelli (Parks clerk) and Patricia Scarpelli (Zoning Board Alternate #3)"
+  },
+  "RF53": {
+   "id": "RF53",
+   "table": "resident-facts.csv",
+   "quote": "Copies of agenda material may be downloaded from our website at www.nutleynj.org",
+   "url": "https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "meetings",
+   "note": "",
+   "page": "",
+   "what": "Agenda material can be downloaded from the Township website and inquiries go to the Municipal Clerk."
+  },
+  "RF22": {
+   "id": "RF22",
+   "table": "resident-facts.csv",
+   "quote": "Belleville and Bloomfield have lower tax bills than Nutley. West Orange and Montclair have higher bills.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "peer towns",
+   "note": "",
+   "page": "",
+   "what": "The Township says two peer towns have lower bills and two have higher."
+  },
+  "RF15": {
+   "id": "RF15",
+   "table": "resident-facts.csv",
+   "quote": "Each Commissioner directs their own department and prepares their own budget.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "how the Township describes itself",
+   "note": "",
+   "page": "",
+   "what": "Five commissioners, each directing a department and preparing its budget."
+  },
+  "T1-02": {
+   "id": "T1-02",
+   "table": "family-file-claims.csv",
+   "quote": "Tucci Jr., brother of Nutley Township Councilman Dr. Mauro Tucci, was appointed to the PVSC board in 2014.",
+   "url": "https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/",
+   "grade": "B",
+   "date": "",
+   "who": "Thomas Tucci Jr. and Mauro Tucci",
+   "note": "The Observer (2015) calls him a brother of Commissioner Mauro Tucci, not a son.",
+   "page": "",
+   "what": "The chart says: Chairman Thomas Tucci Jr. is Mauro's son"
+  },
+  "FT05b": {
+   "id": "FT05b",
+   "table": "family-ties.csv",
+   "quote": "he consolidated both stores to what is now known as Petracco and Sons",
+   "url": "https://www.nutleynj.org/commissioner-alphonse-petracco",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Alphonse Petracco (Public Safety) · Petracco & Sons (business)",
+   "note": "The bio does not say who owns the business now.",
+   "page": "",
+   "what": "The bio says he built the store now known as Petracco and Sons."
+  },
+  "ON18": {
+   "id": "ON18",
+   "table": "one-nutley-facts.csv",
+   "quote": "at a fraction of the $70-80 million estimated cost of previously proposed referendums, while ensuring taxpayers see no increase in municipal taxes … For more than a decade, the school board has attempted to pass multi-million-dollar referendums to expand John H. Walker Middle School, only to be voted down by residents.",
+   "url": "https://www.nutleynj.org/news/post/20572/",
+   "grade": "A",
+   "date": "",
+   "who": "cap and referendum",
+   "note": "The referendum proposals and their cost estimate are not in the files; the figure is the Township's. The 2026 address says '$80 million' (ON19).",
+   "page": "",
+   "what": "The Township says its approach avoided a $70 to $80 million referendum the district had proposed."
+  },
+  "FT01j": {
+   "id": "FT01j",
+   "table": "family-ties.csv",
+   "quote": "",
+   "url": "",
+   "grade": "C",
+   "date": "",
+   "who": "Commissioner Joseph P. Scarpelli (Public Works) · a payee named Salvatore Scarpelli",
+   "note": "Same name only (research/vendor-ledger.csv, research/payments.csv). The bill lists do not say what the payments were for; amounts of this size are typical of reimbursements. Not shown to be the same person.",
+   "page": "",
+   "what": "The bill lists show 14 reimbursement-sized payments, $42.40 to $963.49 and $2,184.27 in all, to a payee named Salvatore Scarpelli (April 2021 to July 2026), charged to Public Works, the Water Utility, Parks and Public Property and Public Safety."
+  },
+  "ON14": {
+   "id": "ON14",
+   "table": "one-nutley-facts.csv",
+   "quote": "Initial Pay't School Building - Reserve Adjustment $1,774,028 … Partial Payment for Pre-K School $1,774,028",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2025%20Adopted%20Municipal%20Budget%20Presentation.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 building",
+   "note": "Budget-facts BF18.",
+   "page": "",
+   "what": "The Township's 2025 budget presentation shows a one-time $1,774,028 reserve adjustment as revenue and an equal 'Partial Payment for Pre-K School' as cost."
+  },
+  "FT04a": {
+   "id": "FT04a",
+   "table": "family-ties.csv",
+   "quote": "His wife, the late Yolanda Perrotta Evans, was an attorney and proudly served as counsel to Nutley’s Zoning Board of Adjustment.",
+   "url": "https://www.nutleynj.org/commissioner-thomas-j-evans",
+   "grade": "A",
+   "date": "",
+   "who": "Deputy Mayor Thomas J. Evans (Revenue and Finance) · Yolanda Perrotta Evans (late)",
+   "note": "Dates and appointing authority are not stated. Included because the Board of Adjustment Attorney portfolio is assigned to the Mayor in the reorganization resolution.",
+   "page": "",
+   "what": "The Commissioner's official bio says his late wife was an attorney who served as counsel to the Zoning Board of Adjustment."
+  },
+  "RF08": {
+   "id": "RF08",
+   "table": "resident-facts.csv",
+   "quote": "Your assessed home value ÷ 100 × the municipal tax rate = your municipal tax.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "tax bill",
+   "note": "",
+   "page": "",
+   "what": "How the municipal tax is computed."
+  },
+  "T1-03": {
+   "id": "T1-03",
+   "table": "family-file-claims.csv",
+   "quote": "BRENDAN MURPHY Chairman GREGORY A. TRAMONTOZZI Executive Director LUIS A. QUINTANA Vice Chairman",
+   "url": "https://www.nj.gov/pvsc/home/public/agenda/pdf/20260416.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Tucci at PVSC",
+   "note": "Neither Commission agenda lists Mauro Tucci among the Commissioners or officers, and his Township biography lists no PVSC job. Pay and pension figures are not in any cached document. Payroll and pension data would settle it.",
+   "page": "",
+   "what": "The chart says: Mauro G. Tucci: $159,076 PVSC SVP salary, $97,355 pension"
+  },
+  "RF26": {
+   "id": "RF26",
+   "table": "resident-facts.csv",
+   "quote": "The total amount raised from local property taxes to fund the budget after all other revenues are subtracted.",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "glossary",
+   "note": "",
+   "page": "",
+   "what": "The deck's own definition of tax levy."
   }
  },
  "network": {
@@ -7970,6 +8996,28 @@ function renderFamily() {
     h("div", { class: "mynote2" }, h("b", null, d.example_title), h("p", { style: "margin:4px 0 6px" }, d.example), evs(d.example_refs))));
   host.append(h("div", { class: "fam-blocks" }, Fm.blocks.map(famBlock)));
   host.append(h("div", { class: "panel fam-others" }, h("h3", null, Fm.others.title), h("p", null, Fm.others.text), h("p", null, Fm.others.more), h("p", { class: "small", style: "margin:0" }, Fm.others.checked)));
+  renderChartCheck(Fm.chart, host);
+}
+/* the "18 families" chart, checked: one bar of the verdict counts, then what holds and what does not */
+function renderChartCheck(C, host) {
+  const n = C.counts;
+  const seg = [["holds", "var(--blue)", "var(--on-blue)"], ["part", "var(--aqua)", "var(--ink)"], ["fails", "var(--orange)", "var(--on-orange)"], ["open", "var(--seg-mid)", "var(--ink)"]];
+  const bar = h("div", { class: "per100", role: "img", "aria-label": C.bar_label + ": " + seg.map(([k]) => n[k] + " " + C.keys[k][0].toLowerCase()).join("; ") },
+    seg.map(([k, bg, fg]) => h("div", { class: "seg", style: "flex:" + n[k] + " 1 0;background:" + bg + ";color:" + fg }, 100 * n[k] / n.total > 7 ? String(n[k]) : "")));
+  const key = h("div", { class: "key" }, seg.map(([k, bg]) => h("div", null, h("span", { class: "sw", style: "background:" + bg }),
+    h("span", { style: "min-width:0" }, h("b", null, n[k] + " " + C.keys[k][0] + ". "), C.keys[k][1]))));
+  const list = (items) => h("ul", { class: "facts" }, items.map((f) => h("li", null, gradeChip(f.grade), h("span", null, f.text + " ", evs(f.refs)))));
+  host.append(h("div", { class: "panel fam-chart", id: "fam-chart" }, h("h3", null, C.title), h("p", null, C.intro), h("div", { class: "lab", style: "margin-top:14px" }, C.bar_label), bar, key,
+    h("div", { class: "two-col chart-cols" },
+      h("div", null, h("h4", null, C.holds_title), list(C.holds)),
+      h("div", null, h("h4", null, C.fails_title), h("p", { class: "small", style: "margin:0 0 8px" }, C.fails_note), list(C.fails))),
+    h("div", { class: "mynote2" }, h("b", null, C.main.title), h("p", { style: "margin:4px 0 6px" }, C.main.text), evs(C.main.refs))));
+}
+function renderOneNutley() {
+  const O = D.one_nutley;
+  $("#h-on").textContent = O.title; $("#on-lede").textContent = O.lede;
+  $("#on-body").append(h("div", { class: "mynote2" }, h("b", null, "In short"), h("p", { style: "margin:4px 0 0" }, O.short)),
+    h("div", { class: "fam-blocks" }, O.blocks.map(famBlock)));
 }
 function renderAct() {
   const A = D.plain.actions, host = $("#act-body");
@@ -8188,7 +9236,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph") renderExplorer(); }
 
 try {
-  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderCards(); renderNothing(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
+  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
   renderCharts();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
   addEventListener("hashchange", openFromHash);

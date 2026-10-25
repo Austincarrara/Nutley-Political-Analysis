@@ -1,0 +1,63 @@
+{
+  "_about": "Wording for the 'One Nutley' section of the draft page. Every statement cites rows of research/one-nutley-facts.csv (ON..), key-statements.csv (S..), family-ties.csv or resident-facts.csv; build_graph.py fails if a cited ID does not resolve or if a stated grade is stronger than its weakest source. Source note: analysis/one-nutley.md.",
+  "title": "One Nutley: the Township and the schools",
+  "lede": "One Nutley is the Township’s name for its partnership with the Board of Education. The Board of Commissioners does not run the schools. The district has its own elected board. This section shows what the documents say about how the partnership began, what the Township has committed, who pays, and what has not been published.",
+  "short": "Since 2023 the Township has set aside $1.75 million of its capital money for school buildings and fields. It is also buying a $9.8 million building to rent to the district for $220,000 a year. It says tax-break payments from business properties and State aid cover the cost. The agreement behind all this, the lease and the appraisal have not been published.",
+  "blocks": [
+    {
+      "id": "on-start",
+      "title": "How it began",
+      "dept": "2022 and 2023",
+      "facts": [
+        {"grade": "A", "text": "The Township says the One Nutley Committee was set up in 2022 under a shared-services agreement between the Board of Commissioners and the Board of Education.", "refs": ["ON01"]},
+        {"grade": "A", "text": "On June 8, 2023 the Board of Commissioners authorized a Shared Service/Use Agreement with the school district (Resolution 138-23). It rests on the State’s shared-services law and covers “the funding and development of Board buildings, facilities and fields.” The agreement itself is not among the files collected.", "refs": ["ON02"]},
+        {"grade": "A", "text": "On January 7, 2025 the school board’s president, Salvatore Ferraro, spoke at a Commissioners’ meeting. The president thanked Commissioner Scarpelli, then Mayor, for forming the first ad-hoc committee, and named Commissioners Tucci and Evans as its members. The Mayor later kept it going and added Commissioner Petracco.", "refs": ["ON03", "ON04", "ON33"]},
+        {"grade": "A", "text": "The Township’s newsletter calls One Nutley a “historic and strategic partnership” between the two boards. It was formed to upgrade aging buildings and remove the trailers at the elementary schools.", "refs": ["ON05"]}
+      ],
+      "not_shown": "Who sits on the committee now, what it decides, and whether it meets in public. No agenda or minutes of the committee are in the files.",
+      "settle": "The agreement, the committee’s roster, agendas and minutes (records request L-10)."
+    },
+    {
+      "id": "on-spent",
+      "title": "What the Township has committed",
+      "dept": "Capital money and a building",
+      "facts": [
+        {"grade": "A", "text": "Three ordinances set aside Township capital money for school buildings and fields. Ordinance 3519 gave $600,000 (adopted August 1, 2023). Ordinance 3527 gave $450,000 (September 5, 2023). Ordinance 3592 gave $700,000 (August 5, 2025). The 2025 amount is read from the meeting agenda; the ordinance was introduced at $650,000.", "refs": ["ON07", "ON08", "ON09"]},
+        {"grade": "C", "text": "Those three add to $1,750,000. They are amounts set aside, not payments.", "refs": ["ON10"]},
+        {"grade": "A", "text": "The Township is also buying the building at 777 Bloomfield Avenue for $9.8 million, with a bond ordinance for up to $8 million in bonds or notes. It plans to rent the building to the school district for $220,000 a year, which the Deputy Mayor said is about the interest on the debt. See finding P5.", "refs": ["ON11", "ON12"]},
+        {"grade": "A", "text": "The Board’s December 3, 2024 agenda had a resolution to pay $116,850 toward the school district’s Rutgers University bill for mental-health services (Resolution 362-24). The July 15, 2025 bill list shows a payment of the same amount to the Board of Education.", "refs": ["ON22", "ON32"]},
+        {"grade": "A", "text": "In August 2025 the Board authorized a grant application to the State for about $250,000. It would pay for school renovations and for “a forensic investigation of the Nutley School District.” In May 2025 the Mayor had told residents that an investigation and audit of the district “will be done” once the State’s process ends.", "refs": ["ON23", "ON31"]},
+        {"grade": "A", "text": "The Township says it put $550,000 toward a $1.9 million renovation at the middle school. It says State aid paid $150,000 and the school district about $1.2 million.", "refs": ["ON21"]}
+      ],
+      "not_shown": "The amounts overlap in places, so this page does not add them into one total. What each one paid for is not itemized in the files. No report of the district investigation is among them.",
+      "settle": "The agreement, the lease, the appraisal and the capital fund ledger (records requests A-2, A-6, L-7, L-10, L-11)."
+    },
+    {
+      "id": "on-pays",
+      "title": "Who pays",
+      "dept": "What the Township says, and what the files show",
+      "facts": [
+        {"grade": "A", "text": "The Township says State law limits it from paying the district’s day-to-day costs but lets it invest in school buildings, improvements and planning.", "refs": ["ON16"]},
+        {"grade": "A", "text": "It says its funding sources “do not add to residential property tax bills.” They are tax-break payments (PILOTs) from business properties, for capital projects, and State aid, for the Pre-K expansion.", "refs": ["ON20"]},
+        {"grade": "A", "text": "It says this avoided a $70 to $80 million school referendum that voters had turned down for a decade. The referendum proposals and their cost are not in the files. The figure is the Township’s.", "refs": ["ON18", "ON19"]},
+        {"grade": "A", "text": "The Township’s 2025 levy-cap sheet counted a $1,862,161 “capital improvements increase” outside the 2% limit. The same year’s budget presentation booked the first payment on the building, $1,774,028, against a one-time release of reserves.", "refs": ["ON15", "ON14"]},
+        {"grade": "C", "text": "The rent and the district’s share of the middle-school work are paid from the school budget, which the school tax funds. PILOT money is not part of the school tax, but it is not free either: if it were not spent on school work, it could lower the town’s own levy. This is my reading.", "refs": ["ON12", "ON21", "ON20"]}
+      ],
+      "not_shown": "How much of the 2025 and 2026 increase in the town levy went to school buildings. Whether residents’ bills are unaffected, as the Township says, can be neither confirmed nor refuted from what is posted.",
+      "settle": "The capital fund ledger, the Chief Financial Officer’s breakdown of the cap exclusion, the lease and the payment record (records requests K and L-7)."
+    },
+    {
+      "id": "on-district",
+      "title": "The school district’s side",
+      "dept": "Board of Education",
+      "facts": [
+        {"grade": "A", "text": "At the same meeting the school board’s president said the two boards had worked together “to turn dialogue into action.” The president named “sub-committees and a shared service agreement under the theme of One Nutley.”", "refs": ["ON24", "ON33"]},
+        {"grade": "A", "text": "The district’s August 2023 minutes record that it is working with the Board of Commissioners on district projects and is thankful for the relationship.", "refs": ["ON25"]},
+        {"grade": "C", "text": "In the district’s own budget decks, FAQ, audits and State summaries that I read, the words “One Nutley” do not appear. A resident reading the district’s finances would not find the arrangement described there.", "refs": ["ON27"]},
+        {"grade": "C", "text": "A Salvatore Ferraro is the school board’s president, and a Salvatore Ferraro is the Township’s Assistant Director of Public Works. The files cannot say whether they are one person. A school-ethics disclosure would settle it.", "refs": ["ON28"]}
+      ],
+      "not_shown": "What the district has agreed to pay the Township, and how the school board voted on the lease and on joint use of buildings. In the same period the district reported a shortfall of about $7 million and took a State aid advance (see the school district’s own papers in analysis/board-of-education.md).",
+      "settle": "The school board’s minutes and resolutions on the lease, and the school board president’s disclosure statement (records requests L-7, L-9, L-10)."
+    }
+  ]
+}

@@ -1,19 +1,19 @@
 # site/ — the draft resident-facing page
 
-Status: **draft for review, not published.** Built October 24, 2026 from `analysis/connections-map-plan.md`.
+Status: **draft for review, not published.** Built October 24, 2026 from `analysis/connections-map-plan.md`; the “18 families” chart check and the One Nutley section were added October 25, 2026.
 
 | Path | What it is |
 |---|---|
 | `dist/nutley-civic-map-draft.html` | The whole page in one file (about 660 KB). It needs no network and makes no third-party requests, so it opens from a file, an e-mail attachment or any static host. |
 | `dist/nutley-civic-map-artifact.html` | The same page as a claude.ai Artifact fragment (about 380 KB): no document tags, and D3 loaded from cdnjs at the same pinned version (byte-identical to `vendor/`). Published privately from the session; republish the same file to update it. |
-| `data/site-data.json` | The data bundle behind it: the start-here panel, six headline numbers, the household tax-bill figures, the money split, the five committees, the five featured cases (gifts, awards, payments), the family section, the 19 cards (plain line, why it matters and exact wording) with their verified quotations, the glossary and what-you-can-do steps, and the tie network. Made by `scripts/build_graph.py`; every number comes from `research/*.csv`. |
+| `data/site-data.json` | The data bundle behind it: the start-here panel, six headline numbers, the household tax-bill figures, the money split, the five committees, the five featured cases (gifts, awards, payments), the family section (including the “18 families” chart check, counted from `research/family-file-claims.csv`), the One Nutley section (from `data/one_nutley.json` and `research/one-nutley-facts.csv`), the 19 cards (plain line, why it matters and exact wording) with their verified quotations, the glossary and what-you-can-do steps, and the tie network. Made by `scripts/build_graph.py`; every number comes from `research/*.csv`. |
 | `src/` | `index.template.html`, `style.css` and `app.js` (D3 v7, plain JavaScript). |
 | `vendor/d3.v7.9.0.min.js` | D3, ISC licence, kept with its header. |
 
 ## Rebuild
 
 ```
-python3 -I scripts/build_graph.py     # reads research/ and data/cards.json, cases.json, family.json, plain.json, network.json; writes site/data/site-data.json and build/report.md; exits 1 if a check fails
+python3 -I scripts/build_graph.py     # reads research/ and data/cards.json, cases.json, family.json, one_nutley.json, plain.json, network.json; writes site/data/site-data.json and build/report.md; exits 1 if a check fails
 python3 -I scripts/readability.py     # approximate reading level of each block of resident-facing wording
 python3 -I scripts/build_site.py      # writes both site/dist/nutley-civic-map-draft.html (D3 inlined) and site/dist/nutley-civic-map-artifact.html (D3 from cdnjs)
 ```
