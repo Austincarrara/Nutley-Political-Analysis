@@ -452,3 +452,16 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 .st-missing::before { background: var(--orange); }
 .st-state::before { background: var(--aqua); }
 @media (max-width: 520px) { .rec-list li { grid-template-columns: 1fr; gap: 6px; } .mgrid th[scope="row"] { white-space: normal; min-width: 7.5rem; } .mgrid td.mg { min-width: 4.2rem; } }
+
+/* ---- our view: the one opinion section, set apart like an editorial page ---- */
+main > section.opinion { border-top: 3px solid var(--ink); }
+.op-kicker { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; margin: 0 0 12px; }
+.op-label { font: 700 .75rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--bg); background: var(--ink); border-radius: 4px; padding: 5px 8px; }
+.op-by { font-size: .875rem; font-style: italic; color: var(--ink2); }
+.op-thesis { font: 500 1.25rem/1.5 var(--serif); max-width: 62ch; margin: 0; padding: 2px 0 2px 18px; border-left: 4px solid var(--ink); }
+.op-point .facts { margin-bottom: 12px; }
+.op-their { margin: 4px 0 0; padding: 10px 12px; max-width: 78ch; font-size: .9375rem; color: var(--ink2); background: var(--bg); border: 1px dashed var(--axis); border-radius: 8px; }
+.op-their b { color: var(--ink); }
+.op-end { margin-top: 18px; }
+.op-end .panel { min-width: 0; }
+.op-list { margin: 10px 0 0; padding-left: 1.2em; display: grid; gap: 8px; font-size: .9375rem; }

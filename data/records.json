@@ -17,7 +17,7 @@
     {"record": "Agendas", "where": "Township meeting website", "status": "posted", "grade": "C", "text": "For all 145 Board meetings since January 2021.", "refs": ["AR29"]},
     {"record": "Recordings", "where": "Township meeting website", "status": "posted", "grade": "C", "text": "Video or audio for 141 of those 145 meetings.", "refs": ["AR30"]},
     {"record": "Bill lists", "where": "Township meeting website", "status": "posted", "grade": "C", "text": "For 132 of the 145 meetings; workshops and special meetings may not carry one.", "refs": ["AR31"]},
-    {"record": "Minutes", "where": "Township meeting website", "status": "partly", "grade": "C", "text": "Missing for 35 of 141 Board meetings held since 2021. See the grid above.", "refs": ["AR02"]},
+    {"record": "Minutes", "where": "Township meeting website", "status": "partly", "grade": "C", "text": "Missing for 35 of the 141 Board meetings held from January 2021 to late August 2026. Meetings since then are left out, because new minutes take time. See the grid above.", "refs": ["AR02"]},
     {"record": "Closed-session minutes", "where": "Not posted", "status": "missing", "grade": "C", "text": "The Board voted 74 times since 2021 to meet in closed session. I found no vote to release those minutes.", "refs": ["AR15"]},
     {"record": "Budgets and audits", "where": "Township website", "status": "posted", "grade": "A", "text": "Adopted budgets and yearly audits, through the 2025 audit.", "refs": ["AR34", "GB-POLICE"]},
     {"record": "Monthly department reports", "where": "With the Board's meetings", "status": "posted", "grade": "C", "text": "232 reports: code enforcement, public safety, shade tree and public works.", "refs": ["AR20"]},

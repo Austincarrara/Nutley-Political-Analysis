@@ -1,0 +1,142 @@
+# Our view: an inside deal, and a town hall built to avoid scrutiny
+
+**Opinion.** Drafted October 26, 2026 at the publisher's request, for the publisher to sign. The rest of this repository reports what documents say. This piece says what we conclude from them. Every factual sentence cites a row in the research tables; the IDs are listed at the end. Before release: a New Jersey lawyer's read, and ten business days for each person named to respond. Their answers should be published with it.
+
+## The short version
+
+Nutley's Board of Commissioners runs the town as an insiders' network.
+
+- **The clearest proof is 777 Bloomfield Avenue.** In 2021, while Mauro Tucci was Mayor, the Township put that property under a redevelopment study. Two years later his brother joined an investment group that bought it. A year after that, the Township agreed to buy it from that group for $9.8 million. Its own appraisal valued what the group had just paid at most $1.8 million for at about $2.8 million. Most of the rest went to the sellers for renovation work that was never put out to bid.
+- **Around that deal is a pattern.**
+  - Work goes without bidding to donors and allies.
+  - The Township Attorney's own law firm is hired as outside counsel.
+  - A commissioner's son holds Township posts in his father's department and on a board the Mayor fills.
+  - The public record has gaps exactly where these decisions were made.
+
+In the everyday sense of the word, that is corruption: public power used so that insiders benefit, in ways residents cannot easily check. Whether any of it is a crime, the public record cannot say. Investigators with subpoena power can, and we ask them to look.
+
+## 1. 777 Bloomfield Avenue was an inside deal
+
+**What happened, in order:**
+
+1. **April 6, 2021.** The Board passed Resolution 83-21, "introduced by Mayor Mauro G. Tucci on Behalf of the Board of Commissioners." It ordered a redevelopment study of an area that includes 800 Bloomfield Avenue, 777 Bloomfield Avenue and 413 Kingsland Street. A week later a commissioner told the Planning Board that 777 was owned by Hoffmann-La Roche. [TL01, TL02]
+2. **November 4, 2021.** A resident asked whether the Township was trying to buy the study-area property. Mayor Tucci: "No, we are not trying to purchase the property." [TL03]
+3. **2022.** An ad-hoc committee is formed to find solutions for school buildings. It later became One Nutley, and Commissioners Tucci and Evans were its members. [ON01, ON04]
+4. **December 18, 2023.** Three deeds were recorded on consecutive pages, all from a seller listed at 150 Clove Road in Little Falls. That is the building where Roche's Genentech opened its New Jersey office, so the seller was very likely a Roche company. [TL05 to TL09]
+   - 777 Bloomfield Avenue went for a recorded $1,700,000.
+   - An 800 Bloomfield Avenue unit also went for $1,700,000.
+   - The corner lot at 413 Kingsland Street went for $100,000.
+
+   The group that bought 777 is owned 25% each by four people. One of them is Gerard Tucci. The Commissioner has said that a brother of his is one of the investors, and press reports list Gerard Tucci as his brother. [TL10; FT02a; vendor-owners O008, O009]
+5. **December 2024.** The Board introduced ordinances to buy 777 and the corner lot for $9.8 million. The minutes of both meetings where this happened are not posted. No posted record from before December 2024 mentions buying the building. [TL13]
+6. **January 7, 2025.** The ordinances were adopted, with Commissioner Tucci abstaining. Commissioner Evans, who led the negotiations, explained the price:
+   - The Township's appraisal valued the building "in the 2.2 range." The initial asset was "about $2.8 million."
+   - About $7 million was for renovations the sellers would do. Evans said the Township did not have to put that work out to bid: "public contracting law which we don't have to do."
+
+   [S002, S003; V001 to V005]
+7. **January to September 2025.** The Township paid the group $9,030,000, 92% of the price, before it held title. [F014, S007]
+8. **September 16, 2025.** Commissioner Tucci said he "recused myself from every vote that had anything to do with any of that building."
+   - The posted minutes show him seconding and voting Aye, with no exception recorded, on three bill lists. Those lists carried $3,180,000 of payments to his brother's group. [V019, V007, V009, V014]
+   - Two other payment nights have no posted minutes at all. [AR02]
+   - He said the group answered "a for-sale sign." [TL11]
+
+**Why we call it an inside deal:**
+
+- **Value.** A public body bought property from a group one-quarter owned by a sitting commissioner's brother. The group had bought it about a year earlier for at most $1.8 million. By the Township's own appraisal, the property was worth at least $1.0 million more on paper, before any work was done. [TL12]
+- **Who knew.** The parcels were not unknown to the commissioner. He introduced the 2021 resolution that put them under study. He also sat on the committee looking for school space when his brother's group bought them. We do not know whether he told anyone anything. Nobody should have to wonder.
+- **No competition.** Most of the $9.8 million went to the sellers for renovation work that was never bid. No record shows that the Township looked at any other building. [S003, TL13]
+- **Money before title.** The Township paid 92% of the price before it owned the property. [F014]
+- **Words against the record.** The Commissioner's account of his recusal does not match the posted minutes. Neither does the Deputy Mayor's account of it. [V019, S006, V007, V009, V014]
+- **The standard.** New Jersey's Supreme Court has said the question is "whether there is a potential for conflict," not whether the official gave in to it. It lists a vote that "financially benefits one closely tied to the official, such as an employer, or family member" among the situations that require an official to step aside. [RF59, RF58] The same court has let a vote stand where a councilman's brother held only a "lower echelon" job in the company that benefited. [RF60] A quarter share of the selling company is not a minor tie. In our view the potential for conflict here is plain. Whether it was a legal conflict on the bill-list votes is for a lawyer, the Local Finance Board or a court to decide.
+- **The papers are missing.** The appraisal, the purchase agreement, the lease and the minutes of the key meetings are not public. [AR33, AR02]
+
+**Their side.**
+
+- Commissioner Tucci says he had "absolutely nothing to do with" the purchase and has not profited from it. [TL11, S009]
+- Commissioner Evans says Tucci took no part in the negotiations. [S006]
+- Commissioner Evans said the structure saved "about a million and a half," and the building was finished on time for State preschool money. [January 7, 2025 minutes; case-777-bloomfield.md]
+- The Township also says One Nutley avoided a $70 to $80 million school referendum. [ON18]
+
+Some of that may be true. None of it explains why residents should accept a $9.8 million purchase from a commissioner's family without seeing the appraisal, the agreement and the votes.
+
+## 2. Work goes to donors, friends and the Township's own lawyer
+
+- **The "government relations" retainer.**
+  - In 2019 and 2020 Thomas Greco, whose filings list Thomas Greco Publishing as employer, gave four $500 gifts, $2,000 in all, to three commissioners' committees. [F042, F043; G3]
+  - Since November 2021 the firm has been retained every year without bidding, for "government relations" on the former Roche site. [S038, S039]
+  - It has been paid $359,000, and the retainer was renewed in October 2026.
+  - No public document says who owns the firm or what it delivers.
+- **The Township Attorney's firm.**
+  - Since 2023 the Board has hired Bruno and Ferraro, the firm of the Township Attorney Jonathan Bruno, as outside counsel in a lawsuit against the Township. [F18a, S037]
+  - It was hired without bidding, each year at $15,000. That is just under the $17,500 level where the State's limit on campaign gifts applies. [S062, S063, S043]
+  - Two days after the first award, the firm gave $300 to Commissioner Petracco's committee. [F034]
+- **Gifts and no-bid awards.**
+  - Nine no-bid awards over $17,500 went to four firms that had a same-name gift in the year before or during the contract. [findings P1 to P4]
+  - About half of all new contracts since 2021 were awarded without bidding. [L1]
+- **The local rule was dropped.** In January 2024, after the State loosened its rule on gifts and contracts, Nutley repealed its own stricter rule. [L2: S046, S048, S049]
+
+None of these, by itself, proves that a gift bought a contract. Together they describe a government where the same names keep turning up on both sides of the table.
+
+## 3. Family comes first
+
+- **Commissioner Scarpelli's son** holds several posts:
+  - a Township information-technology job [FT01c];
+  - a role he describes as Assistant Water Operator, in the water system the Commissioner's department runs [FT01d, FT01f];
+  - a Library trustee seat to 2029, appointed by Mayor Kelly [FT01k];
+  - a place on the emergency management council, in Resolution 372-24 of December 17, 2024. The resolution lists his father, Commissioner Scarpelli, as the seconder. It named about two dozen people. The minutes of that meeting are not posted. [FT01i, FT01b]
+- **Commissioner Tucci's family:**
+  - one brother is a 25% owner of the group that sold the Township 777 Bloomfield Avenue [TL10];
+  - Thomas Tucci Jr., whom a 2015 news report names as another brother, chaired the regional sewerage commission that bills Nutley, though Nutley does not choose that commission or set its charges. [FT03a, FT03b, FT03d]
+
+The people named have not yet been asked about any of this. No document shows how the Township job was filled. That is part of the problem.
+
+## 4. The paper trail goes dark where it matters
+
+- **Minutes.** They are missing for 35 of the 141 Board meetings held from January 2021 to August 26, 2026, including 16 of the 25 in 2024, the year the 777 deal took shape. [AR01, AR02]
+  - The $8.2 million garbage contract was adopted at a session with no posted agenda or minutes. [AR21, AR22]
+  - The Planning Board, on the same website, posted 137 of 138. [AR03]
+- **Closed sessions.** The Board voted 74 times since 2021 to meet in private. We found no vote to release any of those minutes. [AR15]
+- **Pay.** Pay ordinances are passed months after the pay takes effect, and the newest lists ranges, not salaries. [finding G2]
+- **Unnamed suppliers.** Fourteen suppliers paid $150,000 or more appear in no Board document. [finding G1]
+
+A government that wanted residents to check its work would not look like this.
+
+## What we are not saying
+
+- No public record shows money paid in exchange for a vote or a contract. We are not claiming that happened.
+- We are not saying the law was broken. The State's ethics law defines "immediate family" narrowly, as a spouse or a dependent child living in the same household. [RF32] A brother is not "immediate family" under that definition. Two broader rules may still apply:
+  - the same law bars using an office "to secure unwarranted privileges or advantages for himself or others" [RF57];
+  - the courts' conflict rule covers a vote that financially benefits a "family member." [RF58]
+
+  Courts have also let votes stand where a sibling's tie was minor. [RF60] Whether any of this reaches the bill-list votes is a question for a lawyer or the Local Finance Board. If the answer is that it was all lawful, then the rules are too loose.
+- The Planning Board posts its minutes, and the police post their complaint reports in eleven languages. Openness is possible here. [AR03, AR07, AR08]
+- The levy was held under its legal maximum in most years. [budget-and-tax-history.md]
+
+## What should happen
+
+1. **Publish now:**
+   - the 777 purchase agreement, appraisal, lease, deeds and benchmark certifications;
+   - the Clerk's tally sheets;
+   - every missing set of minutes;
+   - the One Nutley agreement.
+
+   (Records requests A, B and L-10.)
+2. **Independent review.** Refer the 777 transaction and the no-bid professional awards to the Office of the State Comptroller and the Attorney General's Office of Public Integrity and Accountability. File a signed complaint with the Local Finance Board, which anyone may do. [RF37]
+3. **New local rules:**
+   - Restore a local rule on gifts and contracts.
+   - Adopt a plain local rule that no official votes on any payment to a relative's firm, siblings and in-laws included, bill lists included.
+   - Post minutes within 45 days.
+   - Publish what every no-bid contract must deliver.
+4. **Recusal that shows in the record.** A commissioner with a family stake should leave the room for the decision, abstain on that payee's line in every bill list, and have the exception recorded.
+
+## Sources
+
+| ID | Table | What it is |
+|---|---|---|
+| TL01 to TL14 | `research/case-777-timeline.csv` | The 2021 study, the December 2023 deeds, the LLC's owners, the Commissioner's account, the paper gain |
+| AR01 to AR34 | `research/area-review-facts.csv` | Minutes, closed sessions, posted records, police reports |
+| S, V, F, ON, FT, RF | `key-statements.csv`, `vote-log.csv`, `money-flows.csv`, `one-nutley-facts.csv`, `family-ties.csv`, `resident-facts.csv` | Statements, votes, payments, One Nutley, family ties, rules |
+| RF57 to RF60 | `research/resident-facts.csv` | The Ethics Law's "unwarranted privileges" clause, and the conflict rule in *Wyzykowski v. Rizas*, 132 N.J. 509 (1993) |
+| P1 to P5, G1 to G3, L1, L2 | `data/cards.json` | The page's findings |
+
+Grades are as in the tables: A official record, B secondary source, C our reading or arithmetic, D lead only. The December 2023 prices (TL05 to TL07) are B until the deeds are pulled from the Essex County Register (Book 20230, Pages 76852 to 76854).

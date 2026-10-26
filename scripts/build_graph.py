@@ -126,6 +126,9 @@ def load_evidence():
     for r in rows("one-nutley-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="one-nutley-facts.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("case-777-timeline.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="case-777-timeline.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
     for r in rows("area-review-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="area-review-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
@@ -459,17 +462,24 @@ def household_bundle(used):
 
 
 # ---------------------------------------------------------------- family section
-def checked_facts(ev, used, items, where):
+def weakest(grade):
+    """Index of the weakest grade letter in a grade field; some tables grade a row as "A (record); C (the link)"."""
+    letters = re.findall(r"\b([ABCD])\b", grade or "")
+    return max("ABCD".index(g) for g in letters) if letters else 0
+
+
+def checked_facts(ev, used, items, where, banned=None):
     """Statements with a stated grade and evidence IDs: every ID must resolve, no banned word, and the stated grade may not be stronger than the weakest source."""
+    banned = banned or BANNED
     out = []
     for f in items:
         refs = []
         for r in f["refs"]:
             if check(r in ev, f"{where}: evidence ID {r} not found"):
                 used.add(r); refs.append(r)
-        check(not BANNED.search(f["text"]), f"{where} uses a banned word")
+        check(not banned.search(f["text"]), f"{where} uses a banned word")
         check(f["grade"] in "ABCD", f"{where}: bad grade")
-        lowest = max("ABCD".index(ev[r]["grade"]) for r in refs) if refs else 0
+        lowest = max(weakest(ev[r]["grade"]) for r in refs) if refs else 0
         check("ABCD".index(f["grade"]) >= lowest, f"{where}: stated grade {f['grade']} is stronger than its weakest source")
         out.append(dict(grade=f["grade"], text=f["text"], refs=refs))
     return out
@@ -619,6 +629,35 @@ def records_bundle(ev, used):
                 ask=spec["ask"], ask_refs=resolve_refs(ev, used, spec["ask_refs"], "records ask"))
 
 
+# ---------------------------------------------------------------- our view (opinion)
+# The opinion section may say "corruption" in its everyday sense; it may never allege a crime.
+VIEW_BANNED = re.compile(r"\b(brib\w*|kickback\w*|illegal\w*|violat\w*|scheme\w*|cover-?up|crim\w*|fraud\w*|stole|steal\w*|theft)\b", re.I)
+
+
+def our_view_bundle(ev, used):
+    spec = json.load(open(path("data", "our_view.json"), encoding="utf-8"))
+    # the thesis must keep its one qualifying sentence, which is the only place the section may name the word it otherwise avoids
+    qualifier = "Whether any of it is a crime, the public record cannot say."
+    check(qualifier in spec["thesis"] and "Investigators" in spec["thesis"], "Our view: the thesis must keep its qualifier about what the record cannot say")
+    for k in ("title", "label", "intro", "thesis", "not_saying_title", "should_title"):
+        check(not VIEW_BANNED.search(spec[k].replace(qualifier, "")), f"Our view {k} alleges a crime")
+    points = []
+    for p in spec["points"]:
+        for k in ("title", "their_side"):
+            check(not VIEW_BANNED.search(p[k]), f"Our view {p['id']} {k} alleges a crime")
+        points.append(dict(id=p["id"], title=p["title"], facts=checked_facts(ev, used, p["facts"], "Our view " + p["id"], VIEW_BANNED),
+                           their_side=p["their_side"], their_refs=resolve_refs(ev, used, p["their_refs"], "Our view " + p["id"])))
+    def items(lst, where):
+        out = []
+        for i in lst:
+            check(not VIEW_BANNED.search(i["text"]), f"Our view {where} alleges a crime")
+            out.append(dict(text=i["text"], refs=resolve_refs(ev, used, i["refs"], "Our view " + where)))
+        return out
+    return dict(title=spec["title"], label=spec["label"], intro=spec["intro"], thesis=spec["thesis"], points=points,
+                not_saying_title=spec["not_saying_title"], not_saying=items(spec["not_saying"], "not saying"),
+                should_title=spec["should_title"], should=items(spec["should"], "should"))
+
+
 # ---------------------------------------------------------------- plain-language layer
 def plain_bundle(ev, used, nums):
     spec = json.load(open(path("data", "plain.json"), encoding="utf-8"))
@@ -715,13 +754,14 @@ def main():
     one_nutley = one_nutley_bundle(ev, used)
     departments = departments_bundle(ev, used)
     records = records_bundle(ev, used)
+    our_view = our_view_bundle(ev, used)
     nums = dict(assessed=usd(household["assessed"]), bill_total=usd(household["total"]), bill_muni=usd(household["muni_total"]),
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
     plain = plain_bundle(ev, used, nums)
     evidence.update({i: ev[i] for i in used})
     bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-26"), summary=tiles, plain=plain, household=household,
-                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records,
+                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records, our_view=our_view,
                   evidence=evidence, network=network_bundle())
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -743,6 +783,7 @@ def main():
                      ("One Nutley blocks / statements", f"{len(one_nutley['blocks'])} / {sum(len(b['facts']) for b in one_nutley['blocks'])}"),
                      ("department cards / statements / offices listed in the cards (parts of the web placed)", f"{len(departments['cards'])} / {sum(len(c['facts']) for c in departments['cards'])} / {sum(c['total'] for c in departments['cards'])} ({departments['parts']} of {departments['parts']})"),
                      ("records rows / minutes grid bodies x years", f"{len(records['rows'])} / {len(records['grid'])} x {len(records['years'])}"),
+                     ("Our view (opinion): points / sourced statements", f"{len(our_view['points'])} / {sum(len(p['facts']) for p in our_view['points'])}"),
                      ("average-bill lines checked (parts add to total; 11 municipal lines add to the municipal tax)", "yes" if not problems else "see checks"),
                      ("glossary terms / action steps", f"{len(plain['glossary']['terms'])} / {len(plain['actions']['steps'])}")]:
             f.write(f"| {k} | {v} |\n")

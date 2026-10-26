@@ -521,6 +521,19 @@ function renderRecords() {
         h("p", null, gradeChip(r.grade), " ", r.text, " ", evs(r.refs)))))),
     h("p", { class: "small", style: "margin-top:12px" }, R.ask, " ", evs(R.ask_refs)));
 }
+/* ---------- our view: the one opinion section, kept apart from the evidence ---------- */
+function renderOurView() {
+  const V = D.our_view, host = $("#view-body");
+  $("#view-label").textContent = V.label; $("#h-view").textContent = V.title; $("#view-lede").textContent = V.intro;
+  host.append(h("p", { class: "op-thesis" }, V.thesis),
+    h("div", { class: "fam-blocks" }, V.points.map((p, i) => h("details", { class: "fam-block op-point", id: p.id, open: innerWidth >= 760 },
+      h("summary", null, h("h3", null, (i + 1) + ". " + p.title), h("span", { class: "small muted" }, p.facts.length + (p.facts.length === 1 ? " sourced statement" : " sourced statements"))),
+      h("ul", { class: "facts" }, p.facts.map((f) => h("li", null, gradeChip(f.grade), h("span", null, f.text + " ", evs(f.refs))))),
+      h("p", { class: "op-their" }, h("b", null, "Their side: "), p.their_side, " ", evs(p.their_refs))))),
+    h("div", { class: "two-col op-end" },
+      h("div", { class: "panel" }, h("h3", null, V.not_saying_title), h("ul", { class: "op-list" }, V.not_saying.map((x) => h("li", null, x.text, " ", evs(x.refs))))),
+      h("div", { class: "panel" }, h("h3", null, V.should_title), h("ol", { class: "op-list" }, V.should.map((x) => h("li", null, x.text, " ", evs(x.refs)))))));
+}
 function renderAct() {
   const A = D.plain.actions, host = $("#act-body");
   $("#h-act").textContent = A.title; $("#act-lede").textContent = A.intro;
@@ -738,7 +751,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph") renderExplorer(); }
 
 try {
-  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderDepartments(); renderRecords(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
+  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderDepartments(); renderRecords(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderOurView(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
   renderCharts();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
   addEventListener("hashchange", openFromHash);

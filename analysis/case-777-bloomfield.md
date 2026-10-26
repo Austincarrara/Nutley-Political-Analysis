@@ -1,6 +1,6 @@
 # Case file 1: the $9.8 million purchase of 777–789 Bloomfield Avenue and 413 Kingsland Street
 
-Prepared October 23, 2026 from the Township's own meeting files, bill lists and budget, plus the other public sources named below. Every figure and quotation has a source URL in the CSV files named in brackets. Quotations were checked by machine against the cached documents (`scripts/check_quotes.py`). Grades: **A** official record, **B** company or press statement, **C** inference from a name or pattern, **D** weak.
+Prepared October 23, 2026 (timeline added October 26) from the Township's own meeting files, bill lists and budget, plus the other public sources named below. Every figure and quotation has a source URL in the CSV files named in brackets. Quotations were checked by machine against the cached documents (`scripts/check_quotes.py`). Grades: **A** official record, **B** company or press statement, **C** inference from a name or pattern, **D** weak.
 
 This file records what the documents say. It does not say anyone did anything wrong. Where the record has a gap or two statements do not match, the file says so and lists the document that would settle it.
 
@@ -52,10 +52,31 @@ Both Commissioner Tucci (September 16: "I recused myself from every vote that ha
 
 A bill-list vote covers hundreds of lines. Nothing here shows Commissioner Tucci voted on the sale price, only that the posted minutes do not show him excluding this payee from three bill-list votes.
 
+## How the property came to the sellers (added October 26, 2026)
+
+New facts in `research/case-777-timeline.csv` (TL01 to TL14). Grades as marked; the sale prices come from the State's deed-sale records as republished by NJParcels (B) and become A once the deeds are pulled from the Essex County Register.
+
+| Date | What happened | Row |
+|---|---|---|
+| Apr 6, 2021 | Resolution 83-21, introduced by Mayor Mauro G. Tucci on behalf of the Board, directs a redevelopment study of a Study Area that includes 800 Bloomfield Avenue, 777 Bloomfield Avenue and 413 Kingsland Street (A) | TL01 |
+| Apr 14, 2021 | At the Planning Board, Commissioner Scarpelli says 777 Bloomfield Avenue "is a condominium owned by Hoffman LaRoche" (A) | TL02 |
+| Nov 4, 2021 | Asked whether the Township is trying to buy the study-area property, Mayor Tucci: "No, we are not trying to purchase the property." (A) | TL03 |
+| Nov 17, 2021 | The study's consultant is "working on a revised report for 800 Bloomfield Avenue and the surrounding properties"; no later designation was found (A) | TL04 |
+| 2022 | The ad-hoc school-buildings committee that became One Nutley is formed, with Commissioners Tucci and Evans as members (A) | ON01, ON04 |
+| Dec 18, 2023 | Three deeds, recorded on consecutive pages, from a seller at 150 Clove Road, Little Falls (very likely a Roche company, C): 800 Bloomfield unit C0001 at $1,700,000; 777 Bloomfield unit C0001 at $1,700,000; 413 Kingsland Street (the corner lot) at $100,000 (B). The identical $1.7 million suggests one combined price (C) | TL05 to TL09 |
+| 2025 filing | 777 Nutley LLC's disclosure to the Planning Board: Robert Grogan, Gerard Tucci, Charles Gambino and John Canella, 25% each (A) | TL10 |
+| Dec 3 and 17, 2024 | The bond and purchase ordinances are introduced; the minutes of both meetings are not posted, and no posted record from before December 2024 mentions buying the building (C) | TL13 |
+| Jan 7, 2025 | Adopted, Commissioner Tucci abstaining. Evans: the appraisal values the building "in the 2.2 range" and the initial asset at "about $2.8 million" (A) | S002 |
+| Sep 16, 2025 | Commissioner Tucci: his brother's group bought "that property, along with 800 Bloomfield Avenue and the parking lot on the corner," and "the inside deal was there was a for-sale sign" (A) | TL11 |
+
+**The gain on paper (C).** About a year after the group paid at most $1.8 million for 777 and the corner lot, the Township's own appraisal valued them at about $2.8 million before any renovation: at least $1.0 million (56%) more. If the $1.7 million also covered the 800 Bloomfield unit, the gain is larger. This leaves out the group's costs and whatever margin it made on the $7 million renovation, which was not bid. The lot alone went from a recorded $100,000 to about $600,000 in the appraisal. [TL12]
+
+**What this does and does not show.** It shows that a Township that had studied these parcels for redevelopment while Commissioner Tucci was Mayor later bought them from a group one-quarter owned by his brother, about a year after the group bought them, at a value well above what the group paid, through a structure that put most of the money into unbid renovation work. It does not show that the Commissioner passed information to the group, that anyone on the Board chose this building because of the relationship, or that the appraisal was wrong. He says the group answered a for-sale sign. The deeds, the appraisal, the agreement and any record of how the Township found the building would show more (records requests A-2, A-5, A-1).
+
 ## Who the owners are, and what is not known
 
-- Named by the Township: 777 Nutley, LLC and 413 Nutley, LLC (the sellers); Gerard Tucci (owners' representative); Gerard Tucci, Robert Grogan, John Canella and Charles Gambino (owners of four of six condominiums); the Oakley restaurant (two units); Thomas DiBiasi (the applicants' counsel).
-- Not shown in any posted document: the LLCs' members and percentages, what the sellers paid for the property and when, the renovation contractor(s), and the sellers' profit.
+- Named by the Township: 777 Nutley, LLC and 413 Nutley, LLC (the sellers); Gerard Tucci (owners' representative); Gerard Tucci, Robert Grogan, John Canella and Charles Gambino (owners of four of six condominiums, and 25% each of 777 Nutley LLC, TL10); the Oakley restaurant (two units); Thomas DiBiasi (the applicants' counsel).
+- Not shown in any posted document: 413 Nutley LLC's members, the exact price the sellers paid for each parcel (the deeds), the renovation contractor(s), and the sellers' profit on the renovation.
 - Evans said the corner lot was valued at about $600,000 and the building "in the 2.2 range" from "our appraisal." The appraisal is not in the posted files. A May 6, 2025 resident comment asked why PILOT revenue was flat if PILOT money was to fund the purchase. [https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15459.pdf, p. 61]
 - A same-name bidder, "Gerard Tucci," was the high bidder at $200 on a surplus 2020 Can-Am Defender (Res. 43-26, March 3, 2026). The resolution gives a Nutley address; nothing establishes that this is the same person as the owners' representative. It is listed only as a question for the bid tabulation (below). [https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1529.pdf]
 
@@ -78,11 +99,13 @@ A bill-list vote covers hundreds of lines. Nothing here shows Commissioner Tucci
 9. The Township–Board of Education lease for the 777 building, and the Board of Education's former Franklin Avenue office lease (landlord and rent), which Evans said the new rent replaces.
 10. The bid tabulation for Res. 43-26 (surplus Can-Am Defender): number of bids and amounts.
 
-Outside the Township: the Essex County Register of Deeds can show what 777 Nutley, LLC and 413 Nutley, LLC paid for each lot and when; the New Jersey Business Records Service shows each LLC's registered agent and filings.
+Outside the Township: the Essex County Register of Deeds holds the three deeds of December 18, 2023 (Book 20230, Pages 76852, 76853 and 76854), which name the seller and state the consideration for each parcel; the New Jersey Business Records Service shows each LLC's registered agent, formation date and filings.
 
 ## Rules to read before drawing conclusions
 
-- Local Government Ethics Law, N.J.S.A. 40A:9-22.5(d): "No local government officer or employee shall act in his official capacity in any matter where he, a member of his immediate family, or a business organization in which he has an interest, has a direct or indirect financial or personal involvement that might reasonably be expected to impair his objectivity or independence of judgment." Source: https://njslom.org/DocumentCenter/View/8337/Ethics-Summary-Chart. The statute defines "immediate family" in N.J.S.A. 40A:9-22.3; I could not retrieve that definition in this session, so whether a brother who does not live in the commissioner's household is covered should be checked before concluding anything. The Local Finance Board administers the law.
+- Local Government Ethics Law, N.J.S.A. 40A:9-22.5(d): "No local government officer or employee shall act in his official capacity in any matter where he, a member of his immediate family, or a business organization in which he has an interest, has a direct or indirect financial or personal involvement that might reasonably be expected to impair his objectivity or independence of judgment." Source: https://njslom.org/DocumentCenter/View/8337/Ethics-Summary-Chart. The statute defines "immediate family" in N.J.S.A. 40A:9-22.3 as "the spouse or dependent child of a local government officer or employee residing in the same household" (resident-facts RF32), so a brother is not immediate family under this subsection. The Local Finance Board administers the law.
+- The same section, N.J.S.A. 40A:9-22.5(c), is not limited to immediate family: "No local government officer or employee shall use or attempt to use his official position to secure unwarranted privileges or advantages for himself or others" (RF57).
+- The courts' common-law conflict rule, *Wyzykowski v. Rizas*, 132 N.J. 509 (1993): the test is "whether there is a potential for conflict" (RF59), and the situations that require disqualification include a vote "that financially benefits one closely tied to the official, such as an employer, or family member" (RF58). The same opinion notes a vote that was upheld although a "participating councilman's brother held a 'lower echelon' position in benefitted corporation" (RF60), so the size of the stake matters. Whether the rule reaches the bill-list votes (V007, V009, V014) is a legal question.
 - Local Public Contracts Law (N.J.S.A. 40A:11-1 et seq.): whether a purchase agreement under which the seller performs about $7 million of renovation with Township advances falls outside public bidding is a legal question for the Township Attorney and the Division of Local Government Services; the Board's stated view is on the record (S003).
 
 ## Evidence index

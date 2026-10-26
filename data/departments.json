@@ -23,7 +23,7 @@
       "plain_refs": ["RF15"],
       "facts": [
         {"grade": "C", "text": "Agendas are posted for all 145 Board meetings since January 2021, and recordings for 141 of them.", "refs": ["AR29", "AR30"]},
-        {"grade": "C", "text": "Minutes are posted for only 9 of the 25 meetings in 2024. Since 2021, 35 of 141 meetings have none.", "refs": ["AR01", "AR02"]},
+        {"grade": "C", "text": "Minutes are posted for only 9 of the 25 meetings in 2024. From January 2021 to late August 2026, 35 of 141 meetings have none.", "refs": ["AR01", "AR02"]},
         {"grade": "C", "text": "Two of the meetings without minutes approved payments for 777 Bloomfield Avenue. The garbage contract was adopted at a continued session with no posted agenda or minutes.", "refs": ["AR02", "AR21", "AR22"]},
         {"grade": "C", "text": "The Board voted 74 times since 2021 to meet in closed session. I found no vote to release those minutes.", "refs": ["AR15"]},
         {"grade": "A", "text": "The Township Attorney's 2026 budget line is $402,000.", "refs": ["GB-TWP_ATTORNEY"]},
@@ -119,6 +119,8 @@
       "facts": [
         {"grade": "A", "text": "Insurance and employee benefits are the largest line on this map: $15,095,904 in 2026.", "refs": ["GB-INSURANCE"]},
         {"grade": "A", "text": "The Commissioner said in public that a brother is one of the investors in the 777 Bloomfield Avenue building and that he recused himself. The posted minutes show him voting Aye on three bill lists that carried payments for it.", "refs": ["V019", "V007", "V009", "V014"]},
+        {"grade": "A", "text": "In 2021, as Mayor, the Commissioner introduced the resolution that put that building and the corner lot under a redevelopment study.", "refs": ["TL01"]},
+        {"grade": "C", "text": "His brother's group bought them for at most $1.8 million in December 2023. A year later the Township's own appraisal valued them at about $2.8 million.", "refs": ["TL05", "TL06", "TL12", "S002"]},
         {"grade": "A", "text": "Parks and playgrounds cost $1,221,629 in 2026, and recreation $418,700.", "refs": ["GB-PARKS", "GB-RECREATION"]},
         {"grade": "A", "text": "The Commissioner appoints all five members of the Shade Tree Advisory Committee.", "refs": ["GW-SHADE_TREE_COMMITTEE"]}
       ],

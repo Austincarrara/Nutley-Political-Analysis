@@ -1,0 +1,75 @@
+{
+  "_about": "Wording for the 'Our view' section of the draft page: the publisher's opinion, kept apart from the evidence sections. Every factual statement cites evidence IDs (TL.. in research/case-777-timeline.csv, AR.., S.., V.., F.., O.., ON.., FT.., RF.., SO..); build_graph.py fails if an ID does not resolve, if a stated grade is stronger than its weakest source, if the thesis loses its qualifier, or if the section uses words that allege a crime. The long form is analysis/our-view.md.",
+  "title": "Our view: an inside deal, and a town hall built to avoid scrutiny",
+  "label": "Opinion",
+  "intro": "The sections above report what documents say. This one is our opinion: what we conclude from them. It will be signed by the publisher, and every person named will be asked to respond before the page is released.",
+  "thesis": "Nutley’s Board of Commissioners runs the town as an insiders’ network. In the everyday sense of the word, that is corruption: public power used so that insiders benefit, in ways residents cannot easily check. Whether any of it is a crime, the public record cannot say. Investigators can, and we ask them to look.",
+  "points": [
+    {
+      "id": "view-777",
+      "title": "777 Bloomfield Avenue was an inside deal",
+      "facts": [
+        {"grade": "A", "text": "In 2021, while Mauro Tucci was Mayor, the Board passed his resolution to study 777 Bloomfield Avenue and the corner lot for redevelopment. He told a resident the Township was not trying to buy the property.", "refs": ["TL01", "TL03"]},
+        {"grade": "A", "text": "From 2022 he sat on the committee looking for school space.", "refs": ["ON04"]},
+        {"grade": "C", "text": "In December 2023 a group one-quarter owned by Gerard Tucci bought 777 and the corner lot for at most $1.8 million, very likely from Roche.", "refs": ["TL05", "TL06", "TL08", "TL09", "TL10"]},
+        {"grade": "B", "text": "The Commissioner says a brother of his is one of the investors, and press reports name Gerard Tucci as his brother.", "refs": ["FT02a", "O008", "O009"]},
+        {"grade": "A", "text": "A year later the Township agreed to buy the building and the lot for $9.8 million. Its own appraisal valued them at about $2.8 million. About $7 million went to the sellers for renovation work that was not bid.", "refs": ["S002", "S003", "F001"]},
+        {"grade": "C", "text": "That left the group at least $1.0 million ahead on paper before any renovation.", "refs": ["TL12"]},
+        {"grade": "A", "text": "The Township paid $9.03 million before it held title.", "refs": ["F014", "S007"]},
+        {"grade": "A", "text": "He said he recused himself from every vote on the building. The posted minutes show him voting Aye on three bill lists that carried $3.18 million of the payments.", "refs": ["V019", "V007", "V009", "V014"]},
+        {"grade": "A", "text": "New Jersey’s Supreme Court has said the test for a conflict is “whether there is a potential for conflict,” not whether the official gave in to it.", "refs": ["RF59"]},
+        {"grade": "C", "text": "No record shows the Township looked at another building. The minutes of the meetings that introduced the purchase are not posted.", "refs": ["TL13"]}
+      ],
+      "their_side": "Commissioner Tucci says the group answered a for-sale sign and that he had nothing to do with it. Commissioner Evans says Tucci took no part in the talks, and that the deal saved about $1.5 million and a year.",
+      "their_refs": ["TL11", "S009", "S006", "TL15"]
+    },
+    {
+      "id": "view-work",
+      "title": "Work goes to donors, friends and the Township’s own lawyer",
+      "facts": [
+        {"grade": "C", "text": "A Nutley publishing firm has been paid $359,000 since 2022 for no-bid “government relations” work. Its namesake gave $2,000 to three commissioners’ committees in 2019 and 2020. No public record says who owns it or what it delivers.", "refs": ["S038", "S039", "F042", "F043", "F044", "F045"]},
+        {"grade": "C", "text": "The Township Attorney’s own firm has been hired without bidding as outside counsel since 2023, each year at $15,000. That is just under the $17,500 level where the State’s gift limit applies. Two days after the first award, the firm gave $300 to a commissioner’s committee.", "refs": ["S062", "S063", "S043", "F034"]},
+        {"grade": "A", "text": "In January 2024, after the State loosened its rule, Nutley repealed its own stricter limit on gifts from contractors.", "refs": ["S046", "S048", "S049"]}
+      ],
+      "their_side": "Each resolution says the firm certified that it made no gift that would bar the contract. Professional services may be hired without bidding under State law.",
+      "their_refs": ["S043", "S047"]
+    },
+    {
+      "id": "view-family",
+      "title": "Family comes first",
+      "facts": [
+        {"grade": "B", "text": "Commissioner Scarpelli’s son holds a Township computer job and describes himself as Assistant Water Operator in the Commissioner’s department. Mayor Kelly appointed him a Library trustee.", "refs": ["FT01c", "FT01d", "FT01f", "FT01k"]},
+        {"grade": "B", "text": "In December 2024 the Board named him to the emergency management council. The resolution lists his father as the commissioner who seconded it. The minutes of that meeting are not posted.", "refs": ["FT01i", "FT01b"]},
+        {"grade": "B", "text": "Thomas Tucci Jr., named in a 2015 report as another of the Commissioner’s brothers, chaired the regional sewerage commission that bills Nutley. Nutley does not choose it or set its rates.", "refs": ["FT03a", "FT03b", "FT03d"]}
+      ],
+      "their_side": "They have not yet been asked. The emergency council resolution named about two dozen people, and Nutley does not choose the sewerage commission. No document shows how the Township job was filled.",
+      "their_refs": ["FT01i", "FT03d", "FT01c"]
+    },
+    {
+      "id": "view-dark",
+      "title": "The paper trail goes dark where it matters",
+      "facts": [
+        {"grade": "C", "text": "Minutes are missing for 35 of the 141 Board meetings held from January 2021 to late August 2026, and for 16 of the 25 in 2024, the year the 777 deal took shape.", "refs": ["AR01", "AR02"]},
+        {"grade": "C", "text": "The $8.2 million garbage contract was adopted at a session with no posted agenda or minutes.", "refs": ["AR21", "AR22"]},
+        {"grade": "C", "text": "The Board voted 74 times to meet in private. We found no vote releasing those minutes.", "refs": ["AR15"]},
+        {"grade": "C", "text": "The appraisal, the purchase agreement and the lease for 777 are not public.", "refs": ["AR33"]},
+        {"grade": "A", "text": "Pay ordinances come months after the pay takes effect, and the newest lists ranges, not salaries.", "refs": ["SO3530", "SO3532", "SO3620"]}
+      ],
+      "their_side": "Recordings exist for almost every meeting, so votes can be heard. But the written record is what residents, courts and the State rely on.",
+      "their_refs": ["AR30"]
+    }
+  ],
+  "not_saying_title": "What we are not saying",
+  "not_saying": [
+    {"text": "No public record shows money paid in exchange for a vote or a contract. We are not claiming that happened.", "refs": []},
+    {"text": "We are not saying the law was broken. The State’s ethics law defines “immediate family” narrowly, as a spouse or a dependent child at home. But it also bars using an office to win “unwarranted privileges or advantages” for others, and the State Supreme Court lists a vote that financially benefits a “family member” among the conflicts that require an official to step aside. Whether that reaches the bill-list votes is for a lawyer or the Local Finance Board to say.", "refs": ["RF32", "RF57", "RF58", "RF60"]},
+    {"text": "Openness is possible here. The Planning Board posts its minutes, and the police post their complaint reports.", "refs": ["AR03", "AR07"]}
+  ],
+  "should_title": "What should happen",
+  "should": [
+    {"text": "Publish the 777 agreement, appraisal, lease and deeds, the vote tally sheets, and every missing set of minutes.", "refs": []},
+    {"text": "Refer the 777 deal and the no-bid professional contracts to the State Comptroller and to the Attorney General’s Office of Public Integrity and Accountability. File a signed complaint with the Local Finance Board, which anyone may do.", "refs": ["RF37"]},
+    {"text": "Restore a local limit on gifts from contractors, adopt a plain local rule that no official votes on any payment to a relative’s firm, and post minutes within 45 days.", "refs": []},
+    {"text": "When a commissioner has a family stake, the record should show it: leave the room, abstain on that payee in every bill list, and have it written down.", "refs": []}
+  ]
+}

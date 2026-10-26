@@ -70,6 +70,8 @@ def blocks(d):
         "Departments: statements": [x["text"] for c in d["departments"]["cards"] for x in c["facts"]],
         "Departments: not shown and ask": [c["not_shown"] for c in d["departments"]["cards"]] + [c["ask"] for c in d["departments"]["cards"]],
         "What the Township posts": [d["records"]["lede"], d["records"]["grid_note"], d["records"]["callout"]["text"], d["records"]["ask"]] + [r["text"] for r in d["records"]["rows"]],
+        "Our view: intro, thesis and statements": [d["our_view"]["intro"], d["our_view"]["thesis"]] + [x["text"] for pt in d["our_view"]["points"] for x in pt["facts"]],
+        "Our view: their side, limits, next steps": [pt["their_side"] for pt in d["our_view"]["points"]] + [x["text"] for x in d["our_view"]["not_saying"] + d["our_view"]["should"]],
     }
     return out
 
