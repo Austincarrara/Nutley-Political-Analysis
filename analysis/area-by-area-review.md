@@ -2,16 +2,16 @@
 
 Prepared October 26, 2026. This review looks at the whole project against every part of Nutley government: the 125 offices, boards, committees, appointed professionals and outside bodies in `data/government-web.json`. For each one it asks four questions. What do we hold? How strong is it? What is the biggest gap? What is the next step? It then ranks where research should expand and sets out how to make the material clear to residents.
 
-- **Data:** `research/area-coverage.csv` has one row for each of the 125 parts. `research/area-review-facts.csv` holds the new facts found for this review (AR01 to AR20); every quotation in it was matched word for word against the cached document. `research/minutes-posting.csv` lists 513 meetings of six bodies, with whether the agenda, minutes and recording are posted, checked on the Township's meeting portal on October 26, 2026.
+- **Data:** `research/area-coverage.csv` has one row for each of the 125 parts. `research/area-review-facts.csv` holds the new facts found for this review (AR01 to AR28); every quotation in it was matched word for word against the cached document. `research/minutes-posting.csv` lists 517 meetings and sessions of six bodies, with whether the agenda, minutes and recording are posted, checked on the Township's meeting portal on October 26, 2026.
 - **Grades:** A official record, B secondary source, C my count or reading, D a lead only.
 - **Nothing here is a finding of wrongdoing.** "Thin" and "none" describe what this project has read, not what the Township does.
 
 ## 1. The short answer
 
 1. **The project is deep where the Commissioners decide money directly.** That means the levy and the cap, contracts and payments, campaign gifts, the 777 Bloomfield Avenue purchase, family ties and One Nutley. It is thin on the services residents use every day: police and fire, garbage, water and sewer, the court, permits, parks, the library and the land-use boards.
-2. **Of the 125 parts of government, 6 are covered in depth, 23 in part, 55 thinly and 41 not at all.** Parts carrying about $32.7 million of 2026 budget lines (52% of the $63.0 million attached to them) are thin or untouched. The largest are the Police Department ($11.9 million, thin) and the Fire Department ($7.1 million, none) (C, `area-coverage.csv`).
+2. **Of the 125 parts of government, 6 are covered in depth, 24 in part, 54 thinly and 41 not at all.** Before this review, parts carrying about $32.7 million of 2026 budget lines (52% of the $63.0 million attached to them) were thin or untouched, led by the Police Department ($11.9 million) and the Fire Department ($7.1 million). Reading the police reports for this review (section 3.4) brings that to $20.8 million (33%). The Fire Department is now the largest part with nothing read (C, `area-coverage.csv`).
 3. **New today: minutes of the Board of Commissioners are not posted for 35 of the 141 meetings held from January 2021 to August 26, 2026.** In 2024 they are posted for 9 of 25 meetings. The Planning Board, served by the same portal, posted minutes for 137 of 138 meetings (AR01 to AR03). Recordings exist for nearly every Commissioners' meeting, so the votes can be heard but not read. The missing minutes include two nights when the Board approved payments for 777 Bloomfield Avenue.
-4. **New today: three large public sources the project has not used yet.** Officials' Financial Disclosure Statements are public online the moment they are filed (AR06). The Police Department posts its internal-affairs and discipline reports for 2015 to 2025 (AR07). The Township posts 232 monthly department reports with its meetings (AR20).
+4. **New today: three large public sources the project has not used yet.** Officials' Financial Disclosure Statements are public online the moment they are filed (AR06). The Police Department posts its internal-affairs and discipline reports for 2015 to 2025 (AR07); this review read the 2022 to 2025 summaries (section 3.4). The Township posts 232 monthly department reports with its meetings (AR20).
 5. **New today: money and decisions nobody has looked at yet.** These are a five-year garbage contract of up to $8,219,500 (AR11), police and fire off-duty work run by outside companies (AR09, AR10), the 2023 town-wide revaluation (AR14), the Township leaving a shared health-services agreement with Montclair (AR13), and the affordable-housing plan: a court-approved settlement and a 65-unit building on the On3 campus (AR16, AR17). No Board action on the State's next round of housing obligations was found (AR18).
 6. **The biggest gaps need records requests.** They are payroll and overtime, union contracts, the One Nutley agreement, the 777 lease and appraisal, closed-session minutes and bid tabulations. Several are already drafted in `opra-requests.md`.
 7. **For residents, the biggest barrier is scattered information, not missing information.** No single place shows who decides what, how a decision moves from agenda to payment, or what the Township does and does not post. Section 5 sets out eighteen ways to fix that. The first four: a "who decides what" map, one short card per department, a scorecard of what the Township posts, and a walk-through of one real decision.
@@ -24,11 +24,11 @@ Prepared October 26, 2026. This review looks at the whole project against every 
 | Board of Commissioners and its appointed professionals | 28 | 1 | 5 | 21 | 1 | Township Attorney $402,000 (partial) |
 | Public Affairs & Health (Mayor Kelly) | 27 | 0 | 2 | 8 | 17 | Garbage $2,543,144 (thin); Library $2,033,161 (thin); Health $897,425 (thin) |
 | Revenue & Finance (Commissioner Evans) | 13 | 3 | 4 | 5 | 1 | Treasurer $630,046 (deep); Construction Code $492,150 (thin); Clerk $483,600 (partial) |
-| Public Safety (Commissioner Petracco) | 16 | 0 | 2 | 2 | 12 | Police $11,909,037 (thin); Fire $7,115,176 (none); Court $513,100 (none) |
+| Public Safety (Commissioner Petracco) | 16 | 0 | 3 | 1 | 12 | Police $11,909,037 (partial); Fire $7,115,176 (none); Court $513,100 (none) |
 | Public Works (Commissioner Scarpelli) | 11 | 0 | 3 | 5 | 3 | Water & Sewer Utility $11,780,271 (partial); Roads $1,161,000 (thin); Recycling $1,121,500 (thin) |
 | Parks & Public Property (Commissioner Tucci) | 13 | 1 | 3 | 5 | 4 | Insurance and benefits $15,095,904 (partial); Parks $1,221,629 (thin) |
 | Schools, county, State and regional bodies | 17 | 1 | 4 | 9 | 3 | (not Township budget lines) |
-| **All** | **125** | **6** | **23** | **55** | **41** | |
+| **All** | **125** | **6** | **24** | **54** | **41** | |
 
 *Deep*: many documents read and checked, with a written analysis. *Partial*: some documents read; key questions open. *Thin*: listed, budgeted or mentioned, not studied. *None*: nothing beyond the government web. The budget lines are the Township's 2026 budget as carried in `data/government-web.json`. They leave out debt service, pensions and the school and county taxes, which the budget work covers separately.
 
@@ -39,7 +39,7 @@ The full table, one row for each of the 125 parts, is Appendix A. This section g
 ### 3.1 The Board of Commissioners: meetings, votes and records
 
 - **What we hold (deep).** We hold every resolution and ordinance from 2021 to 2026 (2,360 actions) and every bill-list line (27,836). We also hold the recorded votes and abstentions, the Commissioners' own statements, the campaign filings of all five, and the documented family ties.
-- **New: minutes not posted.** For the Commissioners, minutes are posted for 24 of 25 meetings in 2021, 22 of 25 in 2022, 23 of 24 in 2023, 9 of 25 in 2024, 21 of 25 in 2025 and 7 of 21 in 2026 so far (AR01, AR02). Minutes normally appear after the Board approves them, so the newest meetings are expected to lack them. But 10 of the 17 meetings held from January to August 26, 2026 still have none.
+- **New: minutes not posted.** For the Commissioners, minutes are posted for 24 of 25 meetings in 2021, 22 of 25 in 2022, 23 of 24 in 2023, 9 of 25 in 2024, 21 of 25 in 2025 and 7 of 21 in 2026 so far (AR01, AR02). Minutes normally appear after the Board approves them, so the newest meetings are expected to lack them. But 10 of the 17 meetings held from January to August 26, 2026 still have none. Four continued sessions also have no agenda or minutes posted, and two of them have no recording (AR22). They are not counted above, so the count is conservative.
 - **Why it matters.** The meetings without posted minutes include:
   - March 18 and September 2, 2025, when the Board approved payments for 777 Bloomfield Avenue.
   - December 17, 2024, when the purchase ordinance was introduced. The family review also needs that night's roll call on Resolution 372-24.
@@ -55,7 +55,7 @@ The full table, one row for each of the 125 parts, is Appendix A. This section g
 ### 3.2 Public Affairs & Health (Mayor John V. Kelly III)
 
 - **Covered.** The Mayor's votes, statements and campaign money. The Planning Board's files in part: its minutes name the owners of 777 Bloomfield Avenue.
-- **Garbage, the largest service contract.** It is budgeted here at $2,543,144 for 2026. In September 2024 the Board awarded a five-year contract, November 2024 to October 2029, of up to $8,219,500 under the fair-and-open process. The item was tabled on September 3 and adopted on September 17 (AR11). The same hauler holds the recycling contract, and $8,239,975 has been paid to it since 2021 (AR12). The bids received and the previous contract's price are not in the files.
+- **Garbage, the largest service contract.** It is budgeted here at $2,543,144 for 2026. In September 2024 the Board awarded a five-year contract, November 2024 to October 2029, of up to $8,219,500 under the fair-and-open process. The item was tabled on September 3. It was adopted on September 20, at a continued session of the September 17 meeting, for which the portal posts a video but no agenda or minutes (AR11, AR21). Bids had been opened on July 24, 2024. The same hauler holds the recycling contract, and $8,239,975 has been paid to it since 2021 (AR12). The bids received and the previous contract's price are not in the files.
 - **Health.** The 2026 line is $897,425. In June 2023 the Board gave notice that it would leave its shared health-services agreement with the Township of Montclair, effective December 8, 2023 (AR13). What changed in services and cost is not in the files.
 - **The Library.** The 2026 line is $2,033,161. The Library's trustees page gives its schedule and members but links no minutes or budget (AR19). The Township pays for building work at the Library: HVAC, an elevator and a skylight. A commissioner's son is a Mayor-appointed trustee (family audit).
 - **Land-use and housing boards.** The Zoning Board has 563 meeting files, little read, with gaps in its minutes. The Rent Leveling Board posted no minutes for 2021 to 2023, and the rent-control chapter was amended in 2023 (Ordinance 3533). The Historic Preservation Committee has 93 files, unread.
@@ -77,11 +77,11 @@ The full table, one row for each of the 125 parts, is Appendix A. This section g
 
 ### 3.4 Public Safety (Commissioner Alphonse Petracco)
 
-- **The least covered department, with the biggest service.** These are the 2026 lines:
+- **The least covered department, with the biggest service.** These are the 2026 lines, with coverage after this review:
 
   | Office | 2026 line | Coverage |
   |---|---:|---|
-  | Police | $11,909,037 | thin |
+  | Police | $11,909,037 | partial (oversight reports read) |
   | Fire | $7,115,176 | none |
   | Municipal Court | $513,100 | none |
   | EMS | $438,376 | none |
@@ -89,16 +89,22 @@ The full table, one row for each of the 125 parts, is Appendix A. This section g
   | Hazardous materials | $201,093 | none |
 
   Fire prevention, the Police Youth programs, CERT, the emergency councils, the Municipal Alliance, Weights and Measures and the mentoring program are also untouched. Crossing guards are the one partial area, because the school district pays part of their cost (`board-of-education.md`).
-- **Public now, and unread.** The Police Department posts:
-  - its annual internal-affairs summary reports for 2015 to 2025, which count complaints and how they were resolved (AR07);
-  - its major-discipline reports for 2020 to 2025;
-  - a complaint form in eleven languages (AR08).
+- **Public now.** The Police Department posts its yearly internal-affairs summaries for 2015 to 2025 and its major-discipline forms for 2020 to 2025 (AR07), with a complaint form in eleven languages (AR08). There are also 62 monthly public-safety reports, unread.
+- **What the police reports show (read for this review).** The summaries for 2022 to 2025 use the State's standard format (`research/police-reports.csv`). They count officers named in complaints, not cases, so one case can count more than once.
 
-  There are also 62 monthly public-safety reports.
+  | Year | Opened | Closed | Sustained | Not sustained | Still open at year end |
+  |---|---:|---:|---:|---:|---:|
+  | 2022 | 62 | 47 | 17 | 30 | 21 |
+  | 2023 | 35 | 43 | 14 | 29 | 13 |
+  | 2024 | 64 | 48 | 14 | 34 | 29 |
+  | 2025 | 76 | 49 | 13 | 36 | 56 |
+
+  About two-thirds of the complaints closed come from civilians (AR25). Complaints still open at year end rose from 13 to 56 in two years, and the reports do not say why (AR23, AR24). The major-discipline forms list two officers for 2024 and none for 2020, 2022, 2023 or 2025 (AR28). The 2015 to 2021 summaries use older formats, and four are scans; they are not read yet.
+- **A question for the department, not a finding.** The 2022 summary lists one discharge from employment (AR26). The 2022 major-discipline form, which must list every termination, has no entries (AR27). The two may not conflict, because the final sanction may have come in another year. The department could say which.
 - **Off-duty work.** Businesses that hire police officers for details pay an outside company, not the Township (AR09). A similar contract covers firefighters (AR10). Who hires details and how much officers earn from them is not in the files.
 - **A lead, not a finding (D; not for the page).** The Municipal Judge's surname appears in the name of a Nutley law firm that held Township contracts in 2021 (Resolutions 73-21, 343-21 and 344-21; 344-21 was rescinded by 111-22). The files do not say whether the judge is affiliated with the firm. The firm's attorney list or the judge's disclosure would settle it.
 - **Next steps.**
-  - Read the internal-affairs and discipline reports. Report counts and trends only, and name no rank-and-file officer.
+  - Ask the department why open complaints grew, and about the 2022 forms. Read the 2015 to 2021 summaries (OCR for the scans). Report counts and trends only, and name no rank-and-file officer.
   - Add the State's public use-of-force and crime data.
   - Request overtime totals, detail totals, staffing, and the police and fire union contracts.
 
@@ -187,7 +193,7 @@ Ranked by how many households an area touches, how directly the Commissioners co
 | 1 | **Get the 35 missing sets of minutes and the tally sheets; list closed-session topics and releases** | Residents cannot read how the Board voted at 35 meetings, including those on the 777 payments | The Clerk (records request B) | Low | How each member voted / why |
 | 2 | **Read the Financial Disclosure Statements** of the five Commissioners, the Township Attorney, department heads and land-use board members, 2021 to 2026 | They list business interests and income sources that can overlap Township business | Public online now (AR06); a person must search | Low to medium | A listed interest / any influence; home addresses are not reproduced |
 | 3 | **The land-use round**: parse the Planning and Zoning Board files for applicants, attorneys, block and lot, and recusals; match them to suppliers, donors and deals | Who builds what, represented by whom, approved by whom | Public now: 851 files in hand | High | Repeat applicants and attorneys, missing recusals / improper influence |
-| 4 | **Police and fire** | The largest service; the two lines total $19.0 million in 2026 | Public now: internal-affairs and discipline reports (AR07); the State's use-of-force and crime data. By request: overtime, detail pay, staffing, contracts | Medium | Counts and trends / individual conduct beyond what is reported |
+| 4 | **Police and fire** | The largest service; the two lines total $19.0 million in 2026 | Started: the 2022 to 2025 police summaries are read (section 3.4). Next: the older summaries, the State's use-of-force and crime data, and, by request, overtime, detail pay, staffing and contracts (OPRA N-2 to N-4). Fire: nothing read yet | Medium | Counts and trends / individual conduct beyond what is reported |
 | 5 | **Garbage and the other large recurring contracts** | Every household; up to $8.2 million over five years | Bid tabulation and specifications (request) | Low | Price and competition / quality of service |
 | 6 | **Water and sewer rates** | Every household's water bill | Rate study, utility budget, the tabled ordinances, lead service line inventory | Medium | How rates are set / whether they are fair |
 | 7 | **Payroll, overtime and retirement payouts** | The largest cost: $50.6 million of personnel cost in 2026 | Records request | Medium | Pay by title / names, except officials (naming policy) |
@@ -209,7 +215,7 @@ Ordered by how much they help a resident who does not follow local politics, aga
 | 1 | **Who decides what** | One screen: the five Commissioners and their departments in plain words, the boards and who appoints them, what voters elect (the Commissioners and the school board), what the County and State decide | Most confusion starts with not knowing who is responsible | The data exists (`government-web.json`); the resident view is not built | Low to medium |
 | 2 | **Your town, department by department** | One short card per department: who runs it, what it does, its 2026 budget, what the record shows, what is missing, one question to ask | Covers every area in the same format; nobody has to read the whole site | Not built; `area-coverage.csv` is the data | Medium |
 | 3 | **What the Township posts, and what it doesn't** | A scorecard: minutes by body and year, recordings, budgets, audits, bill lists, contracts, disclosure statements, police reports | Turns "transparency" into numbers a resident can check, and shows what works | Data built today (`minutes-posting.csv`) | Low |
-| 4 | **How a decision is made** | Two real examples followed step by step. A bid contract: the garbage contract, bids authorized May 7, 2024, tabled September 3, awarded September 17. An ordinance: the 777 purchase, introduced December 17, 2024, adopted January 7, 2025, paid in installments | People learn the process once and can follow any later item | Not built; the records are in the catalog | Low |
+| 4 | **How a decision is made** | Two real examples followed step by step. A bid contract: the garbage contract, bids authorized May 7, 2024, opened July 24, tabled September 3, awarded September 20. An ordinance: the 777 purchase, introduced December 17, 2024, adopted January 7, 2025, paid in installments | People learn the process once and can follow any later item | Not built; the records are in the catalog | Low |
 | 5 | **Your tax bill first** | The average bill split by who decides each part | It starts with something every household knows | Built (the tax-bill panel) | Done |
 | 6 | **Meeting guides** | A one-page plain guide before each Commissioners' meeting: what is on the agenda, what matters, how to speak | Gets people to the meeting with a question ready | One built (October 20, 2026); not routine | Low per meeting |
 | 7 | **Case files as timelines** | The 777 purchase and One Nutley as dated steps, with a "still unknown" box | Long stories become readable | Built for both | Done |
@@ -358,7 +364,7 @@ Generated from `research/area-coverage.csv`. Priority 1 means next, 2 soon, 3 la
 |---|---:|---|---|---|---|---|---:|
 | Alphonse Petracco | — | partial | Votes and campaign money. | Financial Disclosure Statements not yet read. | Search the State's public FDS site (AR06). | public now | 1 |
 | Department of Public Safety | $19,450 | thin | 2026 admin line $19,450. | — | — | public now | 3 |
-| Police Department | $11,909,037 | thin | 2026 line $11,909,037; alternate-route hires (OPRA M-1); off-duty detail contracts (AR09). | Complaint and discipline reports are posted (AR07) but unread; overtime and detail pay unknown. | Read the 2015 to 2025 reports; request overtime and detail totals. | mixed | 1 |
+| Police Department | $11,909,037 | partial | 2026 line $11,909,037; internal-affairs summaries for 2022 to 2025 read (research/police-reports.csv; AR23 to AR27); alternate-route hires (OPRA M-1); off-duty detail contracts (AR09). | Why open complaints grew to 56 at the end of 2025; the 2022 discharge against a blank discipline form; overtime and detail pay; the 2015 to 2021 reports (four are scans). | Ask the department about the backlog and the 2022 forms; request overtime and detail totals (OPRA N-2, N-3). | mixed | 1 |
 | Special Law Enforcement Officers and school traffic guards | — | partial | Crossing guards and the school district's share (board-of-education.md). | The 2024 and 2026 gaps in the district's payments. | OPRA L-6. | records request | 2 |
 | Police Youth Organization and Junior Police | — | none | Listed in 2024. | — | — | public now | 3 |
 | Fire Department | $7,115,176 | none | 2026 line $7,115,176; off-duty work contract (AR10). | Staffing, overtime, union contract. | Budget detail and contract. | records request | 2 |

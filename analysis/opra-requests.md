@@ -1,6 +1,6 @@
 # Records requests (OPRA) that would settle the open questions
 
-Prepared October 23, 2026 and updated October 25, 2026. These are ready-to-adapt requests to the Township's Municipal Clerk, 1 Kennedy Drive, Nutley, NJ 07110, under the Open Public Records Act (N.J.S.A. 47:1A-1 et seq.). OPRA asks for identifiable records, not explanations, so each item names a document. Use the Township's OPRA form or a written request; ask for electronic copies. As I understand the law, the custodian must respond within seven business days, and a denial can be challenged before the Government Records Council or in Superior Court (check the Council's current guidance for deadlines). Requests are neutral on purpose: they ask for records and make no accusation.
+Prepared October 23, 2026 and updated October 26, 2026. These are ready-to-adapt requests to the Township's Municipal Clerk, 1 Kennedy Drive, Nutley, NJ 07110, under the Open Public Records Act (N.J.S.A. 47:1A-1 et seq.). OPRA asks for identifiable records, not explanations, so each item names a document. Use the Township's OPRA form or a written request; ask for electronic copies. As I understand the law, the custodian must respond within seven business days, and a denial can be challenged before the Government Records Council or in Superior Court (check the Council's current guidance for deadlines). Requests are neutral on purpose: they ask for records and make no accusation.
 
 ## A. The 777–789 Bloomfield Avenue / 413 Kingsland Street purchase
 
@@ -16,7 +16,38 @@ Prepared October 23, 2026 and updated October 25, 2026. These are ready-to-adapt
 
 ## B. Clerk's vote records and missing minutes
 
-The Clerk's roll-call tally sheets for the Board of Commissioners meetings of December 3 and 17, 2024 and January 21, March 18, April 1, May 20, June 3, July 1, August 5 and September 2, 2025, and the approved minutes of December 3 and 17, 2024, March 18, 2025 and September 2, 2025, which are not among the posted files.
+Updated October 26, 2026. The Township's meeting portal was checked on October 26, 2026 (`research/minutes-posting.csv`; `analysis/area-by-area-review.md` section 3.1). No minutes are posted for the meetings below, all held before August 27, 2026. Minutes may exist and simply not be posted, so ask for them as records. Ask for the approved minutes of each meeting, or, where minutes are not yet approved, the draft and the date they are expected. Also ask for the Clerk's roll-call tally sheet for each meeting.
+
+1. **Board of Commissioners (35 meetings).**
+   - 2021: March 10.
+   - 2022: March 23, July 19 and December 6.
+   - 2023: February 21.
+   - 2024: April 2, April 16, May 7, May 21 (the regular meeting after the reorganization), June 6, June 18, July 2, July 16, August 6, August 20, September 3, September 17, November 7, November 21, December 3 and December 17.
+   - 2025: March 18, August 19, September 2 and December 31.
+   - 2026: March 3, March 10 (budget workshop), April 7, April 21, May 5, May 19, June 4, July 21, August 4 and August 18.
+   - The continued sessions of September 20, 2024 (where Resolution 261-24, the garbage contract, was adopted), September 3, 2025, March 5, 2026 and April 20, 2026. None has a posted agenda or minutes.
+2. **Tally sheets for the meetings that approved payments on 777 Bloomfield Avenue,** kept from the earlier version: December 3 and 17, 2024, and January 21, March 18, April 1, May 20, June 3, July 1, August 5 and September 2, 2025.
+3. **Zoning Board of Adjustment (17 meetings).**
+   - 2021: April 19.
+   - 2022: February 7 and July 18.
+   - 2023: November 13 and December 18.
+   - 2024: February 12, April 15, May 20, July 15, September 16 and November 18.
+   - 2025: February 10, June 16, September 15 and October 20.
+   - 2026: April 13 and June 15.
+
+   Also ask for the resolutions memorializing each decision made at those meetings.
+4. **Rent Leveling Board (13 meetings).**
+   - 2021: March 11, May 13 and June 10.
+   - 2022: February 10, May 12, June 9 and September 8.
+   - 2023: September 14, November 9 and December 14.
+   - 2024: May 9.
+   - 2025: December 11.
+   - 2026: June 11.
+
+   Also ask for the Board's decisions on rent-increase applications, 2021 to 2026.
+5. **Historic Preservation Committee** (July 15, 2021; April 17, 2025; June 23, 2026) and **Shade Tree Committee** (April 13, 2021; April 28, 2026).
+6. **Closed sessions.** The Board passed 74 resolutions to go into closed session from 2021 to 2026 (AR15). Ask for a list of the closed sessions held since January 1, 2021, with the date each set of closed-session minutes was approved and whether it has been released. Ask also for copies of the closed-session minutes already released.
+7. **The records-request log.** If the Township keeps one, its log of records requests received since January 1, 2024, with the date, subject and outcome of each.
 
 ## C. Ownership and disclosure records for the largest contractors
 
@@ -152,3 +183,35 @@ Added October 25, 2026. Background and the claim-by-claim results are in `analys
 6. **The Township Attorney's firm.** The engagement agreements, resolutions (259-23, 300-24, 283-25 and the 2026 renewal) and billing for Bruno and Ferraro as outside litigation counsel, the Township Attorney's written disclosure of his interest in the firm, and any ethics advice the Township holds on whether the firm may take outside work from it.
 7. **The 2026 water and sewer rates.** The minutes and roll-call tally of April 7, 2026 for Ordinances 3606 and 3607, any later action on them, and the rate study or cost analysis behind the proposed $49.62 water rate (compare K item 8).
 8. **PVSC.** From the Passaic Valley Sewerage Commission: its officer and commissioner lists and any payroll or pension record showing whether any Nutley Commissioner holds or held a post with it. (The file says two do; no Commission agenda lists either.)
+
+## N. Items from the area-by-area review
+
+Added October 26, 2026. Background is in `analysis/area-by-area-review.md`.
+
+**Not needed as a request:** officials' Financial Disclosure Statements are public on the State's search site as soon as they are filed (AR06). The site blocks automated tools, so a person has to search it.
+
+1. **The garbage contract.** This is the solid-waste, yard-waste and bulk-waste collection contract awarded to F. Basso Jr. Rubbish Removal, Inc. (Resolution 261-24, adopted September 20, 2024; up to $8,219,500 over five years). Ask for:
+   - the bid specifications;
+   - the bid tabulation for the bids opened July 24, 2024, with each bidder and price;
+   - the executed contract;
+   - the collection contract in force before November 1, 2024, and what was paid under it each year.
+2. **Off-duty work.** For 2023 to 2026, under the contracts with Hart Halsey, LLC (Extra Duty Solutions) and Jobs4Blue (Resolutions 137-23, 149-24, 136-25, 208-26, 268-26 and 271-25), ask for:
+   - the annual totals billed for police off-duty details and fire off-duty work;
+   - the hourly rates;
+   - any administrative fee the Township receives;
+   - the ordinance or policy that sets them.
+3. **Overtime.** Ask for any payroll report showing overtime paid by department for each year from 2021 to 2025.
+4. **Union contracts.** Ask for every current collective negotiations agreement and memorandum of agreement, with salary guides, for police, fire and civilian employees.
+5. **Health services.** Ask for the Uniform Shared Services Agreement with the Township of Montclair for public health services that the Township left on December 8, 2023 (Resolution 139-23), what it cost each year, and any report or memo behind the decision.
+6. **Affordable housing.** Ask for:
+   - the court-approved amended settlement agreement with Fair Share Housing Center;
+   - the affordable housing agreement with Kingsland Street Associates, LP and the amended spending plan (Resolution 98-24), with the amount of the trust fund disbursement;
+   - the affordable housing trust fund ledger for 2021 to 2026;
+   - any resolution, filing or court submission on the State's fourth-round obligation for 2025 to 2035.
+7. **EMS and the Rescue Squad.** Ask for any agreement between the Township and the Nutley Volunteer Emergency & Rescue Squad, and the Township's payments to or for the Squad from 2021 to 2026.
+8. **The Library.** The Library Board of Trustees answers its own requests. Ask it for its minutes for 2021 to 2026 and its adopted budgets.
+9. **Lead service lines.** Ask for the water utility's lead service line inventory and replacement plan as filed with the Department of Environmental Protection, and the number of lines replaced each year.
+10. **Insurance claims.** Ask for the claims and settlement reports for the Township from the Suburban Metro Joint Insurance Fund, 2021 to 2026.
+11. **Benefits enrollment.** Ask for the number of employees, retirees and elected officials enrolled in Township health coverage, by category, from 2021 to 2026.
+12. **Municipal Court.** Ask for the court's annual statistics, 2021 to 2025: filings, dispositions, and fines and costs collected. Ask the Court Administrator first; the Judiciary may publish them.
+
