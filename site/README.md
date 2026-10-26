@@ -1,6 +1,6 @@
 # site/ — the draft resident-facing page
 
-Status: **draft for review, not published.** Built October 24, 2026 from `analysis/connections-map-plan.md`; the “18 families” chart check and the One Nutley section were added October 25, 2026.
+Status: **draft for review, not published.** Built October 24, 2026 from `analysis/connections-map-plan.md`; the “18 families” chart check and the One Nutley section were added October 25, 2026; the department cards (with “Who decides what”) and the records scorecard (“What the Township posts”) were added October 26, 2026 from `analysis/area-by-area-review.md` (`data/departments.json`, `data/records.json`).
 
 | Path | What it is |
 |---|---|

@@ -66,6 +66,10 @@ def blocks(d):
         "Family: statements": [x["text"] for b in f["blocks"] for x in b["facts"]],
         "Family: chart check": [f["chart"]["intro"], f["chart"]["fails_note"], f["chart"]["main"]["text"]] + [x["text"] for x in f["chart"]["holds"] + f["chart"]["fails"]],
         "One Nutley": [d["one_nutley"]["lede"], d["one_nutley"]["short"]] + [x["text"] for b in d["one_nutley"]["blocks"] for x in b["facts"]],
+        "Departments: who decides and plain lines": [d["departments"]["lede"]] + [w["t"] for w in d["departments"]["who"]] + [c["plain"] for c in d["departments"]["cards"]],
+        "Departments: statements": [x["text"] for c in d["departments"]["cards"] for x in c["facts"]],
+        "Departments: not shown and ask": [c["not_shown"] for c in d["departments"]["cards"]] + [c["ask"] for c in d["departments"]["cards"]],
+        "What the Township posts": [d["records"]["lede"], d["records"]["grid_note"], d["records"]["callout"]["text"], d["records"]["ask"]] + [r["text"] for r in d["records"]["rows"]],
     }
     return out
 

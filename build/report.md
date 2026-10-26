@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 334,512 bytes.
+Bundle `site/data/site-data.json`: 400,399 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 334,512 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 188 |
+| evidence rows cited | 240 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -23,6 +23,8 @@ Bundle `site/data/site-data.json`: 334,512 bytes.
 | same-surname leads / documented pairs | 4 / 3 |
 | chart check: claims / hold / hold in part / do not hold / cannot be checked | 91 / 17 / 28 / 29 / 17 |
 | One Nutley blocks / statements | 4 / 19 |
+| department cards / statements / offices listed in the cards (parts of the web placed) | 7 / 38 / 113 (125 of 125) |
+| records rows / minutes grid bodies x years | 11 / 6 x 8 |
 | average-bill lines checked (parts add to total; 11 municipal lines add to the municipal tax) | yes |
 | glossary terms / action steps | 22 / 6 |
 
@@ -41,6 +43,10 @@ Bundle `site/data/site-data.json`: 334,512 bytes.
 | Family: statements | 539 | 8.7 |
 | Family: chart check | 592 | 7.4 |
 | One Nutley | 830 | 9.2 |
+| Departments: who decides and plain lines | 267 | 8.0 |
+| Departments: statements | 676 | 6.8 |
+| Departments: not shown and ask | 241 | 6.8 |
+| What the Township posts | 283 | 4.8 |
 
 ## Checks
 

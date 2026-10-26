@@ -212,9 +212,9 @@ Ordered by how much they help a resident who does not follow local politics, aga
 
 | # | Idea | What it is | Why it helps | Status | Effort |
 |---:|---|---|---|---|---|
-| 1 | **Who decides what** | One screen: the five Commissioners and their departments in plain words, the boards and who appoints them, what voters elect (the Commissioners and the school board), what the County and State decide | Most confusion starts with not knowing who is responsible | The data exists (`government-web.json`); the resident view is not built | Low to medium |
-| 2 | **Your town, department by department** | One short card per department: who runs it, what it does, its 2026 budget, what the record shows, what is missing, one question to ask | Covers every area in the same format; nobody has to read the whole site | Not built; `area-coverage.csv` is the data | Medium |
-| 3 | **What the Township posts, and what it doesn't** | A scorecard: minutes by body and year, recordings, budgets, audits, bill lists, contracts, disclosure statements, police reports | Turns "transparency" into numbers a resident can check, and shows what works | Data built today (`minutes-posting.csv`) | Low |
+| 1 | **Who decides what** | One screen: the five Commissioners and their departments in plain words, the boards and who appoints them, what voters elect (the Commissioners and the school board), what the County and State decide | Most confusion starts with not knowing who is responsible | **Built October 26** as the grid at the top of the page's “Department by department” section | Done |
+| 2 | **Your town, department by department** | One short card per department: who runs it, what it does, its 2026 budget, what the record shows, what is missing, one question to ask | Covers every area in the same format; nobody has to read the whole site | **Built October 26** (`data/departments.json`): seven cards, every part of the government listed in one of them | Done |
+| 3 | **What the Township posts, and what it doesn't** | A scorecard: minutes by body and year, recordings, budgets, audits, bill lists, contracts, disclosure statements, police reports | Turns "transparency" into numbers a resident can check, and shows what works | **Built October 26** (`data/records.json`): the minutes grid and eleven kinds of record | Done |
 | 4 | **How a decision is made** | Two real examples followed step by step. A bid contract: the garbage contract, bids authorized May 7, 2024, opened July 24, tabled September 3, awarded September 20. An ordinance: the 777 purchase, introduced December 17, 2024, adopted January 7, 2025, paid in installments | People learn the process once and can follow any later item | Not built; the records are in the catalog | Low |
 | 5 | **Your tax bill first** | The average bill split by who decides each part | It starts with something every household knows | Built (the tax-bill panel) | Done |
 | 6 | **Meeting guides** | A one-page plain guide before each Commissioners' meeting: what is on the agenda, what matters, how to speak | Gets people to the meeting with a question ready | One built (October 20, 2026); not routine | Low per meeting |
@@ -251,8 +251,8 @@ Ordered by how much they help a resident who does not follow local politics, aga
 ## 7. Decisions needed from you
 
 1. **Research order.** I recommend items 1 to 5 of section 4 next: minutes, disclosure statements, land use, police and fire, garbage. Items 1, 2 and 5 are quick.
-2. **Records requests.** May I prepare the request for the 35 missing sets of minutes and the tally sheets (request B) for you to send? Filing it is yours to do.
-3. **The page.** Should I build "Who decides what", the department cards and the posting scorecard (section 5, items 1 to 3)?
+2. **Records requests.** Drafted on October 26: request B now lists every meeting without posted minutes, and section N covers the other items in this review (`opra-requests.md`). Filing them is yours to do.
+3. **The page.** Done on October 26: "Who decides what", the department cards and the posting scorecard (section 5, items 1 to 3) are on the draft page (Version 4). Next would be item 4, a walk-through of one real decision.
 4. **Still open from before:**
    - the host and byline;
    - a signed "Our view" page;

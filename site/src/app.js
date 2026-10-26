@@ -466,6 +466,61 @@ function renderOneNutley() {
   $("#on-body").append(h("div", { class: "mynote2" }, h("b", null, "In short"), h("p", { style: "margin:4px 0 0" }, O.short)),
     h("div", { class: "fam-blocks" }, O.blocks.map(famBlock)));
 }
+/* ---------- department by department ---------- */
+function openDept(id) { const d = document.getElementById("dept-" + id); if (d && d.tagName === "DETAILS") d.open = true; }
+function deptCard(c) {
+  const inactive = c.parts.some((p) => p.inactive);
+  return h("details", { class: "fam-block dept", id: "dept-" + c.id, open: innerWidth >= 760 },
+    h("summary", null, h("h3", null, c.title), h("span", { class: "tag" }, c.who),
+      c.budget ? h("span", { class: "small muted" }, f0(c.budget) + " in " + c.lines + (c.lines === 1 ? " budget line" : " budget lines")) : null),
+    h("p", { class: "dept-plain" }, c.plain, " ", evs(c.plain_refs)),
+    h("ul", { class: "facts" }, c.facts.map((f) => h("li", null, gradeChip(f.grade), h("span", null, f.text + " ", evs(f.refs))))),
+    h("p", { class: "ns" }, h("b", null, "Not shown yet: "), c.not_shown),
+    h("p", { class: "ask" }, h("b", null, "Ask: "), "“" + c.ask + "”"),
+    h("p", { class: "st" }, h("b", null, "What would settle it: "), c.settle),
+    h("div", { class: "parts" },
+      h("div", { class: "lab" }, "Every part (" + c.parts.length + ")"),
+      h("ul", { class: "part-list" }, c.parts.map((p) => h("li", { class: p.inactive ? "inactive" : null }, p.name, p.budget ? h("span", { class: "amt" }, f0(p.budget)) : null))),
+      h("p", { class: "small muted", style: "margin:8px 0 0" }, "This page’s research has read " + c.read + " of these " + c.total + " parts closely." +
+        (inactive ? " Grey italics: listed in the 2024 assignments, with no activity found since." : ""))));
+}
+function renderDepartments() {
+  const P = D.departments, host = $("#dept-body");
+  $("#h-dept").textContent = P.title; $("#dept-lede").textContent = P.lede;
+  host.append(h("h3", null, P.who_title),
+    h("ul", { class: "who-grid" }, P.who.map((w) => h("li", { class: "who-tile" },
+      h("a", { href: "#dept-" + w.to, on: { click: () => openDept(w.to) } }, w.k),
+      h("p", null, w.t, " ", evs(w.refs))))),
+    h("p", { class: "small", style: "margin-top:10px" }, P.money_note),
+    h("div", { class: "fam-blocks" }, P.cards.map(deptCard)));
+}
+
+/* ---------- what the Township posts ---------- */
+function renderRecords() {
+  const R = D.records, host = $("#rec-body");
+  $("#h-rec").textContent = R.title; $("#rec-lede").textContent = R.lede;
+  // newest year first, so a phone shows the recent years without scrolling
+  const head = h("tr", null, h("th", { scope: "col" }, "Board"), [...R.years].reverse().map((y) => h("th", { scope: "col" }, y)));
+  const body = R.grid.map((row) => h("tr", null, h("th", { scope: "row" }, row.body),
+    [...row.cells].reverse().map((c) => c.held
+      ? h("td", { class: "mg" + (c.minutes < c.held ? " gap" : "") }, h("span", { class: "mg-n" }, c.minutes + " of " + c.held),
+          h("span", { class: "mg-bar", "aria-hidden": "true" }, c.minutes ? h("span", { class: "on", style: "flex:" + c.minutes + " 1 0" }) : null,
+            c.held > c.minutes ? h("span", { class: "off", style: "flex:" + (c.held - c.minutes) + " 1 0" }) : null))
+      : h("td", { class: "mg empty" }, h("span", { class: "sr" }, "no meetings listed"), h("span", { "aria-hidden": "true" }, "·")))));
+  host.append(h("h3", null, R.grid_title),
+    h("div", { class: "tbl-wrap" }, h("table", { class: "mgrid" },
+      h("caption", { class: "sr" }, R.grid_title + ": meetings with posted minutes, out of meetings held, by year"), h("thead", null, head), h("tbody", null, body))),
+    h("p", { class: "hint" }, "Newest year first. Swipe the table sideways for earlier years."),
+    h("div", { class: "mg-key small" }, h("span", null, h("span", { class: "sw on" }), "minutes posted"), h("span", null, h("span", { class: "sw off" }), "no minutes posted")),
+    h("p", { class: "small", style: "margin-top:8px;max-width:78ch" }, R.grid_note, " ", evs(R.grid_refs)),
+    h("div", { class: "mynote2" }, h("b", null, R.callout.title), h("p", { style: "margin:4px 0 6px" }, gradeChip(R.callout.grade), " ", R.callout.text, " ", evs(R.callout.refs))));
+  host.append(h("h3", { style: "margin-top:28px" }, R.rows_title),
+    h("ul", { class: "rec-list" }, R.rows.map((r) => h("li", null,
+      h("span", { class: "st-chip st-" + r.status }, R.labels[r.status]),
+      h("div", { class: "rec-main" }, h("b", null, r.record), h("span", { class: "small muted" }, " · " + r.where),
+        h("p", null, gradeChip(r.grade), " ", r.text, " ", evs(r.refs)))))),
+    h("p", { class: "small", style: "margin-top:12px" }, R.ask, " ", evs(R.ask_refs)));
+}
 function renderAct() {
   const A = D.plain.actions, host = $("#act-body");
   $("#h-act").textContent = A.title; $("#act-lede").textContent = A.intro;
@@ -683,7 +738,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph") renderExplorer(); }
 
 try {
-  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
+  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderDepartments(); renderRecords(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
   renderCharts();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
   addEventListener("hashchange", openFromHash);

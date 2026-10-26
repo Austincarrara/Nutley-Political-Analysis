@@ -1,0 +1,147 @@
+{
+  "_about": "Wording for the 'Department by department' section of the draft page. Each statement cites evidence IDs: research/area-review-facts.csv (AR..), resident-facts.csv (RF..), vote-log.csv (V..), family-file-claims.csv (T..), and the government web (GW-<node> for the document that places a part, GB-<node> for its 2026 budget line; data/government-web.json). build_graph.py fails if an ID does not resolve, if a stated grade is stronger than its weakest source, or if a banned word appears. The list of parts in each card, the budget sums and the coverage counts are computed from data/government-web.json and research/area-coverage.csv. Source note: analysis/area-by-area-review.md.",
+  "title": "Your town, department by department",
+  "lede": "Each commissioner runs one department. Here is what each one covers, what it costs, what the records show, what is still missing, and one question you can ask. Every part of the town government is in one of the cards below.",
+  "who_title": "Who decides what",
+  "money_note": "Dollar amounts are the 2026 budget lines attached to each card's parts, added up. They are not official department totals.",
+  "who": [
+    {"to": "board", "k": "The five, voting as the Board", "t": "The budget and the town tax, contracts and bills, local laws, and most appointments.", "refs": ["RF15"]},
+    {"to": "pah", "k": "Mayor Kelly", "t": "Public Affairs & Health: health, garbage, civic committees. Appoints the Library trustees and most of the Planning Board.", "refs": ["GW-KELLY", "GW-LIBRARY_BOARD", "GW-PLANNING_BOARD"]},
+    {"to": "rf", "k": "Commissioner Evans", "t": "Revenue & Finance: taxes, the treasury, the Clerk, purchasing and permits.", "refs": ["GW-EVANS"]},
+    {"to": "ps", "k": "Commissioner Petracco", "t": "Public Safety: police, fire, emergency services and the court.", "refs": ["GW-PETRACCO"]},
+    {"to": "pw", "k": "Commissioner Scarpelli", "t": "Public Works: roads, recycling, engineering, water and sewer.", "refs": ["GW-SCARPELLI"]},
+    {"to": "ppp", "k": "Commissioner Tucci", "t": "Parks & Public Property: parks, buildings, trees, technology and insurance.", "refs": ["GW-TUCCI"]},
+    {"to": "outside", "k": "Not the five", "t": "The school board (elected separately), Essex County and the State.", "refs": ["RF09"]}
+  ],
+  "cards": [
+    {
+      "id": "board",
+      "portfolio": "BOC",
+      "title": "The Board as a whole",
+      "who": "All five commissioners, voting together",
+      "plain": "The five vote together on the budget and the town tax, on contracts and bills, on local laws and on most appointments. They also hire the town's lawyers, engineers, auditors and other outside firms, listed below.",
+      "plain_refs": ["RF15"],
+      "facts": [
+        {"grade": "C", "text": "Agendas are posted for all 145 Board meetings since January 2021, and recordings for 141 of them.", "refs": ["AR29", "AR30"]},
+        {"grade": "C", "text": "Minutes are posted for only 9 of the 25 meetings in 2024. Since 2021, 35 of 141 meetings have none.", "refs": ["AR01", "AR02"]},
+        {"grade": "C", "text": "Two of the meetings without minutes approved payments for 777 Bloomfield Avenue. The garbage contract was adopted at a continued session with no posted agenda or minutes.", "refs": ["AR02", "AR21", "AR22"]},
+        {"grade": "C", "text": "The Board voted 74 times since 2021 to meet in closed session. I found no vote to release those minutes.", "refs": ["AR15"]},
+        {"grade": "A", "text": "The Township Attorney's 2026 budget line is $402,000.", "refs": ["GB-TWP_ATTORNEY"]},
+        {"grade": "A", "text": "Each official's yearly financial disclosure form is public on the State's website as soon as it is filed.", "refs": ["AR06"]}
+      ],
+      "not_shown": "How each member voted at the meetings without minutes, unless you watch the recording, and what was said in closed session.",
+      "ask": "When will the missing minutes be posted, and which closed-session minutes have been released?",
+      "settle": "Records request B, drafted in analysis/opra-requests.md."
+    },
+    {
+      "id": "pah",
+      "portfolio": "PAH",
+      "title": "Public Affairs & Health",
+      "who": "Mayor John V. Kelly III",
+      "plain": "Public health, consumer affairs, animal control, the garbage contract, veterans' services and civic committees. The Mayor also appoints the Library trustees and most of the Planning Board.",
+      "plain_refs": ["GW-DEPT_PAH", "GW-LIBRARY_BOARD", "GW-PLANNING_BOARD"],
+      "facts": [
+        {"grade": "A", "text": "Garbage collection is budgeted here: $2,543,144 in 2026.", "refs": ["GB-GARBAGE"]},
+        {"grade": "A", "text": "A five-year garbage contract of up to $8,219,500 runs from November 2024 to October 2029. It was bid under the fair-and-open process, and the bids were opened on July 24, 2024.", "refs": ["AR11", "AR21"]},
+        {"grade": "C", "text": "The hauler has been paid $8,239,975 since 2021 for all of its Township contracts.", "refs": ["AR12"]},
+        {"grade": "A", "text": "The Health Department's 2026 line is $897,425. In 2023 the Township left a shared health-services agreement with Montclair.", "refs": ["GB-HEALTH", "AR13"]},
+        {"grade": "A", "text": "The Library's 2026 line is $2,033,161. The Mayor appoints its five citizen trustees.", "refs": ["GB-LIBRARY_BOARD", "GW-LIBRARY_BOARD"]},
+        {"grade": "C", "text": "The Library's trustees page links no minutes or budget.", "refs": ["AR19"]},
+        {"grade": "C", "text": "The Planning Board posted minutes for 137 of its 138 meetings. The Zoning Board posted 6 of 12 in 2024.", "refs": ["AR03"]}
+      ],
+      "not_shown": "How many bids the garbage contract drew and what the last contract cost. What leaving the Montclair agreement saved or cost. The Library's minutes and budget.",
+      "ask": "How many bids did the garbage contract get, and how does its price compare with the last one?",
+      "settle": "Records requests N-1, N-5 and N-8."
+    },
+    {
+      "id": "rf",
+      "portfolio": "RF",
+      "title": "Revenue & Finance",
+      "who": "Commissioner Thomas J. Evans",
+      "plain": "Taxes and the town's money, the Clerk's office, buying, building permits and code enforcement.",
+      "plain_refs": ["GW-EVANS", "GW-DEPT_RF"],
+      "facts": [
+        {"grade": "A", "text": "The Commissioners set the town's part of the bill: $4,676 of the average home's $14,073 in 2026.", "refs": ["RF02", "RF06", "RF09"]},
+        {"grade": "A", "text": "Homes carry 81.62% of the town's taxable value.", "refs": ["RF16"]},
+        {"grade": "A", "text": "A town-wide revaluation was moved to the 2023 tax year because fewer than half of the properties had been inspected.", "refs": ["AR14"]},
+        {"grade": "A", "text": "The Municipal Clerk keeps the Board's records and handles all records requests.", "refs": ["RF54"]},
+        {"grade": "A", "text": "Under a court-approved settlement, the town's affordable-housing duty for 1999 to 2025 is to be met by a 65-unit, all-affordable building on the On3 campus.", "refs": ["AR16", "AR17"]},
+        {"grade": "C", "text": "I found no Board action on the State's next housing round, for 2025 to 2035.", "refs": ["AR18"]},
+        {"grade": "A", "text": "The Township posts its yearly audits, through the report for 2025.", "refs": ["AR34"]}
+      ],
+      "not_shown": "How the revaluation moved the tax load between homes and businesses, and how the affordable-housing trust fund is spent.",
+      "ask": "How did the 2023 revaluation change the share of taxes paid by homes and by businesses?",
+      "settle": "The County Board of Taxation's yearly abstract of ratables, which is public; records request N-6."
+    },
+    {
+      "id": "ps",
+      "portfolio": "PS",
+      "title": "Public Safety",
+      "who": "Commissioner Alphonse Petracco",
+      "plain": "Police, fire, emergency planning, ambulance service and the town's court.",
+      "plain_refs": ["GW-PETRACCO", "GW-DEPT_PS"],
+      "facts": [
+        {"grade": "A", "text": "Police, fire, EMS and the courts take 53.5% of the average home's town tax: $2,502 of $4,676.", "refs": ["RF10"]},
+        {"grade": "A", "text": "The 2026 lines are $11,909,037 for the Police Department and $7,115,176 for the Fire Department.", "refs": ["GB-POLICE", "GB-FIRE"]},
+        {"grade": "A", "text": "The police post yearly reports on complaints against officers and on discipline, and a complaint form in eleven languages.", "refs": ["AR07", "AR08"]},
+        {"grade": "A", "text": "Officers named in new complaints went from 35 in 2023 to 76 in 2025. Complaints still open at year end went from 13 to 56.", "refs": ["AR23", "AR24"]},
+        {"grade": "C", "text": "The 2022 report lists one discharge from employment, but the 2022 discipline form, which must list terminations, is blank. The two may not conflict; the department could say.", "refs": ["AR26", "AR27"]},
+        {"grade": "A", "text": "Businesses that hire off-duty police pay an outside company, not the Township.", "refs": ["AR09"]}
+      ],
+      "not_shown": "Why open complaints grew, what overtime and off-duty work pay, and the Fire Department's staffing and costs.",
+      "ask": "Why did open complaints against officers grow from 13 to 56 in two years?",
+      "settle": "The department; records requests N-2, N-3, N-4 and N-12."
+    },
+    {
+      "id": "pw",
+      "portfolio": "PW",
+      "title": "Public Works",
+      "who": "Commissioner Joseph P. Scarpelli",
+      "plain": "Roads, snow, traffic, recycling, parking lots, street lighting, engineering, and the water and sewer system.",
+      "plain_refs": ["GW-SCARPELLI", "GW-DEPT_PW"],
+      "facts": [
+        {"grade": "A", "text": "The water and sewer utility's 2026 budget is $11,780,271.", "refs": ["GB-WATER_SEWER"]},
+        {"grade": "A", "text": "A proposed ordinance would raise the water rate to $49.62 per 1,000 cubic feet, from $45.94 set in 2024. It was tabled on April 7, 2026, and no later vote is in the files.", "refs": ["T2-17"]},
+        {"grade": "C", "text": "The minutes of that April 7 meeting are not posted.", "refs": ["AR02"]},
+        {"grade": "C", "text": "I found no Board action with lead service lines in its title.", "refs": ["AR32"]}
+      ],
+      "not_shown": "The rate study behind the proposed rates, the lead-line inventory, and the paving plan.",
+      "ask": "What does the rate study say, and when will the water rates come back for a vote?",
+      "settle": "Records requests M-7 and N-9."
+    },
+    {
+      "id": "ppp",
+      "portfolio": "PPP",
+      "title": "Parks & Public Property",
+      "who": "Commissioner Mauro G. Tucci",
+      "plain": "Parks, recreation, senior services, town buildings, trees, computers and phones, staffing, and the town's insurance.",
+      "plain_refs": ["GW-TUCCI", "GW-DEPT_PPP"],
+      "facts": [
+        {"grade": "A", "text": "Insurance and employee benefits are the largest line on this map: $15,095,904 in 2026.", "refs": ["GB-INSURANCE"]},
+        {"grade": "A", "text": "The Commissioner said in public that a brother is one of the investors in the 777 Bloomfield Avenue building and that he recused himself. The posted minutes show him voting Aye on three bill lists that carried payments for it.", "refs": ["V019", "V007", "V009", "V014"]},
+        {"grade": "A", "text": "Parks and playgrounds cost $1,221,629 in 2026, and recreation $418,700.", "refs": ["GB-PARKS", "GB-RECREATION"]},
+        {"grade": "A", "text": "The Commissioner appoints all five members of the Shade Tree Advisory Committee.", "refs": ["GW-SHADE_TREE_COMMITTEE"]}
+      ],
+      "not_shown": "How many people the Township insures and what claims and settlements cost, and who gets time on the town's fields.",
+      "ask": "How many employees, retirees and officials does the Township insure, and at what cost?",
+      "settle": "Records requests N-10 and N-11; for the building, section A."
+    },
+    {
+      "id": "outside",
+      "portfolio": "OUTSIDE",
+      "title": "Not decided by the five",
+      "who": "Voters, the County and the State",
+      "plain": "Some of what you pay is set by other bodies, and some rules come from the State. The Commissioners have no say over the school, county and library parts of your bill.",
+      "plain_refs": ["RF09"],
+      "facts": [
+        {"grade": "A", "text": "The school board sets the largest part of the average bill: $7,234 in 2026.", "refs": ["RF04", "RF09"]},
+        {"grade": "A", "text": "The county part is $1,960 and the library part $203. Neither is set by the Board.", "refs": ["RF05", "RF03", "RF09"]},
+        {"grade": "A", "text": "State law sets the bid limit: $17,500 without a qualified purchasing agent, and $53,000 with one.", "refs": ["RF30"]},
+        {"grade": "A", "text": "Anyone may file a signed complaint with the State's Local Finance Board, which must acknowledge it within 30 days.", "refs": ["RF37"]}
+      ],
+      "not_shown": "The school district's minutes, its forensic report and the State monitor's reports (see One Nutley).",
+      "ask": "Which body sets each part of my bill, and when does each one vote on it?",
+      "settle": "Each body's own budget hearing; for the schools, records request section L."
+    }
+  ]
+}

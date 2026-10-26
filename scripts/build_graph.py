@@ -8,7 +8,9 @@ their verified quotations, and the tie network) and a short report of counts and
 the tables; the curated files hold wording and the choice of rows only. Exits 1 if a check fails.
 
 Also reads research/resident-facts.csv (the tax bill and rules, from the Township's 2026 budget documents and State texts), research/family-ties.csv with
-data/family.json (documented family ties) and data/plain.json (start-here panel, glossary, what-you-can-do). The household figures are cross-checked here: the four
+data/family.json (documented family ties), data/plain.json (start-here panel, glossary, what-you-can-do), data/one_nutley.json, and, for the department cards and the
+records scorecard, data/departments.json, data/records.json, data/government-web.json, research/area-review-facts.csv, research/area-coverage.csv and
+research/minutes-posting.csv (every part of the government web must land in a card). The household figures are cross-checked here: the four
 parts of the average bill add to the total, the eleven municipal-tax lines add to the municipal tax, and assessed value x rate reproduces the total.
 
 Checks: every evidence ID a card cites resolves to a verified row; every card's text avoids the words the page does not use
@@ -124,6 +126,19 @@ def load_evidence():
     for r in rows("one-nutley-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="one-nutley-facts.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("area-review-facts.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="area-review-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
+    # the government web: GW-<node> is the document that places a part of the government, GB-<node> its 2026 budget line
+    for n in json.load(open(path("data", "government-web.json"), encoding="utf-8"))["nodes"]:
+        if n.get("evidence"):
+            e = n["evidence"][0]
+            ev["GW-" + n["id"]] = dict(id="GW-" + n["id"], table="government-web.json", quote=e["quote"], url=e["url"], grade=n.get("grade") or "A", date=e.get("date", ""),
+                                       who=n["name"], note=" ".join(x for x in (e.get("doc", ""), n.get("appointed_by", "")) if x), page="", what=n.get("function", ""))
+        if n.get("budget"):
+            b = n["budget"]
+            ev["GB-" + n["id"]] = dict(id="GB-" + n["id"], table="government-web.json", quote=b["quote"], url=b["url"], grade="A", date="2026",
+                                       who=n["name"], note=f"{b.get('doc', '2026 adopted budget')}: {b.get('where', '')}", page="", what="2026 budget line: " + b["label"])
     return ev
 
 
@@ -524,6 +539,86 @@ def one_nutley_bundle(ev, used):
     return dict(title=spec["title"], lede=spec["lede"], short=spec["short"], blocks=blocks)
 
 
+# ---------------------------------------------------------------- department by department
+def resolve_refs(ev, used, refs, where):
+    out = []
+    for r in refs:
+        if check(r in ev, f"{where}: evidence ID {r} not found"):
+            used.add(r); out.append(r)
+    return out
+
+
+def departments_bundle(ev, used):
+    """One card per department (plus the Board's professionals and the outside bodies). Every part of data/government-web.json must land in a card;
+    the budget sum and the coverage counts are computed here from the web and research/area-coverage.csv."""
+    spec = json.load(open(path("data", "departments.json"), encoding="utf-8"))
+    nodes = json.load(open(path("data", "government-web.json"), encoding="utf-8"))["nodes"]
+    cov = {r["node_id"]: r["coverage"] for r in rows("area-coverage.csv")}
+    check(set(cov) == {n["id"] for n in nodes}, "departments: research/area-coverage.csv does not cover exactly the parts of the government web")
+    who = [dict(to=w["to"], k=w["k"], t=w["t"], refs=resolve_refs(ev, used, w["refs"], "who decides " + w["to"])) for w in spec["who"]]
+    for w in spec["who"]:
+        check(not BANNED.search(w["k"] + " " + w["t"]), f"who decides {w['to']} uses a banned word")
+    cards, placed = [], set()
+    for c in spec["cards"]:
+        mine = [n for n in nodes if n["portfolio"] == c["portfolio"]]
+        placed |= {n["id"] for n in mine}
+        parts = [n for n in mine if n["kind"] not in ("commissioner", "department", "governing_body", "electorate")]
+        amount = sum((n.get("budget") or {}).get("amount", 0) for n in mine)
+        dept = next((n for n in mine if n["kind"] == "department"), None)
+        if dept and dept.get("wedge_budget"):
+            check(abs(amount - dept["wedge_budget"]["amount"]) < 1, f"departments {c['id']}: budget lines add to {amount}, the web says {dept['wedge_budget']['amount']}")
+        tally = collections.Counter(cov[n["id"]] for n in parts)
+        for k in ("plain", "not_shown", "ask", "settle", "title", "who"):
+            check(not BANNED.search(c[k]), f"departments {c['id']} {k} uses a banned word")
+        cards.append(dict(id=c["id"], title=c["title"], who=c["who"], plain=c["plain"], plain_refs=resolve_refs(ev, used, c["plain_refs"], "departments " + c["id"]),
+                          facts=checked_facts(ev, used, c["facts"], "departments " + c["id"]), not_shown=c["not_shown"], ask=c["ask"], settle=c["settle"],
+                          budget=round(amount), lines=sum(1 for n in mine if n.get("budget")), read=tally["deep"] + tally["partial"], total=len(parts),
+                          parts=sorted(({"name": n["name"], "budget": (n.get("budget") or {}).get("amount", 0), "inactive": n.get("status") == "assigned"} for n in parts),
+                                       key=lambda p: (-p["budget"], p["name"]))))
+    check(placed == {n["id"] for n in nodes}, "departments: some parts of the government web are in no card: " + ", ".join(sorted({n["id"] for n in nodes} - placed)))
+    for t in (spec["title"], spec["lede"], spec["who_title"], spec["money_note"]):
+        check(not BANNED.search(t), "departments text uses a banned word")
+    return dict(title=spec["title"], lede=spec["lede"], who_title=spec["who_title"], who=who, money_note=spec["money_note"], cards=cards, parts=len(nodes))
+
+
+# ---------------------------------------------------------------- what the Township posts
+def records_bundle(ev, used):
+    """The minutes grid comes from research/minutes-posting.csv and is checked against the AR facts that quote it."""
+    spec = json.load(open(path("data", "records.json"), encoding="utf-8"))
+    M = rows("minutes-posting.csv")
+    held = [r for r in M if r["status"] == "held"]
+    bodies = ["Board of Commissioners", "Planning Board", "Zoning Board of Adjustment", "Historic Preservation Committee", "Rent Leveling Board", "Shade Tree Committee"]
+    check({r["body"] for r in M} == set(bodies), "records: unexpected body in research/minutes-posting.csv")
+    years = sorted({r["meeting_date"][:4] for r in held})
+    grid = []
+    for b in bodies:
+        cells = []
+        for y in years:
+            hy = [r for r in held if r["body"] == b and r["meeting_date"][:4] == y]
+            cells.append(dict(year=y, held=len(hy), minutes=sum(r["minutes_posted"] == "yes" for r in hy)))
+        grid.append(dict(body=b, cells=cells))
+    boc = {c["year"]: c for c in grid[0]["cells"]}
+    check((boc["2024"]["minutes"], boc["2024"]["held"]) == (9, 25), "records: the 2024 Commissioners' cell does not match AR01")
+    old = [r for r in held if r["body"] == "Board of Commissioners" and r["meeting_date"] < "2026-08-27"]
+    check((sum(r["minutes_posted"] == "no" for r in old), len(old)) == (35, 141), "records: the Commissioners' totals do not match AR02")
+    pb = [r for r in held if r["body"] == "Planning Board"]
+    check((sum(r["minutes_posted"] == "yes" for r in pb), len(pb)) == (137, 138), "records: the Planning Board totals do not match AR03")
+    labels = spec["status_labels"]
+    out_rows = []
+    for r in spec["rows"]:
+        check(r["status"] in labels, f"records row {r['record']}: unknown status")
+        f = checked_facts(ev, used, [dict(grade=r["grade"], text=r["text"], refs=r["refs"])], "records " + r["record"])[0]
+        check(not BANNED.search(r["record"] + " " + r["where"]), f"records row {r['record']} uses a banned word")
+        out_rows.append(dict(record=r["record"], where=r["where"], status=r["status"], **f))
+    co = spec["callout"]
+    callout = dict(title=co["title"], **checked_facts(ev, used, [dict(grade=co["grade"], text=co["text"], refs=co["refs"])], "records callout")[0])
+    for t in (spec["title"], spec["lede"], spec["grid_title"], spec["grid_note"], co["title"], spec["rows_title"], spec["ask"]):
+        check(not BANNED.search(t), "records text uses a banned word")
+    return dict(title=spec["title"], lede=spec["lede"], grid_title=spec["grid_title"], grid_note=spec["grid_note"], grid_refs=resolve_refs(ev, used, spec["grid_refs"], "records grid"),
+                years=years, grid=grid, checked_on=M[0]["checked_on"], callout=callout, rows_title=spec["rows_title"], labels=labels, rows=out_rows,
+                ask=spec["ask"], ask_refs=resolve_refs(ev, used, spec["ask_refs"], "records ask"))
+
+
 # ---------------------------------------------------------------- plain-language layer
 def plain_bundle(ev, used, nums):
     spec = json.load(open(path("data", "plain.json"), encoding="utf-8"))
@@ -618,13 +713,16 @@ def main():
     household = household_bundle(used)
     family = family_bundle(ev, used)
     one_nutley = one_nutley_bundle(ev, used)
+    departments = departments_bundle(ev, used)
+    records = records_bundle(ev, used)
     nums = dict(assessed=usd(household["assessed"]), bill_total=usd(household["total"]), bill_muni=usd(household["muni_total"]),
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
     plain = plain_bundle(ev, used, nums)
     evidence.update({i: ev[i] for i in used})
-    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-25"), summary=tiles, plain=plain, household=household,
-                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, evidence=evidence, network=network_bundle())
+    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-26"), summary=tiles, plain=plain, household=household,
+                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records,
+                  evidence=evidence, network=network_bundle())
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     size = os.path.getsize(a.out)
@@ -643,6 +741,8 @@ def main():
                      ("same-surname leads / documented pairs", f"{family['others']['counts']['leads']} / {family['others']['counts']['documented']}"),
                      ("chart check: claims / hold / hold in part / do not hold / cannot be checked", " / ".join(str(family["chart"]["counts"][k]) for k in ("total", "holds", "part", "fails", "open"))),
                      ("One Nutley blocks / statements", f"{len(one_nutley['blocks'])} / {sum(len(b['facts']) for b in one_nutley['blocks'])}"),
+                     ("department cards / statements / offices listed in the cards (parts of the web placed)", f"{len(departments['cards'])} / {sum(len(c['facts']) for c in departments['cards'])} / {sum(c['total'] for c in departments['cards'])} ({departments['parts']} of {departments['parts']})"),
+                     ("records rows / minutes grid bodies x years", f"{len(records['rows'])} / {len(records['grid'])} x {len(records['years'])}"),
                      ("average-bill lines checked (parts add to total; 11 municipal lines add to the municipal tax)", "yes" if not problems else "see checks"),
                      ("glossary terms / action steps", f"{len(plain['glossary']['terms'])} / {len(plain['actions']['steps'])}")]:
             f.write(f"| {k} | {v} |\n")
