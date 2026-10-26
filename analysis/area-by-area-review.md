@@ -2,7 +2,7 @@
 
 Prepared October 26, 2026. This review looks at the whole project against every part of Nutley government: the 125 offices, boards, committees, appointed professionals and outside bodies in `data/government-web.json`. For each one it asks four questions. What do we hold? How strong is it? What is the biggest gap? What is the next step? It then ranks where research should expand and sets out how to make the material clear to residents.
 
-- **Data:** `research/area-coverage.csv` has one row for each of the 125 parts. `research/area-review-facts.csv` holds the new facts found for this review (AR01 to AR28); every quotation in it was matched word for word against the cached document. `research/minutes-posting.csv` lists 517 meetings and sessions of six bodies, with whether the agenda, minutes and recording are posted, checked on the Township's meeting portal on October 26, 2026.
+- **Data:** `research/area-coverage.csv` has one row for each of the 125 parts. `research/area-review-facts.csv` holds the new facts found for this review (AR01 to AR34); every quotation in it was matched word for word against the cached document. `research/minutes-posting.csv` lists 517 meetings and sessions of six bodies, with whether the agenda, minutes and recording are posted, checked on the Township's meeting portal on October 26, 2026.
 - **Grades:** A official record, B secondary source, C my count or reading, D a lead only.
 - **Nothing here is a finding of wrongdoing.** "Thin" and "none" describe what this project has read, not what the Township does.
 
