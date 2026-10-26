@@ -1,0 +1,126 @@
+node_id,area,department,budget_2026,coverage,holds,gap,next_step,access,priority
+VOTERS,Nutley voters,Board of Commissioners,,thin,"Campaign money is covered in depth (993 gifts, 1,130 expenses).","How Nutley's elections work, turnout, and the next election date are not set out.","A plain explainer from County Clerk results; the Board reorganized May 21, 2024 after the last election.",public now,3
+BOC,Board of Commissioners,Board of Commissioners,,deep,"2,360 actions, 27,836 payment lines, votes, abstentions and statements, 2021 to 2026.",Minutes are not posted for 35 of 141 meetings (AR02); 74 closed sessions with no release of their minutes found (AR15).,Ask the Clerk for the missing minutes and tally sheets; ask which closed-session minutes have been released.,records request,1
+KELLY,John V. Kelly III,Public Affairs & Health,,partial,"Votes, public statements, campaign money.",Financial Disclosure Statements not yet read.,Search the State's public FDS site (AR06).,public now,1
+EVANS,Thomas J. Evans,Revenue & Finance,,partial,"Votes, statements on the budget and the 777 notes, campaign money.",Financial Disclosure Statements not yet read.,Search the State's public FDS site (AR06).,public now,1
+PETRACCO,Alphonse Petracco,Public Safety,,partial,Votes and campaign money.,Financial Disclosure Statements not yet read.,Search the State's public FDS site (AR06).,public now,1
+SCARPELLI,Joseph P. Scarpelli,Public Works,,partial,"Votes, campaign money, and his son's two Township roles (family audit).",Financial Disclosure Statements not yet read.,Search the State's public FDS site (AR06).,public now,1
+TUCCI,Mauro G. Tucci,Parks & Public Property,,deep,His recusal statement against the recorded votes on 777 payments; a brother among the sellers (case-777-bloomfield.md).,Clerk's tally sheets; Financial Disclosure Statements not yet read.,OPRA B; State FDS site (AR06).,mixed,1
+DEPT_PAH,Department of Public Affairs & Health,Public Affairs & Health,"$19,450",thin,"2026 admin line $19,450.",,,public now,3
+DEPT_RF,Department of Revenue & Finance,Revenue & Finance,"$20,050",thin,"2026 admin line $20,050.",,,public now,3
+DEPT_PS,Department of Public Safety,Public Safety,"$19,450",thin,"2026 admin line $19,450.",,,public now,3
+DEPT_PW,Department of Public Works,Public Works,"$22,250",thin,"2026 admin line $22,250.",,,public now,3
+DEPT_PPP,Department of Parks & Public Property,Parks & Public Property,"$52,250",thin,"2026 admin line $52,250.",,,public now,3
+HEALTH,Health Department (Local Health Agency),Public Affairs & Health,"$897,425",thin,"2026 line $897,425; left a shared health-services agreement with Montclair in Dec 2023 (AR13).",What the change cost or saved and what services changed.,The old agreement and the Health Department's annual report.,mixed,2
+REGISTRAR,Registrar of Vital Statistics,Public Affairs & Health,,none,Listed only.,,Fee schedule (low priority).,public now,3
+HEALTH_RESERVE,Nutley Public Health Reserve Corps,Public Affairs & Health,"$2,000",none,"2026 line $2,000.",,,public now,3
+CONSUMER,Consumer Affairs Bureau,Public Affairs & Health,,none,Listed only.,,,public now,3
+ANIMAL,Animal regulation,Public Affairs & Health,"$68,000",none,"2026 line $68,000.",Who holds the animal-control contract and how it was awarded.,Contract in the catalog.,public now,3
+GARBAGE,Garbage and trash removal,Public Affairs & Health,"$2,543,144",thin,"Five-year contract to Oct 2029 at up to $8,219,500 (AR11); $8,239,975 paid to the hauler since 2021 (AR12).","Bids received, the prior contract's cost, cost per household.",Bid tabulation and specifications.,records request,1
+VETERANS_BUREAU,Military and Veterans Affairs Bureau,Public Affairs & Health,"$8,000",none,"2026 line $8,000.",,,public now,3
+NCIDC,Nutley Cultural Inclusion and Diversity Council,Public Affairs & Health,,none,Listed in the 2024 portfolio resolution.,,,public now,3
+CULTURAL_RECOGNITION,Cultural Recognition Committee,Public Affairs & Health,"$3,000",none,"2026 line $3,000.",,,public now,3
+CIVIC_PRIDE,Civic Pride Committee,Public Affairs & Health,,none,Listed only.,,,public now,3
+CARE_COMMITTEE,Care Committee,Public Affairs & Health,,none,Listed in 2024; no activity found since.,Whether it still exists.,Ask the Clerk.,ask,3
+VETERANS_COUNCIL,Nutley Veterans' Council,Public Affairs & Health,,none,Listed in 2024; no activity found since.,Whether it still exists.,Ask the Clerk.,ask,3
+WOMENS_INITIATIVE,Women's Initiative of Nutley,Public Affairs & Health,,none,Listed in 2024; no activity found since.,Whether it still exists.,Ask the Clerk.,ask,3
+WELLNESS,Mayor's Wellness Campaign,Public Affairs & Health,"$5,000",none,"2026 line $5,000.",,,public now,3
+MAYOR_PORTFOLIO,Mayor's portfolio (Res. 127-24),Public Affairs & Health,"$1,000",thin,Res. 127-24 assigns the Mayor's duties.,,,public now,3
+PLANNING_BOARD,Planning Board,Public Affairs & Health,"$44,800",partial,368 meeting files; minutes posted for 137 of 138 meetings (AR03); owners of 777 named in its minutes.,"Who applies, who represents them, and who recuses.","Land-use round: parse applicants, attorneys and block and lot; match to vendors and donors.",public now,1
+ZBA,Zoning Board of Adjustment,Public Affairs & Health,"$40,150",thin,563 meeting files; minutes posted for 6 of 12 meetings in 2024 (AR03).,"Variances granted, to whom, represented by whom.","Land-use round, as above.",public now,1
+RENT_BOARD,Rent Leveling Board,Public Affairs & Health,"$12,050",thin,45 meeting files; no minutes posted for 2021 to 2023 (AR03); rent-control chapter amended in 2023 (Ord. 3533).,Rent increases approved and for which buildings.,Board decisions and the 2023 ordinance.,mixed,2
+HPC,Historic Preservation Committee,Public Affairs & Health,"$5,000",thin,93 meeting files.,What it reviewed and approved.,Read its minutes (low priority).,public now,3
+LIBRARY_BOARD,Library Board of Trustees,Public Affairs & Health,"$2,033,161",thin,"Trustee roster; 2026 line $2,033,161; Township-paid HVAC, elevator and skylight work at the Library.",Trustee minutes and the Library budget are not on its trustees page (AR19).,Ask the Library for minutes and budgets.,records request,2
+CDBG,Community Development Block Grant Committee,Public Affairs & Health,,none,Listed only.,Which County block-grant projects Nutley receives.,Essex County CDBG awards.,public now,3
+SENIOR_HOUSING,Senior Citizen Housing Program,Public Affairs & Health,,none,Listed in 2024.,Who runs it.,Ask the Clerk.,ask,3
+TREE_LIGHTING,Holiday Tree Lighting Committee,Public Affairs & Health,,none,Listed only.,,,public now,3
+CELEBRATIONS,Brotherhood Committee – Civic Celebrations Committee,Public Affairs & Health,,none,Listed in 2024.,,,public now,3
+CITIZENS_ADVISORY,Citizens Advisory Group,Public Affairs & Health,,none,Listed in 2024; no activity found since.,Whether it still exists.,Ask the Clerk.,ask,3
+CLERK,Municipal Clerk's Office,Revenue & Finance,"$483,600",partial,The minutes check (AR01 to AR03); 67 license actions; OPRA handling.,Why minutes lag; the OPRA log.,Ask for the missing minutes; request the OPRA log.,records request,1
+HOUSING_LIAISON,Municipal Housing Liaison,Revenue & Finance,,none,Affordable-housing administration (an outside agent since 2021).,"Units, waiting lists, and the trust fund's spending.",Trust fund ledger and spending plan.,records request,2
+TREASURER,Treasurer's Office,Revenue & Finance,"$630,046",deep,"19 budgets, 17 audits, cap sheets, reserves and surplus read (budget-and-tax-history.md); finance staff turnover (area 7).",The CFO's worksheets behind the unexplained changes.,OPRA K.,records request,2
+ASSESSOR,Tax Assessor's Office,Revenue & Finance,"$251,000",thin,Revaluation moved to 2023 (AR14); 118 refund and appeal actions in the catalog.,How the revaluation and appeals shifted the tax load.,County abstract of ratables and tax appeal judgments.,public now,2
+COLLECTOR,Tax Collector's Office,Revenue & Finance,"$206,040",partial,Collection rate set against the reserve for unpaid taxes (budget doc).,,,public now,3
+WATER_BILLING,Water billing,Revenue & Finance,,thin,"Household effect of the sewer move (budget doc, F4).",How bills are calculated now.,Rate sheet and sample bills.,public now,2
+PURCHASING,Purchasing Department,Revenue & Finance,,deep,650 award actions and 228 Clerk's notices checked; bid limit and pay-to-play rules.,Bid tabulations: how many bidders and the prices.,Bid tabulations for the largest awards.,records request,2
+CONSTRUCTION,Construction Code and Zoning Office,Revenue & Finance,"$492,150",thin,"2026 line $492,150.","Permit fees, inspections, and who inspects whom.",Permit and fee reports; FDS of inspectors (OPRA M-3).,mixed,3
+CODE_ENFORCEMENT,Code Enforcement,Revenue & Finance,"$302,981",thin,"86 monthly reports posted (AR20), none read.","What is enforced, where, and how often.",Read the monthly reports.,public now,3
+REDEVELOPMENT_LINE,Economic redevelopment (budget line),Revenue & Finance,"$375,000",partial,"Deals and abatements adopted (area 2); 2026 line $375,000.","Terms of the abatements, fee waivers and developer payments.",PILOT agreements and area-in-need studies.,mixed,1
+ONE_NUTLEY,One Nutley Committee,Revenue & Finance,,deep,"one-nutley.md: formation, $1.75M of capital money, the building and rent, 33 sourced facts.","The agreement, the committee's roster and minutes.",OPRA L-10.,records request,2
+POLICE,Police Department,Public Safety,"$11,909,037",thin,"2026 line $11,909,037; alternate-route hires (OPRA M-1); off-duty detail contracts (AR09).",Complaint and discipline reports are posted (AR07) but unread; overtime and detail pay unknown.,Read the 2015 to 2025 reports; request overtime and detail totals.,mixed,1
+SLEO,Special Law Enforcement Officers and school traffic guards,Public Safety,,partial,Crossing guards and the school district's share (board-of-education.md).,The 2024 and 2026 gaps in the district's payments.,OPRA L-6.,records request,2
+POLICE_YOUTH,Police Youth Organization and Junior Police,Public Safety,,none,Listed in 2024.,,,public now,3
+FIRE,Fire Department,Public Safety,"$7,115,176",none,"2026 line $7,115,176; off-duty work contract (AR10).","Staffing, overtime, union contract.",Budget detail and contract.,records request,2
+FIRE_PREVENTION,Uniform Fire Safety (fire prevention),Public Safety,"$62,000",none,"2026 line $62,000.",Inspection counts and fees.,Annual report.,records request,3
+HAZMAT,Hazardous materials response,Public Safety,"$201,093",none,"2026 line $201,093.",Who it serves and who pays.,Any county or regional agreement.,records request,3
+COURT,Municipal Court,Public Safety,"$513,100",none,"2026 line $513,100; judge appointed by Res. 61-22.","Fines collected, caseload; whether the judge is affiliated with a law firm of the same name that held Township contracts in 2021 (a name match only).",Court statistics; the firm's attorney list or the judge's disclosure.,public now,2
+OEM,Office of Emergency Management,Public Safety,"$255,362",none,"2026 line $255,362.",,Emergency plan summary.,public now,3
+EMERGENCY_COUNCILS,"Emergency Management Council, Local Emergency Planning Council and Environmental Commission",Public Safety,,none,Listed only.,,,public now,3
+CERT,Community Emergency Response Team (CERT),Public Safety,,none,Listed only.,,,public now,3
+EMS,Emergency Medical Services,Public Safety,"$438,376",none,"2026 line $438,376.",How paid EMS and the volunteer squad divide calls and money.,Budget detail and any agreement with the squad.,records request,2
+ALLIANCE,Nutley Municipal Alliance,Public Safety,,none,Listed only.,,,public now,3
+WEIGHTS,Weights and Measures,Public Safety,,none,Listed only.,,,public now,3
+MENTORING,Community Health Mentoring Program,Public Safety,,none,Listed in 2024.,,,public now,3
+DPW_OPS,"Road, Sewer and Water Department",Public Works,,thin,Its Assistant Director shares a name with the school board president (ON28).,Whether they are one person.,School Ethics Act disclosure (OPRA L-9).,records request,2
+ROADS,"Roads, snow removal and traffic maintenance",Public Works,"$1,161,000",thin,"2026 line $1,161,000; paving awards in the award tables.","Which streets, at what cost per mile.",Paving program list.,public now,3
+WATER_SEWER,Water & Sewer Utility,Public Works,"$11,780,271",partial,"2026 utility $11,780,271; sewer charges moved off the tax bill; $17,499,957 paid to the regional sewerage commission and $4,377,968 to the water commission since 2021; rate ordinances tabled Apr 7, 2026.",The rate study; no Board action titled for lead service lines was found.,"Rate study, utility budget, lead service line inventory (OPRA M-7).",mixed,1
+RECYCLING,Recycling and leaf collection,Public Works,"$1,121,500",thin,"2026 line $1,121,500; the same hauler holds the recycling contract.",,,public now,3
+PARKING,Municipal parking lots and meters,Public Works,"$344,500",thin,"2026 line $344,500; 74 parking ordinances.",Meter revenue and enforcement.,Revenue line in the budget.,public now,3
+STREET_LIGHTING,Street lighting,Public Works,"$389,000",none,"2026 line $389,000.",,,public now,3
+ENGINEERING,Engineering Department,Public Works,"$294,500",partial,Run by the consulting engineer (see Pennoni).,As for Pennoni.,,records request,2
+GREENUTLEY,Greenutley (Go Green Committee),Public Works,,none,Listed only.,,,public now,3
+ENV_CONSERVATION,Nutley Environmental Conservation Committee,Public Works,,none,Listed in 2024.,,,public now,3
+RECREATION,Recreation Department,Parks & Public Property,"$418,700",thin,"2026 line $418,700; part of 350 parks and recreation actions.","Program fees, field permits, who gets field time.",Fee schedule and field-use permits.,mixed,3
+PARKS,Parks and playgrounds,Parks & Public Property,"$1,221,629",thin,"2026 line $1,221,629.",Capital work on fields and parks.,Capital ordinances in the catalog.,public now,3
+BUILDINGS,Public buildings and grounds,Parks & Public Property,"$533,000",thin,"2026 line $533,000; the emergency roof award (family audit, OPRA M-4).",The emergency file.,OPRA M-4.,records request,3
+SHADE_TREE_DIV,Shade Tree Division,Parks & Public Property,"$395,000",partial,The Township forester is also a vendor (area 4); 54 monthly reports posted.,,,public now,3
+SHADE_TREE_COMMITTEE,Shade Tree Advisory Committee,Parks & Public Property,,thin,"All terms on the roster expired May 1, 2023; 5 meeting files.",Who sits on it now.,Ask the Clerk.,ask,3
+IT,Office of Information Technology,Parks & Public Property,"$407,360",partial,"2026 line $407,360; a commissioner's son's IT job (family audit).",How the job was filled.,Hiring records (OPRA I).,records request,2
+SENIORS,Senior citizen services and transportation,Parks & Public Property,"$182,267",none,"2026 line $182,267.",Services and riders.,Annual report.,public now,3
+ADULT_DAY,Adult day care,Parks & Public Property,,none,Listed in 2024.,,,public now,3
+INSURANCE,Insurance and employee benefits,Parks & Public Property,"$15,095,904",partial,"2026 line $15,095,904; $8,738,314 paid to the joint insurance fund since 2021; Medicare refunds (area 6).","Who is covered, the broker or consultant, claims and settlements.",Benefit enrollment counts and JIF claim reports.,records request,2
+HR,Human Resources,Parks & Public Property,,none,Listed in 2024; nepotism policy requested (OPRA I).,Hiring rules and how they are applied.,Personnel policies.,records request,2
+MEMORIAL_PARKWAY,Nutley Memorial Parkway Committee,Parks & Public Property,,none,Listed in 2024.,,,public now,3
+TWP_ATTORNEY,Township Attorney,Board of Commissioners,"$402,000",partial,"Appointment, contracts and payments; 2026 line $402,000.","Engagement terms, hours billed, and the firm's other public clients.",Engagement letter and invoices (OPRA M-6).,records request,2
+PROSECUTOR,Municipal Prosecutor,Board of Commissioners,"$60,300",thin,"Appointment and 2026 line $60,300.",Caseload and how the post is filled.,Court statistics and the appointment resolution.,public now,3
+PUBLIC_DEFENDER,Public Defender,Board of Commissioners,"$20,200",thin,"2026 line $20,200; assigned to the Mayor by Res. 127-24 but budgeted under Public Safety.",Why the two documents differ.,Ask the Clerk or CFO.,ask,3
+AUDITOR,Nisivoccia LLP (auditor),Board of Commissioners,"$99,000",partial,"17 audits (2009 to 2025) read; $1,041,270 paid since 2021.",Corrective action plans and how audit comments were fixed.,Corrective action plans filed with the State.,records request,2
+BOND_COUNSEL,Hawkins Delafield & Wood LLP (bond counsel),Board of Commissioners,,thin,"$93,331 paid since 2021.",Which bond and note sales it handled and at what cost.,Bond ordinances and closing documents.,mixed,3
+PENNONI,Pennoni Associates (engineering),Board of Commissioners,,partial,"Municipal Engineer and a paid vendor (area 4); $1,156,512 paid since 2021.","How engineering work is assigned and billed, and what developers pay through escrow.",Engineering task orders and escrow ledgers.,records request,2
+INGLESINO,"Inglesino Taylor, LLC (special development counsel)",Board of Commissioners,,partial,"Special development and affordable-housing counsel; $1,754,574 paid since 2021.",Which bills are paid by the Township and which by developers' escrow.,Invoices and escrow ledgers by project.,records request,2
+FAR_PLANNING,"FAR Planning, LLC (redevelopment planner)",Board of Commissioners,,thin,"Redevelopment planner; $72,201 paid.",The redevelopment studies it wrote.,Read the area-in-need studies (with the land-use round).,public now,3
+OTOOLE,"O'Toole Scrivo, LLC (ON3 and land-use counsel)",Board of Commissioners,,thin,"On3 and land-use counsel; $261,804 paid.",Scope of the On3 work and who pays.,Engagement and invoices.,records request,2
+RICCI,Ricci Planning (planner),Board of Commissioners,,thin,"Planner and affordable-housing consultant ($5,000 contracts).",Its housing plan work for the next round.,Read the housing plan when found.,public now,3
+MILLENNIUM,"Millennium Strategies, LLC (grants)",Board of Commissioners,,thin,"Grant consultant; $308,238 paid; 225 grant actions in the catalog.",Grants won against fees paid.,Match grant awards in the catalog to the consultant's years.,public now,2
+BANKER_GROUP,"The Banker Group, LLC (financial impact)",Board of Commissioners,,thin,"Financial-impact consultant; $134,635 paid.",Which deals it analyzed.,Its reports for PILOT deals.,records request,3
+NW_FINANCIAL,"NW Financial Group, LLC (financial consultant)",Board of Commissioners,,thin,"$9,250 paid.",Scope of work.,Engagement letter.,records request,3
+APPRAISER,"Appraisal Systems, Inc. (appraiser)",Board of Commissioners,,thin,"Ran the town-wide revaluation (2023 tax year); $428,828 paid.",How the revaluation moved shares between homes and businesses.,County abstract of ratables before and after 2023.,public now,2
+HOPLITE,Hoplite Communications (5G consultant),Board of Commissioners,,thin,"5G consultant; $11,310 paid.",What wireless sites were approved and what the Township earns.,Wireless leases and franchise items.,records request,3
+KMC,"King, Moench & Collins LLP (environmental counsel)",Board of Commissioners,,thin,"Environmental counsel; $3,536 paid.",Which matters.,Engagement letter.,records request,3
+GACCIONE,"Gaccione & Pomaco, P.C. (litigation counsel)",Board of Commissioners,,thin,"Litigation counsel; $24,710 paid.",Which cases.,Engagement and case list.,records request,3
+LABOR_COUNSEL,"Antonelli, Kantor & Rivera (labor counsel)",Board of Commissioners,,thin,"Labor counsel; $276,805 paid.",The union contracts it negotiated.,"Current police, fire and civilian contracts.",records request,2
+GRECO,"Thomas Greco Publishing, Inc. (public relations)",Board of Commissioners,,partial,"A no-bid “government relations” retainer: $359,000 paid since 2022 (card G3).",Who owns the firm (registry blocked) and what it delivers.,Business entity disclosure and deliverables (OPRA M-3).,records request,2
+HENDRICKS,Hendricks Appraisal Company (tax appeals),Board of Commissioners,,thin,"Tax-appeal appraiser; $99,400 paid.",How many appeals and with what result.,Tax appeal list and judgments.,mixed,3
+PRIMEPOINT,"Primepoint, LLC (payroll and benefits compliance)",Board of Commissioners,,thin,"Payroll and benefits compliance; $41,370 paid.",Scope.,Engagement letter.,records request,3
+GTBM,"GTBM, Inc. (court e-ticket program)",Board of Commissioners,,none,Named for the court e-ticket program; no payment found under its name.,How it is paid.,Ask the Court Administrator.,ask,3
+BOWMAN,Bowman Consulting Group (survey),Board of Commissioners,,thin,"Survey work; $7,850 paid.",Scope.,Engagement letter.,records request,3
+FRANZONE,"Franzone Consulting, LLC (construction closeout)",Board of Commissioners,,thin,"Construction closeout; $2,975 paid.",Which project.,Engagement letter.,records request,3
+DASSA,Dassa-Haines Architectural Group (architect),Board of Commissioners,,thin,"Architect; $78,090 paid, including the Health Department renovation (Res. 119-26).",Which buildings.,Contracts in the catalog.,public now,3
+VIRIDIAN,Viridian Environmental Consultants,Board of Commissioners,,thin,"Environmental consultant; $136,041 paid.",Which sites.,Contracts in the catalog.,public now,3
+BOE,Nutley Board of Education,Outside bodies,,deep,board-of-education.md and one-nutley.md; 39 and 33 sourced facts.,"Board minutes, the forensic report, the monitor's reports.",OPRA L.,records request,2
+NJDOE,NJ Department of Education (State Monitor),Outside bodies,,partial,The State Monitor's appointment.,The monitor's reports.,OPRA L.,records request,2
+ESSEX,Essex County,Outside bodies,,thin,The county share of the bill (14.7%).,Out of scope except to explain who decides it.,,public now,3
+PVSC,Passaic Valley Sewerage Commission,Outside bodies,,partial,"$17,499,957 paid since 2021; the sewer charge.",How the commission's charge to Nutley is set.,PVSC billing to Nutley.,public now,2
+JIF,Suburban Metro Joint Insurance Fund,Outside bodies,,partial,"$8,738,314 paid since 2021.","Claims, settlements and safety record.",JIF reports.,records request,2
+MEL,Municipal Excess Liability Joint Insurance Fund,Outside bodies,,none,Listed only.,,,public now,3
+DCA,"NJ Department of Community Affairs, Division of Local Government Services",Outside bodies,,partial,Cap and budget rules; Local Finance Notices; the public FDS search (AR06).,,,public now,3
+NJDOT,NJ Department of Transportation,Outside bodies,,thin,Road grants in the catalog.,,,public now,3
+NJDEP,NJ Department of Environmental Protection,Outside bodies,,thin,Listed; permits and water rules.,Lead service line inventory.,DEP filings.,public now,2
+NJ_AG,NJ Attorney General's Office (Law & Public Safety),Outside bodies,,thin,Sets police reporting rules.,Use-of-force and discipline data by agency.,The Attorney General's public data.,public now,2
+NJDWSC,North Jersey District Water Supply Commission,Outside bodies,,thin,"$598,253 paid since 2021.",,,public now,3
+PVWC,Passaic Valley Water Commission,Outside bodies,,thin,"$4,377,968 paid since 2021.",,,public now,3
+ECUA,Essex County Utilities Authority,Outside bodies,,thin,"$1,507,747 paid since 2021 (disposal).",,,public now,3
+NJ_PENSIONS,NJ Division of Pensions and Benefits,Outside bodies,,thin,Pension bills are a pass-through and a cap exclusion.,,,public now,3
+MENTAL_HEALTH,"Community Mental Health Services of Belleville, Bloomfield & Nutley",Outside bodies,,none,Listed only.,,,public now,3
+FAMILY_SERVICE,Nutley Family Service Bureau,Outside bodies,,thin,"$277,557 paid since 2021.",What the payments fund.,Agreement.,records request,3
+RESCUE_SQUAD,Nutley Volunteer Emergency & Rescue Squad,Outside bodies,,none,Listed only; no payment found under its name.,How it is funded and how it works with paid EMS.,Budget detail.,records request,2

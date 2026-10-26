@@ -2,6 +2,8 @@
 
 Prepared October 24, 2026. This is the stock-take the project asked for after the family-ties review: look at everything as a whole, find where the evidence is thin against where the money and power are, and choose the next area. Counts are from the files in this repository; "cited" means a document's URL appears anywhere in the research tables, which is a loose test of whether it has been used.
 
+> **October 26 update.** `area-by-area-review.md` repeats this stock-take for every one of the 125 parts of Nutley government, adds a check of which meetings have posted minutes (35 of 141 Commissioners' meetings since 2021 have none), and ranks the next research areas and the ways to make the material clear to residents. Where the two differ, the newer review is current.
+
 ## 1. What the project holds
 
 | Layer | What is in the repository | Size |

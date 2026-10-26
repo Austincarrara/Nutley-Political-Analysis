@@ -1,0 +1,514 @@
+body,meeting_date,event_id,title,status,agenda_posted,minutes_posted,recording_posted,event_url,checked_on
+Board of Commissioners,2021-01-05,53992,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/53992/,2026-10-26
+Board of Commissioners,2021-01-19,54110,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54110/,2026-10-26
+Board of Commissioners,2021-02-02,54111,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54111/,2026-10-26
+Board of Commissioners,2021-02-16,54112,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54112/,2026-10-26
+Board of Commissioners,2021-03-02,54113,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54113/,2026-10-26
+Board of Commissioners,2021-03-10,58526,Board of Commissioners Budget Workshop Meeting,held,yes,no,yes,https://www.nutleynj.org/events/58526/,2026-10-26
+Board of Commissioners,2021-03-16,54114,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54114/,2026-10-26
+Board of Commissioners,2021-04-06,54115,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54115/,2026-10-26
+Board of Commissioners,2021-04-20,54116,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54116/,2026-10-26
+Board of Commissioners,2021-05-04,54117,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54117/,2026-10-26
+Board of Commissioners,2021-05-18,54118,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54118/,2026-10-26
+Board of Commissioners,2021-06-01,54119,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54119/,2026-10-26
+Board of Commissioners,2021-06-15,54120,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54120/,2026-10-26
+Board of Commissioners,2021-07-06,54121,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54121/,2026-10-26
+Board of Commissioners,2021-07-20,54122,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54122/,2026-10-26
+Board of Commissioners,2021-08-03,54123,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54123/,2026-10-26
+Board of Commissioners,2021-08-17,54124,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54124/,2026-10-26
+Board of Commissioners,2021-09-07,54125,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54125/,2026-10-26
+Board of Commissioners,2021-09-21,54126,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54126/,2026-10-26
+Board of Commissioners,2021-10-05,54127,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54127/,2026-10-26
+Board of Commissioners,2021-10-19,54128,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54128/,2026-10-26
+Board of Commissioners,2021-11-04,54129,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54129/,2026-10-26
+Board of Commissioners,2021-11-30,54130,Board of Commissioners Meeting (Re-Scheduled from 11/16),held,yes,yes,yes,https://www.nutleynj.org/events/54130/,2026-10-26
+Board of Commissioners,2021-12-07,54131,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54131/,2026-10-26
+Board of Commissioners,2021-12-21,54132,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54132/,2026-10-26
+Board of Commissioners,2021-12-30,54399,Board of Commissioners Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/54399/,2026-10-26
+Board of Commissioners,2022-01-04,65196,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/65196/,2026-10-26
+Board of Commissioners,2022-01-18,65804,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/65804/,2026-10-26
+Board of Commissioners,2022-02-01,66381,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/66381/,2026-10-26
+Board of Commissioners,2022-02-15,66382,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/66382/,2026-10-26
+Board of Commissioners,2022-03-01,67491,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/67491/,2026-10-26
+Board of Commissioners,2022-03-15,67492,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/67492/,2026-10-26
+Board of Commissioners,2022-03-23,68237,Board of Commissioners Budget Workshop Meeting,held,yes,no,yes,https://www.nutleynj.org/events/68237/,2026-10-26
+Board of Commissioners,2022-04-05,68238,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68238/,2026-10-26
+Board of Commissioners,2022-04-19,68239,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68239/,2026-10-26
+Board of Commissioners,2022-05-03,68240,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68240/,2026-10-26
+Board of Commissioners,2022-05-17,68241,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68241/,2026-10-26
+Board of Commissioners,2022-06-07,68242,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68242/,2026-10-26
+Board of Commissioners,2022-06-21,68243,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68243/,2026-10-26
+Board of Commissioners,2022-07-05,68244,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68244/,2026-10-26
+Board of Commissioners,2022-07-19,68245,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/68245/,2026-10-26
+Board of Commissioners,2022-08-02,68246,Board of Commissioners Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68246/,2026-10-26
+Board of Commissioners,2022-08-16,68247,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68247/,2026-10-26
+Board of Commissioners,2022-09-06,68248,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68248/,2026-10-26
+Board of Commissioners,2022-09-20,68249,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68249/,2026-10-26
+Board of Commissioners,2022-10-04,68250,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68250/,2026-10-26
+Board of Commissioners,2022-10-18,68251,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68251/,2026-10-26
+Board of Commissioners,2022-11-01,68252,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68252/,2026-10-26
+Board of Commissioners,2022-11-14,68253,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68253/,2026-10-26
+Board of Commissioners,2022-12-06,68254,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/68254/,2026-10-26
+Board of Commissioners,2022-12-20,68255,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/68255/,2026-10-26
+Board of Commissioners,2022-12-30,68256,Board of Commissioners Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/68256/,2026-10-26
+Board of Commissioners,2023-01-03,74172,Board of Commissioners Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74172/,2026-10-26
+Board of Commissioners,2023-01-17,74173,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74173/,2026-10-26
+Board of Commissioners,2023-02-07,74174,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74174/,2026-10-26
+Board of Commissioners,2023-02-21,74175,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/74175/,2026-10-26
+Board of Commissioners,2023-03-07,74176,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74176/,2026-10-26
+Board of Commissioners,2023-03-21,74177,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74177/,2026-10-26
+Board of Commissioners,2023-04-04,74178,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74178/,2026-10-26
+Board of Commissioners,2023-04-18,74179,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74179/,2026-10-26
+Board of Commissioners,2023-05-02,74180,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74180/,2026-10-26
+Board of Commissioners,2023-05-16,74181,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74181/,2026-10-26
+Board of Commissioners,2023-06-08,74182,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74182/,2026-10-26
+Board of Commissioners,2023-06-20,74183,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74183/,2026-10-26
+Board of Commissioners,2023-07-06,74184,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74184/,2026-10-26
+Board of Commissioners,2023-07-18,74185,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74185/,2026-10-26
+Board of Commissioners,2023-08-01,74186,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74186/,2026-10-26
+Board of Commissioners,2023-08-15,74187,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74187/,2026-10-26
+Board of Commissioners,2023-09-05,74188,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74188/,2026-10-26
+Board of Commissioners,2023-09-19,74189,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74189/,2026-10-26
+Board of Commissioners,2023-10-03,74190,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74190/,2026-10-26
+Board of Commissioners,2023-10-17,74191,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74191/,2026-10-26
+Board of Commissioners,2023-11-09,74192,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74192/,2026-10-26
+Board of Commissioners,2023-11-21,74193,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74193/,2026-10-26
+Board of Commissioners,2023-12-05,74194,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74194/,2026-10-26
+Board of Commissioners,2023-12-19,74195,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/74195/,2026-10-26
+Board of Commissioners,2023-12-29,74196,Board of Commissioners Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/74196/,2026-10-26
+Board of Commissioners,2024-01-02,82346,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/82346/,2026-10-26
+Board of Commissioners,2024-01-16,83353,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/83353/,2026-10-26
+Board of Commissioners,2024-02-06,83875,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/83875/,2026-10-26
+Board of Commissioners,2024-02-20,83885,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/83885/,2026-10-26
+Board of Commissioners,2024-03-05,83886,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/83886/,2026-10-26
+Board of Commissioners,2024-03-19,83887,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/83887/,2026-10-26
+Board of Commissioners,2024-04-02,83888,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83888/,2026-10-26
+Board of Commissioners,2024-04-16,83889,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83889/,2026-10-26
+Board of Commissioners,2024-05-07,83890,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83890/,2026-10-26
+Board of Commissioners,2024-05-21,83891,Board of Commissioners Reorganization Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/83891/,2026-10-26
+Board of Commissioners,2024-05-21,86173,Board of Commissioners Meeting,held,yes,no,no,https://www.nutleynj.org/events/86173/,2026-10-26
+Board of Commissioners,2024-06-06,83892,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83892/,2026-10-26
+Board of Commissioners,2024-06-18,83893,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83893/,2026-10-26
+Board of Commissioners,2024-07-02,83894,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83894/,2026-10-26
+Board of Commissioners,2024-07-16,83895,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83895/,2026-10-26
+Board of Commissioners,2024-08-06,83896,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83896/,2026-10-26
+Board of Commissioners,2024-08-20,83897,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83897/,2026-10-26
+Board of Commissioners,2024-09-03,83898,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83898/,2026-10-26
+Board of Commissioners,2024-09-17,83899,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83899/,2026-10-26
+Board of Commissioners,2024-10-01,83900,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/83900/,2026-10-26
+Board of Commissioners,2024-10-15,83901,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/83901/,2026-10-26
+Board of Commissioners,2024-11-07,83902,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83902/,2026-10-26
+Board of Commissioners,2024-11-21,83903,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83903/,2026-10-26
+Board of Commissioners,2024-12-03,83904,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83904/,2026-10-26
+Board of Commissioners,2024-12-17,83905,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/83905/,2026-10-26
+Board of Commissioners,2024-12-31,89059,Board of Commissioners Meeting ** Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/89059/,2026-10-26
+Board of Commissioners,2025-01-07,90018,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90018/,2026-10-26
+Board of Commissioners,2025-01-21,90019,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90019/,2026-10-26
+Board of Commissioners,2025-02-04,90020,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90020/,2026-10-26
+Board of Commissioners,2025-02-18,90021,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90021/,2026-10-26
+Board of Commissioners,2025-03-04,90022,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90022/,2026-10-26
+Board of Commissioners,2025-03-18,90023,Board of Commissioners Meeting,held,yes,no,no,https://www.nutleynj.org/events/90023/,2026-10-26
+Board of Commissioners,2025-04-01,90024,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90024/,2026-10-26
+Board of Commissioners,2025-04-15,90025,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90025/,2026-10-26
+Board of Commissioners,2025-05-06,90026,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90026/,2026-10-26
+Board of Commissioners,2025-05-20,90027,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90027/,2026-10-26
+Board of Commissioners,2025-06-03,90028,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90028/,2026-10-26
+Board of Commissioners,2025-06-17,90029,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90029/,2026-10-26
+Board of Commissioners,2025-07-01,90030,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90030/,2026-10-26
+Board of Commissioners,2025-07-15,90031,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90031/,2026-10-26
+Board of Commissioners,2025-08-05,90032,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90032/,2026-10-26
+Board of Commissioners,2025-08-19,90033,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/90033/,2026-10-26
+Board of Commissioners,2025-09-02,90034,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/90034/,2026-10-26
+Board of Commissioners,2025-09-16,90035,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90035/,2026-10-26
+Board of Commissioners,2025-10-07,90036,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90036/,2026-10-26
+Board of Commissioners,2025-10-21,90037,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90037/,2026-10-26
+Board of Commissioners,2025-11-05,90038,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90038/,2026-10-26
+Board of Commissioners,2025-11-17,90039,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90039/,2026-10-26
+Board of Commissioners,2025-12-02,90040,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90040/,2026-10-26
+Board of Commissioners,2025-12-16,90041,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/90041/,2026-10-26
+Board of Commissioners,2025-12-31,96611,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/96611/,2026-10-26
+Board of Commissioners,2026-01-06,96705,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/96705/,2026-10-26
+Board of Commissioners,2026-01-20,96706,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/96706/,2026-10-26
+Board of Commissioners,2026-02-03,97733,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/97733/,2026-10-26
+Board of Commissioners,2026-02-17,97734,Board of Commissioners Meeting ** CANCELLED **,cancelled,no,no,no,https://www.nutleynj.org/events/97734/,2026-10-26
+Board of Commissioners,2026-02-18,97736,"Joint Meeting of the Planning Board, Zoning Board of Adjustment, Board of Education and Board of Commissioners",held,yes,yes,yes,https://www.nutleynj.org/events/97736/,2026-10-26
+Board of Commissioners,2026-03-03,98478,Board of Commissioners Meeting and Continued Meeting of March 5,held,yes,no,yes,https://www.nutleynj.org/events/98478/,2026-10-26
+Board of Commissioners,2026-03-10,98837,Board of Commissioners Budget Workshop Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98837/,2026-10-26
+Board of Commissioners,2026-03-17,98479,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98479/,2026-10-26
+Board of Commissioners,2026-04-07,98480,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98480/,2026-10-26
+Board of Commissioners,2026-04-21,98481,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98481/,2026-10-26
+Board of Commissioners,2026-05-05,98482,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98482/,2026-10-26
+Board of Commissioners,2026-05-19,98483,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98483/,2026-10-26
+Board of Commissioners,2026-06-04,98484,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98484/,2026-10-26
+Board of Commissioners,2026-06-16,98485,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98485/,2026-10-26
+Board of Commissioners,2026-07-07,98486,Board of Commissioners Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98486/,2026-10-26
+Board of Commissioners,2026-07-21,98487,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98487/,2026-10-26
+Board of Commissioners,2026-08-04,98488,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98488/,2026-10-26
+Board of Commissioners,2026-08-18,98489,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98489/,2026-10-26
+Board of Commissioners,2026-09-01,98490,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98490/,2026-10-26
+Board of Commissioners,2026-09-15,98491,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98491/,2026-10-26
+Board of Commissioners,2026-10-06,98492,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98492/,2026-10-26
+Board of Commissioners,2026-10-20,98493,Board of Commissioners Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98493/,2026-10-26
+Historic Preservation Committee,2021-01-21,55236,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/55236/,2026-10-26
+Historic Preservation Committee,2021-02-18,55237,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/55237/,2026-10-26
+Historic Preservation Committee,2021-03-18,55238,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/55238/,2026-10-26
+Historic Preservation Committee,2021-04-15,55239,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/55239/,2026-10-26
+Historic Preservation Committee,2021-05-20,55240,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/55240/,2026-10-26
+Historic Preservation Committee,2021-06-17,55241,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/55241/,2026-10-26
+Historic Preservation Committee,2021-07-15,55242,Historic Preservation Committee Meeting,held,yes,no,no,https://www.nutleynj.org/events/55242/,2026-10-26
+Historic Preservation Committee,2021-09-16,55244,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/55244/,2026-10-26
+Historic Preservation Committee,2021-10-21,55245,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/55245/,2026-10-26
+Historic Preservation Committee,2021-11-18,55246,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/55246/,2026-10-26
+Historic Preservation Committee,2021-12-16,55247,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/55247/,2026-10-26
+Historic Preservation Committee,2022-01-20,65806,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/65806/,2026-10-26
+Historic Preservation Committee,2022-02-17,66384,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/66384/,2026-10-26
+Historic Preservation Committee,2022-03-17,67965,Historic Preservation Committee Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/67965/,2026-10-26
+Historic Preservation Committee,2022-04-21,68313,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68313/,2026-10-26
+Historic Preservation Committee,2022-05-19,68314,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68314/,2026-10-26
+Historic Preservation Committee,2022-06-16,68315,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68315/,2026-10-26
+Historic Preservation Committee,2022-07-21,68316,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68316/,2026-10-26
+Historic Preservation Committee,2022-08-18,68317,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/68317/,2026-10-26
+Historic Preservation Committee,2022-09-15,68318,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/68318/,2026-10-26
+Historic Preservation Committee,2022-10-20,68319,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/68319/,2026-10-26
+Historic Preservation Committee,2022-12-15,68321,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/68321/,2026-10-26
+Historic Preservation Committee,2023-01-19,74246,Historic Preservation Committee Meeting ** CANCELLED **,cancelled,no,no,no,https://www.nutleynj.org/events/74246/,2026-10-26
+Historic Preservation Committee,2023-02-16,74247,Historic Preservation Committee Meeting ** CANCELLED **,cancelled,no,no,no,https://www.nutleynj.org/events/74247/,2026-10-26
+Historic Preservation Committee,2023-03-16,74248,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/74248/,2026-10-26
+Historic Preservation Committee,2023-04-20,74249,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74249/,2026-10-26
+Historic Preservation Committee,2023-05-18,74250,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74250/,2026-10-26
+Historic Preservation Committee,2023-06-15,74251,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74251/,2026-10-26
+Historic Preservation Committee,2023-07-20,74252,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/74252/,2026-10-26
+Historic Preservation Committee,2023-08-17,74253,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74253/,2026-10-26
+Historic Preservation Committee,2023-10-19,74255,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/74255/,2026-10-26
+Historic Preservation Committee,2023-11-16,74256,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/74256/,2026-10-26
+Historic Preservation Committee,2023-12-21,74257,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/74257/,2026-10-26
+Historic Preservation Committee,2024-01-18,83355,Cancelled - Historic Preservation Committee Meeting,cancelled,no,no,no,https://www.nutleynj.org/events/83355/,2026-10-26
+Historic Preservation Committee,2024-02-15,83937,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/83937/,2026-10-26
+Historic Preservation Committee,2024-03-21,83938,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/83938/,2026-10-26
+Historic Preservation Committee,2024-04-18,83939,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/83939/,2026-10-26
+Historic Preservation Committee,2024-05-16,83940,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/83940/,2026-10-26
+Historic Preservation Committee,2024-06-20,83941,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/83941/,2026-10-26
+Historic Preservation Committee,2024-07-18,83942,Historic Preservation Committee Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/83942/,2026-10-26
+Historic Preservation Committee,2024-08-15,83943,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/83943/,2026-10-26
+Historic Preservation Committee,2024-09-19,83944,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/83944/,2026-10-26
+Historic Preservation Committee,2024-10-17,83945,Historic Preservation Committee Meeting ** CANCELLED **,cancelled,no,no,no,https://www.nutleynj.org/events/83945/,2026-10-26
+Historic Preservation Committee,2024-11-21,83946,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/83946/,2026-10-26
+Historic Preservation Committee,2024-12-19,83947,Historic Preservation Committee Meeting ** CANCELLED **,cancelled,no,no,no,https://www.nutleynj.org/events/83947/,2026-10-26
+Historic Preservation Committee,2025-01-16,90077,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90077/,2026-10-26
+Historic Preservation Committee,2025-02-20,90078,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90078/,2026-10-26
+Historic Preservation Committee,2025-03-20,90079,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90079/,2026-10-26
+Historic Preservation Committee,2025-04-17,90080,Historic Preservation Committee Meeting,held,yes,no,no,https://www.nutleynj.org/events/90080/,2026-10-26
+Historic Preservation Committee,2025-05-15,90081,Historic Preservation Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/90081/,2026-10-26
+Historic Preservation Committee,2025-06-19,90082,Historic Preservation Committee Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/90082/,2026-10-26
+Historic Preservation Committee,2025-07-17,90083,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90083/,2026-10-26
+Historic Preservation Committee,2025-08-21,90084,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90084/,2026-10-26
+Historic Preservation Committee,2025-09-18,90085,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90085/,2026-10-26
+Historic Preservation Committee,2025-10-16,90086,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90086/,2026-10-26
+Historic Preservation Committee,2025-11-20,90087,Historic Preservation Committee Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/90087/,2026-10-26
+Historic Preservation Committee,2025-12-18,90088,Historic Preservation Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90088/,2026-10-26
+Historic Preservation Committee,2026-01-15,96709,Historic Preservation Committee Meeting,held,no,yes,yes,https://www.nutleynj.org/events/96709/,2026-10-26
+Historic Preservation Committee,2026-02-19,97739,Historic Preservation Committee Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/97739/,2026-10-26
+Historic Preservation Committee,2026-06-23,98538,Historic Preservation Committee Meeting (Re-Scheduled from June 18),held,yes,no,yes,https://www.nutleynj.org/events/98538/,2026-10-26
+Historic Preservation Committee,2026-07-16,98539,Historic Preservation Committee Meeting,held,no,yes,yes,https://www.nutleynj.org/events/98539/,2026-10-26
+Historic Preservation Committee,2026-09-17,98541,Historic Preservation Committee Meeting - CANCELLED,cancelled,no,no,no,https://www.nutleynj.org/events/98541/,2026-10-26
+Planning Board,2019-01-09,31186,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31186/,2026-10-26
+Planning Board,2019-01-23,31187,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31187/,2026-10-26
+Planning Board,2019-02-06,31188,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31188/,2026-10-26
+Planning Board,2019-02-27,31189,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31189/,2026-10-26
+Planning Board,2019-03-06,31190,Planning Board Meeting ** Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/31190/,2026-10-26
+Planning Board,2019-03-20,31191,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31191/,2026-10-26
+Planning Board,2019-04-03,33973,"Joint Meeting of the Planning Board, Zoning Board of Adjustment, Board of Education & Board of Commissioners",held,yes,yes,yes,https://www.nutleynj.org/events/33973/,2026-10-26
+Planning Board,2019-04-10,31192,Planning Board Meeting ** Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/31192/,2026-10-26
+Planning Board,2019-04-24,31193,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31193/,2026-10-26
+Planning Board,2019-05-01,31194,Planning Board Meeting ** Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/31194/,2026-10-26
+Planning Board,2019-05-15,31195,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31195/,2026-10-26
+Planning Board,2019-06-05,31196,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31196/,2026-10-26
+Planning Board,2019-06-19,31197,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31197/,2026-10-26
+Planning Board,2019-07-10,31198,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31198/,2026-10-26
+Planning Board,2019-08-07,31199,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31199/,2026-10-26
+Planning Board,2019-08-14,39363,Special Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/39363/,2026-10-26
+Planning Board,2019-09-04,31200,Planning Board Meeting ** Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/31200/,2026-10-26
+Planning Board,2019-09-18,31201,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31201/,2026-10-26
+Planning Board,2019-10-02,31202,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/31202/,2026-10-26
+Planning Board,2019-10-16,31203,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31203/,2026-10-26
+Planning Board,2019-11-06,31204,Planning Board Meeting ** Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/31204/,2026-10-26
+Planning Board,2019-11-13,41770,Special Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/41770/,2026-10-26
+Planning Board,2019-11-20,31205,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31205/,2026-10-26
+Planning Board,2019-12-04,31206,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31206/,2026-10-26
+Planning Board,2019-12-18,31207,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31207/,2026-10-26
+Planning Board,2021-01-06,54358,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54358/,2026-10-26
+Planning Board,2021-01-20,54359,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54359/,2026-10-26
+Planning Board,2021-02-03,54360,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54360/,2026-10-26
+Planning Board,2021-02-24,54361,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54361/,2026-10-26
+Planning Board,2021-03-10,54362,"Joint Planning Board, Zoning Board of Adjustment, Board of Commissioners and Board of Education Meeting",held,yes,yes,yes,https://www.nutleynj.org/events/54362/,2026-10-26
+Planning Board,2021-03-24,54363,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54363/,2026-10-26
+Planning Board,2021-04-14,54364,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54364/,2026-10-26
+Planning Board,2021-04-28,54365,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54365/,2026-10-26
+Planning Board,2021-05-05,54366,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/54366/,2026-10-26
+Planning Board,2021-05-19,54367,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54367/,2026-10-26
+Planning Board,2021-06-02,54368,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54368/,2026-10-26
+Planning Board,2021-06-16,54369,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54369/,2026-10-26
+Planning Board,2021-07-07,54370,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54370/,2026-10-26
+Planning Board,2021-08-04,54371,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54371/,2026-10-26
+Planning Board,2021-09-01,54372,Planning Board Meeting - CANCELLED,cancelled,no,no,no,https://www.nutleynj.org/events/54372/,2026-10-26
+Planning Board,2021-09-15,54373,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54373/,2026-10-26
+Planning Board,2021-10-06,54374,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54374/,2026-10-26
+Planning Board,2021-10-20,54375,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54375/,2026-10-26
+Planning Board,2021-11-03,54376,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/54376/,2026-10-26
+Planning Board,2021-11-17,54377,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54377/,2026-10-26
+Planning Board,2021-12-01,54378,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54378/,2026-10-26
+Planning Board,2021-12-15,54379,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54379/,2026-10-26
+Planning Board,2022-01-05,65198,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/65198/,2026-10-26
+Planning Board,2022-01-19,65805,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/65805/,2026-10-26
+Planning Board,2022-02-02,66385,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/66385/,2026-10-26
+Planning Board,2022-02-16,66386,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/66386/,2026-10-26
+Planning Board,2022-03-02,67494,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/67494/,2026-10-26
+Planning Board,2022-03-16,67495,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/67495/,2026-10-26
+Planning Board,2022-04-06,68257,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68257/,2026-10-26
+Planning Board,2022-04-27,67612,"Joint Meeting of the Planning Board, Zoning Board of Adjustment, Board of Education and the Board of Commissioners",held,yes,yes,yes,https://www.nutleynj.org/events/67612/,2026-10-26
+Planning Board,2022-05-04,68258,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68258/,2026-10-26
+Planning Board,2022-05-18,68259,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68259/,2026-10-26
+Planning Board,2022-06-01,68260,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68260/,2026-10-26
+Planning Board,2022-06-15,68261,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68261/,2026-10-26
+Planning Board,2022-07-06,68262,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68262/,2026-10-26
+Planning Board,2022-08-03,68263,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68263/,2026-10-26
+Planning Board,2022-09-07,68264,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68264/,2026-10-26
+Planning Board,2022-09-21,68265,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68265/,2026-10-26
+Planning Board,2022-10-05,68266,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68266/,2026-10-26
+Planning Board,2022-10-19,68267,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68267/,2026-10-26
+Planning Board,2022-11-02,68268,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68268/,2026-10-26
+Planning Board,2022-11-16,68269,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68269/,2026-10-26
+Planning Board,2022-12-07,68270,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68270/,2026-10-26
+Planning Board,2022-12-21,68271,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/68271/,2026-10-26
+Planning Board,2023-01-04,74197,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74197/,2026-10-26
+Planning Board,2023-01-11,74221,Planning Board Meeting - CANCELLED,cancelled,no,no,no,https://www.nutleynj.org/events/74221/,2026-10-26
+Planning Board,2023-01-18,74199,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74199/,2026-10-26
+Planning Board,2023-01-25,74223,Planning Board Meeting - CANCELLED,cancelled,no,no,no,https://www.nutleynj.org/events/74223/,2026-10-26
+Planning Board,2023-02-01,74224,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74224/,2026-10-26
+Planning Board,2023-02-08,74225,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/74225/,2026-10-26
+Planning Board,2023-02-15,74226,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74226/,2026-10-26
+Planning Board,2023-02-22,74227,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/74227/,2026-10-26
+Planning Board,2023-03-01,74228,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/74228/,2026-10-26
+Planning Board,2023-03-15,74229,"Joint Meeting of the Planning Board, Zoning Board of Adjustment, Board of Education and the Board of Commissioners",held,yes,yes,yes,https://www.nutleynj.org/events/74229/,2026-10-26
+Planning Board,2023-04-12,74230,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74230/,2026-10-26
+Planning Board,2023-04-26,74231,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/74231/,2026-10-26
+Planning Board,2023-05-03,74232,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/74232/,2026-10-26
+Planning Board,2023-05-17,74233,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74233/,2026-10-26
+Planning Board,2023-06-07,74234,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74234/,2026-10-26
+Planning Board,2023-06-21,74235,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74235/,2026-10-26
+Planning Board,2023-07-05,74236,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74236/,2026-10-26
+Planning Board,2023-08-02,74237,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74237/,2026-10-26
+Planning Board,2023-09-06,74238,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74238/,2026-10-26
+Planning Board,2023-09-20,74239,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74239/,2026-10-26
+Planning Board,2023-10-04,74240,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74240/,2026-10-26
+Planning Board,2023-10-18,74241,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74241/,2026-10-26
+Planning Board,2023-11-01,74242,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74242/,2026-10-26
+Planning Board,2023-11-15,74243,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74243/,2026-10-26
+Planning Board,2023-12-06,74244,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74244/,2026-10-26
+Planning Board,2023-12-20,74245,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74245/,2026-10-26
+Planning Board,2024-01-03,82347,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/82347/,2026-10-26
+Planning Board,2024-01-17,83354,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83354/,2026-10-26
+Planning Board,2024-02-07,83906,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83906/,2026-10-26
+Planning Board,2024-02-21,83907,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83907/,2026-10-26
+Planning Board,2024-03-06,83908,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83908/,2026-10-26
+Planning Board,2024-03-20,83909,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83909/,2026-10-26
+Planning Board,2024-04-10,83910,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/83910/,2026-10-26
+Planning Board,2024-04-24,83911,"Joint Meeting of Planning Board, Zoning Board and Board of Commissioners",held,yes,yes,yes,https://www.nutleynj.org/events/83911/,2026-10-26
+Planning Board,2024-05-01,83912,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83912/,2026-10-26
+Planning Board,2024-05-15,83913,Planning Board Meeting ** CANCELLED **,cancelled,no,no,no,https://www.nutleynj.org/events/83913/,2026-10-26
+Planning Board,2024-06-05,83914,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83914/,2026-10-26
+Planning Board,2024-06-19,83915,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83915/,2026-10-26
+Planning Board,2024-07-10,83916,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83916/,2026-10-26
+Planning Board,2024-08-07,83917,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83917/,2026-10-26
+Planning Board,2024-09-04,83918,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83918/,2026-10-26
+Planning Board,2024-09-18,83919,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83919/,2026-10-26
+Planning Board,2024-10-02,83920,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83920/,2026-10-26
+Planning Board,2024-10-16,83921,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/83921/,2026-10-26
+Planning Board,2024-11-06,83922,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/83922/,2026-10-26
+Planning Board,2024-11-20,83923,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83923/,2026-10-26
+Planning Board,2024-12-04,83924,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83924/,2026-10-26
+Planning Board,2024-12-18,83925,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83925/,2026-10-26
+Planning Board,2025-01-08,90054,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90054/,2026-10-26
+Planning Board,2025-01-22,90055,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90055/,2026-10-26
+Planning Board,2025-02-05,90056,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90056/,2026-10-26
+Planning Board,2025-02-19,90057,"Joint Meeting of the Planning Board, Zoning Board of Adjustment, Board of Education and Board of Commissioners",held,yes,yes,yes,https://www.nutleynj.org/events/90057/,2026-10-26
+Planning Board,2025-03-05,90058,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90058/,2026-10-26
+Planning Board,2025-03-19,90059,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90059/,2026-10-26
+Planning Board,2025-04-02,90060,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90060/,2026-10-26
+Planning Board,2025-04-16,90061,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/90061/,2026-10-26
+Planning Board,2025-04-30,90062,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90062/,2026-10-26
+Planning Board,2025-05-07,90063,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90063/,2026-10-26
+Planning Board,2025-05-21,90064,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90064/,2026-10-26
+Planning Board,2025-06-04,90065,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90065/,2026-10-26
+Planning Board,2025-06-18,90066,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90066/,2026-10-26
+Planning Board,2025-07-02,90067,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90067/,2026-10-26
+Planning Board,2025-07-30,93737,Special Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/93737/,2026-10-26
+Planning Board,2025-08-06,90068,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90068/,2026-10-26
+Planning Board,2025-08-20,93950,Special Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/93950/,2026-10-26
+Planning Board,2025-08-27,94038,Special Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/94038/,2026-10-26
+Planning Board,2025-09-03,90069,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90069/,2026-10-26
+Planning Board,2025-09-17,90070,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90070/,2026-10-26
+Planning Board,2025-10-01,90071,Planning Board Meeting - Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/90071/,2026-10-26
+Planning Board,2025-10-15,90072,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90072/,2026-10-26
+Planning Board,2025-10-29,94833,Special Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/94833/,2026-10-26
+Planning Board,2025-11-06,90073,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90073/,2026-10-26
+Planning Board,2025-11-12,95065,Special Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/95065/,2026-10-26
+Planning Board,2025-11-19,90074,Planning Board Meeting ** Cancelled **,cancelled,no,no,no,https://www.nutleynj.org/events/90074/,2026-10-26
+Planning Board,2025-12-03,90075,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90075/,2026-10-26
+Planning Board,2025-12-17,90076,Planning Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90076/,2026-10-26
+Planning Board,2026-01-07,96707,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/96707/,2026-10-26
+Planning Board,2026-01-21,96708,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/96708/,2026-10-26
+Planning Board,2026-02-04,97735,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/97735/,2026-10-26
+Planning Board,2026-02-18,97736,"Joint Meeting of the Planning Board, Zoning Board of Adjustment, Board of Education and Board of Commissioners",held,yes,yes,yes,https://www.nutleynj.org/events/97736/,2026-10-26
+Planning Board,2026-03-04,98499,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98499/,2026-10-26
+Planning Board,2026-03-18,98500,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98500/,2026-10-26
+Planning Board,2026-04-15,98502,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98502/,2026-10-26
+Planning Board,2026-04-29,98501,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98501/,2026-10-26
+Planning Board,2026-05-06,98503,Planning Board Meeting - CANCELLED,cancelled,no,no,no,https://www.nutleynj.org/events/98503/,2026-10-26
+Planning Board,2026-05-20,98504,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98504/,2026-10-26
+Planning Board,2026-06-03,98505,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98505/,2026-10-26
+Planning Board,2026-06-17,98506,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98506/,2026-10-26
+Planning Board,2026-07-01,98507,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98507/,2026-10-26
+Planning Board,2026-08-05,98508,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98508/,2026-10-26
+Planning Board,2026-09-02,98509,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98509/,2026-10-26
+Planning Board,2026-09-16,98510,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98510/,2026-10-26
+Planning Board,2026-10-07,98511,Planning Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98511/,2026-10-26
+Planning Board,2026-10-21,98512,Planning Board Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98512/,2026-10-26
+Rent Leveling Board,2021-03-11,54381,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/54381/,2026-10-26
+Rent Leveling Board,2021-05-13,54382,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/54382/,2026-10-26
+Rent Leveling Board,2021-06-10,54383,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/54383/,2026-10-26
+Rent Leveling Board,2022-02-10,66387,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/66387/,2026-10-26
+Rent Leveling Board,2022-05-12,68282,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/68282/,2026-10-26
+Rent Leveling Board,2022-06-09,68283,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/68283/,2026-10-26
+Rent Leveling Board,2022-09-08,68284,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/68284/,2026-10-26
+Rent Leveling Board,2022-11-10,68286,Rent Leveling Board Meeting (Cancelled),cancelled,no,no,no,https://www.nutleynj.org/events/68286/,2026-10-26
+Rent Leveling Board,2023-09-14,74272,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/74272/,2026-10-26
+Rent Leveling Board,2023-10-12,74273,Rent Leveling Board Meeting ** CANCELLED **,cancelled,no,no,no,https://www.nutleynj.org/events/74273/,2026-10-26
+Rent Leveling Board,2023-11-09,74274,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/74274/,2026-10-26
+Rent Leveling Board,2023-12-14,74275,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/74275/,2026-10-26
+Rent Leveling Board,2024-05-09,84391,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/84391/,2026-10-26
+Rent Leveling Board,2024-10-10,84394,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/84394/,2026-10-26
+Rent Leveling Board,2024-11-14,84395,Rent Leveling Board Meeting,held,no,yes,no,https://www.nutleynj.org/events/84395/,2026-10-26
+Rent Leveling Board,2024-12-12,84396,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/84396/,2026-10-26
+Rent Leveling Board,2025-01-09,90089,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90089/,2026-10-26
+Rent Leveling Board,2025-02-13,90090,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90090/,2026-10-26
+Rent Leveling Board,2025-03-13,90091,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90091/,2026-10-26
+Rent Leveling Board,2025-04-10,90092,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90092/,2026-10-26
+Rent Leveling Board,2025-05-08,90093,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90093/,2026-10-26
+Rent Leveling Board,2025-06-12,90094,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90094/,2026-10-26
+Rent Leveling Board,2025-09-11,90095,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90095/,2026-10-26
+Rent Leveling Board,2025-10-09,90096,Rent Leveling Board Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90096/,2026-10-26
+Rent Leveling Board,2025-11-13,90097,Rent Leveling Board Meeting,held,no,yes,no,https://www.nutleynj.org/events/90097/,2026-10-26
+Rent Leveling Board,2025-12-11,90098,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/90098/,2026-10-26
+Rent Leveling Board,2026-01-08,96710,Rent Leveling Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/96710/,2026-10-26
+Rent Leveling Board,2026-02-12,97737,Rent Leveling Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/97737/,2026-10-26
+Rent Leveling Board,2026-03-12,98527,Rent Leveling Board Meeting,held,no,yes,no,https://www.nutleynj.org/events/98527/,2026-10-26
+Rent Leveling Board,2026-04-09,98528,Rent Leveling Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98528/,2026-10-26
+Rent Leveling Board,2026-05-14,98529,Rent Leveling Board Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98529/,2026-10-26
+Rent Leveling Board,2026-06-11,98530,Rent Leveling Board Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98530/,2026-10-26
+Rent Leveling Board,2026-09-10,98531,Rent Leveling Board Meeting,held,yes,no,no,https://www.nutleynj.org/events/98531/,2026-10-26
+Shade Tree Committee,2021-01-12,54407,Shade Tree Committee Meeting,held,no,yes,no,https://www.nutleynj.org/events/54407/,2026-10-26
+Shade Tree Committee,2021-03-09,54408,Shade Tree Committee Meeting,held,yes,yes,no,https://www.nutleynj.org/events/54408/,2026-10-26
+Shade Tree Committee,2021-04-13,54409,Shade Tree Committee Meeting (Re-Scheduled from 4/6),held,yes,no,no,https://www.nutleynj.org/events/54409/,2026-10-26
+Shade Tree Committee,2026-04-28,99241,Shade Tree Committee Meeting,held,yes,no,no,https://www.nutleynj.org/events/99241/,2026-10-26
+Zoning Board of Adjustment,2019-01-14,31208,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31208/,2026-10-26
+Zoning Board of Adjustment,2019-02-11,31209,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31209/,2026-10-26
+Zoning Board of Adjustment,2019-03-18,31210,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31210/,2026-10-26
+Zoning Board of Adjustment,2019-04-15,31211,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31211/,2026-10-26
+Zoning Board of Adjustment,2019-05-13,31212,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31212/,2026-10-26
+Zoning Board of Adjustment,2019-06-17,31213,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31213/,2026-10-26
+Zoning Board of Adjustment,2019-07-15,31214,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31214/,2026-10-26
+Zoning Board of Adjustment,2019-08-19,31215,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31215/,2026-10-26
+Zoning Board of Adjustment,2019-09-16,31216,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31216/,2026-10-26
+Zoning Board of Adjustment,2019-10-21,31217,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31217/,2026-10-26
+Zoning Board of Adjustment,2019-11-18,31218,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31218/,2026-10-26
+Zoning Board of Adjustment,2019-12-16,31219,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/31219/,2026-10-26
+Zoning Board of Adjustment,2020-01-13,44385,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/44385/,2026-10-26
+Zoning Board of Adjustment,2020-02-10,44386,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/44386/,2026-10-26
+Zoning Board of Adjustment,2020-03-16,44387,Zoning Board of Adjustment Meeting ** Cancelled,cancelled,no,no,no,https://www.nutleynj.org/events/44387/,2026-10-26
+Zoning Board of Adjustment,2020-04-20,44388,Zoning Board of Adjustment Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/44388/,2026-10-26
+Zoning Board of Adjustment,2020-05-18,44389,Zoning Board of Adjustment Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/44389/,2026-10-26
+Zoning Board of Adjustment,2020-06-01,49983,Zoning Board of Adjustment Special Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/49983/,2026-10-26
+Zoning Board of Adjustment,2020-06-15,44390,Zoning Board of Adjustment Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/44390/,2026-10-26
+Zoning Board of Adjustment,2020-06-29,50615,Zoning Board of Adjustment Special Meeting - Virtual,held,no,yes,yes,https://www.nutleynj.org/events/50615/,2026-10-26
+Zoning Board of Adjustment,2020-07-20,50626,Zoning Board of Adjustment Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/50626/,2026-10-26
+Zoning Board of Adjustment,2020-08-17,44392,Zoning Board of Adjustment Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/44392/,2026-10-26
+Zoning Board of Adjustment,2020-09-21,44393,Zoning Board of Adjustment Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/44393/,2026-10-26
+Zoning Board of Adjustment,2020-10-19,44394,Zoning Board of Adjustment Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/44394/,2026-10-26
+Zoning Board of Adjustment,2020-11-16,44395,Zoning Board of Adjustment Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/44395/,2026-10-26
+Zoning Board of Adjustment,2020-12-14,44396,Zoning Board of Adjustment Meeting - Virtual,held,yes,yes,yes,https://www.nutleynj.org/events/44396/,2026-10-26
+Zoning Board of Adjustment,2021-01-11,54387,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54387/,2026-10-26
+Zoning Board of Adjustment,2021-02-22,54388,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54388/,2026-10-26
+Zoning Board of Adjustment,2021-03-15,54389,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54389/,2026-10-26
+Zoning Board of Adjustment,2021-04-19,54390,Zoning Board of Adjustment Meeting,held,yes,no,yes,https://www.nutleynj.org/events/54390/,2026-10-26
+Zoning Board of Adjustment,2021-05-03,59107,Zoning Board of Adjustment Special Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/59107/,2026-10-26
+Zoning Board of Adjustment,2021-05-17,54391,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54391/,2026-10-26
+Zoning Board of Adjustment,2021-06-21,54392,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54392/,2026-10-26
+Zoning Board of Adjustment,2021-07-19,54393,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54393/,2026-10-26
+Zoning Board of Adjustment,2021-08-16,54394,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54394/,2026-10-26
+Zoning Board of Adjustment,2021-09-20,54395,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54395/,2026-10-26
+Zoning Board of Adjustment,2021-10-18,54396,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54396/,2026-10-26
+Zoning Board of Adjustment,2021-11-15,54397,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54397/,2026-10-26
+Zoning Board of Adjustment,2021-12-13,54398,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/54398/,2026-10-26
+Zoning Board of Adjustment,2022-01-10,65500,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/65500/,2026-10-26
+Zoning Board of Adjustment,2022-01-24,66097,Zoning Board of Adjustment Special Meeting,held,yes,yes,no,https://www.nutleynj.org/events/66097/,2026-10-26
+Zoning Board of Adjustment,2022-02-07,66388,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/66388/,2026-10-26
+Zoning Board of Adjustment,2022-03-07,67205,Zoning Board of Adjustment Special Meeting,held,yes,yes,no,https://www.nutleynj.org/events/67205/,2026-10-26
+Zoning Board of Adjustment,2022-03-21,67493,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/67493/,2026-10-26
+Zoning Board of Adjustment,2022-04-18,68272,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68272/,2026-10-26
+Zoning Board of Adjustment,2022-05-16,68273,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68273/,2026-10-26
+Zoning Board of Adjustment,2022-06-20,68274,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68274/,2026-10-26
+Zoning Board of Adjustment,2022-07-18,68275,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/68275/,2026-10-26
+Zoning Board of Adjustment,2022-08-15,68276,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68276/,2026-10-26
+Zoning Board of Adjustment,2022-09-19,68277,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68277/,2026-10-26
+Zoning Board of Adjustment,2022-10-17,68278,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68278/,2026-10-26
+Zoning Board of Adjustment,2022-11-14,68279,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68279/,2026-10-26
+Zoning Board of Adjustment,2022-12-12,68280,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/68280/,2026-10-26
+Zoning Board of Adjustment,2023-01-23,74282,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74282/,2026-10-26
+Zoning Board of Adjustment,2023-02-13,74283,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74283/,2026-10-26
+Zoning Board of Adjustment,2023-03-20,74284,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74284/,2026-10-26
+Zoning Board of Adjustment,2023-04-03,77052,Zoning Board of Adjustment Special Meeting,held,no,yes,no,https://www.nutleynj.org/events/77052/,2026-10-26
+Zoning Board of Adjustment,2023-04-17,74285,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74285/,2026-10-26
+Zoning Board of Adjustment,2023-05-15,74286,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74286/,2026-10-26
+Zoning Board of Adjustment,2023-06-12,74287,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74287/,2026-10-26
+Zoning Board of Adjustment,2023-07-17,74288,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74288/,2026-10-26
+Zoning Board of Adjustment,2023-08-21,74289,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74289/,2026-10-26
+Zoning Board of Adjustment,2023-09-18,74290,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74290/,2026-10-26
+Zoning Board of Adjustment,2023-10-16,74291,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/74291/,2026-10-26
+Zoning Board of Adjustment,2023-11-13,74292,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/74292/,2026-10-26
+Zoning Board of Adjustment,2023-12-18,74293,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/74293/,2026-10-26
+Zoning Board of Adjustment,2024-01-22,83352,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83352/,2026-10-26
+Zoning Board of Adjustment,2024-02-12,83926,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/83926/,2026-10-26
+Zoning Board of Adjustment,2024-03-18,83927,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83927/,2026-10-26
+Zoning Board of Adjustment,2024-04-15,83928,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/83928/,2026-10-26
+Zoning Board of Adjustment,2024-05-20,83929,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/83929/,2026-10-26
+Zoning Board of Adjustment,2024-06-17,83930,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83930/,2026-10-26
+Zoning Board of Adjustment,2024-07-15,83931,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/83931/,2026-10-26
+Zoning Board of Adjustment,2024-08-19,83932,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83932/,2026-10-26
+Zoning Board of Adjustment,2024-09-16,83933,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/83933/,2026-10-26
+Zoning Board of Adjustment,2024-10-21,83934,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83934/,2026-10-26
+Zoning Board of Adjustment,2024-11-18,83935,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/83935/,2026-10-26
+Zoning Board of Adjustment,2024-12-16,83936,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/83936/,2026-10-26
+Zoning Board of Adjustment,2025-01-13,90042,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90042/,2026-10-26
+Zoning Board of Adjustment,2025-02-10,90043,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/90043/,2026-10-26
+Zoning Board of Adjustment,2025-03-17,90044,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90044/,2026-10-26
+Zoning Board of Adjustment,2025-04-21,90045,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90045/,2026-10-26
+Zoning Board of Adjustment,2025-05-19,90046,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90046/,2026-10-26
+Zoning Board of Adjustment,2025-06-16,90047,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/90047/,2026-10-26
+Zoning Board of Adjustment,2025-07-21,90048,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90048/,2026-10-26
+Zoning Board of Adjustment,2025-08-18,90049,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90049/,2026-10-26
+Zoning Board of Adjustment,2025-09-15,90050,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/90050/,2026-10-26
+Zoning Board of Adjustment,2025-10-20,90051,Zoning Board of Adjustment Meeting,held,yes,no,no,https://www.nutleynj.org/events/90051/,2026-10-26
+Zoning Board of Adjustment,2025-11-17,90052,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90052/,2026-10-26
+Zoning Board of Adjustment,2025-12-15,90053,Zoning Board of Adjustment Meeting,held,yes,yes,no,https://www.nutleynj.org/events/90053/,2026-10-26
+Zoning Board of Adjustment,2026-01-12,96704,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/96704/,2026-10-26
+Zoning Board of Adjustment,2026-02-09,97738,Zoning Board of Adjustment Meeting ** ZOOM ONLY,held,yes,yes,yes,https://www.nutleynj.org/events/97738/,2026-10-26
+Zoning Board of Adjustment,2026-02-18,97736,"Joint Meeting of the Planning Board, Zoning Board of Adjustment, Board of Education and Board of Commissioners",held,yes,yes,yes,https://www.nutleynj.org/events/97736/,2026-10-26
+Zoning Board of Adjustment,2026-03-16,98517,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98517/,2026-10-26
+Zoning Board of Adjustment,2026-04-13,98518,Zoning Board of Adjustment Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98518/,2026-10-26
+Zoning Board of Adjustment,2026-05-18,98519,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98519/,2026-10-26
+Zoning Board of Adjustment,2026-06-15,98520,Zoning Board of Adjustment Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98520/,2026-10-26
+Zoning Board of Adjustment,2026-07-20,98521,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98521/,2026-10-26
+Zoning Board of Adjustment,2026-08-17,98522,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98522/,2026-10-26
+Zoning Board of Adjustment,2026-09-21,98523,Zoning Board of Adjustment Meeting,held,yes,yes,yes,https://www.nutleynj.org/events/98523/,2026-10-26
+Zoning Board of Adjustment,2026-10-19,98524,Zoning Board of Adjustment Meeting,held,yes,no,yes,https://www.nutleynj.org/events/98524/,2026-10-26
