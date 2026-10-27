@@ -80,13 +80,13 @@
       "left": {"label": "The paper says", "refs": ["V019"], "caption": "Commissioner Tucci, public comment, September 16, 2025", "until": ""},
       "right": {"label": "The record shows", "votes": ["V007", "V009", "V014"], "caption": "Posted minutes of the bill-list votes, 2025"},
       "scale": "Price $9.8 million. The Township paid $9.03 million (92%) in 2025, before it held title.",
-      "also": "Deputy Mayor Evans said the same night that Commissioner Tucci “has abstained from voting on that item” on every payment. The minutes show him abstaining on the ordinances, the resolutions and the payment line on four other bill lists. Deed records show the group bought the building and the corner lot in December 2023 for at most $1.8 million; the Township’s appraisal valued them at about $2.8 million a year later.",
+      "also": "Deputy Mayor Evans said the same night that Commissioner Tucci “has abstained from voting on that item” on every payment. The minutes show him abstaining on the ordinances, the resolutions and the payment line on four other bill lists. The State’s sale records show the building and the corner lot sold in December 2023 for $1.8 million; the Township’s appraisal valued them at about $2.8 million a year later.",
       "reconcile": ["the bill list is one vote on many lines, and he may have abstained on the payment line only (the minutes record no exception)", "the minutes may not record an abstention that was spoken"],
       "settle": "The Clerk’s tally sheets for those bill lists, any ethics advice he received, and the purchase agreement.",
       "ask": "Records requests A and B",
       "grades": [["A", "Minutes"], ["A", "Statement in public"]],
       "detail": "analysis/case-777-bloomfield.md",
-      "refs": ["V019", "V007", "V009", "V014", "S006", "S007", "TL05", "TL06", "TL12"]
+      "refs": ["V019", "V007", "V009", "V014", "S006", "S007", "TL16", "TL17", "TL12"]
     },
     {
       "id": "P6", "kind": "paper",

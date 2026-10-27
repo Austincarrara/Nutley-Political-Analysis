@@ -465,3 +465,54 @@ main > section.opinion { border-top: 3px solid var(--ink); }
 .op-end { margin-top: 18px; }
 .op-end .panel { min-width: 0; }
 .op-list { margin: 10px 0 0; padding-left: 1.2em; display: grid; gap: 8px; font-size: .9375rem; }
+
+/* ---- our view: tactic cards ---- */
+.t-h { margin-top: 30px; }
+.t-howto { margin-top: 8px; max-width: 78ch; }
+.t-howto > p { margin: 0 0 6px; }
+.t-key { list-style: none; margin: 6px 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .9rem; }
+.t-key li { display: inline-flex; gap: 8px; align-items: center; }
+.t-mark { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font: 700 .8rem/1 var(--sans); flex: none; }
+.t-mark.t-shown { background: var(--ink); color: var(--bg); }
+.t-mark.t-reading { border: 1.5px dashed var(--ink); color: var(--ink); }
+.t-mark.t-missing { border: 1.5px dotted var(--ink2); color: var(--ink2); }
+.op-tactic > summary { align-items: center; }
+.t-num { font: 700 .8rem/1 var(--sans); color: var(--muted); }
+.t-meter { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.t-chip { display: inline-flex; align-items: center; gap: 2px; font-size: .8rem; color: var(--ink2); }
+.t-chip .t-mark { width: 18px; height: 18px; font-size: .7rem; }
+.t-plain { margin: 0 0 12px; max-width: 78ch; font-size: 1.0625rem; }
+.t-standard { margin: 0 0 14px; padding: 10px 14px; max-width: 78ch; background: var(--bg); border-left: 3px solid var(--axis); border-radius: 0 8px 8px 0; }
+.t-standard blockquote { margin: 0 0 6px; font: 400 1rem/1.5 var(--serif); }
+.t-standard figcaption { font-size: .85rem; color: var(--ink2); }
+.t-parts { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 10px; max-width: 86ch; }
+.t-parts li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: start; }
+.t-parts li.t-missing > span:last-child { color: var(--ink2); font-style: italic; }
+.t-check { margin: 8px 0 0; max-width: 78ch; font-size: .9375rem; }
+.t-fig { margin: 4px 0 14px; padding: 12px 14px; background: var(--bg); border: 1px solid var(--hair); border-radius: 10px; min-width: 0; }
+.t-fig h4 { margin: 0 0 2px; font: 600 .95rem/1.35 var(--sans); }
+.t-fig .legend { margin: 6px 0 10px; }
+.t-fig figcaption { margin-top: 6px; }
+.sw.k-books, .ladder .fill.k-books { background: var(--seg-dark); }
+.sw.k-paid, .ladder .fill.k-paid { background: var(--blue); }
+.sw.k-price, .ladder .fill.k-price { background: var(--orange); }
+.ladder .bar-row { grid-template-columns: minmax(140px, 300px) 1fr auto; }
+.ladder .bar-row:focus-visible, .grow-row:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 4px; }
+.grow-row { display: grid; grid-template-columns: minmax(140px, 300px) 1fr auto; gap: 10px; align-items: center; font-size: .9rem; }
+.grow-row .stack { height: 18px; }
+.grow-row .stack .seg { border-radius: 0; }
+.grow-row .stack .seg.k-added { border-radius: 0 4px 4px 0; }
+.sw.k-awarded, .grow-row .seg.k-awarded { background: var(--blue); }
+.sw.k-added, .grow-row .seg.k-added { background: var(--orange); }
+.grow-row .seg.k-rest { background: transparent; }
+.grow-row .val { font-variant-numeric: tabular-nums; color: var(--ink2); text-align: right; min-width: 72px; }
+@media (max-width: 520px) {
+  .ladder .bar-row, .grow-row { grid-template-columns: 1fr auto; }
+  .ladder .bar-row .track, .grow-row .stack { grid-column: 1 / -1; order: 3; }
+}
+/* a card may hold a wide table view; let the card shrink to the column and the table scroll inside its own box */
+.fam-blocks > * { min-width: 0; }
+.t-fig .tbl-wrap { max-width: 100%; position: relative; }
+.t-fig td.nw { white-space: nowrap; }
+.t-tested { margin-top: 22px; max-width: 78ch; }
+.t-tested p { margin: 6px 0 0; }

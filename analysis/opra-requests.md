@@ -1,6 +1,6 @@
 # Records requests (OPRA) that would settle the open questions
 
-Prepared October 23, 2026 and updated October 26, 2026. These are ready-to-adapt requests to the Township's Municipal Clerk, 1 Kennedy Drive, Nutley, NJ 07110, under the Open Public Records Act (N.J.S.A. 47:1A-1 et seq.). OPRA asks for identifiable records, not explanations, so each item names a document. Use the Township's OPRA form or a written request; ask for electronic copies. As I understand the law, the custodian must respond within seven business days, and a denial can be challenged before the Government Records Council or in Superior Court (check the Council's current guidance for deadlines). Requests are neutral on purpose: they ask for records and make no accusation.
+Prepared October 23, 2026 and updated October 26 and 27, 2026. These are ready-to-adapt requests to the Township's Municipal Clerk, 1 Kennedy Drive, Nutley, NJ 07110, under the Open Public Records Act (N.J.S.A. 47:1A-1 et seq.). OPRA asks for identifiable records, not explanations, so each item names a document. Use the Township's OPRA form or a written request; ask for electronic copies. As I understand the law, the custodian must respond within seven business days, and a denial can be challenged before the Government Records Council or in Superior Court (check the Council's current guidance for deadlines). Requests are neutral on purpose: they ask for records and make no accusation.
 
 ## A. The 777–789 Bloomfield Avenue / 413 Kingsland Street purchase
 
@@ -214,4 +214,14 @@ Added October 26, 2026. Background is in `analysis/area-by-area-review.md`.
 10. **Insurance claims.** Ask for the claims and settlement reports for the Township from the Suburban Metro Joint Insurance Fund, 2021 to 2026.
 11. **Benefits enrollment.** Ask for the number of employees, retirees and elected officials enrolled in Township health coverage, by category, from 2021 to 2026.
 12. **Municipal Court.** Ask for the court's annual statistics, 2021 to 2025: filings, dispositions, and fines and costs collected. Ask the Court Administrator first; the Judiciary may publish them.
+
+## O. Change orders on no-bid legal contracts
+
+Added October 27, 2026. Background is in `analysis/tactics.md` (card 4) and `research/change-order-growth.csv`.
+
+1. **Invoices and justifications.** For each contract below and each change order to it, ask for the invoices submitted (with hours, rates and totals; privileged narrative may be redacted), the change-order request or memo that justified the increase, and the certification of available funds:
+   - Inglesino, Webster, Wyciskala & Taylor, LLC, now Inglesino Taylor, LLC: Resolutions 351-21 (change order 352-22), 281-23 (41-25), 264-23 (35-25), 291-24 (246-25, 378-25, 52-26) and 376-24 (377-25, 53-26);
+   - The Law Firm of O'Toole Scrivo, LLC: Resolutions 296-23 (214-24) and 9-25 (193-25, 222-25, 5-26, 140-26).
+2. **Certifications.** The Business Entity Disclosure Certification and political contribution disclosure filed with each original award and with each change order for these two firms.
+3. **Rules.** Any written policy or procedure the Township follows to approve change orders to professional services contracts.
 

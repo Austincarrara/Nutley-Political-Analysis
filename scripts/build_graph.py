@@ -129,6 +129,9 @@ def load_evidence():
     for r in rows("case-777-timeline.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="case-777-timeline.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("tactics-facts.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="tactics-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
     for r in rows("area-review-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="area-review-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
@@ -634,26 +637,96 @@ def records_bundle(ev, used):
 VIEW_BANNED = re.compile(r"\b(brib\w*|kickback\w*|illegal\w*|violat\w*|scheme\w*|cover-?up|crim\w*|fraud\w*|stole|steal\w*|theft)\b", re.I)
 
 
+def squash_quotes(t):
+    return " ".join(t.replace("“", '"').replace("”", '"').replace("’", "'").replace("‘", "'").split())
+
+
+def view_figures():
+    """The two charts in the tactic cards, computed from the research tables so every bar traces to a record."""
+    tl = {r["fact_id"]: r for r in rows("case-777-timeline.csv")}
+    ratio = {"2023": float(tl["TL29"]["value"]), "2024": float(tl["TL28"]["value"]), "2025": float(tl["TL26"]["value"]), "2026": float(tl["TL27"]["value"])}
+    assessed = collections.Counter()
+    for r in rows("state-property-records.csv"):
+        if r["record"].startswith("tax list") and r["block"] == "2304" and (r["lot"] in ("17", "18.01") or (r["lot"] == "18" and r["qual"] in ("C0001", "C0002", "C0003", "C0203"))):
+            assessed[r["tax_year"]] += float(r["net"] or 0)
+    eq = {y: assessed[y] / ratio[y] for y in ratio}
+    deeds = sum(float(r["price"]) for r in rows("state-property-records.csv")
+                if r["record"].startswith("deed sale") and r["deed_book"] == "20230" and r["deed_page"] in ("76853", "76854"))
+    check(abs(deeds - 1800000) < 1, "Our view ladder: the December 2023 deeds for 777 and the corner lot should total $1.8 million")
+    check(abs(eq["2025"] - 2266704) < 1000 and abs(eq["2026"] - 8554997) < 1000, "Our view ladder: tax-book values moved; update the statements in data/our_view.json")
+    ladder = [dict(label="Township tax books, 2023, before the sale", value=round(eq["2023"]), kind="books", refs=["TL25", "TL29", "TL31"]),
+              dict(label="Recorded on the deeds, December 2023", value=round(deeds), kind="paid", refs=["TL16", "TL17"]),
+              dict(label="Township tax books, 2025, when the deal was made", value=round(eq["2025"]), kind="books", refs=["TL25", "TL26", "TL31"]),
+              dict(label="Township appraisal, as Commissioner Evans described it", value=2800000, kind="books", refs=["S002"]),
+              dict(label="Township price, with the renovation", value=9800000, kind="price", refs=["F001"]),
+              dict(label="Township tax books, 2026, after the renovation", value=round(eq["2026"]), kind="books", refs=["TL25", "TL27", "TL31"])]
+    growth = []
+    for r in rows("change-order-growth.csv"):
+        if r["process"] == "no-bid professional or other" and r["original_amount"] and float(r["original_amount"]) >= 12000 and float(r["growth_pct"] or 0) >= 50:
+            firm = re.sub(r"^(the (law )?firm of )", "", r["awardee"], flags=re.I)
+            firm = re.sub(r",? (LLC|Inc\.?)( located at.*)?$|,? located at.*$", "", firm, flags=re.I).strip()
+            growth.append(dict(firm=firm, resolution=r["original_resolution"], year=r["award_date"][:4],
+                               awarded=float(r["original_amount"]), added=float(r["change_order_total"]), steps=int(r["change_orders"]),
+                               orders=r["change_order_resolutions"]))
+    growth.sort(key=lambda g: -(g["awarded"] + g["added"]))
+    law = [r for r in rows("change-order-growth.csv") if r["process"] == "no-bid professional or other" and re.search(r"inglesino|toole", r["awardee"], re.I)]
+    totals = dict(awarded=sum(float(r["original_amount"]) for r in law), added=sum(float(r["change_order_total"]) for r in law))
+    return dict(ladder=ladder, growth=growth, growth_refs=["TX10", "TX11", "TX12", "TX13"], law_totals=totals)
+
+
 def our_view_bundle(ev, used):
     spec = json.load(open(path("data", "our_view.json"), encoding="utf-8"))
     # the thesis must keep its one qualifying sentence, which is the only place the section may name the word it otherwise avoids
     qualifier = "Whether any of it is a crime, the public record cannot say."
     check(qualifier in spec["thesis"] and "Investigators" in spec["thesis"], "Our view: the thesis must keep its qualifier about what the record cannot say")
-    for k in ("title", "label", "intro", "thesis", "not_saying_title", "should_title"):
+    for k in ("title", "label", "intro", "thesis", "tactics_title", "how_to_read", "how_note", "tested_title", "not_saying_title", "should_title"):
         check(not VIEW_BANNED.search(spec[k].replace(qualifier, "")), f"Our view {k} alleges a crime")
-    points = []
-    for p in spec["points"]:
-        for k in ("title", "their_side"):
-            check(not VIEW_BANNED.search(p[k]), f"Our view {p['id']} {k} alleges a crime")
-        points.append(dict(id=p["id"], title=p["title"], facts=checked_facts(ev, used, p["facts"], "Our view " + p["id"], VIEW_BANNED),
-                           their_side=p["their_side"], their_refs=resolve_refs(ev, used, p["their_refs"], "Our view " + p["id"])))
+    figures = view_figures()
+    tactics = []
+    for t in spec["tactics"]:
+        where = "Our view " + t["id"]
+        for k in ("name", "plain", "their_side", "check"):
+            check(not VIEW_BANNED.search(t[k]), f"{where} {k} alleges a crime")
+        st = t["standard"]
+        st_refs = resolve_refs(ev, used, st["refs"], where + " standard")
+        # a standard is quoted, never paraphrased: its words must appear in a record it cites
+        check(any(squash_quotes(st["quote"]) in squash_quotes(ev[r]["quote"]) for r in st_refs), f"{where}: the standard's quotation is not in its cited source")
+        check(not VIEW_BANNED.search(st["quote"] + " " + st["who"]), f"{where} standard alleges a crime")
+        parts = []
+        for i, pt in enumerate(t["parts"]):
+            pw = f"{where} part {i + 1}"
+            check(pt["status"] in ("shown", "reading", "missing"), f"{pw}: unknown mark")
+            if pt["status"] == "missing":
+                check(not VIEW_BANNED.search(pt["text"]), f"{pw} alleges a crime")
+                parts.append(dict(status="missing", grade="", text=pt["text"], refs=resolve_refs(ev, used, pt["refs"], pw)))
+                continue
+            # "shown" means an official record or a party's own statement; anything resting on our reading is marked as such
+            check((pt["status"] == "shown") == (pt["grade"] in "AB"), f"{pw}: mark '{pt['status']}' does not fit grade {pt['grade']}")
+            f = checked_facts(ev, used, [pt], pw, VIEW_BANNED)[0]
+            parts.append(dict(status=pt["status"], **f))
+        check(any(p["status"] == "missing" for p in parts), f"{where}: every card must say what the record does not show")
+        check(t["figure"] in ("", "ladder", "growth"), f"{where}: unknown figure")
+        tactics.append(dict(id=t["id"], name=t["name"], plain=t["plain"], standard=dict(quote=st["quote"], who=st["who"], refs=st_refs), parts=parts,
+                            figure=t["figure"], their_side=t["their_side"], their_refs=resolve_refs(ev, used, t["their_refs"], where),
+                            check=t["check"], check_refs=resolve_refs(ev, used, t["check_refs"], where)))
+    # the change-order totals quoted in the cards must be the ones the table gives
+    law = figures.pop("law_totals")
+    for amt in (law["awarded"], law["added"]):
+        txt = "${:,.0f}".format(amt)
+        check(txt in ev["TX11"]["what"] and any(txt in p["text"] for t in tactics for p in t["parts"]), f"Our view: change-order total {txt} from research/change-order-growth.csv is not what TX11 and the card say")
+    for fig in figures["ladder"]:
+        fig["refs"] = resolve_refs(ev, used, fig["refs"], "Our view ladder")
+    figures["growth_refs"] = resolve_refs(ev, used, figures["growth_refs"], "Our view growth chart")
+
     def items(lst, where):
         out = []
         for i in lst:
-            check(not VIEW_BANNED.search(i["text"]), f"Our view {where} alleges a crime")
-            out.append(dict(text=i["text"], refs=resolve_refs(ev, used, i["refs"], "Our view " + where)))
+            check(not VIEW_BANNED.search(i.get("name", "") + " " + i["text"]), f"Our view {where} alleges a crime")
+            out.append(dict(name=i.get("name", ""), text=i["text"], refs=resolve_refs(ev, used, i["refs"], "Our view " + where)))
         return out
-    return dict(title=spec["title"], label=spec["label"], intro=spec["intro"], thesis=spec["thesis"], points=points,
+    return dict(title=spec["title"], label=spec["label"], intro=spec["intro"], thesis=spec["thesis"], tactics_title=spec["tactics_title"],
+                how_to_read=spec["how_to_read"], marks=spec["marks"], how_note=spec["how_note"], tactics=tactics, figures=figures,
+                tested_title=spec["tested_title"], tested=items(spec["tested"], "tested"),
                 not_saying_title=spec["not_saying_title"], not_saying=items(spec["not_saying"], "not saying"),
                 should_title=spec["should_title"], should=items(spec["should"], "should"))
 
@@ -783,7 +856,7 @@ def main():
                      ("One Nutley blocks / statements", f"{len(one_nutley['blocks'])} / {sum(len(b['facts']) for b in one_nutley['blocks'])}"),
                      ("department cards / statements / offices listed in the cards (parts of the web placed)", f"{len(departments['cards'])} / {sum(len(c['facts']) for c in departments['cards'])} / {sum(c['total'] for c in departments['cards'])} ({departments['parts']} of {departments['parts']})"),
                      ("records rows / minutes grid bodies x years", f"{len(records['rows'])} / {len(records['grid'])} x {len(records['years'])}"),
-                     ("Our view (opinion): points / sourced statements", f"{len(our_view['points'])} / {sum(len(p['facts']) for p in our_view['points'])}"),
+                     ("Our view (opinion): tactic cards / parts shown, our reading, not public", f"{len(our_view['tactics'])} / " + ", ".join(str(sum(1 for t in our_view['tactics'] for p in t['parts'] if p['status'] == k)) for k in ("shown", "reading", "missing"))),
                      ("average-bill lines checked (parts add to total; 11 municipal lines add to the municipal tax)", "yes" if not problems else "see checks"),
                      ("glossary terms / action steps", f"{len(plain['glossary']['terms'])} / {len(plain['actions']['steps'])}")]:
             f.write(f"| {k} | {v} |\n")

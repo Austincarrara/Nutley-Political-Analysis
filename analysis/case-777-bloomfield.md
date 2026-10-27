@@ -1,6 +1,6 @@
 # Case file 1: the $9.8 million purchase of 777–789 Bloomfield Avenue and 413 Kingsland Street
 
-Prepared October 23, 2026 (timeline added October 26) from the Township's own meeting files, bill lists and budget, plus the other public sources named below. Every figure and quotation has a source URL in the CSV files named in brackets. Quotations were checked by machine against the cached documents (`scripts/check_quotes.py`). Grades: **A** official record, **B** company or press statement, **C** inference from a name or pattern, **D** weak.
+Prepared October 23, 2026 (timeline added October 26; the State's property records added October 27) from the Township's own meeting files, bill lists and budget, plus the other public sources named below. Every figure and quotation has a source URL in the CSV files named in brackets. Quotations were checked by machine against the cached documents (`scripts/check_quotes.py`). Grades: **A** official record, **B** company or press statement, **C** inference from a name or pattern, **D** weak.
 
 This file records what the documents say. It does not say anyone did anything wrong. Where the record has a gap or two statements do not match, the file says so and lists the document that would settle it.
 
@@ -54,7 +54,7 @@ A bill-list vote covers hundreds of lines. Nothing here shows Commissioner Tucci
 
 ## How the property came to the sellers (added October 26, 2026)
 
-New facts in `research/case-777-timeline.csv` (TL01 to TL14). Grades as marked; the sale prices come from the State's deed-sale records as republished by NJParcels (B) and become A once the deeds are pulled from the Essex County Register.
+New facts in `research/case-777-timeline.csv` (TL01 to TL36). Grades as marked. The sale prices were first read from NJParcels (B) and are now confirmed in the State's own sales file (TL16 to TL18, A); the deeds themselves, which name the parties, are still to be pulled from the Essex County Register.
 
 | Date | What happened | Row |
 |---|---|---|
@@ -63,20 +63,42 @@ New facts in `research/case-777-timeline.csv` (TL01 to TL14). Grades as marked; 
 | Nov 4, 2021 | Asked whether the Township is trying to buy the study-area property, Mayor Tucci: "No, we are not trying to purchase the property." (A) | TL03 |
 | Nov 17, 2021 | The study's consultant is "working on a revised report for 800 Bloomfield Avenue and the surrounding properties"; no later designation was found (A) | TL04 |
 | 2022 | The ad-hoc school-buildings committee that became One Nutley is formed, with Commissioners Tucci and Evans as members (A) | ON01, ON04 |
-| Dec 18, 2023 | Three deeds, recorded on consecutive pages, from a seller at 150 Clove Road, Little Falls (very likely a Roche company, C): 800 Bloomfield unit C0001 at $1,700,000; 777 Bloomfield unit C0001 at $1,700,000; 413 Kingsland Street (the corner lot) at $100,000 (B). The identical $1.7 million suggests one combined price (C) | TL05 to TL09 |
+| Dec 18, 2023 | Three deeds, recorded December 27 on consecutive pages (Book 20230, Pages 76852 to 76854), from a seller at 150 Clove Road, Little Falls (B): two 800 Bloomfield units at $1,700,000; all four 777 Bloomfield units at $1,700,000; 413 Kingsland Street (the corner lot) at $100,000. The State's own sales file confirms each price and fee, and codes all three as "multiple parcels ... conveyed collectively in one transaction" (A). Before the sale the tax bills for 777 and the lot went to Genentech's South San Francisco campus, Roche's U.S. headquarters (A, B) | TL05 to TL09, TL16 to TL22 |
 | 2025 filing | 777 Nutley LLC's disclosure to the Planning Board: Robert Grogan, Gerard Tucci, Charles Gambino and John Canella, 25% each (A) | TL10 |
 | Dec 3 and 17, 2024 | The bond and purchase ordinances are introduced; the minutes of both meetings are not posted, and no posted record from before December 2024 mentions buying the building (C) | TL13 |
 | Jan 7, 2025 | Adopted, Commissioner Tucci abstaining. Evans: the appraisal values the building "in the 2.2 range" and the initial asset at "about $2.8 million" (A) | S002 |
 | Sep 16, 2025 | Commissioner Tucci: his brother's group bought "that property, along with 800 Bloomfield Avenue and the parking lot on the corner," and "the inside deal was there was a for-sale sign" (A) | TL11 |
+| Oct 1, 2025 | Two deeds for $1 each, recorded January 6, 2026: 777 Bloomfield becomes Lot 18.01 and 789 Bloomfield Lot 18.02 (A). Most likely the old condominium split between its two owners, not the Township's purchase (C) | TL32, TL34 |
+| Dec 16, 2025 | The Board refunds $1,750 in land-use fees to 777 Nutley LLC and 789 Bloomfield C95 LLC; Commissioner Tucci abstains (A) | TL33 |
+| 2026 tax list | 777 and the corner lot are classed as exempt public property used as a nursery school; the last recorded sale shown is still December 2023 (A) | TL35 |
+| to June 30, 2026 | No deed conveying 777 or the corner lot to the Township in the State's sales file (C) | TL36 |
 
-**The gain on paper (C).** About a year after the group paid at most $1.8 million for 777 and the corner lot, the Township's own appraisal valued them at about $2.8 million before any renovation: at least $1.0 million (56%) more. If the $1.7 million also covered the 800 Bloomfield unit, the gain is larger. This leaves out the group's costs and whatever margin it made on the $7 million renovation, which was not bid. The lot alone went from a recorded $100,000 to about $600,000 in the appraisal. [TL12]
+**The gain on paper (C).** About a year after the group's deeds recorded $1.8 million for 777 and the corner lot, the Township's own appraisal valued them at about $2.8 million before any renovation: about $1.0 million (56%) more. A transfer fee was paid on each deed's own price, so the three December 2023 deeds were separate amounts, $3.5 million in all; how the group split the price among them was its own choice. This leaves out the group's costs and whatever margin it made on the $7 million renovation, which was not bid. The lot alone went from a recorded $100,000 to about $600,000 in the appraisal. [TL12]
 
 **What this does and does not show.** It shows that a Township that had studied these parcels for redevelopment while Commissioner Tucci was Mayor later bought them from a group one-quarter owned by his brother, about a year after the group bought them, at a value well above what the group paid, through a structure that put most of the money into unbid renovation work. It does not show that the Commissioner passed information to the group, that anyone on the Board chose this building because of the relationship, or that the appraisal was wrong. He says the group answered a for-sale sign. The deeds, the appraisal, the agreement and any record of how the Township found the building would show more (records requests A-2, A-5, A-1).
+
+## The State's own property records (added October 27, 2026)
+
+The deed images could not be pulled from the Essex County Register's online search, which refused connections from this project's computers. The State publishes two files that carry the same information without the parties' names, and `scripts/state_property_records.py` extracts the rows for these parcels into `research/state-property-records.csv` (private street addresses withheld).
+
+- **Sales file (SR1A).** Each December 2023 deed is listed with its date, book, page, price and transfer fee, and each carries the code for "multiple parcels ... conveyed collectively in one transaction." The 777 deed covered all four 777 condominium units. [TL16 to TL19]
+- **Tax lists (MOD-IV).** Before the sale, the tax bills for the four 777 units and the corner lot went to 1 DNA Way, South San Francisco, Genentech's campus. After the sale they went to a Florham Park post office box. [TL20 to TL22]
+- **The Township's tax-book values.** Assessed value divided by the State's ratio for the year, as the Township's own ordinance defines equalized value [TL25 to TL31]:
+
+| Tax year | 777 (four units) | Corner lot | Ratio | Equalized, both |
+|---|---:|---:|---:|---:|
+| 2023 (before the sale) | $3,072,300 | $466,300 | 100.00% | about $3.54 million |
+| 2024 | $1,937,200 | $466,300 | 96.85% | about $2.48 million |
+| 2025 (deal agreed) | $1,559,000 | $466,300 | 89.35% | about $2.27 million |
+| 2026 (after the renovation) | $6,510,300 | $466,300 | 81.55% | about $8.55 million |
+
+  The group's deeds recorded $1.8 million, about half the 2023 value. When the purchase was agreed, the tax books put the property at about $2.27 million, close to the appraisal Evans described ("in the 2.2 range"). After the renovation they value it at about $8.55 million, about $1.25 million less than the $9.8 million price. The files do not say why the assessments fell in 2024 and 2025; an appeal or the assessor could have changed them. (C)
+- **After the purchase.** Two $1 deeds of October 1, 2025 split the old condominium into Lots 18.01 (777) and 18.02 (789), most likely between its two owners, 777 Nutley LLC and 789 Bloomfield C95 LLC, whose joint land-use fees the Board refunded on December 16, 2025 with Commissioner Tucci abstaining. The 2026 tax list classes 777 and the corner lot as exempt public property used as a nursery school, but still shows the December 2023 deed. No deed to the Township appears in the sales file through June 30, 2026. Whether and when the Township took title is not in any record this project can reach. [TL32 to TL36]
 
 ## Who the owners are, and what is not known
 
 - Named by the Township: 777 Nutley, LLC and 413 Nutley, LLC (the sellers); Gerard Tucci (owners' representative); Gerard Tucci, Robert Grogan, John Canella and Charles Gambino (owners of four of six condominiums, and 25% each of 777 Nutley LLC, TL10); the Oakley restaurant (two units); Thomas DiBiasi (the applicants' counsel).
-- Not shown in any posted document: 413 Nutley LLC's members, the exact price the sellers paid for each parcel (the deeds), the renovation contractor(s), and the sellers' profit on the renovation.
+- Not shown in any posted document: 413 Nutley LLC's members, the deeds themselves (the State's file gives the prices but not the parties' names), the renovation contractor(s), and the sellers' profit on the renovation.
 - Evans said the corner lot was valued at about $600,000 and the building "in the 2.2 range" from "our appraisal." The appraisal is not in the posted files. A May 6, 2025 resident comment asked why PILOT revenue was flat if PILOT money was to fund the purchase. [https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15459.pdf, p. 61]
 - A same-name bidder, "Gerard Tucci," was the high bidder at $200 on a surplus 2020 Can-Am Defender (Res. 43-26, March 3, 2026). The resolution gives a Nutley address; nothing establishes that this is the same person as the owners' representative. It is listed only as a question for the bid tabulation (below). [https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1529.pdf]
 
@@ -99,7 +121,7 @@ New facts in `research/case-777-timeline.csv` (TL01 to TL14). Grades as marked; 
 9. The Township–Board of Education lease for the 777 building, and the Board of Education's former Franklin Avenue office lease (landlord and rent), which Evans said the new rent replaces.
 10. The bid tabulation for Res. 43-26 (surplus Can-Am Defender): number of bids and amounts.
 
-Outside the Township: the Essex County Register of Deeds holds the three deeds of December 18, 2023 (Book 20230, Pages 76852, 76853 and 76854), which name the seller and state the consideration for each parcel; the New Jersey Business Records Service shows each LLC's registered agent, formation date and filings.
+Outside the Township: the Essex County Register of Deeds (Hall of Records, Room 130, 465 Martin Luther King, Jr. Blvd., Newark; 973-621-4960) holds the three deeds of December 18, 2023 (Book 20230, Pages 76852, 76853 and 76854) and the two of October 1, 2025 (Book 20260, Pages 768 and 769), which name the parties. The State's sales file already confirms the prices (TL16 to TL18). The Register's online search could not be reached from this project's computers on October 26, 2026; it works from an ordinary browser; the New Jersey Business Records Service shows each LLC's registered agent, formation date and filings.
 
 ## Rules to read before drawing conclusions
 

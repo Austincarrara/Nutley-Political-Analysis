@@ -522,14 +522,77 @@ function renderRecords() {
     h("p", { class: "small", style: "margin-top:12px" }, R.ask, " ", evs(R.ask_refs)));
 }
 /* ---------- our view: the one opinion section, kept apart from the evidence ---------- */
+const MARK = { shown: "✓", reading: "≈", missing: "?" };
+const usd2 = (v) => "$" + (v / 1e6).toFixed(2) + " million";
+const shortFirm = (s) => s.replace("Inglesino, Webster, Wyciskala & Taylor", "Inglesino, Webster, Wyciskala & Taylor (now Inglesino Taylor)");
+function figKey(items) {
+  return h("div", { class: "legend" }, items.map(([cls, text]) => h("span", null, h("span", { class: "sw " + cls }), text)));
+}
+/* 777: every value the record puts on the property, in time order, on one scale */
+function viewLadder(F) {
+  const max = Math.max(...F.ladder.map((r) => r.value));
+  const KIND = { books: "Township valuation", paid: "Recorded on the group’s deeds", price: "Township price" };
+  return h("figure", { class: "t-fig" },
+    h("h4", null, "What the record says 777 and the corner lot were worth"),
+    figKey([["k-books", KIND.books], ["k-paid", KIND.paid], ["k-price", KIND.price]]),
+    h("div", { class: "bars ladder", role: "img", "aria-label": "Values in time order: " + F.ladder.map((r) => r.label + ", " + usd2(r.value)).join("; ") },
+      F.ladder.map((r) => {
+        const row = h("div", { class: "bar-row", tabindex: "0" }, h("span", null, r.label),
+          h("div", { class: "track" }, h("div", { class: "fill k-" + r.kind, style: "width:" + (100 * r.value / max) + "%" })), h("span", { class: "val" }, usd2(r.value)));
+        tipOn(row, () => [h("b", null, usd2(r.value)), " ", r.label.toLowerCase(), ". ", KIND[r.kind], "."]);
+        return row;
+      })),
+    h("figcaption", { class: "small" }, "Tax-book values are the assessment divided by the State’s ratio for that year. The 2023 value is from before the sale."),
+    h("details", { class: "tv" }, h("summary", null, "Show as a table"),
+      h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "What"), h("th", { class: "n" }, "Value"), h("th", null, "Records"))),
+        h("tbody", null, F.ladder.map((r) => h("tr", null, h("td", null, r.label), h("td", { class: "n" }, f0(r.value)), h("td", null, evs(r.refs)))))))));
+}
+/* change orders: what each no-bid contract was awarded at, and what was added later */
+function viewGrowth(F) {
+  const max = Math.max(...F.growth.map((g) => g.awarded + g.added));
+  return h("figure", { class: "t-fig" },
+    h("h4", null, "No-bid contracts that grew by half or more through change orders"),
+    figKey([["k-awarded", "Awarded"], ["k-added", "Added later by change orders"]]),
+    h("div", { class: "bars growth", role: "img", "aria-label": F.growth.map((g) => shortFirm(g.firm) + ", resolution " + g.resolution + ": " + f0(g.awarded) + " awarded, " + f0(g.added) + " added").join("; ") },
+      F.growth.map((g) => {
+        const row = h("div", { class: "grow-row", tabindex: "0" },
+          h("span", null, shortFirm(g.firm), h("span", { class: "small muted" }, " · " + g.resolution)),
+          h("div", { class: "stack" }, h("div", { class: "seg k-awarded", style: "flex:" + g.awarded + " 1 0" }), h("div", { class: "seg k-added", style: "flex:" + g.added + " 1 0" }),
+            h("div", { class: "seg k-rest", style: "flex:" + (max - g.awarded - g.added) + " 1 0" })),
+          h("span", { class: "val" }, f0(g.awarded + g.added)));
+        tipOn(row, () => [h("b", null, shortFirm(g.firm)), " (" + g.year + "): awarded ", h("b", null, f0(g.awarded)), ", then ", String(g.steps), g.steps === 1 ? " change order adding " : " change orders adding ", h("b", null, f0(g.added)), "."]);
+        return row;
+      })),
+    h("figcaption", { class: "small" }, "From the Clerk’s posted change-order notices, 2021 to 2026, matched to each award resolution. ", evs(F.growth_refs)),
+    h("details", { class: "tv" }, h("summary", null, "Show as a table"),
+      h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Firm"), h("th", null, "Award"), h("th", { class: "n" }, "Awarded"), h("th", { class: "n" }, "Added"), h("th", { class: "n" }, "Total"), h("th", null, "Change orders"))),
+        h("tbody", null, F.growth.map((g) => h("tr", null, h("td", null, shortFirm(g.firm)), h("td", { class: "nw" }, "Res. " + g.resolution), h("td", { class: "n" }, f0(g.awarded)), h("td", { class: "n" }, f0(g.added)),
+          h("td", { class: "n" }, f0(g.awarded + g.added)), h("td", null, g.orders))))))));
+}
+function tacticCard(t, i, V) {
+  const n = (k) => t.parts.filter((p) => p.status === k).length;
+  return h("details", { class: "fam-block op-tactic", id: t.id, open: innerWidth >= 760 },
+    h("summary", null, h("span", { class: "t-num" }, String(i + 1)), h("h3", null, t.name),
+      h("span", { class: "t-meter" }, ["shown", "reading", "missing"].map((k) => n(k) ? h("span", { class: "t-chip", title: V.marks[k] }, h("span", { class: "t-mark t-" + k, "aria-hidden": "true" }, MARK[k]), " " + n(k), h("span", { class: "sr" }, " " + V.marks[k].toLowerCase())) : null))),
+    h("p", { class: "t-plain" }, t.plain),
+    h("figure", { class: "t-standard" }, h("blockquote", null, "“" + t.standard.quote + "”"), h("figcaption", null, t.standard.who, " ", evs(t.standard.refs))),
+    h("ol", { class: "t-parts" }, t.parts.map((p) => h("li", { class: "t-" + p.status },
+      h("span", { class: "t-mark t-" + p.status, title: V.marks[p.status] }, MARK[p.status], h("span", { class: "sr" }, V.marks[p.status] + ": ")),
+      h("span", null, p.grade ? [gradeChip(p.grade), " "] : null, p.text, " ", evs(p.refs))))),
+    t.figure === "ladder" ? viewLadder(V.figures) : t.figure === "growth" ? viewGrowth(V.figures) : null,
+    h("p", { class: "op-their" }, h("b", null, "Their side: "), t.their_side, " ", evs(t.their_refs)),
+    h("p", { class: "t-check" }, h("b", null, "Check it yourself: "), t.check, " ", evs(t.check_refs)));
+}
 function renderOurView() {
   const V = D.our_view, host = $("#view-body");
   $("#view-label").textContent = V.label; $("#h-view").textContent = V.title; $("#view-lede").textContent = V.intro;
   host.append(h("p", { class: "op-thesis" }, V.thesis),
-    h("div", { class: "fam-blocks" }, V.points.map((p, i) => h("details", { class: "fam-block op-point", id: p.id, open: innerWidth >= 760 },
-      h("summary", null, h("h3", null, (i + 1) + ". " + p.title), h("span", { class: "small muted" }, p.facts.length + (p.facts.length === 1 ? " sourced statement" : " sourced statements"))),
-      h("ul", { class: "facts" }, p.facts.map((f) => h("li", null, gradeChip(f.grade), h("span", null, f.text + " ", evs(f.refs))))),
-      h("p", { class: "op-their" }, h("b", null, "Their side: "), p.their_side, " ", evs(p.their_refs))))),
+    h("h3", { class: "t-h" }, V.tactics_title),
+    h("div", { class: "t-howto" }, h("p", null, V.how_to_read),
+      h("ul", { class: "t-key" }, ["shown", "reading", "missing"].map((k) => h("li", null, h("span", { class: "t-mark t-" + k, "aria-hidden": "true" }, MARK[k]), V.marks[k]))),
+      h("p", { class: "small" }, V.how_note)),
+    h("div", { class: "fam-blocks" }, V.tactics.map((t, i) => tacticCard(t, i, V))),
+    h("div", { class: "panel t-tested" }, h("h3", null, V.tested_title), V.tested.map((x) => h("p", null, h("b", null, x.name + ". "), x.text, " ", evs(x.refs)))),
     h("div", { class: "two-col op-end" },
       h("div", { class: "panel" }, h("h3", null, V.not_saying_title), h("ul", { class: "op-list" }, V.not_saying.map((x) => h("li", null, x.text, " ", evs(x.refs))))),
       h("div", { class: "panel" }, h("h3", null, V.should_title), h("ol", { class: "op-list" }, V.should.map((x) => h("li", null, x.text, " ", evs(x.refs)))))));
