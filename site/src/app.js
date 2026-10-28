@@ -167,7 +167,9 @@ function renderMoney() {
   bars($("#sections"), rows, rows[0].value, usdM, "ctx");
   const list = $("#suppliers"), maxS = M.suppliers[0].total;
   $("#sup-h").textContent = M.top_title;
-  M.suppliers.forEach((p, i) => list.append(h("li", { class: p.focus ? "focus" : null }, h("button", { type: "button", on: { click: () => openSupplier(p) } },
+  const more = h("ol", { class: "sup", start: "6" });
+  list.after(h("details", { class: "sup-more" }, h("summary", null, "Show suppliers 6 to " + M.suppliers.length), more));
+  M.suppliers.forEach((p, i) => (i < 5 ? list : more).append(h("li", { class: p.focus ? "focus" : null }, h("button", { type: "button", on: { click: () => openSupplier(p) } },
     h("div", { class: "r1" }, h("span", { class: "nm" }, (i + 1) + ". " + p.name), h("span", { class: "amt" }, f0(p.total))),
     h("div", { class: "bar" }, h("i", { style: "width:" + (100 * p.total / maxS) + "%" })),
     h("div", { class: "r3" }, h("span", null, p.section), p.how.map(([t, n]) => h("span", { class: "chip" + (t.startsWith("No award") ? " warn" : "") + (t === "No-bid" ? " nobid" : "") }, n ? t + " " + n : t)))),
@@ -370,7 +372,11 @@ function renderCases() {
         h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Resolution", "Adopted", "By", "Ceiling", "Term", "Gifts, 12 months before", "Gifts in term"].map((t, i) => h("th", { class: i > 4 || i === 3 ? "n" : "" }, t)))), h("tbody", null, at)))));
     if (card) art.append(plainLine(card), pvCard(card, c));
     else art.append(h("p", { class: "note" }, "Not one of the 19 cards: every award here is at or under $15,000, below the $17,500 line the 2023 rule uses, so the rule does not apply by its terms. It is shown because the firm appears on both lists."));
-    root.append(art);
+    const first = !root.querySelector("details.case-d");
+    const det = h("details", { class: "case-d", id: "cased-" + c.id, open: first },
+      h("summary", null, h("span", { class: "cd-t" }, c.title), h("span", { class: "cd-n" }, "gifts " + f0(c.gifts_total) + " · " + c.awards.length + " awards · Township paid " + f0(c.paid_total))), art);
+    det.addEventListener("toggle", () => { if (det.open) drawTimeline(tl, c); });
+    root.append(det);
   });
 }
 
@@ -383,10 +389,20 @@ function renderStart() {
   $("#start-body").append(
     h("ol", { class: "start-list" }, P.items.map((i) => h("li", null, h("b", null, i.k + ". "), i.t, " ", evs(i.refs)))),
     h("blockquote", { class: "q start-q" }, "“…" + q.t + ".”", h("div", { class: "small" }, "— " + q.who + " ", evs(q.refs)), h("p", { class: "small", style: "margin:6px 0 0" }, q.after)),
+    outlineBox(D.outline),
     h("div", { class: "chart-key", role: "note" }, h("b", null, "How to read the charts. "),
       "Each chart’s headline says what it shows. Where one bar or box is the point, it is ",
       h("span", { class: "ck ck-hot" }, "orange"), " and the rest are ", h("span", { class: "ck ck-ctx" }, "gray"), ", for scale. ",
       h("span", { class: "ck ck-twp" }, "Blue"), " is money or action of the Township itself. Every chart opens as a table, and every number links to its record."));
+}
+function outlineBox(O) {
+  const go = (id) => (e) => { const el = document.getElementById(id); if (el && el.tagName === "DETAILS") el.open = true; };
+  const mark = (s) => s.grade ? h("span", { class: "ol-g" }, gradeChip(s.grade)) : h("span", { class: "ol-m" }, ["shown", "reading", "missing"].map((k) => s[k] ? h("span", { class: "t-chip" }, h("span", { class: "t-mark t-" + k, "aria-hidden": "true" }, MARK[k]), " " + s[k], h("span", { class: "sr" }, " " + k)) : null));
+  return h("details", { class: "outline", id: "outline" }, h("summary", null, O.title),
+    h("p", { class: "small" }, O.intro),
+    h("ol", { class: "ol-list" }, O.areas.map((a) => h("li", null,
+      h("a", { href: "#" + a.anchor, on: { click: go(a.anchor) } }, a.name), mark(a.strength), h("span", { class: "ol-t" }, a.text, " ", evs(a.refs))))),
+    h("p", { class: "small" }, O.not_found));
 }
 function renderGuide() {
   const g = D.plain.timeline_guide;
@@ -432,8 +448,8 @@ function renderBill() {
       h("p", { class: "small" }, "From the Township’s 2026 budget presentation, which says it chose towns with similar incomes, home values and populations, and that Nutley gets less school aid per resident than Belleville or Bloomfield."), h("p", null, evBtn("RF20"), " ", evBtn("RF23"), " ", evBtn("RF24"))]) })), mx));
 }
 const compactB = (v) => "$" + (v / 1e9).toFixed(2) + " billion";
-function famBlock(b) {
-  return h("details", { class: "fam-block", id: "fam-" + b.id, open: innerWidth >= 760 },
+function famBlock(b, i) {
+  return h("details", { class: "fam-block", id: "fam-" + b.id, open: innerWidth >= 760 && i === 0 },
     h("summary", null, h("h3", null, b.title), h("span", { class: "tag" }, b.dept), h("span", { class: "small muted" }, b.facts.length + (b.facts.length === 1 ? " record" : " records"))),
     h("ul", { class: "facts" }, b.facts.map((f) => h("li", null, gradeChip(f.grade), h("span", null, f.text + " ", evs(f.refs))))),
     h("p", { class: "ns" }, h("b", null, "Not shown: "), b.not_shown), h("p", { class: "st" }, h("b", null, "What would settle it: "), b.settle));
@@ -474,9 +490,9 @@ function renderOneNutley() {
 }
 /* ---------- department by department ---------- */
 function openDept(id) { const d = document.getElementById("dept-" + id); if (d && d.tagName === "DETAILS") d.open = true; }
-function deptCard(c) {
+function deptCard(c, i) {
   const inactive = c.parts.some((p) => p.inactive);
-  return h("details", { class: "fam-block dept", id: "dept-" + c.id, open: innerWidth >= 760 },
+  return h("details", { class: "fam-block dept", id: "dept-" + c.id, open: false },
     h("summary", null, h("h3", null, c.title), h("span", { class: "tag" }, c.who),
       c.budget ? h("span", { class: "small muted" }, f0(c.budget) + " in " + c.lines + (c.lines === 1 ? " budget line" : " budget lines")) : null),
     h("p", { class: "dept-plain" }, c.plain, " ", evs(c.plain_refs)),
@@ -558,6 +574,51 @@ function viewLadder(F) {
       h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "What"), h("th", { class: "n" }, "Value"), h("th", null, "Records"))),
         h("tbody", null, F.ladder.map((r) => h("tr", null, h("td", null, r.label), h("td", { class: "n" }, f0(r.value)), h("td", null, evs(r.refs)))))))));
 }
+/* 777 in time: the dated record, and the payments to the sellers climbing while no deed to the Township is recorded */
+function viewTimeline(F) {
+  const T = F.timeline, host = h("div", { class: "tl777" });
+  const total = T.payments.reduce((s, p) => s + p.amount, 0), last = T.payments[T.payments.length - 1].date;
+  const draw = () => {
+    host.replaceChildren();
+    const W = Math.max(300, Math.floor(host.getBoundingClientRect().width || 640)), narrow = W < 560, H = narrow ? 250 : 260;
+    const m = { l: narrow ? 46 : 62, r: 14, t: 52, b: 26 };
+    const x = d3.scaleTime().domain(T.domain.map(day)).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([0, T.price]).range([H - m.b, m.t + 22]);
+    const svg = sv("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, role: "img", "aria-label": "Payments to the 777 sellers rose to " + usd2(total) + " between January and September 2025; the numbered events are listed below the chart." });
+    // the years on the axis
+    for (let yr = +T.domain[0].slice(0, 4) + 1; yr <= 2026; yr++) { const xx = x(day(yr + "-01-01")); svg.append(sv("line", { class: "tl-grid", x1: xx, x2: xx, y1: m.t, y2: H - m.b }), sv("text", { class: "tl-ax", x: xx + 3, y: H - 8 }, String(yr))); }
+    // no deed to the Township from the purchase to the end of the State's file
+    const nd0 = x(day("2025-01-07")), nd1 = x(day("2026-06-30"));
+    svg.append(sv("rect", { class: "tl-nodeed", x: nd0, y: m.t + 22, width: nd1 - nd0, height: H - m.b - m.t - 22 }),
+      sv("text", { class: "tl-ax", x: nd0 + 4, y: H - m.b - 6 }, narrow ? "No deed to the Township" : "No deed to the Township recorded (State file, through June 2026)"));
+    // the price line and the payments, as a running total
+    svg.append(sv("line", { class: "tl-price", x1: x(day("2025-01-07")), x2: W - m.r, y1: y(T.price), y2: y(T.price) }),
+      sv("text", { class: "tl-ax", x: m.l - 4, y: y(T.price) + 4, "text-anchor": "end" }, "$9.8M"),
+      sv("text", { class: "tl-ax", x: m.l - 4, y: H - m.b, "text-anchor": "end" }, "$0"));
+    let run = 0; const pts = [[x(day(T.domain[0])), y(0)], [x(day(T.payments[0].date)), y(0)]];
+    T.payments.forEach((p) => { pts.push([x(day(p.date)), y(run)]); run += p.amount; pts.push([x(day(p.date)), y(run)]); });
+    pts.push([W - m.r, y(run)]);
+    svg.append(sv("path", { class: "tl-paid", d: "M" + pts.map((q) => q.join(",")).join("L") }),
+      sv("text", { class: "tl-lab", x: x(day(last)) + 6, y: y(run) + 16 }, (narrow ? usdS(total).replace(" million", "M") : usd2(total)) + " paid"));
+    // numbered events on a strip above
+    const x0 = x(day(T.domain[0]));
+    T.events.forEach((e, i) => { const early = day(e.date) < day(T.domain[0]), xx = early ? x0 : x(day(e.date)), yy = 12 + (i % 3) * 14;
+      if (early) svg.append(sv("text", { class: "tl-ax", x: x0 + 11, y: yy + 4 }, "← " + e.date.slice(0, 4)));
+      const g = sv("g", { class: "tl-ev", transform: "translate(" + xx + "," + yy + ")" }, sv("circle", { r: 8 }), sv("text", { y: 4, "text-anchor": "middle" }, String(i + 1)));
+      svg.append(sv("line", { class: "tl-tick", x1: xx, x2: xx, y1: yy + 8, y2: H - m.b }), g); tipOn(g, () => [h("b", null, fd(e.date)), " ", e.text]); });
+    host.append(svg);
+  };
+  host.__draw = draw;
+  requestAnimationFrame(() => { if (host.getBoundingClientRect().width) draw(); }); addEventListener("resize", () => { if (host.isConnected && host.getBoundingClientRect().width) draw(); });
+  return h("figure", { class: "t-fig" },
+    h("h4", null, "The Township paid the sellers " + usdS(total) + " in eight months; the State's file shows no deed to the Township"),
+    h("p", { class: "fig-sub" }, "The dated record of the deal, numbered, with the payments to the sellers as a running total. The shaded span starts at the purchase and runs to the end of the State's sales file. Event 1 is in 2021, before the chart begins."),
+    host,
+    h("ol", { class: "tl-events" }, T.events.map((e) => h("li", null, h("b", null, fd(e.date) + ". "), e.text, " ", evs(e.refs)))),
+    h("details", { class: "tv" }, h("summary", null, "Show the payments as a table"),
+      h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Bill list"), h("th", { class: "n" }, "Paid"), h("th", { class: "n" }, "Running total"))),
+        h("tbody", null, (() => { let r = 0; return T.payments.map((p) => { r += p.amount; return h("tr", null, h("td", null, fd(p.date)), h("td", { class: "n" }, f0(p.amount)), h("td", { class: "n" }, f0(r))); }); })())))));
+}
 /* change orders: what each no-bid contract was awarded at, and what was added later */
 function viewGrowth(F) {
   const max = Math.max(...F.growth.map((g) => g.awarded + g.added)), L = F.law_totals;
@@ -598,7 +659,7 @@ function flowFigure(F) {
 }
 function tacticCard(t, i, V) {
   const n = (k) => t.parts.filter((p) => p.status === k).length;
-  return h("details", { class: "fam-block op-tactic", id: t.id, open: innerWidth >= 760 },
+  const det = h("details", { class: "fam-block op-tactic", id: t.id, open: innerWidth >= 760 && i === 0 },
     h("summary", null, h("span", { class: "t-num" }, String(i + 1)), h("h3", null, t.name),
       h("span", { class: "t-meter" }, ["shown", "reading", "missing"].map((k) => n(k) ? h("span", { class: "t-chip", title: V.marks[k] }, h("span", { class: "t-mark t-" + k, "aria-hidden": "true" }, MARK[k]), " " + n(k), h("span", { class: "sr" }, " " + V.marks[k].toLowerCase())) : null))),
     h("p", { class: "t-plain" }, t.plain),
@@ -606,10 +667,12 @@ function tacticCard(t, i, V) {
     h("ol", { class: "t-parts" }, t.parts.map((p) => h("li", { class: "t-" + p.status },
       h("span", { class: "t-mark t-" + p.status, title: V.marks[p.status] }, MARK[p.status], h("span", { class: "sr" }, V.marks[p.status] + ": ")),
       h("span", null, p.grade ? [gradeChip(p.grade), " "] : null, p.text, " ", evs(p.refs))))),
-    t.figure === "ladder" ? viewLadder(V.figures) : t.figure === "growth" ? viewGrowth(V.figures) : null,
+    t.figure.split("+").filter(Boolean).map((f) => ({ ladder: viewLadder, growth: viewGrowth, timeline: viewTimeline })[f](V.figures)),
     h("p", { class: "op-their" }, h("b", null, "Their side: "), t.their_side, " ", evs(t.their_refs)),
     h("p", { class: "t-check" }, h("b", null, "Check it yourself: "), t.check, " ", evs(t.check_refs)),
     h("p", { class: "t-judge" }, h("b", null, V.judgment_label + ": "), t.judgment));
+  det.addEventListener("toggle", () => { if (det.open) det.querySelectorAll(".tl777").forEach((x) => x.__draw && x.__draw()); });
+  return det;
 }
 function renderOurView() {
   const V = D.our_view, host = $("#view-body");

@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 513,171 bytes.
+Bundle `site/data/site-data.json`: 519,683 bytes.
 
 | What | Count |
 |---|---:|

@@ -24,7 +24,7 @@
         {"status": "reading", "grade": "C", "text": "That is more than any value the Township itself put on the property: about $2.27 million on its tax books when the deal was made, about $2.8 million in its appraisal, and about $8.55 million on its tax books after the renovation.", "refs": ["TL31", "S002"]},
         {"status": "missing", "text": "Whether anyone used the Township’s plans when the group bought. No public record shows who knew what, or when.", "refs": []}
       ],
-      "figure": "ladder",
+      "figure": "timeline+ladder",
       "their_side": "Commissioner Tucci says he has no interest in the building, did not profit, and that the group answered a for-sale sign. Commissioner Evans says the deal saved about $1.5 million and a year. The campaign filings show no gifts from the owners to the Board, apart from $535 Gerard Tucci gave his brother’s committee before 2017.",
       "their_refs": ["TL11", "S009", "TL15", "TL39"],
       "check": "The State’s sale records list the two deeds at Book 20230, Pages 76853 and 76854. The deeds themselves are at the Essex County Register of Deeds in Newark.",

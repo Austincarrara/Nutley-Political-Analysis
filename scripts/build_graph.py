@@ -679,7 +679,21 @@ def view_figures():
     growth.sort(key=lambda g: -(g["awarded"] + g["added"]))
     law = [r for r in rows("change-order-growth.csv") if r["process"] == "no-bid professional or other" and re.search(r"inglesino|toole", r["awardee"], re.I)]
     totals = dict(awarded=sum(float(r["original_amount"]) for r in law), added=sum(float(r["change_order_total"]) for r in law), contracts=len(law))
-    return dict(ladder=ladder, growth=growth, growth_refs=["TX10", "TX11", "TX12", "TX13"], law_totals=totals)
+    # 777 in time: the dated record, and the payments to the sellers climbing while no deed to the Township is recorded
+    pay = [dict(date=r["meeting_date"], amount=float(r["amount"])) for r in rows("payments.csv")
+           if re.sub(r"\W", "", r["vendor"].upper()).startswith("777NUTLEY") and r["meeting_date"] <= "2025-12-31"]
+    check(abs(sum(x["amount"] for x in pay) - 9030000) < 1, "Our view timeline: the 2025 payments to the 777 sellers should total $9,030,000 (money-flows F014)")
+    events = [dict(date="2021-04-06", text="The Board, on Mayor Tucci's resolution, orders a redevelopment study that includes 777", refs=["TL01"]),
+              dict(date="2023-12-11", text="The school board votes to seek State preschool expansion aid", refs=["TL37"]),
+              dict(date="2023-12-18", text="Two new companies buy 777 and the corner lot for $1.8 million", refs=["TL16", "TL17"]),
+              dict(date="2024-12-03", text="The Board introduces the purchase; the minutes are not posted", refs=["TL13"]),
+              dict(date="2025-01-07", text="The $9.8 million purchase is adopted; Commissioner Tucci abstains", refs=["V002", "V004"]),
+              dict(date="2025-01-21", text="First payment, $2.5 million, on a bill list Commissioner Tucci seconded", refs=["V007"]),
+              dict(date="2025-09-02", text="Last payment: $9.03 million in all, 92% of the price", refs=["F014"]),
+              dict(date="2025-10-01", text="Two $1 deeds split the old condominium between its owners", refs=["TL32"]),
+              dict(date="2026-06-30", text="The State's sales file, through this date, shows no deed to the Township", refs=["TL36"])]
+    timeline = dict(payments=pay, events=events, price=9800000, domain=["2023-09-01", "2026-09-30"])
+    return dict(ladder=ladder, growth=growth, growth_refs=["TX10", "TX11", "TX12", "TX13"], law_totals=totals, timeline=timeline)
 
 
 def our_view_bundle(ev, used):
@@ -713,7 +727,7 @@ def our_view_bundle(ev, used):
             f = checked_facts(ev, used, [pt], pw, VIEW_BANNED)[0]
             parts.append(dict(status=pt["status"], **f))
         check(any(p["status"] == "missing" for p in parts), f"{where}: every card must say what the record does not show")
-        check(t["figure"] in ("", "ladder", "growth"), f"{where}: unknown figure")
+        check(all(f in ("ladder", "growth", "timeline") for f in t["figure"].split("+") if f), f"{where}: unknown figure")
         tactics.append(dict(id=t["id"], name=t["name"], plain=t["plain"], standard=dict(quote=st["quote"], who=st["who"], refs=st_refs), parts=parts,
                             figure=t["figure"], their_side=t["their_side"], their_refs=resolve_refs(ev, used, t["their_refs"], where),
                             check=t["check"], check_refs=resolve_refs(ev, used, t["check_refs"], where), judgment=t["judgment"]))
@@ -739,6 +753,9 @@ def our_view_bundle(ev, used):
     figures["law_totals"] = law  # the growth chart's summary line quotes the same totals
     for fig in figures["ladder"]:
         fig["refs"] = resolve_refs(ev, used, fig["refs"], "Our view ladder")
+    for e in figures["timeline"]["events"]:
+        check(not VIEW_BANNED.search(e["text"]), "Our view timeline event alleges a crime")
+        e["refs"] = resolve_refs(ev, used, e["refs"], "Our view timeline")
     figures["growth_refs"] = resolve_refs(ev, used, figures["growth_refs"], "Our view growth chart")
 
     def items(lst, where):
@@ -834,6 +851,26 @@ def network_bundle():
     return dict(nodes=nodes, links=out, layers=LAYER_TITLES, excluded=sorted(EXCLUDE_ENTITIES))
 
 
+def outline_bundle(ev, used, our_view):
+    """'Review the case area by area': each area names its claim, its strength and where it is on the page.
+    Strength comes from the tactic card when the area has one, so the outline cannot drift from the cards."""
+    spec = json.load(open(path("data", "outline.json"), encoding="utf-8"))
+    cards = {t["id"]: t for t in our_view["tactics"]}
+    out = []
+    for a in spec["areas"]:
+        where = "outline " + a["name"]
+        check(not BANNED.search(a["name"] + " " + a["text"]), f"{where} uses a banned word")
+        if a.get("card"):
+            check(a["card"] in cards, f"{where}: unknown tactic card {a['card']}")
+            parts = cards[a["card"]]["parts"]
+            strength = {k: sum(p["status"] == k for p in parts) for k in ("shown", "reading", "missing")}
+            anchor = a["card"]
+        else:
+            strength, anchor = {"grade": a["grade"]}, a["anchor"]
+        out.append(dict(name=a["name"], text=a["text"], strength=strength, anchor=anchor, refs=resolve_refs(ev, used, a.get("refs", []), where)))
+    return dict(title=spec["title"], intro=spec["intro"], areas=out, not_found=spec["not_found"])
+
+
 def web_cases_bundle(ev, used, network):
     """Guided views of the connections map: each case draws only its own boxes and the links among them.
     Every box must be drawn, every case must have links, every reference must be an evidence row or a drawn link."""
@@ -890,6 +927,7 @@ def main():
     departments = departments_bundle(ev, used)
     records = records_bundle(ev, used)
     our_view = our_view_bundle(ev, used)
+    outline = outline_bundle(ev, used, our_view)
     nums = dict(assessed=usd(household["assessed"]), bill_total=usd(household["total"]), bill_muni=usd(household["muni_total"]),
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
@@ -898,7 +936,7 @@ def main():
     network["guide"] = web_cases_bundle(ev, used, network)
     evidence.update({i: ev[i] for i in used})
     bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-26"), summary=tiles, plain=plain, household=household,
-                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records, our_view=our_view,
+                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records, our_view=our_view, outline=outline,
                   evidence=evidence, network=network)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

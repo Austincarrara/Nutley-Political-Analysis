@@ -1,0 +1,80 @@
+{
+  "_about": "The page's 'Review the case area by area' drop-down, near the top. Areas with a tactic card take their strength from the card (shown, our reading, not public); the others give the grade of the records behind them. Long form: analysis/case-outline.md. Checked by scripts/build_graph.py.",
+  "title": "Review the case area by area",
+  "intro": "Eleven areas, each with what the record shows, how much of it is in official records, and where to read it. The marks are the same as the opinion section's: ✓ shown in the record, ≈ our reading of it, ? not public.",
+  "areas": [
+    {
+      "name": "The 777 purchase",
+      "card": "t-buy",
+      "text": "The Township agreed to pay $9.8 million for property two new companies bought for $1.8 million a year earlier; one is a quarter owned by a commissioner's brother. $9.03 million was paid before any deed to the Township was recorded."
+    },
+    {
+      "name": "Building through the seller",
+      "card": "t-build",
+      "text": "About $7 million of renovation went to the sellers without public bidding."
+    },
+    {
+      "name": "Recusal",
+      "card": "t-recuse",
+      "text": "Commissioner Tucci abstained on the purchase but seconded and voted Aye on three bill lists that paid the sellers."
+    },
+    {
+      "name": "No-bid work that grows",
+      "card": "t-grow",
+      "text": "37 change orders worth $1.13 million; one law firm received almost half, and $1.75 million in all."
+    },
+    {
+      "name": "Gifts near contracts",
+      "card": "t-gifts",
+      "text": "Nine no-bid awards over $17,500 went to four firms with a same-name gift in the year before or during the term; the local pay-to-play rule was repealed in 2024."
+    },
+    {
+      "name": "Family in the posts",
+      "card": "t-family",
+      "text": "Commissioner Scarpelli's son holds several Township posts, one by a resolution his father seconded."
+    },
+    {
+      "name": "Staff jobs bought from the post-holder's own firm",
+      "grade": "A",
+      "anchor": "card-R1",
+      "text": "The purchasing agent, the forester and the municipal engineer are paid through their own firms.",
+      "refs": [
+        "DR08",
+        "DR09",
+        "O029"
+      ]
+    },
+    {
+      "name": "The thin public record",
+      "card": "t-dark",
+      "text": "Minutes are missing for 35 of 141 Board meetings since 2021, including 16 of 25 in 2024; the garbage contract was adopted at a session with no posted minutes."
+    },
+    {
+      "name": "The same investors in two deals",
+      "grade": "C",
+      "anchor": "explore",
+      "text": "The same name and post-office box appear among the owners of the Diamond Springs project, which received a tax break, and of the 777 seller.",
+      "refs": [
+        "O033",
+        "TL10"
+      ]
+    },
+    {
+      "name": "The schools' side of 777",
+      "grade": "A",
+      "anchor": "onenutley",
+      "text": "The school board voted to seek preschool aid a week before the 2023 sale, and now rents the building for $220,000 a year.",
+      "refs": [
+        "TL37",
+        "S005"
+      ]
+    },
+    {
+      "name": "Other confirmed points",
+      "grade": "A",
+      "anchor": "cards",
+      "text": "Fourteen suppliers paid $150,000 or more since 2021 ($3.87 million) appear in no Board paper; one printer was paid $69,578 by all five commissioners' campaigns and $103,452 by the Township; 40% of one committee's itemized money is unnamed lump sums. See findings G1, G5 and L3."
+    }
+  ],
+  "not_found": "Checked and not found: amounts crowding under the $17,500 limit, split awards, the '18 families' network, and any record of money paid for a vote or a contract. See “What I checked and did not find.”"
+}
