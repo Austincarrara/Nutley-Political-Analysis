@@ -30,6 +30,7 @@ No public record shows money paid for a vote or a contract, and we do not claim 
 
 | Folder | What is in it |
 |---|---|
+| [`analysis/case-outline.md`](analysis/case-outline.md) | **Start here to review the case:** each area, its claim, its strength, where to look on the page and in `research/`, and what would settle it |
 | [`analysis/our-view.md`](analysis/our-view.md) | The full case, signed as opinion: seven tactics, each measured against a published standard, with our judgment on each |
 | [`analysis/`](analysis/) | The evidence by topic: the 777 case file, vendors and owners, campaign money, family ties, budgets, the school district, and the records requests that would settle what is still open |
 | [`research/`](research/) | The evidence tables: every row with its source link, an exact quotation where the source has one, and a grade (A official record, B a party's own statement or the press, C our reading or arithmetic) |
