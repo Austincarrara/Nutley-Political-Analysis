@@ -1,2 +1,44 @@
-# Nutley-Political-Analysis
-A political analysis of everyone in Nutley, New Jersey scraping multiple sources to determine the truth. ☻ 
+# Nutley, NJ: the case against the Board of Commissioners
+
+**Our view.** Nutley's five-member Board of Commissioners runs the town as an insiders' network: public power used so that insiders benefit, in ways residents cannot easily check. In the everyday sense of the word, that is corruption. Whether any of it is a crime, the public record cannot say. Investigators with subpoena power can, and we ask them to look.
+
+The Board: Mayor John V. Kelly III (Public Affairs and Health), Deputy Mayor Thomas J. Evans (Revenue and Finance), Alphonse Petracco (Public Safety), Joseph P. Scarpelli (Public Works) and Mauro G. Tucci (Parks and Public Property).
+
+Every fact below comes from an official record or a party's own statement, cited by ID to a row in `research/` that holds the source link and an exact quotation. The conclusions are ours and are labeled as opinion.
+
+## What the record shows
+
+**1. 777 Bloomfield Avenue.** In 2021, on Mayor Tucci's resolution, the Township put the property under a redevelopment study [TL01]. On December 11, 2023 the school board voted to seek State preschool expansion aid [TL37]. A week later the property and the corner lot sold for $1.8 million, by the State's own sale records [TL16, TL17]. The buyers were the two companies that later sold it to the Township [TL23, TL24]. One of them is a quarter owned by Gerard Tucci, and the Commissioner says a brother of his is one of the investors [TL10, TL11]. A year later the Board agreed to buy both for $9.8 million, about $7 million of it for renovation work that was never bid [F001, S002, S003]. The Township paid $9.03 million, 92% of the price, before it held title [F014]. The price is above every value the Township itself put on the property [TL31].
+
+**2. Recusal in words, votes in the record.** Commissioner Tucci said he "recused myself from every vote that had anything to do with any of that building." The posted minutes show him seconding and voting Aye on three bill lists that carried $3.18 million to his brother's group [V019, V007, V009, V014].
+
+**3. Small awards that grow.** The Clerk posted 37 change orders from 2021 to 2026, worth $1.13 million; one law firm, Inglesino Taylor, got almost half the money, and was paid $1.75 million in all [TX10, TX21]. Its 2025 contract for advice on the open-records and open-meetings laws went from $75,000 to $182,800 [TX15, TX19]. O'Toole Scrivo's 2025 contract went from $50,000 to $148,516; seven months before the award two of its named partners had each given $1,000 to Commissioner Tucci's committee [TX12].
+
+**4. Gifts near contracts.** Nine no-bid awards over $17,500 went to four firms with a same-name gift in the year before or during the contract. The Township Attorney's own firm is the Township's outside counsel in a lawsuit against it. In January 2024 the Board repealed its own stricter local rule on gifts and contracts [findings P1 to P4, L2; S037, S049].
+
+**5. Family in the posts.** Commissioner Scarpelli's son holds a Township computer job, describes himself as Assistant Water Operator in his father's department, sits on the Library Board by Mayor Kelly's appointment, and was named to the emergency management council on a resolution his father seconded [FT01b, FT01c, FT01d, FT01i, FT01k].
+
+**6. A thin public record.** Minutes are missing for 35 of the 141 Board meetings from January 2021 to August 2026, and for 16 of the 25 in 2024, the year the 777 deal took shape. The Board voted 74 times to meet in private [AR01, AR02, AR15].
+
+**7. All five commissioners are on these records.** Each one introduced, seconded or voted for the actions behind these findings. On September 16, 2025 all five voted Aye on the first change order to the open-records counsel contract [TX18, TX22 to TX26].
+
+## What we are not saying
+
+No public record shows money paid for a vote or a contract, and we do not claim it. We do not say a law was broken; that is for a lawyer, the Local Finance Board or a court. Each person named has a side, and their answers will be published with this case. Their side, as the records give it so far, is in `analysis/our-view.md`.
+
+## Where to look
+
+| Folder | What is in it |
+|---|---|
+| [`analysis/our-view.md`](analysis/our-view.md) | The full case, signed as opinion: seven tactics, each measured against a published standard, with our judgment on each |
+| [`analysis/`](analysis/) | The evidence by topic: the 777 case file, vendors and owners, campaign money, family ties, budgets, the school district, and the records requests that would settle what is still open |
+| [`research/`](research/) | The evidence tables: every row with its source link, an exact quotation where the source has one, and a grade (A official record, B a party's own statement or the press, C our reading or arithmetic) |
+| [`site/`](site/) | The resident page; `site/dist/nutley-civic-map-draft.html` opens in any browser |
+| [`scripts/`](scripts/) | The code that pulls the public records, builds the tables and checks every quotation |
+
+## Before this goes public
+
+- A New Jersey lawyer's read of the opinion section.
+- Ten business days for each person and firm named to respond.
+- The 777 deed images from the Essex County Register of Deeds (Book 20230, Pages 76852 to 76854).
+- The repository is private. Before it is made public, withhold the names of rank-and-file employees in `research/staff-roster.csv`; the page shows them by title only.

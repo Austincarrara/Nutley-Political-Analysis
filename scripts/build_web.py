@@ -1,6 +1,6 @@
 """Build the Nutley government web: every current office, board, professional and outside body.
 
-Usage: python3 -I scripts/build_web.py REPO WORK_DIR [PUBLISH_COPY]
+Usage: python3 -I scripts/build_web.py REPO WORK_DIR
 
 The inventory below is hand-curated. Each entry names its evidence as a lookup
 (an assignment resolution item, a page and a phrase, a verified tie, a parsed
@@ -8,8 +8,8 @@ resolution, or budget lines), and this script resolves every lookup against
 the cached documents in WORK_DIR. A phrase that cannot be found stops the
 build, so every quote on the page is verbatim from its source.
 
-Writes data/government-web.json, analysis/government-web.html (standalone)
-and, if given, PUBLISH_COPY (the same page without a document skeleton).
+Writes data/government-web.json, which the page's department cards and records
+scorecard read (scripts/build_graph.py).
 """
 import csv
 import json
@@ -1044,17 +1044,6 @@ def main():
     data = build(repo, work)
     with open(os.path.join(repo, "data", "government-web.json"), "w") as f:
         json.dump(data, f, indent=1, ensure_ascii=False)
-    payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    page = open(os.path.join(repo, "scripts", "web_template.html")).read().replace("__WEB_JSON__", payload)
-    if len(sys.argv) > 3:
-        with open(sys.argv[3], "w") as f:
-            f.write(page)
-    head = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-            '<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>\n')
-    standalone = head + page.replace("</style>\n", "</style>\n</head>\n<body>\n", 1) + "\n</body>\n</html>\n"
-    with open(os.path.join(repo, "analysis", "government-web.html"), "w") as f:
-        f.write(standalone)
     kinds = {}
     for n in data["nodes"]:
         kinds[n["kind"]] = kinds.get(n["kind"], 0) + 1

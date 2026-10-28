@@ -37,21 +37,19 @@ Category labels in `actions.csv` are keyword guesses. Titles and amounts are the
 | `vendor-owners.csv` | Owners, principals and named professionals, each with a source URL, an exact quotation and a grade. |
 | `money-flows.csv`, `vote-log.csv`, `key-statements.csv` | Sourced figures, recorded votes and quoted statements behind the case file and the areas of concern. |
 | `salary-ordinances.csv` | Adoption date against effective date for every salary ordinance in the posted files. |
-| `owner-lookup-worklist.csv` | The 60 largest contracted suppliers, with the award items, the legal name and address in the Clerk's notices where one exists, and the records to request to learn their owners. |
 
 `python3 scripts/check_quotes.py FILE --work WORKDIR` checks that every quotation in an evidence file occurs in the cached source document. As of Oct 24, 2026: `key-statements.csv` 66 of 66, `money-flows.csv` 53 of 54 (row F014 is a computed total with no quotation), `vendor-owners.csv` 41 of 41, `vote-log.csv` 19 of 19, `salary-ordinances.csv` 18 of 18, `elec-vendor-contributions.csv` 86 of 86 (`--url-col record_link --quote-col record_text`; see below). `dual-roles.csv` holds several URLs and quotations in one row, which the script does not split; each of its 28 quotations was checked against the cached sources of its own row, and all are found.
 
-Run order: `parse_actions.py`, `vendor_awards.py`, `award_process.py`, `award_notices.py`, `notice_check.py --merge`, `vendor_ledger.py`, then `procurement_summary.py`, `vendor_summary.py`, `owner_worklist.py`, `vendor_mentions.py` (`--min 150000`), and `tactics_tests.py` for the change-order and amount tests. The ELEC tables are built separately, below. `state_property_records.py --work WORKDIR` pulls the State's sale and tax-list rows for the 777 parcels (about 1.2 GB of downloads, deleted after use).
+Run order: `parse_actions.py`, `vendor_awards.py`, `award_process.py`, `award_notices.py`, `notice_check.py --merge`, `vendor_ledger.py`, then `procurement_summary.py`, `vendor_summary.py`, `vendor_mentions.py` (`--min 150000`), and `tactics_tests.py` for the change-order and amount tests. The ELEC tables are built separately, below. `state_property_records.py --work WORKDIR` pulls the State's sale and tax-list rows for the 777 parcels (about 1.2 GB of downloads, deleted after use).
 
 ## Family ties and resident facts (added Oct 24, 2026)
 
 | File | What it holds |
 |---|---|
 | `family-ties.csv` | Every documented family tie that touches town government or town business, one claim per row with its grade, source URL and exact words (FT01 Scarpelli, FT02 and FT03 Tucci, FT04 Evans, FT05 Petracco, FT06 and FT07 context, CT01 the then-Mayor's 2022 answer). 28 rows; 26 quotations verified (the other two rows rest on the project's own tables and say so). |
-| `family-leads.csv` | Surnames shared by two or more people in roles the naming policy allows to be named, graded D unless a document ties them. Made by `scripts/family_leads.py`. Rank-and-file staff are counted, never named; the 233 people scanned are the roster plus vendors' named principals. A shared surname is never stated as kinship. |
 | `resident-facts.csv` | The household numbers and rules the page uses, each with its URL and exact words: the 2026 average bill and its four parts, where the municipal tax goes, the Township's five-town comparison, the State bid limits (Local Finance Notice 2025-08), the Local Government Ethics Law's definition of immediate family, its "unwarranted privileges" clause and its disclosure and complaint provisions, the courts' conflict rule (*Wyzykowski v. Rizas*, 132 N.J. 509 (1993), RF58 to RF60), the Township's nepotism policy as quoted in a 2024 resolution, and the meeting, comment and records-request rules. 48 rows, 48 quotations verified. |
 
-`python3 scripts/check_quotes.py research/family-ties.csv --work WORKDIR` and the same for `resident-facts.csv` run the quotation check; `relationships-review.csv` is checked with `--url-col evidence_url` (80 of 90 found; the ten that are not are Planning Board attachment pages whose scanned text does not match, unchanged by this update). `scripts/family_leads.py` regenerates `family-leads.csv`.
+`python3 scripts/check_quotes.py research/family-ties.csv --work WORKDIR` and the same for `resident-facts.csv` run the quotation check; `relationships-review.csv` is checked with `--url-col evidence_url` (80 of 90 found; the ten that are not are Planning Board attachment pages whose scanned text does not match, unchanged by this update). `scripts/family_leads.py` prints the shared-surname counts the page quotes.
 
 ## Campaign finance (added Oct 24, 2026)
 
@@ -72,15 +70,12 @@ Pulled from the Election Law Enforcement Commission's public e-file site (`scrip
 
 | File | What it is |
 |---|---|
-| `corrections-review.csv` | Two independent re-checks of the 30 corrections in `data/conflicts.csv` (Oct 17, 2026). Applied to `data/`. |
 | `relationships-review.csv` | Re-check of the 88 mapped relationships. Applied to `data/` (25 fixed, 2 added). |
-| `record-verification.csv`, `record-triage.csv` | Claim-by-claim verification of the 550 spreadsheet records. Done (550 of 550). |
 
 ## New ties found by the research sweeps
 
 `new-ties.csv` holds ties proposed by the research sweeps. Each was checked by a separate agent (`verdict`: confirmed, modified or rejected). For "modified" ties, the `fixes` column says what must change before the tie is accepted. Residential addresses are replaced with "[residential address]". A tie with a `privacy` note stays off the maps.
 
-`patterns.md` summarizes patterns and coverage gaps reported by each sweep, with links to the documents.
 
 Sweeps done so far, and where their verification stands:
 - abstentions and recusals: verified
@@ -97,7 +92,6 @@ Still to run:
 - Zoning Board
 - documented kinship
 
-The organization plan for the finished site is `analysis/site-plan.md`.
 
 ## Taxes, budgets and audits (added Oct 24, 2026)
 
@@ -122,7 +116,7 @@ From the "Resolution to Amend Introduced Budget" in each year's meeting files an
 | `introduced-vs-adopted.csv` | One row per year, 2016 to 2026 except 2018: dates introduced and adopted (as the Township's Budget page lists them), the levy introduced and adopted, the change, the percentages against the prior year, and the amendments involved. |
 | `introduced-cap-sheets.csv` | The cap sheet at introduction and at adoption, 2020 to 2025: maximum, levy, margin, bank applied and, for 2025, the base deduction. |
 | `boe-facts.csv` | 39 quoted facts (BE01 to BE38) from the school district's decks, the State's budget summaries and the district's audit reports, with the Township's own statements about the district. Same columns as `budget-facts.csv`. |
-| `family-file-claims.csv` | The 18-family file's claims, one per row (91): the file's words, a verdict (confirmed, partly confirmed, contradicted, misread, unsupported, unverified, lead only, legal reading), a grade, what the record shows, the source URL, an exact quotation (85 checked against the cached document; the other six are absences or legal readings), the earlier verification-report claim it repeats, and the records request that would settle it. |
+| `family-file-claims.csv` | The 18-family file's claims, one per row (91): the file's words, a verdict (confirmed, partly confirmed, contradicted, misread, unsupported, unverified, lead only, legal reading), a grade, what the record shows, the source URL, an exact quotation (85 checked against the cached document; the other six are absences or legal readings), the earlier audit claim it repeats, and the records request that would settle it. |
 | `one-nutley-facts.csv` | 33 quoted facts (ON01 to ON33) on the Township and Board of Education partnership: formation, school-building ordinances, the 777 building and rent, the Township's funding claims, the district's side. Same columns as `boe-facts.csv`. 32 quotations checked. |
 | `area-coverage.csv` | One row for each of the 125 parts of Nutley government in `data/government-web.json`: department, 2026 budget line, how well this project covers it (deep, partial, thin, none), what we hold, the biggest gap, the next step, whether the records are public now or need a request, and a priority (1 to 3). Used by `analysis/area-by-area-review.md`. |
 | `area-review-facts.csv` | 34 facts (AR01 to AR34) found for the area-by-area review and used by the page's department cards and records scorecard: minutes, agendas, recordings and bill lists posted; continued sessions; the State's public disclosure search; the police department's oversight reports; off-duty detail contracts; the garbage contract; the health-services change; the revaluation; closed sessions; affordable housing; lead service lines; the Library's page; posted audits; and the monthly department reports. Same columns as `boe-facts.csv`. 22 quotations checked; the other twelve are counts or absences. |

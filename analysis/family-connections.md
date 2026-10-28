@@ -7,7 +7,7 @@ Prepared October 24, 2026. This is the second review of family ties. It was prom
 ## Short answer
 
 - **Documented ties (a record says so):** four of the five commissioners have a documented family connection to something in town government or town business. Each is set out below with its grade and the record behind it. Mayor Kelly has none that I found.
-- **Same-name pairs (no record says so):** across the 233 people on the Township roster and the vendor-principal list, 14 last names are shared by two or more people. In 7 of those, two or more people hold roles the page may name. Three of the seven are ties a document records (Scarpelli, Tucci, and one probable spouse pair at grade C). Four are shared names and nothing more. They are listed in `research/family-leads.csv`, graded D, and are not stated as family anywhere.
+- **Same-name pairs (no record says so):** across the 233 people on the Township roster and the vendor-principal list, 14 last names are shared by two or more people. In 7 of those, two or more people hold roles the page may name. Three of the seven are ties a document records (Scarpelli, Tucci, and one probable spouse pair at grade C). Four are shared names and nothing more. A shared name is not confirmed information, so they are counted and not listed, and are not stated as family anywhere.
 - **What the public cannot see:** the State's yearly disclosure form counts only a spouse or dependent child who lives in the same household. A commissioner's adult son, brother or parent never appears on it. The Township's own nepotism policy lists many more relatives, but it sits in an Employee Handbook that is not among the files collected.
 
 ## Method
@@ -64,7 +64,7 @@ The official bio says he is married with three sons and that he "consolidated bo
 
 ### Mayor Kelly (Public Affairs and Health)
 
-No family tie to a Township role, vendor or deal was found. That is not proof there is none; the State form asks only about a spouse or dependent child. The Mayor appointed Commissioner Scarpelli's son to the Library Board (FT01k). The Mayor also holds the Library, Planning Board and other appointing powers recorded in `research/patterns.md`.
+No family tie to a Township role, vendor or deal was found. That is not proof there is none; the State form asks only about a spouse or dependent child. The Mayor appointed Commissioner Scarpelli's son to the Library Board (FT01k). The Mayor also holds the Library, Planning Board and other appointing powers recorded in `data/government-web.json`.
 
 ### Context: how the question has been answered in public
 
@@ -74,20 +74,9 @@ On April 5, 2022 a resident asked the then-Mayor whether appointing a Township v
 
 Rank-and-file employees appear by title only. One Public Works employee carries the suffix "Jr." and received ten sick days from a Revenue and Finance employee carrying "Sr." (Resolution 245-25, September 16, 2025); no document states the relationship (C, FT07a). A Planning Board attorney's spouse (by an organization's bio, first name only) sits on the Shade Tree Advisory Committee (C, FT06a, FT06b); no Township decision is known to touch either.
 
-## Same-surname leads (D)
+## Shared surnames
 
-`research/family-leads.csv` lists surnames shared by people in roles that may be named. After removing the documented families, four remain, all graded D:
-
-| Surname | Roles, from the Township directories and board rosters |
-|---|---|
-| Cafone | Fire Chief / Fire Official; the Qualified Purchasing Agent, whose firm is also a Township contractor; a Zoning Board member |
-| Berry | Construction and Zoning Official; Tax Collector (both in Revenue and Finance) |
-| Tangorra | An honorary Library trustee; a Planning Board vice-chairperson |
-| Tolve | Zoning Board of Adjustment: the Vice-Chairman and a member |
-
-Nothing in the records collected says any of these pairs are related. Cafone is the largest cluster (three people in three different roles), and one of them is also a contractor, so it is the lead I would look at first; it is still only a lead. The Township's own policy and the Financial Disclosure Statements are the records that would settle each; so would asking.
-
-Five more surnames pair one person in a named role with one or more rank-and-file employees. Those are counted and not listed here.
+After removing the documented families, four surnames are still shared by people in roles that may be named. Nothing in the records collected says any of these people are related, so they are counted and not listed. The Township's own policy and the Financial Disclosure Statements are the records that would settle each; so would asking. Five more surnames pair one person in a named role with one or more rank-and-file employees; those are counted and not listed either.
 
 ## What I could not check
 
@@ -100,7 +89,7 @@ Five more surnames pair one person in a named role with one or more rank-and-fil
 ## How to repeat or extend this
 
 ```
-python3 -I scripts/family_leads.py          # rewrites research/family-leads.csv; prints the counts the page quotes
+python3 -I scripts/family_leads.py          # prints the shared-surname counts the page quotes
 python3 -I scripts/check_quotes.py --work <cache dir> research/family-ties.csv   # every quotation against the cached source
 python3 -I scripts/build_graph.py           # fails if a statement cites a missing record or claims a stronger grade than its sources
 ```

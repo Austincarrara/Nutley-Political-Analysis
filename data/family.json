@@ -66,7 +66,7 @@
   ],
   "others": {
     "title": "Other pairs of public roles with the same last name",
-    "text": "Across the {people} people on the Township roster and the vendor-principal list, {shared} last names are shared by two or more people. In {pairs} of those, two or more people hold roles that can be named. {documented} are ties that a document records (the Scarpelli and Tucci families above, and one pair at grade C in research/family-ties.csv). The other {leads} are shared names and nothing more: the list, with each person’s role, is in research/family-leads.csv, graded D. This page does not treat them as relatives. A shared name in a town this size may mean kinship, or may not.",
+    "text": "Across the {people} people on the Township roster and the vendor-principal list, {shared} last names are shared by two or more people. In {pairs} of those, two or more people hold roles that can be named. {documented} are ties that a document records (the Scarpelli and Tucci families above, and one pair at grade C in research/family-ties.csv). The other {leads} are shared names and nothing more. This page does not treat them as relatives and does not list them. A shared name in a town this size may mean kinship, or may not.",
     "more": "{one_only} more last names pair one person in a named role with rank-and-file staff. Those are counted and not listed.",
     "checked": "I also searched the roster, the vendor lists, the payees and the Board’s documents for the last names of the documented relatives (the Tucci siblings’ married names, the Commissioner’s late wife’s maiden name) and found no public role or vendor."
   },

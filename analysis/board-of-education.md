@@ -1,6 +1,6 @@
 # Board of Education: what the district's own documents show
 
-Prepared October 24, 2026. This is the second round after the whole-project review (`research-review.md`). It reads the district's budget decks, the State's budget summaries and the audit management reports, and sets them beside what the Township's budgets say about the same money. Every fact is in `research/boe-facts.csv` (IDs `BE01` to `BE38`) with the page URL and the exact words, and every quote is checked against the cached document. Grades: A is a public record, C is my arithmetic or inference from A records. Nothing here is a finding of wrongdoing, and the Board of Education is a separate, elected body that the Commissioners do not control.
+Prepared October 24, 2026. This is the second round after the whole-project review. It reads the district's budget decks, the State's budget summaries and the audit management reports, and sets them beside what the Township's budgets say about the same money. Every fact is in `research/boe-facts.csv` (IDs `BE01` to `BE38`) with the page URL and the exact words, and every quote is checked against the cached document. Grades: A is a public record, C is my arithmetic or inference from A records. Nothing here is a finding of wrongdoing, and the Board of Education is a separate, elected body that the Commissioners do not control.
 
 ## 1. Short answer
 

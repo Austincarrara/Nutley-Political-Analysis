@@ -1,12 +1,13 @@
 """Same-surname scan across Nutley public roles and vendor principals.
 
-A shared surname is a lead, not a finding: it never states or implies kinship. This script lists the surnames that
+A shared surname is not a finding: it never states or implies kinship. This script counts the surnames that
 appear on two or more different people among the roles the naming policy allows to be named (officials, department
-heads, board members, appointed professionals, and vendors' named principals). Rank-and-file staff are counted, never
-named. Pairs that a document already ties together (research/family-ties.csv) are marked so they are not mistaken for
-leads.
+heads, board members, appointed professionals, and vendors' named principals), and how many of those pairs a
+document ties together (research/family-ties.csv). The page quotes the counts. The surnames themselves are not
+written out or published: a shared name alone is not confirmed information. Rank-and-file staff are counted, never
+named.
 
-usage: python3 -I scripts/family_leads.py            writes research/family-leads.csv and prints a summary
+usage: python3 -I scripts/family_leads.py            prints the counts
        imported by scripts/build_graph.py            scan() returns the rows and the summary counts
 """
 import collections
@@ -33,9 +34,6 @@ DOCUMENTED = {
 
 SETTLE = ("Ask the Municipal Clerk for the Financial Disclosure Statements (public records) and any nepotism or "
           "conflict certifications; ask the person. A shared surname alone settles nothing.")
-
-COLS = ["surname", "status", "named_people", "n_named", "n_rank_and_file", "documented_in", "grade", "what_would_settle_it"]
-
 
 def core(name):
     """Drop credentials after the first comma: "Joseph L. Haines, AIA, PP" -> "Joseph L. Haines"."""
@@ -82,7 +80,7 @@ def load_people():
 
 
 def scan():
-    """Rows for research/family-leads.csv and the counts the page quotes."""
+    """The pairs found (kept in memory only) and the counts the page quotes."""
     people = load_people()
     by_surname = collections.defaultdict(list)
     for p in people.values():
@@ -123,16 +121,11 @@ def scan():
 
 
 def main():
-    out, s = scan()
-    with open(R("research", "family-leads.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=COLS, lineterminator="\n")
-        w.writeheader()
-        w.writerows(out)
+    _, s = scan()
     print(f"{s['people']} distinct people in the roster and the vendor-principal table ({s['nameable']} in roles that may be named)")
     print(f"{s['shared_surnames']} surnames are shared by two or more different people")
     print(f"{s['one_nameable_only']} of those pair one person in a nameable role with rank-and-file staff only (counted, not listed)")
     print(f"{s['nameable_pairs']} have two or more people in nameable roles: {s['leads']} are leads on name alone, {s['documented']} are already documented")
-    print(f"{len(out)} rows written to research/family-leads.csv")
 
 
 if __name__ == "__main__":

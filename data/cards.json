@@ -1,5 +1,5 @@
 {
-  "_about": "Curated text of the 19 resident-facing cards in analysis/connections-map-plan.md section 2. Text in {braces} is filled from the research tables by scripts/build_graph.py (gifts_total, paid_total, statewide_dollars, statewide_gifts, nutley_share). 'refs' are row IDs in research/key-statements.csv (S), money-flows.csv (F), vote-log.csv (V), vendor-owners.csv (O), dual-roles.csv (DR) and salary-ordinances.csv (SO + ordinance number); the build resolves each to its verified quotation and fails if one is missing.",
+  "_about": "Curated text of the 19 resident-facing cards. Text in {braces} is filled from the research tables by scripts/build_graph.py (gifts_total, paid_total, statewide_dollars, statewide_gifts, nutley_share). 'refs' are row IDs in research/key-statements.csv (S), money-flows.csv (F), vote-log.csv (V), vendor-owners.csv (O), dual-roles.csv (DR) and salary-ordinances.csv (SO + ordinance number); the build resolves each to its verified quotation and fails if one is missing.",
   "base_rate": "Since 2021 there are 201 no-bid, sole-source or professional-services awards in the table. Eleven have a matched gift in the year before, the year after or inside the term: nine over $17,500 (these four firms) and two under (Bruno and Ferraro). The other 190 have none in the data.",
   "kinds": [
     {"id": "paper", "title": "The paper says, the record shows", "blurb": "Two official records that do not agree."},
@@ -280,7 +280,7 @@
   "nothing_found": [
     {"text": "No gift from Inglesino, Pennoni, Nisivoccia, Millennium, DMR, FAR, Ricci, Viridian, the Banker Group, Scarinci Hollenbeck, Hawkins Delafield or Phoenix Advisors, or from people who give them as employer, appears in any Nutley committee’s itemized receipts. I searched names and employers; a spelling variant could be missed.", "detail": "analysis/campaign-finance.md section 3"},
     {"text": "ELEC’s list of complaints and decisions has no entry for any Nutley candidate or committee.", "detail": "analysis/campaign-finance.md section 1"},
-    {"text": "Award amounts do not crowd up to the $17,500 line, and I found no clear same-year splitting of awards to stay under it. The commonest figure is $15,000, mostly annual law-firm renewals.", "detail": "analysis/connections-map-plan.md section 2.6"},
+    {"text": "Award amounts do not crowd up to the $17,500 line, and I found no clear same-year splitting of awards to stay under it. The commonest figure is $15,000, mostly annual law-firm renewals.", "detail": "analysis/tactics.md, tests 2 and 4"},
     {"text": "No business address is shared by two different vendors among the 91 addresses in the Clerk’s notices.", "detail": "analysis/areas-of-concern.md item 10"}
   ]
 }

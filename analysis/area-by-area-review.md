@@ -221,17 +221,17 @@ Ordered by how much they help a resident who does not follow local politics, aga
 | 7 | **Case files as timelines** | The 777 purchase and One Nutley as dated steps, with a "still unknown" box | Long stories become readable | Built for both | Done |
 | 8 | **Plain questions answered** | "Is this corruption?", "Is it legal?", "Why are some names left out?", "How sure are you?" (the grades), "Who can investigate?" | Answers the questions people actually ask, honestly | Not built | Low |
 | 9 | **Where to take a concern** | One table: ethics, campaign money, records denials, open meetings, police conduct, school ethics. Each agency's role gets a source before publishing | Gives people a lawful next step | Not built | Low |
-| 10 | **Short formats** | Three share cards, a one-page sheet for the budget hearing, a QR flyer, printed copies at the Library for people offline | Most residents will never open a long page | Planned (`presentation-plan.md`) | Low to medium |
+| 10 | **Short formats** | Three share cards, a one-page sheet for the budget hearing, a QR flyer, printed copies at the Library for people offline | Most residents will never open a long page | Planned | Low to medium |
 | 11 | **Other languages** | Spanish first, then others residents ask for, by a human translator. The Township's own police complaint form uses eleven languages | Reaches neighbors who are left out now | Not started | Medium |
 | 12 | **Accessibility** | A screen-reader and keyboard pass, contrast, text size, a table under every chart | Usable by everyone | Partly done; no screen-reader test yet | Low |
 | 13 | **What's new, and corrections** | A dated change log, a corrections log, and named parties' replies published in full | Builds trust and shows the work is fair | Not built | Low |
-| 14 | **Test with real readers** | Five residents, two minutes each, five questions (`presentation-plan.md` section 12) | The only real test of clarity | Not done | Low |
+| 14 | **Test with real readers** | Five residents, two minutes each, five questions | The only real test of clarity | Not done | Low |
 | 15 | **Keep opinion separate** | A signed "Our view" page for judgments; evidence pages stay neutral | Lets the evidence persuade people who start out skeptical | Your decision | Your call |
 | 16 | **Show what works** | The years of restraint, the checks that found nothing, the Planning Board's minutes, the police reports | A fair page is a believable page | Partly built ("Checked, nothing found") | Low |
 | 17 | **Household terms** | Every large amount also as dollars per average home, labeled as my arithmetic (C) | "$8.2 million" means little; "per home per year" means something | Partly built (the $99-per-million rule) | Low |
 | 18 | **A longer word list** | Add revaluation, abatement, escrow, closed session, off-duty detail, fair share, tabled | New areas bring new words | 22 terms built | Low |
 
-**Suggested page order** if items 1 to 4 are built: Your bill, then Who decides what, then the department cards, then What the Township posts, then the case files and cards, then How a decision is made, then What you can do and Where to take a concern. This fits the four acts in `presentation-plan.md`. The department cards and the posting scorecard sit between Act 2 (how the town's share is set) and Act 3 (where the papers disagree or go quiet).
+**Suggested page order** if items 1 to 4 are built: Your bill, then Who decides what, then the department cards, then What the Township posts, then the case files and cards, then How a decision is made, then What you can do and Where to take a concern. The department cards and the posting scorecard sit between how the town's share is set and where the papers disagree or go quiet.
 
 ## 6. Rules for clear points
 

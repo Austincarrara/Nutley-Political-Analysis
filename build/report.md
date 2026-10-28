@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 475,764 bytes.
+Bundle `site/data/site-data.json`: 475,664 bytes.
 
 | What | Count |
 |---|---:|
@@ -40,7 +40,7 @@ Bundle `site/data/site-data.json`: 475,764 bytes.
 | Glossary definitions | 491 | 6.0 |
 | What you can do | 311 | 7.4 |
 | Timeline guide | 114 | 2.8 |
-| Family: framing | 257 | 7.5 |
+| Family: framing | 249 | 7.2 |
 | Family: statements | 539 | 8.7 |
 | Family: chart check | 592 | 7.4 |
 | One Nutley | 830 | 9.2 |

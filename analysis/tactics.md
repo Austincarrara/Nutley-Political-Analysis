@@ -46,11 +46,12 @@ The ranking is by documentation, not by dollars. Cards 4 and 6 are all "≈" bec
 
 ## The tests run for this round
 
-`scripts/tactics_tests.py` writes three tables from the project's own records.
+`scripts/tactics_tests.py` writes three tables from the project's own records; the fourth test reads the award table directly.
 
 1. **Change orders** (`research/change-order-growth.csv`). The Clerk posted 37 change orders from 2021 to 2026, worth $1,127,071. Inglesino Taylor (the Township's special development counsel) received 10 of them, $525,652, or 47% of the money; O'Toole Scrivo 5, $123,516. On the eight no-bid contracts of those two firms whose award is in the Board's resolutions, the awards came to $535,000 and the change orders added $589,168, so the final cost was 2.1 times the award. (One notice cites "Resolution Number 346-2, adopted ... December 7, 2021"; it is read as Resolution 346-21, the award to the same firm that day for the same work.) O'Toole Scrivo's Resolution 9-25 went from $50,000 to $148,516 in four steps; two of its named partners had each given $1,000 to Commissioner Tucci's committee seven months before the award (finding P2). Two contracts were awarded at or under $17,500 and raised above it: Inglesino Taylor, Resolution 264-23 ($15,000 to $30,000), and Viridian Environmental, Resolution 156-23 ($12,700 to $25,400). The Inglesino firm shows no gifts to the five commissioners' committees in the State's filings. [TX10 to TX13]
 2. **Just under the limit** (`research/award-amount-bands.csv`, `research/no-bid-awards-near-limit.csv`). Of 108 no-bid awards with a stated amount, one falls between $15,000 and $17,500. The most common amounts are $15,000 (10 awards) and $25,000 (9): round figures, not a cluster under the limit. **Not found**, and shown on the page as such. [TX14]
 3. **The 777 value ladder** (`research/state-property-records.csv`). Below.
+4. **Split awards** (re-run October 28 from `research/vendor-awards.csv`). We looked for a firm with two or more awards adopted in the same year, each at or under $17,500, that together pass it. Three pairs turned up, and the resolutions explain each: two are a current-year contract and the next year's contract adopted in the same calendar year (Piro Zinna, Resolutions 73-21 and 343-21; DMR Architects, 30-24 and 332-24), and one is two different matters for Inglesino (affordable housing, 75-21, and public safety and ambulance services, 232-21, $15,000 each). Separately, Hoplite Communications' $7,000 wireless-consulting contract was adopted twice, with identical wording, three weeks apart (Resolutions 16-23 and 35-23). **No clear splitting: not found.**
 
 ## Round two: what the records added (October 27)
 
