@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 478,348 bytes.
+Bundle `site/data/site-data.json`: 513,171 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,13 +13,14 @@ Bundle `site/data/site-data.json`: 478,348 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 306 |
+| evidence rows cited | 313 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
 | salary ordinances 6+ months late | 13 of 18 |
 | no-bid share of new awards | 111 of 228 |
 | family blocks / documented statements | 5 / 17 |
+| connections map: boxes / links / guided cases | 65 / 107 / 7 |
 | same-surname leads / documented pairs | 4 / 3 |
 | chart check: claims / hold / hold in part / do not hold / cannot be checked | 91 / 17 / 28 / 29 / 17 |
 | One Nutley blocks / statements | 4 / 19 |

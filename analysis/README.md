@@ -22,6 +22,7 @@ Start with the case. The evidence files below it are written as plain reports of
 | [board-of-education.md](board-of-education.md) | The school district's own papers: the 2023-24 shortfall, the $9 million State aid advance, the State Monitor, and where the district meets the Township (crossing guards, the 777 lease, shared firms). |
 | [budget-and-tax-history.md](budget-and-tax-history.md) | How the levy is set against the State's cap, 2008 to 2026, the one-time money, PILOTs, the sewer move, and where the Township's own documents disagree. Charts in `charts/`. |
 | [areas-of-concern.md](areas-of-concern.md) | Fifteen areas where the record is thin or inconsistent, each with its grade, what is missing and what to ask. |
+| [connections-review.md](connections-review.md) | The connections map reviewed: seven cases it shows well (777 Bloomfield, the same investors in two deals, the Township's lawyers, gifts and no-bid work, contractors in staff jobs, the Scarpelli son's posts, outside roles that touch Township money), what to note when checking each, and a seven-point checklist for any part of the web. The page shows the same cases as guided views. |
 | [area-by-area-review.md](area-by-area-review.md) | Every one of the 125 parts of Nutley government against what the project holds. Finds that minutes are not posted for 35 of 141 Commissioners' meetings since 2021. |
 
 ## What to ask for
@@ -33,6 +34,6 @@ Start with the case. The evidence files below it are written as plain reports of
 ## How the files fit together
 
 - `research/` holds the evidence tables. Every row has a source link, an exact quotation where the source has one, and a grade: A official record, B a party's own statement or the press, C our reading or arithmetic. See `research/README.md`.
-- `data/` holds the curated text and the graded tie network the page shows. `scripts/build_network.py` writes `data/network.json` from `data/entities.csv`, `relationships.csv` and `events.csv`.
+- `data/` holds the curated text and the graded tie network the page shows. `scripts/build_network.py` writes `data/network.json` from `data/entities.csv`, `relationships.csv` and `events.csv`; `data/web_cases.json` holds the map's guided cases.
 - `site/` is the resident page, built by `scripts/build_graph.py` and `scripts/build_site.py`. The build stops if a statement cites a missing record, claims a stronger grade than its sources, or uses words that allege a crime outside the opinion's one qualifying sentence.
 - Earlier working files (plans, the first prototype maps and pages, the audit of the original source spreadsheet, worklists) were removed on October 28, 2026; they remain in the repository's history.

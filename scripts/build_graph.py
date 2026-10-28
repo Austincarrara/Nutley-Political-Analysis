@@ -834,6 +834,40 @@ def network_bundle():
     return dict(nodes=nodes, links=out, layers=LAYER_TITLES, excluded=sorted(EXCLUDE_ENTITIES))
 
 
+def web_cases_bundle(ev, used, network):
+    """Guided views of the connections map: each case draws only its own boxes and the links among them.
+    Every box must be drawn, every case must have links, every reference must be an evidence row or a drawn link."""
+    spec = json.load(open(path("data", "web_cases.json"), encoding="utf-8"))
+    drawn = {n["id"] for n in network["nodes"]}
+    links = {l["id"]: l for l in network["links"]}
+    out = []
+    for c in spec["cases"]:
+        where = "web case " + c["id"]
+        missing = [n for n in c["nodes"] if n not in drawn]
+        check(not missing, f"{where}: boxes not drawn on the map: {missing}")
+        inside = [l for l in network["links"] if l["s"] in c["nodes"] and l["t"] in c["nodes"]]
+        check(len(inside) >= 3, f"{where}: fewer than three links among its boxes")
+        def refs_of(lst, w):
+            res = []
+            for r in lst:
+                if r in links:
+                    check(links[r]["s"] in c["nodes"] and links[r]["t"] in c["nodes"], f"{w}: link {r} is not inside the case")
+                    res.append(r)
+                elif check(r in ev, f"{w}: reference {r} is neither an evidence row nor a drawn link"):
+                    used.add(r); res.append(r)
+            return res
+        notes = []
+        for i, n in enumerate(c["notes"]):
+            check(not BANNED.search(n["text"]), f"{where} note {i + 1} uses a banned word")
+            notes.append(dict(text=n["text"], refs=refs_of(n["refs"], f"{where} note {i + 1}")))
+        for k in ("title", "summary"):
+            check(not BANNED.search(c[k]), f"{where} {k} uses a banned word")
+        check(not BANNED.search(c["settle"]["text"]), f"{where} settle uses a banned word")
+        out.append(dict(id=c["id"], title=c["title"], summary=c["summary"], nodes=c["nodes"], links=len(inside), notes=notes,
+                        settle=dict(text=c["settle"]["text"], refs=refs_of(c["settle"]["refs"], where + " settle"))))
+    return dict(title=spec["title"], intro=spec["intro"], cases=out)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=path("site", "data", "site-data.json"))
@@ -860,10 +894,12 @@ def main():
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
     plain = plain_bundle(ev, used, nums)
+    network = network_bundle()
+    network["guide"] = web_cases_bundle(ev, used, network)
     evidence.update({i: ev[i] for i in used})
     bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-26"), summary=tiles, plain=plain, household=household,
                   money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records, our_view=our_view,
-                  evidence=evidence, network=network_bundle())
+                  evidence=evidence, network=network)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     size = os.path.getsize(a.out)
@@ -879,6 +915,7 @@ def main():
                      ("firms behind them (first 12 letters of name)", facts["nine_firms"]), ("suppliers $150,000+ named in no document", facts["unnamed"]),
                      ("salary ordinances 6+ months late", f"{facts['late']} of {facts['ordinances']}"), ("no-bid share of new awards", f"{facts['nobid']} of {facts['items']}"),
                      ("family blocks / documented statements", f"{len(family['blocks'])} / {sum(len(b['facts']) for b in family['blocks'])}"),
+                     ("connections map: boxes / links / guided cases", f"{len(network['nodes'])} / {len(network['links'])} / {len(network['guide']['cases'])}"),
                      ("same-surname leads / documented pairs", f"{family['others']['counts']['leads']} / {family['others']['counts']['documented']}"),
                      ("chart check: claims / hold / hold in part / do not hold / cannot be checked", " / ".join(str(family["chart"]["counts"][k]) for k in ("total", "holds", "part", "fails", "open"))),
                      ("One Nutley blocks / statements", f"{len(one_nutley['blocks'])} / {sum(len(b['facts']) for b in one_nutley['blocks'])}"),

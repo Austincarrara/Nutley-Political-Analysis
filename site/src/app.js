@@ -702,11 +702,18 @@ function openFromHash() {
 /* ---------- explorer ---------- */
 const TIER = { "1": "Township government", "2": "Boards, committees and the school board", "3a": "State, county and regional bodies", "3b": "Firms, owners and deals" };
 const SHAPE = (type) => (type === "person" || type === "role" ? "circle" : (type === "company" || type === "organization" || type === "agency" || type === "government") ? "square" : "diamond");
-const xs = { view: innerWidth < 760 ? "list" : "graph", layers: new Set([1, 2, 3, 4, 5, 6]), grades: new Set(["A", "B", "C"]), q: "", sel: null };
+const xs = { view: innerWidth < 760 ? "list" : "graph", layers: new Set([1, 2, 3, 4, 5, 6]), grades: new Set(["A", "B", "C"]), q: "", sel: null, case: "c777" };
 function renderExplorer() {
-  const N = D.network, host = $("#explorer"), byId = Object.fromEntries(N.nodes.map((n) => [n.id, n]));
-  $("#explore-lede").textContent = N.nodes.length + " offices, boards, people and firms, and the " + N.links.length + " links between them that a document records. A solid line is documented (A or B); a dashed line is my inference (C). A few people were left out of this draft for privacy. Pick a name for its links and sources.";
+  const N = D.network, G = N.guide, host = $("#explorer"), byId = Object.fromEntries(N.nodes.map((n) => [n.id, n]));
+  $("#explore-lede").textContent = N.nodes.length + " offices, boards, people and firms, and the " + N.links.length + " links between them that a document records. A solid line is documented (A or B); a dashed line is my inference (C). A few people were left out of this draft for privacy. Start with a case, or open the whole web.";
   host.replaceChildren();
+  // guided cases: each shows one part of the web, what it shows, and what to note when checking it
+  const C = G.cases.find((c) => c.id === xs.case) || null, inCase = C ? new Set(C.nodes) : null;
+  const pick = (id) => { xs.case = id; xs.sel = null; renderExplorer(); };
+  host.append(h("div", { class: "xp-cases", role: "group", "aria-label": G.title },
+    h("span", { class: "xp-cases-h" }, G.title + ":"),
+    G.cases.map((c) => h("button", { class: "btn chipf", type: "button", "aria-pressed": String(xs.case === c.id), on: { click: () => pick(c.id) } }, c.title)),
+    h("button", { class: "btn chipf", type: "button", "aria-pressed": String(!C), on: { click: () => pick(null) } }, "The whole web")));
   const bar = h("div", { class: "xp-bar" });
   bar.append(h("button", { class: "btn", type: "button", "aria-pressed": String(xs.view === "graph"), on: { click: () => { xs.view = "graph"; renderExplorer(); } } }, "Graph"),
     h("button", { class: "btn", type: "button", "aria-pressed": String(xs.view === "list"), on: { click: () => { xs.view = "list"; renderExplorer(); } } }, "List"),
@@ -717,7 +724,15 @@ function renderExplorer() {
   Object.entries(N.layers).forEach(([k, t]) => chips.append(h("button", { class: "btn chipf", type: "button", title: t, "aria-pressed": String(xs.layers.has(+k)), on: { click: () => { xs.layers.has(+k) ? xs.layers.delete(+k) : xs.layers.add(+k); renderExplorer(); } } }, SHORT[k] || t)));
   ["A", "B", "C"].forEach((g) => chips.append(h("button", { class: "btn chipf", type: "button", "aria-pressed": String(xs.grades.has(g)), on: { click: () => { xs.grades.has(g) ? xs.grades.delete(g) : xs.grades.add(g); renderExplorer(); } } }, "Grade " + g)));
   host.append(chips);
-  const vis = N.links.filter((l) => xs.grades.has(l.grade) && l.layers.some((x) => xs.layers.has(x)));
+  const vis = N.links.filter((l) => xs.grades.has(l.grade) && l.layers.some((x) => xs.layers.has(x)) && (!inCase || (inCase.has(l.s) && inCase.has(l.t))));
+  if (C) {
+    const linkById = Object.fromEntries(N.links.map((l) => [l.id, l]));
+    const refs = (lst) => lst.map((r) => [linkById[r] ? h("button", { class: "ev lk", type: "button", title: "Open link " + r, on: { click: () => openLink(linkById[r], vis, byId) } }, "link " + r) : evBtn(r), " "]);
+    host.insertBefore(h("div", { class: "xp-case", "aria-live": "polite" }, h("h3", null, C.title), h("p", null, C.summary),
+      h("h4", null, "What to note when checking this part of the web"),
+      h("ol", null, C.notes.map((n) => h("li", null, n.text, " ", refs(n.refs)))),
+      h("p", { class: "small" }, h("b", null, "What would settle it: "), C.settle.text, " ", refs(C.settle.refs))), bar);
+  }
   const q = xs.q.trim().toLowerCase();
   const match = (n) => !q || (n.name + " " + n.short + " " + n.role).toLowerCase().includes(q);
   const deg = {}; vis.forEach((l) => { deg[l.s] = (deg[l.s] || 0) + 1; deg[l.t] = (deg[l.t] || 0) + 1; });
@@ -763,7 +778,7 @@ function renderList(host, nodes, vis, byId, match) {
 function renderGraph(host, nodes, vis, byId, match, deg) {
   const frame = h("div", { class: "xp-frame" });
   host.append(frame);
-  const W = Math.max(320, Math.floor(frame.getBoundingClientRect().width || host.getBoundingClientRect().width || 640)), H = W < 560 ? 760 : 680;
+  const W = Math.max(320, Math.floor(frame.getBoundingClientRect().width || host.getBoundingClientRect().width || 640)), H = nodes.length <= 20 ? (W < 560 ? 600 : 520) : (W < 560 ? 760 : 680);
   const order = ["KELLY", "EVANS", "PETRACCO", "SCARPELLI", "TUCCI"], dep = { KELLY: "PAH", EVANS: "RF", PETRACCO: "PS", SCARPELLI: "PW", TUCCI: "PPP" };
   const nd = nodes.map((n) => Object.assign({}, n));
   const idx = Object.fromEntries(nd.map((n) => [n.id, n]));

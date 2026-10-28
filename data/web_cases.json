@@ -1,0 +1,100 @@
+{
+  "_about": "Guided views of the connections map (the page's 'Explore the documented ties'). Each case shows only its own boxes and the links among them, says in plain words what that part of the web shows, and lists what to note when checking it. 'refs' are evidence IDs from the research tables or link IDs from data/relationships.csv; scripts/build_graph.py checks that every box is drawn, every reference resolves, and no wording alleges wrongdoing. Long form: analysis/connections-review.md.",
+  "title": "Start with a case",
+  "intro": "Each case shows one part of the web and what to look for in it. Tap a box or a line for its record.",
+  "cases": [
+    {
+      "id": "c777",
+      "title": "777 Bloomfield Avenue",
+      "summary": "The Township agreed to pay $9.8 million for property two companies had bought for $1.8 million a year earlier. Gerard Tucci owns a quarter of one company, and Commissioner Tucci has said a brother of his is an investor. This view shows who acted on each side of the deal.",
+      "nodes": ["BOC", "TUCCI", "EVANS", "RF", "PPP", "GTUCCI", "GROGAN", "CANELLA", "GAMBINO", "L777", "L413", "P777", "PB", "DASSA", "PENNONI", "BOE"],
+      "notes": [
+        {"text": "Follow the line from Revenue and Finance to 777 Nutley, LLC: $9.03 million was paid before the Township held title.", "refs": ["X03", "F014", "TL36"]},
+        {"text": "Compare Commissioner Tucci's links. He abstained on the purchase, but seconded and voted Aye on three bill lists that paid the sellers, then said he had recused himself from every vote on the building.", "refs": ["X01", "V002", "V007", "V009", "V014", "V019"]},
+        {"text": "Dassa-Haines, which holds Township architecture contracts, is named as the sellers' planning consultant on their Planning Board application.", "refs": ["P09", "M08", "O011"]},
+        {"text": "Pennoni Associates, the Township's own engineering consultant, set the conditions on the sellers' subdivision of the property the Township was buying.", "refs": ["X20"]},
+        {"text": "The school board now occupies the building and pays the Township $220,000 a year in rent.", "refs": ["P10", "M02", "S005"]}
+      ],
+      "settle": {"text": "The deed images, the appraisal, the purchase agreement, and minutes for the two payment nights that have none.", "refs": ["AR02", "AR33"]}
+    },
+    {
+      "id": "c2deals",
+      "title": "The same investors in two deals",
+      "summary": "A Robert Grogan at the same Florham Park post-office box is listed as owning 75% of the Diamond Springs company and 25% of 777 Nutley, LLC. The Board gave the Diamond Spring site a long-term tax exemption, and a few months later agreed to buy 777.",
+      "nodes": ["GROGAN", "CANELLA", "GAMBINO", "GTUCCI", "L777", "DSREI", "P35E", "P777", "BOC", "RF"],
+      "notes": [
+        {"text": "Both applications list a Robert Grogan at P.O. Box 295 in Florham Park. That the two are one person is our reading of the matching name and box (C); no record says so in words.", "refs": ["P11", "P02", "O033", "TL10"]},
+        {"text": "The other Diamond Springs owner is listed as 'John Canolla' at the same box; 777's co-owner is John Canella. Same reading (C).", "refs": ["P12"]},
+        {"text": "In September 2024 the Board approved a long-term tax exemption (a PILOT) for the Diamond Spring project, on the company's statement that it would not be feasible in its intended scope without one.", "refs": ["M13", "S031"]},
+        {"text": "In December 2024 the Township was notified that the company had sold the site and its interests to Soho Park, the same month the Board introduced the 777 purchase.", "refs": ["S032", "TL13"]}
+      ],
+      "settle": {"text": "The Diamond Spring PILOT agreement, the Soho Park sale price in the county deed records, and both companies' State filings.", "refs": ["S032"]}
+    },
+    {
+      "id": "clawyers",
+      "title": "The Township's lawyers",
+      "summary": "Four law firms hold no-bid Township work. One is the Township Attorney's own firm, one is also the school board's counsel, and the names of the other two, or of their partners, appear in commissioners' campaign filings.",
+      "nodes": ["BOC", "ATTY", "BRUNOFERRARO", "INGLESINO", "OTOOLE", "AKR", "BOE", "PETRACCO", "TUCCI"],
+      "notes": [
+        {"text": "Bruno and Ferraro: the firm's own page lists the Township Attorney as a partner (C), and the firm is the Township's outside counsel in a lawsuit against the Township. A $300 gift under the firm's name went to Commissioner Petracco's committee.", "refs": ["G35", "M10", "S037", "X06", "F034"]},
+        {"text": "O'Toole Scrivo: two named partners gave $1,000 each to Commissioner Tucci's committee seven months before the firm's 2025 award, which four change orders took from $50,000 to $148,516.", "refs": ["X05", "F035", "F036", "X04", "TX12"]},
+        {"text": "Antonelli Kantor Rivera: each award recites that the firm made no reportable gift in the prior year; ELEC lists two under the firm's name to the committee of the commissioner who introduced them.", "refs": ["X07", "S053", "X08", "F032", "F033"]},
+        {"text": "Inglesino Taylor: counsel to both the Township and the school board, with 10 of the 37 posted change orders and $1.75 million paid since 2021.", "refs": ["G33", "X21", "S023", "TX10", "TX21"]}
+      ],
+      "settle": {"text": "Each firm's signed Business Entity Disclosure Certification, and the invoices behind the change orders.", "refs": []}
+    },
+    {
+      "id": "cgifts",
+      "title": "Campaign gifts and no-bid work",
+      "summary": "The pay-to-play layer: firms with no-bid Township work, and the commissioners' committees that received gifts under their names or from their people.",
+      "nodes": ["KELLY", "EVANS", "PETRACCO", "SCARPELLI", "TUCCI", "BOC", "ELEC", "OTOOLE", "AKR", "BRUNOFERRARO", "GRECO"],
+      "notes": [
+        {"text": "Check the dates. State law bars a no-bid award over $17,500 to a firm that gave a reportable gift in the year before; a gift outside that year, or to a smaller award, is not covered.", "refs": ["S043"]},
+        {"text": "Antonelli Kantor Rivera's gifts and O'Toole Scrivo's partners' gifts fall inside the year before awards over $17,500. Bruno and Ferraro's awards are $15,000 each, under the line.", "refs": ["F032", "F033", "F035", "F036", "S062", "S063"]},
+        {"text": "Thomas Greco, who gives Thomas Greco Publishing as his employer, gave $2,000 to three commissioners' committees in 2019 and 2020, from 20 months to almost three years before the firm's no-bid retainer began.", "refs": ["X10", "X11", "X12", "F042", "F043", "F044", "F045", "S039"]},
+        {"text": "In January 2024 the Board repealed Nutley's own stricter pay-to-play rule.", "refs": ["R10", "S049"]}
+      ],
+      "settle": {"text": "Each award's signed certification and determination of value, and the firms' ELEC Business Entity reports.", "refs": []}
+    },
+    {
+      "id": "cstaff",
+      "title": "Contractors in staff jobs",
+      "summary": "Three jobs listed in the Township's staff directories are bought from the person's own firm: the purchasing agent, the forester and the municipal engineer.",
+      "nodes": ["BOC", "RF", "PPP", "PW", "QPA", "DMC", "LINSON", "STD", "RAJA", "PENNONI", "P777"],
+      "notes": [
+        {"text": "The Qualified Purchasing Agent runs the Township's bidding and quotations. Her services are bought from her own firm on a non-fair-and-open award; her predecessor was an employee.", "refs": ["X13", "X14", "DR09", "DR01"]},
+        {"text": "The Municipal Engineer appears for Pennoni Associates, the Township's engineering consultant, which also reviews private applications before the land-use boards, 777 included.", "refs": ["X18", "X19", "X20", "O029"]},
+        {"text": "The Township Forester's services are bought from his firm, after a request for qualifications.", "refs": ["X15", "X16", "DR08"]},
+        {"text": "When checking, ask who supervises each contract and whether the contractor also works for parties who come before the Township.", "refs": []}
+      ],
+      "settle": {"text": "The three contracts and their scopes, and any conflict waivers.", "refs": []}
+    },
+    {
+      "id": "cfamily",
+      "title": "Commissioner Scarpelli's son",
+      "summary": "Five links tie the Commissioner's son to Township posts: an IT job, a role he describes in his father's department, a Library seat by the Mayor's appointment, and the emergency council named on a resolution his father seconded.",
+      "nodes": ["SCARPELLI", "SSCARPELLI", "KELLY", "CTO", "PW", "LIB", "BOC"],
+      "notes": [
+        {"text": "The family tie rests on the Commissioner's own biography and an organization's page (B).", "refs": ["F04", "FT01a", "FT01b"]},
+        {"text": "He holds a Township computer job and describes himself as Assistant Water Operator, in the department his father directs.", "refs": ["F05", "F11", "FT01c", "FT01d"]},
+        {"text": "Commissioner Scarpelli seconded Resolution 372-24, which named his son to the emergency management council.", "refs": ["F12", "TX26", "FT01i"]},
+        {"text": "The Mayor appoints Library trustees and appointed the son for 2025 to 2029.", "refs": ["F06", "FT01k"]},
+        {"text": "The Township's nepotism policy counts sons. No public record shows how the IT job was filled.", "refs": ["RF40", "RF41"]}
+      ],
+      "settle": {"text": "The hiring record for the IT post and the son's appointment papers.", "refs": []}
+    },
+    {
+      "id": "coutside",
+      "title": "Outside roles that touch Township money",
+      "summary": "Commissioner Tucci chairs the insurance pool Nutley belongs to; a brother named in a 2015 report chaired the sewerage commission that bills Nutley; Deputy Mayor Evans sits on a Hackensack Meridian foundation board while the Township bills a PILOT for the Hackensack Meridian medical school project.",
+      "nodes": ["TUCCI", "JIF", "BOC", "PPP", "TTUCCIJR", "PVSC", "PW", "EVANS", "HMH", "ON3", "RF"],
+      "notes": [
+        {"text": "Commissioner Tucci has chaired the Suburban Metro Joint Insurance Fund for 21 years, and the Fund is assigned to his department.", "refs": ["R03", "R04", "GW-JIF"]},
+        {"text": "Thomas Tucci Jr. chaired the Passaic Valley Sewerage Commission, which bills Nutley about $5 million a year. Nutley does not choose the commission or set its charges.", "refs": ["R01", "R02", "M03", "FT03a", "FT03b", "FT03d"]},
+        {"text": "Deputy Mayor Evans's biography lists the Hackensack University Medical Center Foundation Board; the Township bills a PILOT for the Hackensack Meridian medical school project.", "refs": ["R06", "M14"]},
+        {"text": "Each official's yearly Financial Disclosure Statement should list such roles. Check them, and check whether each official abstained when that body came before the Board.", "refs": ["AR06"]}
+      ],
+      "settle": {"text": "The officials' Financial Disclosure Statements and the roll calls on the insurance-fund and PILOT resolutions.", "refs": ["AR06"]}
+    }
+  ]
+}

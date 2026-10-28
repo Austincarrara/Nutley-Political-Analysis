@@ -35,3 +35,7 @@ Every chart on the page follows the same five rules, so a reader who learns one 
 3. **The comparison is written on the chart**, next to the bars it compares ("↑ $1.0 million more than the group paid a year earlier"), so no one has to subtract.
 4. **Values are labeled directly**, with no axis to decode; every chart opens as a table, and every number links to the record behind it.
 5. **Relationships are drawn as a few boxes and arrows** ("Follow the money"), each arrow a sourced, graded sentence. The full tie network stays at the end of the page, for exploring.
+
+## The connections map
+
+"Explore the documented ties" opens on a guided case (`data/web_cases.json`): a row of seven cases, each showing only its own boxes and the links among them, with a short summary, "What to note when checking this part of the web" and "What would settle it". Notes cite evidence rows or map links; a dashed tag opens the link itself. "The whole web" shows everything. `build_graph.py` refuses a case whose boxes are not drawn, which has fewer than three links, or which cites a record that does not resolve. The review behind the cases is `analysis/connections-review.md`.
