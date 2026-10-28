@@ -148,8 +148,8 @@ function renderSchematic() {
 }
 
 /* ---------- section 3: money out ---------- */
-function bars(host, rows, max, fmt) {
-  host.replaceChildren(h("div", { class: "bars" }, rows.map((r) => h("div", { class: "bar-row" },
+function bars(host, rows, max, fmt, cls) {
+  host.replaceChildren(h("div", { class: "bars" + (cls ? " " + cls : "") }, rows.map((r) => h("div", { class: "bar-row" },
     h("span", null, r.label), h("div", { class: "track" }, h("div", { class: "fill", style: "width:" + (100 * r.value / max) + "%" })), h("span", { class: "val" }, fmt(r.value))))));
 }
 function renderMoney() {
@@ -164,12 +164,14 @@ function renderMoney() {
   const sup = M.split[2];
   $("#sections-h").textContent = "Where the " + usdM(sup.amount) + " to suppliers and individuals was booked";
   const rows = M.sections.slice().sort((a, b) => b.amount - a.amount).map((s) => ({ label: s.label, value: s.amount }));
-  bars($("#sections"), rows, rows[0].value, usdM);
+  bars($("#sections"), rows, rows[0].value, usdM, "ctx");
   const list = $("#suppliers"), maxS = M.suppliers[0].total;
-  M.suppliers.forEach((p, i) => list.append(h("li", null, h("button", { type: "button", on: { click: () => openSupplier(p) } },
+  $("#sup-h").textContent = M.top_title;
+  M.suppliers.forEach((p, i) => list.append(h("li", { class: p.focus ? "focus" : null }, h("button", { type: "button", on: { click: () => openSupplier(p) } },
     h("div", { class: "r1" }, h("span", { class: "nm" }, (i + 1) + ". " + p.name), h("span", { class: "amt" }, f0(p.total))),
     h("div", { class: "bar" }, h("i", { style: "width:" + (100 * p.total / maxS) + "%" })),
-    h("div", { class: "r3" }, h("span", null, p.section), p.how.map(([t, n]) => h("span", { class: "chip" + (t.startsWith("No award") ? " warn" : "") }, n ? t + " " + n : t)))))));
+    h("div", { class: "r3" }, h("span", null, p.section), p.how.map(([t, n]) => h("span", { class: "chip" + (t.startsWith("No award") ? " warn" : "") + (t === "No-bid" ? " nobid" : "") }, n ? t + " " + n : t)))),
+    p.focus ? h("p", { class: "sup-note" }, p.focus.note, " ", evs(p.focus.refs)) : null)));
   const c = M.coverage;
   $("#coverage").textContent = c.with_award_item + " of the " + c.suppliers_100k + " suppliers paid $100,000 or more (" + usdM(c.dollars_with_award_item) + " of " + usdM(c.dollars_100k) + ") have an award item in the Board’s agendas. " +
     c.without + " (" + usdM(c.dollars_without) + ", including the $9.03M building purchase, which has its own ordinance) do not. Many of those are probably vehicle and equipment purchases under cooperative or State contracts, which the Board approves in general terms; the bill lists cannot say which.";
@@ -380,7 +382,11 @@ function renderStart() {
   const q = P.quote;
   $("#start-body").append(
     h("ol", { class: "start-list" }, P.items.map((i) => h("li", null, h("b", null, i.k + ". "), i.t, " ", evs(i.refs)))),
-    h("blockquote", { class: "q start-q" }, "“…" + q.t + ".”", h("div", { class: "small" }, "— " + q.who + " ", evs(q.refs)), h("p", { class: "small", style: "margin:6px 0 0" }, q.after)));
+    h("blockquote", { class: "q start-q" }, "“…" + q.t + ".”", h("div", { class: "small" }, "— " + q.who + " ", evs(q.refs)), h("p", { class: "small", style: "margin:6px 0 0" }, q.after)),
+    h("div", { class: "chart-key", role: "note" }, h("b", null, "How to read the charts. "),
+      "Each chart’s headline says what it shows. Where one bar or box is the point, it is ",
+      h("span", { class: "ck ck-hot" }, "orange"), " and the rest are ", h("span", { class: "ck ck-ctx" }, "gray"), ", for scale. ",
+      h("span", { class: "ck ck-twp" }, "Blue"), " is money or action of the Township itself. Every chart opens as a table, and every number links to its record."));
 }
 function renderGuide() {
   const g = D.plain.timeline_guide;
@@ -503,11 +509,11 @@ function renderRecords() {
   const head = h("tr", null, h("th", { scope: "col" }, "Board"), [...R.years].reverse().map((y) => h("th", { scope: "col" }, y)));
   const body = R.grid.map((row) => h("tr", null, h("th", { scope: "row" }, row.body),
     [...row.cells].reverse().map((c) => c.held
-      ? h("td", { class: "mg" + (c.minutes < c.held ? " gap" : "") }, h("span", { class: "mg-n" }, c.minutes + " of " + c.held),
+      ? h("td", { class: "mg" + (c.minutes < c.held ? " gap" : "") + (c.focus ? " focus" : "") }, h("span", { class: "mg-n" }, c.minutes + " of " + c.held),
           h("span", { class: "mg-bar", "aria-hidden": "true" }, c.minutes ? h("span", { class: "on", style: "flex:" + c.minutes + " 1 0" }) : null,
             c.held > c.minutes ? h("span", { class: "off", style: "flex:" + (c.held - c.minutes) + " 1 0" }) : null))
       : h("td", { class: "mg empty" }, h("span", { class: "sr" }, "no meetings listed"), h("span", { "aria-hidden": "true" }, "·")))));
-  host.append(h("h3", null, R.grid_title),
+  host.append(h("h3", null, R.grid_title), h("p", { class: "takeaway" }, R.grid_takeaway),
     h("div", { class: "tbl-wrap" }, h("table", { class: "mgrid" },
       h("caption", { class: "sr" }, R.grid_title + ": meetings with posted minutes, out of meetings held, by year"), h("thead", null, head), h("tbody", null, body))),
     h("p", { class: "hint" }, "Newest year first. Swipe the table sideways for earlier years."),
@@ -524,23 +530,28 @@ function renderRecords() {
 /* ---------- our view: the one opinion section, kept apart from the evidence ---------- */
 const MARK = { shown: "✓", reading: "≈", missing: "?" };
 const usd2 = (v) => "$" + (v / 1e6).toFixed(2) + " million";
-const shortFirm = (s) => s.replace("Inglesino, Webster, Wyciskala & Taylor", "Inglesino, Webster, Wyciskala & Taylor (now Inglesino Taylor)");
+const usdS = (v) => "$" + (v / 1e6).toFixed(2).replace(/0$/, "") + " million";
+const shortFirm = (s) => s.replace("Inglesino, Webster, Wyciskala & Taylor", "Inglesino Taylor (old name)");
 function figKey(items) {
   return h("div", { class: "legend" }, items.map(([cls, text]) => h("span", null, h("span", { class: "sw " + cls }), text)));
 }
 /* 777: every value the record puts on the property, in time order, on one scale */
 function viewLadder(F) {
-  const max = Math.max(...F.ladder.map((r) => r.value));
-  const KIND = { books: "Township valuation", paid: "Recorded on the group’s deeds", price: "Township price" };
+  const max = Math.max(...F.ladder.map((r) => r.value)), at = Object.fromEntries(F.ladder.map((r) => [r.key, r.value]));
+  const KIND = { books: "The Township’s own valuations", paid: "What the group paid", price: "What the Township agreed to pay" };
+  // the two honest comparisons: the gain on paper before any work, and the price against the Township's value of the finished building
+  const ANN = { appraisal: "↑ " + usdS(at.appraisal - at.deeds) + " more than the group paid a year earlier, before any work was done",
+                books2026: "↑ The Township’s price is " + usdS(at.price - at.books2026) + " more than its own tax books value the finished building" };
   return h("figure", { class: "t-fig" },
-    h("h4", null, "What the record says 777 and the corner lot were worth"),
-    figKey([["k-books", KIND.books], ["k-paid", KIND.paid], ["k-price", KIND.price]]),
+    h("h4", null, "A year after the group paid " + usdS(at.deeds) + ", the Township agreed to pay " + usdS(at.price)),
+    h("p", { class: "fig-sub" }, "Every value the public record puts on 777 Bloomfield Avenue and the corner lot, oldest first. About $7 million of the Township’s price was for renovation the sellers would do."),
+    figKey([["k-paid", KIND.paid], ["k-price", KIND.price], ["k-books", KIND.books]]),
     h("div", { class: "bars ladder", role: "img", "aria-label": "Values in time order: " + F.ladder.map((r) => r.label + ", " + usd2(r.value)).join("; ") },
-      F.ladder.map((r) => {
+      F.ladder.flatMap((r) => {
         const row = h("div", { class: "bar-row", tabindex: "0" }, h("span", null, r.label),
-          h("div", { class: "track" }, h("div", { class: "fill k-" + r.kind, style: "width:" + (100 * r.value / max) + "%" })), h("span", { class: "val" }, usd2(r.value)));
+          h("div", { class: "track" }, h("div", { class: "fill k-" + r.kind, style: "width:" + (100 * r.value / max) + "%" })), h("span", { class: "val" + (r.kind === "books" ? "" : " strong") }, usdS(r.value)));
         tipOn(row, () => [h("b", null, usd2(r.value)), " ", r.label.toLowerCase(), ". ", KIND[r.kind], "."]);
-        return row;
+        return ANN[r.key] ? [row, h("div", { class: "bar-row ann-row" }, h("span"), h("p", { class: "ann" }, ANN[r.key]), h("span"))] : [row];
       })),
     h("figcaption", { class: "small" }, "Tax-book values are the assessment divided by the State’s ratio for that year. The 2023 value is from before the sale."),
     h("details", { class: "tv" }, h("summary", null, "Show as a table"),
@@ -549,17 +560,19 @@ function viewLadder(F) {
 }
 /* change orders: what each no-bid contract was awarded at, and what was added later */
 function viewGrowth(F) {
-  const max = Math.max(...F.growth.map((g) => g.awarded + g.added));
+  const max = Math.max(...F.growth.map((g) => g.awarded + g.added)), L = F.law_totals;
   return h("figure", { class: "t-fig" },
-    h("h4", null, "No-bid contracts that grew by half or more through change orders"),
-    figKey([["k-awarded", "Awarded"], ["k-added", "Added later by change orders"]]),
+    h("h4", null, F.growth.length + " no-bid contracts grew by half or more after the Board approved them"),
+    h("p", { class: "fig-sub" }, "On the " + L.contracts + " no-bid contracts of the two law firms that lead this list, the Board approved " + f0(L.awarded) +
+      " at the start. Change orders later added " + f0(L.added) + ", more than the awards themselves."),
+    figKey([["k-awarded", "Approved at the start"], ["k-added", "Added later by change orders"]]),
     h("div", { class: "bars growth", role: "img", "aria-label": F.growth.map((g) => shortFirm(g.firm) + ", resolution " + g.resolution + ": " + f0(g.awarded) + " awarded, " + f0(g.added) + " added").join("; ") },
       F.growth.map((g) => {
         const row = h("div", { class: "grow-row", tabindex: "0" },
-          h("span", null, shortFirm(g.firm), h("span", { class: "small muted" }, " · " + g.resolution)),
+          h("span", null, shortFirm(g.firm), h("span", { class: "small muted" }, " · Res. " + g.resolution)),
           h("div", { class: "stack" }, h("div", { class: "seg k-awarded", style: "flex:" + g.awarded + " 1 0" }), h("div", { class: "seg k-added", style: "flex:" + g.added + " 1 0" }),
             h("div", { class: "seg k-rest", style: "flex:" + (max - g.awarded - g.added) + " 1 0" })),
-          h("span", { class: "val" }, f0(g.awarded + g.added)));
+          h("span", { class: "val" }, f0(g.awarded + g.added), h("span", { class: "small muted add" }, "+" + f0(g.added))));
         tipOn(row, () => [h("b", null, shortFirm(g.firm)), " (" + g.year + "): awarded ", h("b", null, f0(g.awarded)), ", then ", String(g.steps), g.steps === 1 ? " change order adding " : " change orders adding ", h("b", null, f0(g.added)), "."]);
         return row;
       })),
@@ -568,6 +581,20 @@ function viewGrowth(F) {
       h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Firm"), h("th", null, "Award"), h("th", { class: "n" }, "Awarded"), h("th", { class: "n" }, "Added"), h("th", { class: "n" }, "Total"), h("th", null, "Change orders"))),
         h("tbody", null, F.growth.map((g) => h("tr", null, h("td", null, shortFirm(g.firm)), h("td", { class: "nw" }, "Res. " + g.resolution), h("td", { class: "n" }, f0(g.awarded)), h("td", { class: "n" }, f0(g.added)),
           h("td", { class: "n" }, f0(g.awarded + g.added)), h("td", null, g.orders))))))));
+}
+function flowFigure(F) {
+  const box = (k, cls) => h("div", { class: "fl-box " + cls }, F.nodes[k]);
+  const E = Object.fromEntries(F.edges.map((e) => [e.src + ">" + e.dst, e]));
+  const edge = (key, cls, arrow) => { const e = E[key]; return h("div", { class: "fl-edge " + cls },
+    h("span", { class: "fl-arrow", "aria-hidden": "true" }, arrow), h("span", { class: "fl-text" },
+      key === "mt>twp" ? h("span", { class: "only-narrow" }, "Back to the Township, at the top: ") : null, gradeChip(e.grade), " ", e.text, " ", evs(e.refs))); };
+  return h("figure", { class: "flow" },
+    h("h3", null, F.title), h("p", { class: "fig-sub" }, F.lede),
+    h("div", { class: "fl-grid" },
+      box("twp", "fl-twp"), edge("twp>llc", "fl-e1 hot", "→"), box("llc", "fl-llc"),
+      edge("mt>twp", "fl-e4 hot", "↑"), h("div", { class: "fl-mid", "aria-hidden": "true" }), edge("gt>llc", "fl-e2", "↑"),
+      box("mt", "fl-mt"), edge("mt>gt", "fl-e3", "↔"), box("gt", "fl-gt")),
+    h("figcaption", { class: "small" }, F.note, " ", evs(F.note_refs)));
 }
 function tacticCard(t, i, V) {
   const n = (k) => t.parts.filter((p) => p.status === k).length;
@@ -587,7 +614,7 @@ function tacticCard(t, i, V) {
 function renderOurView() {
   const V = D.our_view, host = $("#view-body");
   $("#view-label").textContent = V.label; $("#h-view").textContent = V.title; $("#view-lede").textContent = V.intro;
-  host.append(h("p", { class: "op-thesis" }, V.thesis),
+  host.append(h("p", { class: "op-thesis" }, V.thesis), flowFigure(V.flow),
     h("h3", { class: "t-h" }, V.tactics_title),
     h("div", { class: "t-howto" }, h("p", null, V.how_to_read),
       h("ul", { class: "t-key" }, ["shown", "reading", "missing"].map((k) => h("li", null, h("span", { class: "t-mark t-" + k, "aria-hidden": "true" }, MARK[k]), V.marks[k]))),
@@ -624,7 +651,7 @@ function side(s, card, c) {
   return el;
 }
 function plainLine(card) {
-  return h("div", { class: "plainline" }, h("p", { class: "pl" }, card.plain), card.sowhat ? h("p", { class: "sw" }, h("b", null, "Why it matters: "), card.sowhat) : null);
+  return h("div", { class: "plainline" }, h("p", { class: "pl" }, card.plain), card.sowhat ? h("p", { class: "why" }, h("b", null, "Why it matters: "), card.sowhat) : null);
 }
 function pvCard(card, c) {
   const root = h("div", { class: "pv", id: c ? "pv-" + card.id : null }, h("h4", null, card.headline), h("div", { class: "two" }, side(card.left, card, c), side(card.right, card, c)));

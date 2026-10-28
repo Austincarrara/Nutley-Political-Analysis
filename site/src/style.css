@@ -155,9 +155,9 @@ section > header { margin-bottom: 18px; }
 .sup { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 0; border: 1px solid var(--ring); border-radius: 12px; overflow: hidden; background: var(--surface); }
 .sup li { border-top: 1px solid var(--hair); }
 .sup li:first-child { border-top: 0; }
-.sup button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 12px 14px; cursor: pointer; }
-.sup button:hover { background: var(--sel); }
-.sup button:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
+.sup li > button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 12px 14px; cursor: pointer; }
+.sup li > button:hover { background: var(--sel); }
+.sup li > button:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
 .sup .r1 { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
 .sup .nm { font-weight: 600; }
 .sup .amt { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
@@ -526,3 +526,54 @@ main > section.opinion { border-top: 3px solid var(--ink); }
 @media (max-width: 560px) { .t-who-list li { grid-template-columns: 1fr; } }
 .t-tested { margin-top: 22px; max-width: 78ch; }
 .t-tested p { margin: 6px 0 0; }
+
+/* ---------- chart format (one rule set for every chart) ----------
+   1. The headline states the finding; a short line under it says what is being compared.
+   2. Emphasis: the point is orange, the rest gray for scale; blue is the Township's own money or action.
+   3. The comparison is written on the chart, next to the bars it compares.
+   4. Values are labeled directly; every chart opens as a table and every number links to its record. */
+.chart-key { margin: 18px 0 0; padding: 10px 14px; border: 1px solid var(--hair); border-radius: 10px; background: var(--surface); font-size: .9rem; color: var(--ink2); max-width: 80ch; }
+.chart-key b { color: var(--ink); }
+.ck { font-weight: 600; color: var(--ink); white-space: nowrap; }
+.ck::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; }
+.ck-hot::before { background: var(--orange); }
+.ck-ctx::before { background: var(--seg-mid); }
+.ck-twp::before { background: var(--blue); }
+.plainline .why { margin: 0 0 6px; color: var(--ink2); font-size: .9375rem; }
+.fig-sub { margin: 2px 0 8px; font-size: .9rem; color: var(--ink2); max-width: 72ch; }
+.takeaway { margin: 0 0 10px; font-weight: 600; max-width: 72ch; }
+.bars.ctx .fill { background: var(--seg-dark); }
+.sup .bar i { background: var(--seg-mid); }
+.sup li.focus { box-shadow: inset 4px 0 0 var(--orange); }
+.sup li.focus .bar i { background: var(--orange); }
+.sup-note { margin: 0; padding: 0 14px 12px; font-size: .875rem; color: var(--ink2); max-width: 80ch; }
+.chip.nobid { border-color: var(--orange); }
+.mgrid td.mg.focus { outline: 2px solid var(--orange); outline-offset: -3px; border-radius: 6px; }
+.sw.k-books, .ladder .fill.k-books { background: var(--seg-mid); }
+.sw.k-paid, .ladder .fill.k-paid { background: var(--ink); }
+.ladder .val.strong { font-weight: 700; color: var(--ink); }
+.ladder .ann-row { margin: -4px 0 4px; }
+.ladder .ann { margin: 0; padding: 3px 8px; border-left: 3px solid var(--orange); font-size: .85rem; font-weight: 600; color: var(--ink); }
+.grow-row .val .add { display: block; font-size: .75rem; }
+.flow { margin: 18px 0 24px; padding: 16px; border: 1px solid var(--hair); border-radius: 12px; background: var(--surface); min-width: 0; }
+.flow h3 { margin: 0 0 2px; }
+.fl-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr); gap: 10px 14px; align-items: center; margin: 14px 0 10px; }
+.fl-box { padding: 14px 12px; border-radius: 10px; border: 2px solid var(--axis); background: var(--bg); font: 700 1rem/1.3 var(--sans); text-align: center; color: var(--ink); }
+.fl-twp { border-color: var(--blue); }
+.fl-llc, .fl-mt { border-color: var(--orange); }
+.fl-edge { display: flex; gap: 8px; align-items: center; font-size: .875rem; line-height: 1.4; color: var(--ink2); min-width: 0; }
+.fl-e1, .fl-e3 { flex-direction: column; text-align: center; }
+.fl-arrow { font: 700 1.7rem/1 var(--sans); color: var(--muted); flex: none; }
+.fl-edge.hot .fl-arrow { color: var(--orange); }
+.only-narrow { display: none; font-weight: 600; color: var(--ink); }
+@media (max-width: 640px) {
+  .fl-grid { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .fl-twp { order: 1; } .fl-e1 { order: 2; } .fl-llc { order: 3; } .fl-e2 { order: 4; } .fl-gt { order: 5; } .fl-e3 { order: 6; } .fl-mt { order: 7; } .fl-e4 { order: 8; }
+  .fl-mid { display: none; }
+  .fl-edge, .fl-e1, .fl-e3 { flex-direction: row; text-align: left; padding: 2px 0 2px 10px; }
+  .fl-e1 .fl-arrow, .fl-e3 .fl-arrow { font-size: 0; }
+  .fl-e1 .fl-arrow::after { content: "↓"; font-size: 1.7rem; }
+  .fl-e3 .fl-arrow::after { content: "↕"; font-size: 1.7rem; }
+  .only-narrow { display: inline; }
+}
+@media (max-width: 520px) { .ladder .ann-row > span { display: none; } }

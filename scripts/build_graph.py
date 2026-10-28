@@ -185,8 +185,11 @@ def money_bundle():
             if m:
                 mix.append([label_map.get(m.group(1), m.group(1).capitalize()), int(m.group(2))])
         items = int(num(s.get("award_items_unique", r.get("award_items", 0))))
+        focus = None
         if r["payee"] == "777NUTLEY":
             how = [["Property purchase by ordinance and resolutions", 0]]
+            focus = dict(note="The company that sold the Township 777 Bloomfield Avenue. Gerard Tucci owns a quarter of it, and Commissioner Tucci has said a brother of his is one of its investors.",
+                         refs=["TL10", "TL11", "F014"])
         elif mix:
             how = mix
         elif items == 0:
@@ -194,14 +197,16 @@ def money_bundle():
         else:
             how = [["Only extensions or change orders", 0]]
         top.append(dict(name=nice(r["payee"]), total=num(r["total"]), first=r["first"], last=r["last"], section=r["top_department"], how=how, award_items=items,
-                        sponsors=s.get("sponsors", ""), owner=s.get("owner_status", "")))
+                        sponsors=s.get("sponsors", ""), owner=s.get("owner_status", ""), focus=focus))
     big = [r for r in sup if num(r["total"]) >= 100000]
     with_item = [r for r in big if int(num(r["award_items"])) > 0]
     coverage = dict(suppliers_100k=len(big), dollars_100k=sum(num(r["total"]) for r in big), with_award_item=len(with_item),
                     dollars_with_award_item=sum(num(r["total"]) for r in with_item), without=len(big) - len(with_item),
                     dollars_without=sum(num(r["total"]) for r in big if r not in with_item))
     first = min(r["first"] for r in L if r["first"]); last = max(r["last"] for r in L if r["last"])
-    return dict(total=total, first=first, last=last, split=split, sections=sections, suppliers=top, coverage=coverage,
+    top_title = ("The largest payee since 2021 is the company that sold the Township 777 Bloomfield Avenue" if sup[0]["payee"] == "777NUTLEY"
+                 else "The 20 largest suppliers")
+    return dict(total=total, first=first, last=last, split=split, sections=sections, suppliers=top, coverage=coverage, top_title=top_title,
                 payees=len(L), suppliers_n=len(sup), individuals_n=sum(1 for r in L if r["payee_kind"] == "individual payee"))
 
 
@@ -612,6 +617,9 @@ def records_bundle(ev, used):
         grid.append(dict(body=b, cells=cells))
     boc = {c["year"]: c for c in grid[0]["cells"]}
     check((boc["2024"]["minutes"], boc["2024"]["held"]) == (9, 25), "records: the 2024 Commissioners' cell does not match AR01")
+    boc["2024"]["focus"] = True
+    takeaway = (f"In 2024, the year the 777 deal took shape, the Board of Commissioners posted minutes for {boc['2024']['minutes']} of its {boc['2024']['held']} meetings. "
+                "The Planning Board, on the same website, posted nearly all of its own.")
     old = [r for r in held if r["body"] == "Board of Commissioners" and r["meeting_date"] < "2026-08-27"]
     check((sum(r["minutes_posted"] == "no" for r in old), len(old)) == (35, 141), "records: the Commissioners' totals do not match AR02")
     pb = [r for r in held if r["body"] == "Planning Board"]
@@ -627,7 +635,7 @@ def records_bundle(ev, used):
     callout = dict(title=co["title"], **checked_facts(ev, used, [dict(grade=co["grade"], text=co["text"], refs=co["refs"])], "records callout")[0])
     for t in (spec["title"], spec["lede"], spec["grid_title"], spec["grid_note"], co["title"], spec["rows_title"], spec["ask"]):
         check(not BANNED.search(t), "records text uses a banned word")
-    return dict(title=spec["title"], lede=spec["lede"], grid_title=spec["grid_title"], grid_note=spec["grid_note"], grid_refs=resolve_refs(ev, used, spec["grid_refs"], "records grid"),
+    return dict(title=spec["title"], lede=spec["lede"], grid_title=spec["grid_title"], grid_takeaway=takeaway, grid_note=spec["grid_note"], grid_refs=resolve_refs(ev, used, spec["grid_refs"], "records grid"),
                 years=years, grid=grid, checked_on=M[0]["checked_on"], callout=callout, rows_title=spec["rows_title"], labels=labels, rows=out_rows,
                 ask=spec["ask"], ask_refs=resolve_refs(ev, used, spec["ask_refs"], "records ask"))
 
@@ -654,12 +662,12 @@ def view_figures():
                 if r["record"].startswith("deed sale") and r["deed_book"] == "20230" and r["deed_page"] in ("76853", "76854"))
     check(abs(deeds - 1800000) < 1, "Our view ladder: the December 2023 deeds for 777 and the corner lot should total $1.8 million")
     check(abs(eq["2025"] - 2266704) < 1000 and abs(eq["2026"] - 8554997) < 1000, "Our view ladder: tax-book values moved; update the statements in data/our_view.json")
-    ladder = [dict(label="Township tax books, 2023, before the sale", value=round(eq["2023"]), kind="books", refs=["TL25", "TL29", "TL31"]),
-              dict(label="Recorded on the deeds, December 2023", value=round(deeds), kind="paid", refs=["TL16", "TL17"]),
-              dict(label="Township tax books, 2025, when the deal was made", value=round(eq["2025"]), kind="books", refs=["TL25", "TL26", "TL31"]),
-              dict(label="Township appraisal, as Commissioner Evans described it", value=2800000, kind="books", refs=["S002"]),
-              dict(label="Township price, with the renovation", value=9800000, kind="price", refs=["F001"]),
-              dict(label="Township tax books, 2026, after the renovation", value=round(eq["2026"]), kind="books", refs=["TL25", "TL27", "TL31"])]
+    ladder = [dict(key="books2023", label="Township tax books, 2023, before the sale", value=round(eq["2023"]), kind="books", refs=["TL25", "TL29", "TL31"]),
+              dict(key="deeds", label="Recorded on the deeds, December 2023", value=round(deeds), kind="paid", refs=["TL16", "TL17"]),
+              dict(key="books2025", label="Township tax books, 2025, when the deal was made", value=round(eq["2025"]), kind="books", refs=["TL25", "TL26", "TL31"]),
+              dict(key="appraisal", label="Township appraisal, as Commissioner Evans described it", value=2800000, kind="books", refs=["S002"]),
+              dict(key="price", label="Township price, with the renovation", value=9800000, kind="price", refs=["F001"]),
+              dict(key="books2026", label="Township tax books, 2026, after the renovation", value=round(eq["2026"]), kind="books", refs=["TL25", "TL27", "TL31"])]
     growth = []
     for r in rows("change-order-growth.csv"):
         if r["process"] == "no-bid professional or other" and r["original_amount"] and float(r["original_amount"]) >= 12000 and float(r["growth_pct"] or 0) >= 50:
@@ -670,7 +678,7 @@ def view_figures():
                                orders=r["change_order_resolutions"]))
     growth.sort(key=lambda g: -(g["awarded"] + g["added"]))
     law = [r for r in rows("change-order-growth.csv") if r["process"] == "no-bid professional or other" and re.search(r"inglesino|toole", r["awardee"], re.I)]
-    totals = dict(awarded=sum(float(r["original_amount"]) for r in law), added=sum(float(r["change_order_total"]) for r in law))
+    totals = dict(awarded=sum(float(r["original_amount"]) for r in law), added=sum(float(r["change_order_total"]) for r in law), contracts=len(law))
     return dict(ladder=ladder, growth=growth, growth_refs=["TX10", "TX11", "TX12", "TX13"], law_totals=totals)
 
 
@@ -716,11 +724,19 @@ def our_view_bundle(ev, used):
         who.append(dict(name=w["name"], **f))
     check({w["name"] for w in who} == {"Thomas J. Evans", "Mauro G. Tucci", "Joseph P. Scarpelli", "John V. Kelly III", "Alphonse Petracco"}, "Our view: the who-acted panel must name each of the five commissioners")
     who_all = checked_facts(ev, used, [spec["who_all"]], "Our view who_all", VIEW_BANNED)[0]
+    fl = spec["flow"]
+    for k in ("title", "lede", "note"):
+        check(not VIEW_BANNED.search(fl[k]), f"Our view flow {k} alleges a crime")
+    check(set(fl["nodes"]) == {e[x] for e in fl["edges"] for x in ("from", "to")}, "Our view flow: every box must be linked, and every link must join two listed boxes")
+    flow = dict(title=fl["title"], lede=fl["lede"], nodes=fl["nodes"], note=fl["note"], note_refs=resolve_refs(ev, used, fl["note_refs"], "Our view flow note"),
+                edges=[dict(src=e["from"], dst=e["to"], **checked_facts(ev, used, [dict(grade=e["grade"], text=e["label"], refs=e["refs"])], f"Our view flow {e['from']} to {e['to']}", VIEW_BANNED)[0])
+                       for e in fl["edges"]])
     # the change-order totals quoted in the cards must be the ones the table gives
     law = figures.pop("law_totals")
     for amt in (law["awarded"], law["added"]):
         txt = "${:,.0f}".format(amt)
         check(txt in ev["TX11"]["what"] and any(txt in p["text"] for t in tactics for p in t["parts"]), f"Our view: change-order total {txt} from research/change-order-growth.csv is not what TX11 and the card say")
+    figures["law_totals"] = law  # the growth chart's summary line quotes the same totals
     for fig in figures["ladder"]:
         fig["refs"] = resolve_refs(ev, used, fig["refs"], "Our view ladder")
     figures["growth_refs"] = resolve_refs(ev, used, figures["growth_refs"], "Our view growth chart")
@@ -732,7 +748,7 @@ def our_view_bundle(ev, used):
             out.append(dict(name=i.get("name", ""), text=i["text"], refs=resolve_refs(ev, used, i["refs"], "Our view " + where)))
         return out
     return dict(title=spec["title"], label=spec["label"], intro=spec["intro"], thesis=spec["thesis"], tactics_title=spec["tactics_title"],
-                how_to_read=spec["how_to_read"], marks=spec["marks"], how_note=spec["how_note"], judgment_label=spec["judgment_label"], tactics=tactics, figures=figures,
+                how_to_read=spec["how_to_read"], marks=spec["marks"], how_note=spec["how_note"], judgment_label=spec["judgment_label"], tactics=tactics, figures=figures, flow=flow,
                 who_title=spec["who_title"], who_lede=spec["who_lede"], who=who, who_all=who_all,
                 tested_title=spec["tested_title"], tested=items(spec["tested"], "tested"),
                 not_saying_title=spec["not_saying_title"], not_saying=items(spec["not_saying"], "not saying"),
@@ -831,6 +847,10 @@ def main():
     tiles, facts = summary_bundle(money, comm, cases)
     used = set()
     household = household_bundle(used)
+    for sp in money["suppliers"]:
+        if sp["focus"]:
+            check(not BANNED.search(sp["focus"]["note"]), "money: the highlighted supplier's note uses a banned word")
+            sp["focus"]["refs"] = resolve_refs(ev, used, sp["focus"]["refs"], "money: " + sp["name"])
     family = family_bundle(ev, used)
     one_nutley = one_nutley_bundle(ev, used)
     departments = departments_bundle(ev, used)

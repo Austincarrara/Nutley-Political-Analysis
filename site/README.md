@@ -25,3 +25,13 @@ python3 -I scripts/build_site.py      # writes both site/dist/nutley-civic-map-d
 - Not reviewed by the named firms and officials (each card says so), not read by a lawyer, and not through a privacy pass. Plan section 8 lists the steps before anything is public.
 - Individual donors appear only in counts. The tie explorer leaves out a rank-and-file employee, a deceased relative and a county candidate for privacy (`EXCLUDE_ENTITIES` in `build_graph.py`); it now draws documented relatives who hold a board seat or an office elsewhere, and grade B links.
 - No short mode, no translations, and no screen-reader pass yet (`analysis/plain-language-guide.md`).
+
+## How the charts are formatted
+
+Every chart on the page follows the same five rules, so a reader who learns one can read them all. A key near the top of the page ("How to read the charts") says this in two sentences.
+
+1. **The headline states the finding**, in plain words and with the numbers in it ("A year after the group paid $1.8 million, the Township agreed to pay $9.8 million"), not a label ("Values of 777"). A short line under it says what is being compared. Headlines that quote a number are computed from the research tables at build time, so they cannot drift from the data.
+2. **One color means one thing everywhere.** Where one bar or box is the point, it is orange; everything else is gray, for scale. Blue is money or action of the Township itself. Categorical charts (the five committees' donors) keep their own legend.
+3. **The comparison is written on the chart**, next to the bars it compares ("↑ $1.0 million more than the group paid a year earlier"), so no one has to subtract.
+4. **Values are labeled directly**, with no axis to decode; every chart opens as a table, and every number links to the record behind it.
+5. **Relationships are drawn as a few boxes and arrows** ("Follow the money"), each arrow a sourced, graded sentence. The full tie network stays at the end of the page, for exploring.
