@@ -107,6 +107,33 @@ You have said the officials are corrupt and that it is an open secret. Three thi
 2. A referral packet for ELEC and the Division of Local Government Services covering the points where a rule can be checked.
 3. The records requests in `opra-requests.md` (sections I, L and M), which are the documents that decide the open questions.
 
+## 7a. Round two (October 28): what the families' connections suggest, and what they do not
+
+The question put was: based entirely on the connections of these families, what is heavily suggested? The answer below uses only ties a document records. A shared surname is not counted as a connection. The test is `scripts/family_cluster_tests.py`, which writes `research/family-cluster-tests.csv` from the bill-list ledger and the Board's award items, matching the paid firm only (not an award title, which had mixed a law firm and a contractor that share a surname).
+
+**Confirmed, unchanged by the second look.**
+- Of the 18 clusters, two have a documented family tie to a commissioner: the Tucci brothers (B) and Commissioner Scarpelli and his son (A and B). Two more are probable at grade C (the Kozyra spouses; the Berry "Jr." suffix), and neither involves a commissioner. Fourteen rest on a shared surname.
+- Both commissioner ties have a decision path in the record: the 777 purchase and the bill lists that paid the sellers (Tucci), and Resolution 372-24, which named the son to the emergency council on a motion seconded by his father (Scarpelli). The Mayor appointed the son a Library trustee (FT01k).
+
+**New in this round.**
+
+| Firms | Tie to a post-holder | Paid 2021 to Oct 2026 | Awards | Awarded without bidding |
+|---|---|---|---|---|
+| Role-linked: the 777 sellers, Pennoni, The Shade Tree Department, Dynamic Municipal Consulting, Bruno and Ferraro | A document (A), except Bruno and Ferraro (C, the firm's own page) | $10.36 million (of which $9.03 million is the 777 sellers) | 9 | 8 (Pennoni 7, Bruno and Ferraro 1) |
+| Surname only: Gabriele Roofing, Cifelli & Son, Gaccione and Pomaco, Piro Zinna | None found (D) | $2.44 million | 35 | 26, all of them law-firm work (Piro Zinna 21, Gaccione and Pomaco 5) |
+
+1. **The documented ties are where the money and the no-bid work are.** Counting only firms a document ties to a post-holder, the Township paid $10.4 million, and every one of the 8 no-bid awards among them went to a firm that employs, or is partly owned by, a person holding a Township role (Pennoni, whose engineer is the Municipal Engineer; the Township Attorney's firm). The surname-only firms received $2.4 million, and the two contractors among them (Gabriele Roofing, Cifelli & Son) were chosen by competitive bid, emergency award or cooperative contract, not without bidding.
+2. **So the file's "18 families" mechanism is not supported, and a different one is.** No record shows commissioners placing each other's relatives. The record does show two commissioners' families touching Township decisions, and the other three commissioners voting for them: Ordinance 3574 passed 4 to 0 with Commissioner Tucci abstaining; the other four commissioners voted Aye on buying from his brother's group.
+3. **Role-linked contracting is the repeated pattern.** Three functions that appear in the Township's staff directories (purchasing agent, forester, municipal engineer) are bought from the post-holder's own firm. Each is lawful on its face. Each puts one person on both sides of a Township decision, and the purchasing agent's function (bidding and quotations) is the one that polices the others.
+4. **The surname-only awards are explained by department, not by family.** Under the commission form each commissioner introduces the items of their own department. Tucci's department buys roofs (all of the Gabriele awards were introduced by him), and Evans's finance department buys legal services (13 of 22 Piro Zinna awards). Sponsorship alone says nothing about a tie.
+5. **Weighed correction.** An earlier count in this round gave Cifelli & Son 28 awards, 21 of them no-bid. Those figures mixed in a law firm with a similar name. Matched on the paid firm, Cifelli & Son has 5 awards, none no-bid. The script now matches on the ledger payee only.
+
+**What the families' connections heavily suggest, and the limits.**
+- *Heavily suggested:* a Board that does not stop officials' relatives and associates from benefiting from decisions the Board itself makes, and in which recusal is inconsistent (Tucci abstaining on the purchase but not on the payments; Petracco introducing the resolution naming Scarpelli's son; Kelly appointing him). This is a pattern of the Board's own conduct, shown across all five commissioners, not a web of eighteen families.
+- *Suggested, not shown:* that hiring and appointment favored relatives. The hiring files are not public (OPRA requests I-1, I-2, M-1, M-2, I-5).
+- *Not suggested by these records:* that the surname-only clusters are family networks, that the gifts or awards to them were exchanges, or that any filing was false. A shared surname in a town this size is not evidence of kinship, and the page does not treat it as such.
+- What would move the suggestion to a finding: the Financial Disclosure Statements, the appointing records for each post, the three role-linked contracts and their scopes, and the deed images.
+
 ## 8. For the page
 
 If a "families" section is built, it should have three parts. **Documented ties:** the Tucci case, Commissioner Scarpelli and his son, and the Township Attorney's firm, each with its source and the question left open. **Same surname, no relationship shown:** a count and a list of posts by title (no rank-and-file names, no pay), so a reader sees how many leads there are and how few are ties. **What we checked in the chart that has been circulating:** a short list of the claims that did not hold, so a resident who has seen the chart knows which parts to trust. Showing the corrections is also the best defense for the rest of the page.
