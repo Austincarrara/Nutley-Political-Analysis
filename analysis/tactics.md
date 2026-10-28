@@ -1,6 +1,6 @@
 # How to show the tactics: the method, the tests and the results
 
-Prepared October 27, 2026, at the publisher's request: "determine the best way to demonstrate specific corrupt tactics." This file is the answer. The cards it describes are built into the page's opinion section, "Our view" (`data/our_view.json`); the long-form essay is `our-view.md`. Grades as everywhere in the project: A official record, B a party's own statement or a secondary source, C our reading or arithmetic, D lead only.
+Prepared October 27, 2026, at the publisher's request, and extended the same day (see "Round two"): "determine the best way to demonstrate specific corrupt tactics." This file is the answer. The cards it describes are built into the page's opinion section, "Our view" (`data/our_view.json`); the long-form essay is `our-view.md`. Grades as everywhere in the project: A official record, B a party's own statement or a secondary source, C our reading or arithmetic, D lead only.
 
 ## The answer in short
 
@@ -12,8 +12,9 @@ Show each tactic as a card that does six things, in this order:
 4. **Add one picture where the numbers carry the point**, with a table view under it.
 5. **Give their side**, with its sources.
 6. **Tell the reader how to check it.**
+7. **End with our judgment in one or two sentences**, labeled as ours.
 
-Then run tests that could fail, and publish the ones that did ("Tested and not found").
+Then show who acted: every commissioner whose name is on the records behind the cards, with what each one introduced, seconded or voted for. Then run tests that could fail, and publish the ones that did ("Tested and not found").
 
 ## Why this way
 
@@ -33,15 +34,15 @@ Then run tests that could fail, and publish the ones that did ("Tested and not f
 
 | # | Tactic | Standard quoted | ✓ / ≈ / ? | Picture | What would settle it |
 |---|---|---|---|---|---|
-| 1 | Buy before the Township buys (777 Bloomfield) | State Comptroller, Chesterfield report, 2013 [TX07, TX08] | 3 / 2 / 1 | Value ladder: every value the record puts on the property | The deeds, the appraisal, and who knew of the Township's interest when |
+| 1 | Buy before the Township buys (777 Bloomfield) | State Comptroller, Chesterfield report, 2013 [TX07, TX08] | 4 / 2 / 1 | Value ladder: every value the record puts on the property | The deeds, the appraisal, and who knew of the Township's interest when |
 | 2 | Build through the seller, pay before owning | Anti-corruption guide on improper no-bid awards [TX04] | 2 / 1 / 1 | none | The purchase agreement, progress certifications, the deed to the Township |
-| 3 | Recuse in words, vote in the record | NJ Supreme Court, *Wyzykowski v. Rizas* (1993) [RF58] | 4 / 0 / 1 | none | The minutes of the two unminuted payment nights; the recordings |
-| 4 | Award small, add later (change orders) | Anti-corruption guide, change-order red flags [TX01, TX02] | 0 / 4 / 1 | Growth bars: awarded vs added | The invoices behind each change order |
+| 3 | Recuse in words, vote in the record | NJ Supreme Court, *Wyzykowski v. Rizas* (1993) [RF58] | 5 / 0 / 1 | none | The minutes of the two unminuted payment nights; the recordings |
+| 4 | Award small, add later (change orders) | Anti-corruption guide, change-order red flags [TX01, TX02] | 0 / 5 / 1 | Growth bars: awarded vs added | The invoices behind each change order |
 | 5 | Gifts near contracts | NJ pay-to-play law [S043] | 1 / 3 / 1 | the gift-and-award timelines elsewhere on the page | The firms' certifications and ownership |
-| 6 | Keep the record thin | Open Public Meetings Act, "promptly available" [AR04, AR05] | 0 / 4 / 1 | the minutes grid elsewhere on the page | The missing minutes, and the closed-session minutes |
+| 6 | Keep the record thin | Open Public Meetings Act, "promptly available" [AR04, AR05] | 0 / 5 / 1 | the minutes grid elsewhere on the page | The missing minutes, and the closed-session minutes |
 | 7 | Family in the posts | Nutley's own nepotism policy [RF40, RF41] | 4 / 0 / 1 | none | How the Township job was filled |
 
-The ranking is by documentation, not by dollars. Card 4 is all "≈" because its parts are our counts of official notices; the notices themselves are A.
+The ranking is by documentation, not by dollars. Cards 4 and 6 are all "≈" because their parts are our counts of official notices and posted files; the notices and files themselves are A. In all: 16 parts shown, 16 our reading, 7 not in any public record.
 
 ## The tests run for this round
 
@@ -50,6 +51,21 @@ The ranking is by documentation, not by dollars. Card 4 is all "≈" because its
 1. **Change orders** (`research/change-order-growth.csv`). The Clerk posted 37 change orders from 2021 to 2026, worth $1,127,071. Inglesino Taylor (the Township's special development counsel) received 10 of them, $525,652, or 47% of the money; O'Toole Scrivo 5, $123,516. On the eight no-bid contracts of those two firms whose award is in the Board's resolutions, the awards came to $535,000 and the change orders added $589,168, so the final cost was 2.1 times the award. (One notice cites "Resolution Number 346-2, adopted ... December 7, 2021"; it is read as Resolution 346-21, the award to the same firm that day for the same work.) O'Toole Scrivo's Resolution 9-25 went from $50,000 to $148,516 in four steps; two of its named partners had each given $1,000 to Commissioner Tucci's committee seven months before the award (finding P2). Two contracts were awarded at or under $17,500 and raised above it: Inglesino Taylor, Resolution 264-23 ($15,000 to $30,000), and Viridian Environmental, Resolution 156-23 ($12,700 to $25,400). The Inglesino firm shows no gifts to the five commissioners' committees in the State's filings. [TX10 to TX13]
 2. **Just under the limit** (`research/award-amount-bands.csv`, `research/no-bid-awards-near-limit.csv`). Of 108 no-bid awards with a stated amount, one falls between $15,000 and $17,500. The most common amounts are $15,000 (10 awards) and $25,000 (9): round figures, not a cluster under the limit. **Not found**, and shown on the page as such. [TX14]
 3. **The 777 value ladder** (`research/state-property-records.csv`). Below.
+
+## Round two: what the records added (October 27)
+
+The publisher asked us to keep going. Five things were added, each from a record already in the cache or fetched for this round.
+
+1. **Who knew what, when (card 1).** On December 11, 2023, one week before the December 18 deeds, the Board of Education voted to apply for State Preschool Expansion Aid for 2024-25. The Township later said buying 777 gave the district "much-needed space" for that program. The school board's minutes do not mention 777. [TL37, TL38] This does not show that anyone told the buyers; it shows the need the building later filled was on a public agenda before they bought.
+2. **The open-records lawyers (cards 3, 4 and 6).** In October 2024 the Board gave Inglesino Taylor a no-bid 2025 contract for "compliance and procedural issues involving OPRA, OPMA" (the open-records and open-meetings laws) and other legal matters, up to $75,000. Three change orders took it to $182,800, 2.4 times the award. [TX15, TX16, TX19]
+   - On September 16, 2025, all five commissioners voted Aye on the first change order, $25,000, Commissioner Tucci seconding. That is the same meeting at which he said he had recused himself from every 777 vote. [TX18]
+   - On December 16, 2025, when he seconded the second change order, $65,000, Deputy Mayor Evans stopped him: "You have to abstain to that." He did. The minutes do not say why. [TX17]
+   - Part of the $65,000, $13,074, is drawn from a capital-fund account; the posted files do not say what that account funds. [TX16]
+3. **Increases after the year was over (card 4).** The Board added $125,000 in February 2025 to two of the firm's 2024 contracts, and $25,175 in March 2026 to two of its 2025 contracts. Each original ran January 1 to December 31. The bill lists show $1,754,574 paid to the firm from 2021 to 2026, the most in 2025 ($508,629). [TX20, TX21] The agendas list five more change orders to the firm, $300,000 in all, for which the Clerk posted no notice online. [TX10]
+4. **Who acted (new panel).** The records name every commissioner. Evans moved the 777 ordinances and introduced the open-records contract and the O'Toole Scrivo change orders. Tucci seconded three bill lists that paid his brother's group, the 2024 Inglesino award, and one O'Toole Scrivo change order. Scarpelli, as Mayor, introduced the 2024 Inglesino award and seconded the resolution naming his son to the emergency council. Kelly introduced the 2025 Inglesino award and, as Mayor, appointed Commissioner Scarpelli's son a Library trustee. Petracco introduced the emergency council resolution and seconded the 2025 Inglesino award. [TX22 to TX26, TL11, V002, V004, V007, V009, V014, FT01b, FT01k] Lines that rest on the Music Boosters page for the father-son tie are graded B.
+5. **For balance (card 1).** The State's campaign filings show Gerard Tucci gave $535 in five small gifts to his brother's committee from 2013 to 2016, and nothing to the other four. The LLC's other three owners gave nothing to any of the five. No gift ties the deal's owners to the Board's votes. [TL39]
+
+Each card now ends with **our judgment**, one or two sentences in the publisher's voice. The judgments may call a practice wrong; like the rest of the section, they never say a crime was committed.
 
 ## The deeds: what the State's own records show
 
@@ -66,9 +82,11 @@ The Essex County Register's online search refused connections from this project'
 
 1. The deed images and the Township's closing papers (cards 1 and 2).
 2. The purchase agreement, appraisal and progress certifications: records request A (cards 1 and 2).
-3. The invoices behind the change orders to Inglesino Taylor and O'Toole Scrivo: a new item for the records requests (card 4).
-4. The same change-order and no-bid counts for two or three neighboring towns, so readers can see whether Nutley is unusual (card 4; project task: benchmark).
-5. Each named person's answer, published with the card (all cards; the right of reply).
+3. The invoices behind the change orders to Inglesino Taylor and O'Toole Scrivo, including the three to the 2025 open-records contract: records request O (cards 4 and 6).
+4. Why Commissioner Tucci was told to abstain on Resolution 378-25, and why not on 246-25 three months earlier: the recording of December 16, 2025 and a question in his right of reply (card 3).
+5. The change-order notices for the five Inglesino Taylor change orders on the agendas but not in the Clerk's posted notices (card 4).
+6. The same change-order and no-bid counts for two or three neighboring towns, so readers can see whether Nutley is unusual (card 4; project task: benchmark).
+7. Each named person's answer, published with the card (all cards; the right of reply).
 
 ## How the build checks the cards
 
@@ -76,7 +94,8 @@ The Essex County Register's online search refused connections from this project'
 
 - a card's standard is not found word for word in a record it cites;
 - a part marked ✓ is not grade A or B, or a part marked ≈ is not grade C;
-- a card has no "?" part;
+- a card has no "?" part, or lacks a plain line, their side, a check or a judgment;
+- one of the five commissioners is missing from the "who acted" panel, or a line there is graded stronger than the weakest record it cites;
 - a stated grade is stronger than the weakest record it cites, or an evidence ID does not resolve;
 - any wording in the section alleges a crime (the thesis keeps its one sentence saying the record cannot show one);
 - the chart values differ from the research tables (the ladder and the growth bars are computed from them at build time).

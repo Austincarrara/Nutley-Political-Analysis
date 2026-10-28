@@ -1,5 +1,5 @@
 {
-  "_about": "Wording for the 'Our view' section of the draft page: the publisher's opinion, kept apart from the evidence sections. Seven tactic cards, each with a quoted published standard and a part-by-part check: 'shown' (grade A or B), 'reading' (our reading, grade C) or 'missing' (not in any public record). build_graph.py fails if an ID does not resolve, if a standard's quotation is not in its cited source, if a stated grade is stronger than its weakest source or does not fit its mark, if the thesis loses its qualifier, or if the section uses words that allege a crime. The long form is analysis/our-view.md; the method is analysis/tactics.md.",
+  "_about": "Wording for the 'Our view' section of the draft page: the publisher's opinion, kept apart from the evidence sections. Seven tactic cards, each with our one-line judgment, a quoted published standard and a part-by-part check: 'shown' (grade A or B), 'reading' (our reading, grade C) or 'missing' (not in any public record). build_graph.py fails if an ID does not resolve, if a standard's quotation is not in its cited source, if a stated grade is stronger than its weakest source or does not fit its mark, if the thesis loses its qualifier, or if the section uses words that allege a crime. The long form is analysis/our-view.md; the method is analysis/tactics.md.",
   "title": "Our view: an inside deal, and a town hall built to avoid scrutiny",
   "label": "Opinion",
   "intro": "The sections above report what documents say. This one is our opinion: what we conclude from them. It will be signed by the publisher, and every person named will be asked to respond before the page is released.",
@@ -16,6 +16,7 @@
       "standard": {"quote": "improperly used his government position in facilitating a private land deal that brought him substantial profit", "who": "New Jersey State Comptroller, on a Chesterfield Township committeeman, 2013. There the official himself profited; here a relative’s company did.", "refs": ["TX07", "TX08"]},
       "parts": [
         {"status": "shown", "grade": "A", "text": "In 2021 the Board, on Mayor Tucci’s resolution, put 777 Bloomfield Avenue and the corner lot under a redevelopment study. From 2022 he sat on the committee looking for school space.", "refs": ["TL01", "ON04"]},
+        {"status": "shown", "grade": "A", "text": "One week before the sale, on December 11, 2023, the school board voted to apply for State preschool expansion aid. The Township later said 777 gave the district “much-needed space” for that program.", "refs": ["TL37", "TL38"]},
         {"status": "shown", "grade": "B", "text": "On December 18, 2023 both were sold for $1.8 million, according to the State’s own sale records. Before the sale, their tax bills went to Roche’s U.S. headquarters.", "refs": ["TL16", "TL17", "TL20", "TL21", "TL22"]},
         {"status": "reading", "grade": "C", "text": "The buyers were 777 Nutley, LLC and 413 Nutley, LLC. A quarter of 777 Nutley, LLC belongs to Gerard Tucci. The Commissioner says a brother of his is an investor, and press reports name Gerard Tucci as his brother.", "refs": ["TL24", "TL23", "TL10", "FT02a", "O008", "O009"]},
         {"status": "shown", "grade": "A", "text": "About a year later the Township agreed to buy both from the two companies for $9.8 million, about $7 million of it for renovation the sellers would do.", "refs": ["F001", "S002", "S003", "TL23"]},
@@ -23,10 +24,11 @@
         {"status": "missing", "text": "Whether anyone used the Township’s plans when the group bought. No public record shows who knew what, or when.", "refs": []}
       ],
       "figure": "ladder",
-      "their_side": "Commissioner Tucci says he has no interest in the building, did not profit, and that the group answered a for-sale sign. Commissioner Evans says the deal saved about $1.5 million and a year.",
-      "their_refs": ["TL11", "S009", "TL15"],
+      "their_side": "Commissioner Tucci says he has no interest in the building, did not profit, and that the group answered a for-sale sign. Commissioner Evans says the deal saved about $1.5 million and a year. The campaign filings show no gifts from the owners to the Board, apart from $535 Gerard Tucci gave his brother’s committee before 2017.",
+      "their_refs": ["TL11", "S009", "TL15", "TL39"],
       "check": "The State’s sale records list the two deeds at Book 20230, Pages 76853 and 76854. The deeds themselves are at the Essex County Register of Deeds in Newark.",
-      "check_refs": ["TL16", "TL17"]
+      "check_refs": ["TL16", "TL17"],
+      "judgment": "Every step of this tactic is on the record except one: who knew what, and when. That is exactly the gap investigators with subpoenas can close, and an honest Board should welcome them."
     },
     {
       "id": "t-build",
@@ -43,7 +45,8 @@
       "their_side": "The Township says the sellers could do the work faster, and that the deal saved about $1.5 million.",
       "their_refs": ["S003", "TL15"],
       "check": "Ask the Clerk for the purchase agreement, the progress certifications and the deed. Records request A in the repository is ready to send.",
-      "check_refs": ["AR33"]
+      "check_refs": ["AR33"],
+      "judgment": "Folding $7 million of construction into a land deal took it out of public bidding, and paying 92% before owning gave away the Township’s leverage. Even if every dollar was well spent, residents had no way to check."
     },
     {
       "id": "t-recuse",
@@ -55,13 +58,15 @@
         {"status": "shown", "grade": "A", "text": "In September 2025 he said he had “recused myself from every vote that had anything to do with any of that building.”", "refs": ["V019"]},
         {"status": "shown", "grade": "A", "text": "The posted minutes show him seconding and voting Aye on three bill lists that carried $3.18 million of payments to his brother’s group, with no exception recorded.", "refs": ["V007", "V009", "V014"]},
         {"status": "shown", "grade": "A", "text": "In December 2025 the minutes record him abstaining on a $1,750 refund to the same company. An abstention on one payment can be written down.", "refs": ["TL33"]},
+        {"status": "shown", "grade": "A", "text": "In September 2025 he also voted Aye on a $25,000 change order for the Township’s open-records lawyers. In December, on the next change order to the same contract, Deputy Mayor Evans told him, “You have to abstain to that.” He did. The minutes do not say why.", "refs": ["TX18", "TX17", "TX16"]},
         {"status": "missing", "text": "How he voted on the two other nights that approved payments. Their minutes are not posted.", "refs": ["AR02"]}
       ],
       "figure": "",
       "their_side": "Deputy Mayor Evans said Tucci abstained on every payment to the group. A bill list is one vote on hundreds of payments.",
       "their_refs": ["S006"],
       "check": "Recordings of most meetings are posted, so the bill-list votes of January 21, April 1 and July 1, 2025 can be heard.",
-      "check_refs": ["AR30"]
+      "check_refs": ["AR30"],
+      "judgment": "A recusal that does not show in the votes is not a recusal. The Board knows how to record one; it did so in December 2025, when the Deputy Mayor told him to abstain."
     },
     {
       "id": "t-grow",
@@ -69,17 +74,19 @@
       "plain": "A no-bid contract is approved at one price, then raised again and again by change orders, which draw less attention.",
       "standard": {"quote": "One or a few contractors receive a disproportionately high number of change orders compared to other contractors or to prior similar contracts", "who": "International Anti-Corruption Resource Center, red flags of change-order abuse", "refs": ["TX02", "TX01"]},
       "parts": [
-        {"status": "reading", "grade": "C", "text": "Since 2021 the Clerk has posted 37 change orders worth $1.13 million. One law firm, Inglesino Taylor, got 10 of them, worth $525,652, almost half the money.", "refs": ["TX10"]},
+        {"status": "reading", "grade": "C", "text": "Since 2021 the Clerk has posted 37 change orders worth $1.13 million. One law firm, Inglesino Taylor, got 10 of them, worth $525,652, almost half the money. The bill lists show the Township paid that firm $1.75 million from 2021 to 2026.", "refs": ["TX10", "TX21"]},
         {"status": "reading", "grade": "C", "text": "On eight no-bid contracts of Inglesino Taylor and O’Toole Scrivo, the awards came to $535,000 and the change orders added $589,168, more than the awards themselves.", "refs": ["TX11"]},
         {"status": "reading", "grade": "C", "text": "O’Toole Scrivo’s January 2025 contract went from $50,000 to $148,516 in four steps. Seven months before the award, two of its named partners had each given $1,000 to Commissioner Tucci’s committee.", "refs": ["TX12", "F035", "F036"]},
         {"status": "reading", "grade": "C", "text": "Two contracts were approved at or under $17,500, the level where the State’s gift rule starts, and then raised above it.", "refs": ["TX13", "S043"]},
+        {"status": "reading", "grade": "C", "text": "Some increases came after the contract year was over: $125,000 added in February 2025 to two of the firm’s 2024 contracts, and $25,175 in March 2026 to two of its 2025 contracts.", "refs": ["TX20"]},
         {"status": "missing", "text": "The bills behind each increase, and whether anyone compared prices.", "refs": []}
       ],
       "figure": "growth",
       "their_side": "Legal work is billed by the hour and can run past an estimate. Each change order was adopted by resolution at a public meeting.",
       "their_refs": ["TX10"],
       "check": "The Clerk posts every contract and change order on the Township website. The table under the chart lists each contract.",
-      "check_refs": ["TX10"]
+      "check_refs": ["TX10"],
+      "judgment": "The real price of the Township’s outside legal work is set after the fact, in change orders few residents ever see, and one firm takes almost half of that money."
     },
     {
       "id": "t-gifts",
@@ -97,7 +104,8 @@
       "their_side": "Each resolution says the firm certified that it made no gift that would bar the contract. State law lets towns hire professionals without bidding.",
       "their_refs": ["S043", "S047"],
       "check": "Anyone can look up a committee’s gifts in the State’s campaign-finance search.",
-      "check_refs": ["RF56"]
+      "check_refs": ["RF56"],
+      "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid, and the Board gave up the stricter local rule that helped."
     },
     {
       "id": "t-dark",
@@ -109,13 +117,15 @@
         {"status": "reading", "grade": "C", "text": "They include the two meetings that introduced the 777 purchase, and two nights that approved payments to the sellers.", "refs": ["TL13", "AR02"]},
         {"status": "reading", "grade": "C", "text": "The $8.2 million garbage contract was adopted at a session with no posted agenda or minutes.", "refs": ["AR21", "AR22"]},
         {"status": "reading", "grade": "C", "text": "The Board voted 74 times to meet in private. We found no vote releasing those minutes.", "refs": ["AR15"]},
+        {"status": "reading", "grade": "C", "text": "The Township pays outside lawyers for “compliance and procedural issues involving OPRA, OPMA,” the open-records and open-meetings laws. The 2025 contract grew from $75,000 to $182,800.", "refs": ["TX15", "TX16", "TX19"]},
         {"status": "missing", "text": "The missing minutes themselves, and the minutes of the private sessions. Records request B asks for them.", "refs": []}
       ],
       "figure": "",
       "their_side": "Recordings are posted for almost every meeting, so votes can be heard.",
       "their_refs": ["AR30"],
       "check": "The minutes grid in “What’s posted” shows every meeting. The Planning Board, on the same website, posted minutes for 137 of its 138.",
-      "check_refs": ["AR03"]
+      "check_refs": ["AR03"],
+      "judgment": "Nutley posted minutes for about a third of its 2024 meetings, yet its 2025 contract for legal advice on open records, open meetings and other compliance matters grew to $182,800. Those priorities are backwards."
     },
     {
       "id": "t-family",
@@ -133,9 +143,20 @@
       "their_side": "They have not yet been asked. The emergency council resolution named about two dozen people, and Nutley does not choose the sewerage commission.",
       "their_refs": ["FT01i", "FT03d"],
       "check": "The Township’s own policy counts siblings, in-laws, nieces and nephews as relatives, far more than the State’s ethics form.",
-      "check_refs": ["RF41"]
+      "check_refs": ["RF41"],
+      "judgment": "Any one of these ties could be innocent. Together they show officials’ families woven into the Township’s jobs, seats and deals, with no public record of how anyone was chosen."
     }
   ],
+  "who_title": "All five commissioners are on these records",
+  "who_lede": "This is not one commissioner’s doing. Each of the five introduced, seconded or voted for actions behind these cards. Under the commission form, each commissioner introduces the items for their own department, and the Board votes on them together.",
+  "who": [
+    {"name": "Thomas J. Evans", "grade": "A", "text": "Moved both ordinances to buy 777. Introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O’Toole Scrivo’s 2025 contract.", "refs": ["V002", "V004", "TX15", "TX16", "TX24"]},
+    {"name": "Mauro G. Tucci", "grade": "A", "text": "Seconded and voted Aye on three bill lists that paid his brother’s group. Seconded the 2024 Inglesino Taylor award, and a change order for the firm whose partners gave to his committee.", "refs": ["TL11", "V007", "V009", "V014", "TX22", "TX25"]},
+    {"name": "Joseph P. Scarpelli", "grade": "B", "text": "As Mayor, introduced the 2024 Inglesino Taylor award. Seconded the resolution naming his son to the emergency management council.", "refs": ["TX22", "TX26", "FT01b"]},
+    {"name": "John V. Kelly III", "grade": "B", "text": "Introduced the 2025 Inglesino Taylor award. As Mayor, appointed Commissioner Scarpelli’s son a Library trustee.", "refs": ["TX23", "FT01k", "FT01b"]},
+    {"name": "Alphonse Petracco", "grade": "B", "text": "Introduced the resolution naming Commissioner Scarpelli’s son to the emergency council. Seconded the 2025 Inglesino Taylor award and the first change order to O’Toole Scrivo’s 2025 contract.", "refs": ["TX26", "FT01b", "TX23", "TX24"]}
+  ],
+  "who_all": {"grade": "A", "text": "On September 16, 2025, all five voted Aye on the first change order to the open-records counsel contract.", "refs": ["TX18"]},
   "tested_title": "Tested and not found",
   "tested": [
     {"name": "Contracts set just under the limit", "text": "We checked whether no-bid awards cluster just under $17,500, where the State’s gift rule starts. They do not: of 108 no-bid awards since 2021 with a stated amount, one falls between $15,000 and $17,500. The most common amounts are round figures, $15,000 and $25,000.", "refs": ["TX14", "TX05"]}
@@ -152,5 +173,6 @@
     {"text": "Refer the 777 deal and the no-bid professional contracts to the State Comptroller and to the Attorney General’s Office of Public Integrity and Accountability. File a signed complaint with the Local Finance Board, which anyone may do.", "refs": ["RF37"]},
     {"text": "Restore a local limit on gifts from contractors, adopt a plain local rule that no official votes on any payment to a relative’s firm, and post minutes within 45 days.", "refs": []},
     {"text": "When a commissioner has a family stake, the record should show it: leave the room, abstain on that payee in every bill list, and have it written down.", "refs": []}
-  ]
+  ],
+  "judgment_label": "Our judgment"
 }

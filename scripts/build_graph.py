@@ -679,14 +679,14 @@ def our_view_bundle(ev, used):
     # the thesis must keep its one qualifying sentence, which is the only place the section may name the word it otherwise avoids
     qualifier = "Whether any of it is a crime, the public record cannot say."
     check(qualifier in spec["thesis"] and "Investigators" in spec["thesis"], "Our view: the thesis must keep its qualifier about what the record cannot say")
-    for k in ("title", "label", "intro", "thesis", "tactics_title", "how_to_read", "how_note", "tested_title", "not_saying_title", "should_title"):
+    for k in ("title", "label", "intro", "thesis", "tactics_title", "how_to_read", "how_note", "judgment_label", "who_title", "who_lede", "tested_title", "not_saying_title", "should_title"):
         check(not VIEW_BANNED.search(spec[k].replace(qualifier, "")), f"Our view {k} alleges a crime")
     figures = view_figures()
     tactics = []
     for t in spec["tactics"]:
         where = "Our view " + t["id"]
-        for k in ("name", "plain", "their_side", "check"):
-            check(not VIEW_BANNED.search(t[k]), f"{where} {k} alleges a crime")
+        for k in ("name", "plain", "their_side", "check", "judgment"):
+            check(bool(t.get(k)) and not VIEW_BANNED.search(t[k]), f"{where} {k} is missing or alleges a crime")
         st = t["standard"]
         st_refs = resolve_refs(ev, used, st["refs"], where + " standard")
         # a standard is quoted, never paraphrased: its words must appear in a record it cites
@@ -708,7 +708,14 @@ def our_view_bundle(ev, used):
         check(t["figure"] in ("", "ladder", "growth"), f"{where}: unknown figure")
         tactics.append(dict(id=t["id"], name=t["name"], plain=t["plain"], standard=dict(quote=st["quote"], who=st["who"], refs=st_refs), parts=parts,
                             figure=t["figure"], their_side=t["their_side"], their_refs=resolve_refs(ev, used, t["their_refs"], where),
-                            check=t["check"], check_refs=resolve_refs(ev, used, t["check_refs"], where)))
+                            check=t["check"], check_refs=resolve_refs(ev, used, t["check_refs"], where), judgment=t["judgment"]))
+    # who acted: every commissioner's line rests on records (grade A), and all five must appear
+    who = []
+    for w in spec["who"]:
+        f = checked_facts(ev, used, [dict(grade=w["grade"], text=w["text"], refs=w["refs"])], "Our view who " + w["name"], VIEW_BANNED)[0]
+        who.append(dict(name=w["name"], **f))
+    check({w["name"] for w in who} == {"Thomas J. Evans", "Mauro G. Tucci", "Joseph P. Scarpelli", "John V. Kelly III", "Alphonse Petracco"}, "Our view: the who-acted panel must name each of the five commissioners")
+    who_all = checked_facts(ev, used, [spec["who_all"]], "Our view who_all", VIEW_BANNED)[0]
     # the change-order totals quoted in the cards must be the ones the table gives
     law = figures.pop("law_totals")
     for amt in (law["awarded"], law["added"]):
@@ -725,7 +732,8 @@ def our_view_bundle(ev, used):
             out.append(dict(name=i.get("name", ""), text=i["text"], refs=resolve_refs(ev, used, i["refs"], "Our view " + where)))
         return out
     return dict(title=spec["title"], label=spec["label"], intro=spec["intro"], thesis=spec["thesis"], tactics_title=spec["tactics_title"],
-                how_to_read=spec["how_to_read"], marks=spec["marks"], how_note=spec["how_note"], tactics=tactics, figures=figures,
+                how_to_read=spec["how_to_read"], marks=spec["marks"], how_note=spec["how_note"], judgment_label=spec["judgment_label"], tactics=tactics, figures=figures,
+                who_title=spec["who_title"], who_lede=spec["who_lede"], who=who, who_all=who_all,
                 tested_title=spec["tested_title"], tested=items(spec["tested"], "tested"),
                 not_saying_title=spec["not_saying_title"], not_saying=items(spec["not_saying"], "not saying"),
                 should_title=spec["should_title"], should=items(spec["should"], "should"))

@@ -581,7 +581,8 @@ function tacticCard(t, i, V) {
       h("span", null, p.grade ? [gradeChip(p.grade), " "] : null, p.text, " ", evs(p.refs))))),
     t.figure === "ladder" ? viewLadder(V.figures) : t.figure === "growth" ? viewGrowth(V.figures) : null,
     h("p", { class: "op-their" }, h("b", null, "Their side: "), t.their_side, " ", evs(t.their_refs)),
-    h("p", { class: "t-check" }, h("b", null, "Check it yourself: "), t.check, " ", evs(t.check_refs)));
+    h("p", { class: "t-check" }, h("b", null, "Check it yourself: "), t.check, " ", evs(t.check_refs)),
+    h("p", { class: "t-judge" }, h("b", null, V.judgment_label + ": "), t.judgment));
 }
 function renderOurView() {
   const V = D.our_view, host = $("#view-body");
@@ -591,7 +592,11 @@ function renderOurView() {
     h("div", { class: "t-howto" }, h("p", null, V.how_to_read),
       h("ul", { class: "t-key" }, ["shown", "reading", "missing"].map((k) => h("li", null, h("span", { class: "t-mark t-" + k, "aria-hidden": "true" }, MARK[k]), V.marks[k]))),
       h("p", { class: "small" }, V.how_note)),
+    h("ol", { class: "t-index" }, V.tactics.map((t) => h("li", null, h("a", { href: "#" + t.id, on: { click: () => { const d = document.getElementById(t.id); if (d) d.open = true; } } }, t.name)))),
     h("div", { class: "fam-blocks" }, V.tactics.map((t, i) => tacticCard(t, i, V))),
+    h("div", { class: "panel t-who" }, h("h3", null, V.who_title), h("p", null, V.who_lede),
+      h("ul", { class: "t-who-list" }, V.who.map((w) => h("li", null, h("b", null, w.name), h("span", null, gradeChip(w.grade), " ", w.text, " ", evs(w.refs))))),
+      h("p", { class: "t-who-all" }, gradeChip(V.who_all.grade), " ", V.who_all.text, " ", evs(V.who_all.refs))),
     h("div", { class: "panel t-tested" }, h("h3", null, V.tested_title), V.tested.map((x) => h("p", null, h("b", null, x.name + ". "), x.text, " ", evs(x.refs)))),
     h("div", { class: "two-col op-end" },
       h("div", { class: "panel" }, h("h3", null, V.not_saying_title), h("ul", { class: "op-list" }, V.not_saying.map((x) => h("li", null, x.text, " ", evs(x.refs))))),

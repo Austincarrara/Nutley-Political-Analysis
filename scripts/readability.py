@@ -72,6 +72,7 @@ def blocks(d):
         "What the Township posts": [d["records"]["lede"], d["records"]["grid_note"], d["records"]["callout"]["text"], d["records"]["ask"]] + [r["text"] for r in d["records"]["rows"]],
         "Our view: intro, thesis and how to read": [d["our_view"]["intro"], d["our_view"]["thesis"], d["our_view"]["how_to_read"], d["our_view"]["how_note"]],
         "Our view: tactic cards (plain line and parts)": [t["plain"] for t in d["our_view"]["tactics"]] + [p["text"] for t in d["our_view"]["tactics"] for p in t["parts"]],
+        "Our view: judgments and who acted": [t["judgment"] for t in d["our_view"]["tactics"]] + [d["our_view"]["who_lede"]] + [w["text"] for w in d["our_view"]["who"]] + [d["our_view"]["who_all"]["text"]],
         "Our view: their side, checks, limits, next steps": [t["their_side"] for t in d["our_view"]["tactics"]] + [t["check"] for t in d["our_view"]["tactics"]]
             + [x["text"] for x in d["our_view"]["tested"] + d["our_view"]["not_saying"] + d["our_view"]["should"]],
     }
