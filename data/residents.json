@@ -1,0 +1,87 @@
+{
+  "_about": "The page's 'What residents raise' section. The chart counts come from research/public-comment-topics.csv (scripts/public_comment.py); the statements cite research/resident-concerns.csv (RC) and other research rows. Checked by scripts/build_graph.py.",
+  "title": "What residents raise, and what the record shows",
+  "lede": "What people say at the microphone during Board meetings, counted from the posted minutes, and one resident issue followed through the Township's own records.",
+  "chart_title": "Topics residents raised at Board meetings, 2021 to 2026",
+  "chart_sub": "Each bar counts the posted meetings at which at least one member of the public raised the topic. A meeting can count for several topics.",
+  "chart_note": "Our keyword reading of the speakers' words in the verbatim minutes (grade C). It counts what was raised, not what people think, and covers only the 106 meetings with posted minutes; 35 of 141 meetings since 2021 have none. Names and addresses are not stored.",
+  "chart_refs": [
+    "RC01"
+  ],
+  "case_title": "Kingsland Street: warehouse, then a data-center zone",
+  "case": [
+    {
+      "grade": "A",
+      "text": "June 3, 2025: the Board authorized a settlement with Prism, the owner of the former Roche campus (ON3), ending the litigation between them.",
+      "refs": [
+        "RC03"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "As part of the settlement, the redeveloper withdrew its application for a truck terminal and warehouse on Kingsland Street, which residents had petitioned against.",
+      "refs": [
+        "RC08"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "July 1, 2025: Ordinance 3589, introduced by Mayor Kelly, created an overlay zone so the Kingsland Street property can be redeveloped into a data center or other uses.",
+      "refs": [
+        "RC02"
+      ]
+    },
+    {
+      "grade": "B",
+      "text": "Prism then said the 11-acre site can accommodate a major data center.",
+      "refs": [
+        "RC10"
+      ]
+    },
+    {
+      "grade": "C",
+      "text": "July 15, 2025: the Board released part of Windsor Place, a paper street, at a Prism entity's request. The posted ordinance states no payment.",
+      "refs": [
+        "RC04",
+        "RC05"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "October 7, 2025: a long-term tax exemption for a Prism entity on ON3, on terms kept in a separate document that is not posted with the ordinance.",
+      "refs": [
+        "RC06"
+      ]
+    },
+    {
+      "grade": "C",
+      "text": "June 11, 2026: the Mayor told residents that no data-center application had been filed and that any would be carefully reviewed. The address does not mention flooding, stormwater or traffic.",
+      "refs": [
+        "RC07",
+        "RC09"
+      ]
+    }
+  ],
+  "case_not_shown": "No gift from Prism, its entities or its named principal appears in the five commissioners' campaign filings.",
+  "case_not_shown_refs": [
+    "RC13"
+  ],
+  "case_ask": "The settlement agreement, the PILOT terms, any traffic and stormwater studies for the Kingsland site, and the value of the vacated street.",
+  "other_title": "Other resident issues in 2026",
+  "other": [
+    {
+      "grade": "B",
+      "text": "Taxes: the proposed 2026 municipal budget added about $340 to the average bill ($322 municipal, $18 library).",
+      "refs": [
+        "RC11"
+      ]
+    },
+    {
+      "grade": "B",
+      "text": "Warehouses: residents opposed a proposed 27,000-square-foot warehouse on Washington Avenue before the Zoning Board in August 2026.",
+      "refs": [
+        "RC12"
+      ]
+    }
+  ]
+}

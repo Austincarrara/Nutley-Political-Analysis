@@ -518,6 +518,33 @@ function renderDepartments() {
 }
 
 /* ---------- what the Township posts ---------- */
+/* ---------- what residents raise (public comment) and one issue followed through the record ---------- */
+const NOT_IN_ADDRESS = new Set(["Flooding and stormwater", "Records, minutes and transparency"]);
+const TOPIC_SHORT = { "Parks, fields and trees": "parks and trees", "Police, fire and safety": "public safety", "Development and redevelopment": "development", "Traffic, parking and speeding": "traffic and parking", "Records, minutes and transparency": "public records", "Taxes and the budget": "taxes", "Schools and the Board of Education": "schools", "Flooding and stormwater": "flooding" };
+function renderResidents() {
+  const R = D.residents, host = $("#res-body");
+  $("#h-res").textContent = R.title; $("#res-lede").textContent = R.lede;
+  const T = R.topics.filter((t) => t.meetings > 0), max = Math.max(...T.map((t) => t.meetings)), n = Object.values(R.posted).reduce((a, b) => a + b, 0);
+  const top = T.slice(0, 4).map((t) => TOPIC_SHORT[t.topic] || t.topic.toLowerCase()), gap = T.filter((t) => NOT_IN_ADDRESS.has(t.topic)).map((t) => TOPIC_SHORT[t.topic]);
+  host.append(h("figure", { class: "t-fig res-fig" },
+    h("h4", null, "Residents most often raise " + top.slice(0, 3).join(", ") + " and " + top[3] + "; " + gap.join(" and ") + " are missing from the Mayor's 2026 address"),
+    h("p", { class: "fig-sub" }, R.chart_sub),
+    figKey([["k-gap", "Raised by residents, not mentioned in the June 2026 State of the Township address"], ["k-ctx", "Other topics"]]),
+    h("div", { class: "bars ladder res-bars", role: "img", "aria-label": T.map((t) => t.topic + ": " + t.meetings + " meetings").join("; ") },
+      T.map((t) => h("div", { class: "bar-row", tabindex: "0" }, h("span", null, t.topic),
+        h("div", { class: "track" }, h("div", { class: "fill " + (NOT_IN_ADDRESS.has(t.topic) ? "k-gap" : "k-ctx"), style: "width:" + (100 * t.meetings / max) + "%" })),
+        h("span", { class: "val" }, t.meetings + " of " + n)))),
+    h("figcaption", { class: "small" }, R.chart_note, " ", evs(R.chart_refs), " ", evs(["RC09"])),
+    h("details", { class: "tv" }, h("summary", null, "Show as a table"),
+      h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Topic"), h("th", { class: "n" }, "Meetings"), h("th", { class: "n" }, "Times raised"))),
+        h("tbody", null, T.map((t) => h("tr", null, h("td", null, t.topic), h("td", { class: "n" }, String(t.meetings)), h("td", { class: "n" }, String(t.turns))))))))),
+    h("h3", null, R.case_title),
+    h("ol", { class: "res-case" }, R.case.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
+    h("p", { class: "small" }, h("b", null, "Not shown: "), R.case_not_shown, " ", evs(R.case_not_shown_refs)),
+    h("p", { class: "small" }, h("b", null, "What would settle it: "), R.case_ask),
+    h("h3", null, R.other_title),
+    h("ul", { class: "res-case" }, R.other.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))));
+}
 function renderRecords() {
   const R = D.records, host = $("#rec-body");
   $("#h-rec").textContent = R.title; $("#rec-lede").textContent = R.lede;
@@ -924,7 +951,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph") renderExplorer(); }
 
 try {
-  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderDepartments(); renderRecords(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderOurView(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
+  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderDepartments(); renderRecords(); renderResidents(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderOurView(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
   renderCharts();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
   addEventListener("hashchange", openFromHash);

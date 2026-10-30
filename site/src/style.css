@@ -615,3 +615,8 @@ details.outline > summary { cursor: pointer; font-weight: 700; }
 .tl-ev text { fill: var(--ink); font: 700 10px var(--sans); }
 .tl-ev { cursor: default; }
 .tl-events { margin: 8px 0 6px; padding-left: 1.6em; font-size: .9rem; display: grid; gap: 3px; }
+/* what residents raise */
+.sw.k-gap, .res-bars .fill.k-gap { background: var(--orange); }
+.sw.k-ctx, .res-bars .fill.k-ctx { background: var(--seg-mid); }
+.res-bars .bar-row { grid-template-columns: minmax(140px, 280px) 1fr auto; }
+.res-case { margin: 6px 0 10px; padding-left: 1.4em; display: grid; gap: 6px; max-width: 86ch; }

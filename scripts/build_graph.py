@@ -132,6 +132,9 @@ def load_evidence():
     for r in rows("tactics-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="tactics-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("resident-concerns.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="resident-concerns.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
     for r in rows("area-review-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="area-review-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
@@ -851,6 +854,23 @@ def network_bundle():
     return dict(nodes=nodes, links=out, layers=LAYER_TITLES, excluded=sorted(EXCLUDE_ENTITIES))
 
 
+def residents_bundle(ev, used):
+    """What residents raise at Board meetings (counts from research/public-comment-topics.csv) and one issue followed through the record."""
+    spec = json.load(open(path("data", "residents.json"), encoding="utf-8"))
+    topics = [dict(topic=r["topic"], meetings=int(r["meetings"]), turns=int(r["resident_turns"])) for r in rows("public-comment-topics.csv")]
+    check(all(t["meetings"] >= 0 for t in topics) and topics, "residents: public-comment-topics.csv is empty")
+    years = list(csv.reader(open(path("research", "public-comment-by-year.csv"), encoding="utf-8")))
+    posted = dict(zip(years[0][1:], map(int, years[-1][1:])))
+    check(sum(posted.values()) == 106, "residents: the chart should cover the 106 Board meetings with posted minutes (AR01, AR02)")
+    for k in ("title", "lede", "chart_title", "chart_sub", "chart_note", "case_title", "case_not_shown", "case_ask", "other_title"):
+        check(not BANNED.search(spec[k]), f"residents {k} uses a banned word")
+    return dict(title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
+                chart_refs=resolve_refs(ev, used, spec["chart_refs"], "residents chart"), topics=topics, posted=posted,
+                case_title=spec["case_title"], case=checked_facts(ev, used, spec["case"], "residents case"),
+                case_not_shown=spec["case_not_shown"], case_not_shown_refs=resolve_refs(ev, used, spec["case_not_shown_refs"], "residents case"),
+                case_ask=spec["case_ask"], other_title=spec["other_title"], other=checked_facts(ev, used, spec["other"], "residents other"))
+
+
 def outline_bundle(ev, used, our_view):
     """'Review the case area by area': each area names its claim, its strength and where it is on the page.
     Strength comes from the tactic card when the area has one, so the outline cannot drift from the cards."""
@@ -928,6 +948,7 @@ def main():
     records = records_bundle(ev, used)
     our_view = our_view_bundle(ev, used)
     outline = outline_bundle(ev, used, our_view)
+    residents = residents_bundle(ev, used)
     nums = dict(assessed=usd(household["assessed"]), bill_total=usd(household["total"]), bill_muni=usd(household["muni_total"]),
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
@@ -936,7 +957,7 @@ def main():
     network["guide"] = web_cases_bundle(ev, used, network)
     evidence.update({i: ev[i] for i in used})
     bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-26"), summary=tiles, plain=plain, household=household,
-                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records, our_view=our_view, outline=outline,
+                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records, our_view=our_view, outline=outline, residents=residents,
                   evidence=evidence, network=network)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
