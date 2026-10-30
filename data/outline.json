@@ -1,7 +1,7 @@
 {
   "_about": "The page's 'Review the case area by area' drop-down, near the top. Areas with a tactic card take their strength from the card (shown, our reading, not public); the others give the grade of the records behind them. Long form: analysis/case-outline.md. Checked by scripts/build_graph.py.",
   "title": "Review the case area by area",
-  "intro": "Eleven areas, each with what the record shows, how much of it is in official records, and where to read it. The marks are the same as the opinion section's: ✓ shown in the record, ≈ our reading of it, ? not public.",
+  "intro": "Thirteen areas, each with what the record shows, how much of it is in official records, and where to read it. The marks are the same as the opinion section's: ✓ shown in the record, ≈ our reading of it, ? not public.",
   "areas": [
     {
       "name": "The 777 purchase",
@@ -67,6 +67,30 @@
       "refs": [
         "TL37",
         "S005"
+      ]
+    },
+    {
+      "name": "Kingsland Street and ON3",
+      "grade": "A",
+      "anchor": "residents",
+      "text": "A settlement with the ON3 developer reached the commissioners a day before their 5-0 vote. A data-center zone, a vacated street and a long-term tax exemption for the same developer followed, each 5-0; the settlement and the exemption's terms are not posted.",
+      "refs": [
+        "RC22",
+        "RC02",
+        "RC21",
+        "RC06"
+      ]
+    },
+    {
+      "name": "The flood study",
+      "grade": "C",
+      "anchor": "residents",
+      "text": "An $85,000 no-bid study of the drainage system was promised “within a month” in September 2022. No final report is in the Township's posted files; residents raised flooding at 21 meetings.",
+      "refs": [
+        "RC14",
+        "RC16",
+        "RC18",
+        "RC19"
       ]
     },
     {

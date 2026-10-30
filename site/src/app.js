@@ -542,8 +542,35 @@ function renderResidents() {
     h("ol", { class: "res-case" }, R.case.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
     h("p", { class: "small" }, h("b", null, "Not shown: "), R.case_not_shown, " ", evs(R.case_not_shown_refs)),
     h("p", { class: "small" }, h("b", null, "What would settle it: "), R.case_ask),
+    h("h3", null, R.flood.title), floodStrip(R.flood),
+    h("ul", { class: "res-case" }, R.flood.more.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
+    h("p", { class: "small" }, h("b", null, "What would settle it: "), R.flood.ask),
     h("h3", null, R.other_title),
     h("ul", { class: "res-case" }, R.other.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))));
+}
+/* the flood study in time: numbered events on one line, the span after the promised date shaded */
+function floodStrip(F) {
+  const t = (d) => Date.parse(d + "T12:00:00Z"), [a, b] = F.domain.map(t), x = (d) => (100 * (t(d) - a) / (b - a)).toFixed(2) + "%";
+  const due = new Date(t(F.promised)); due.setUTCMonth(due.getUTCMonth() + 1);
+  const end = F.events[F.events.length - 1].date, years = [];
+  for (let y = +F.domain[0].slice(0, 4); y <= +F.domain[1].slice(0, 4); y++) years.push(y);
+  const KIND = { twp: "Township decision", said: "What the Board said when residents asked", gap: "Today: no final report posted" };
+  const fmt = (d) => new Date(t(d)).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+  return h("figure", { class: "t-fig flood-fig" },
+    h("h4", null, F.head),
+    h("p", { class: "fig-sub" }, F.sub),
+    figKey([["k-twp", KIND.twp], ["k-said", KIND.said], ["k-gap", KIND.gap], ["k-band", F.band_label]]),
+    h("div", { class: "ftl", role: "img", "aria-label": F.events.map((e, i) => (i + 1) + ", " + fmt(e.date) + ": " + KIND[e.kind]).join("; ") + ". Shaded from " + fmt(due.toISOString().slice(0, 10)) + ": " + F.band_label + "." },
+      h("div", { class: "ftl-in" },
+        h("div", { class: "ftl-band", style: "left:" + x(due.toISOString().slice(0, 10)) + ";right:calc(100% - " + x(end) + ")" }, h("span", null, F.band_label)),
+        h("div", { class: "ftl-line" }),
+        years.map((y) => h("span", { class: "ftl-yr", style: "left:" + x(y + "-01-01") }, String(y))),
+        F.events.map((e, i) => {
+          const m = h("span", { class: "ftl-m k-" + e.kind + (i % 2 ? " lo" : ""), style: "left:" + x(e.date), tabindex: "0" }, String(i + 1));
+          tipOn(m, () => [h("b", null, fmt(e.date) + "."), " ", e.text]);
+          return m;
+        }))),
+    h("ol", { class: "tl-events" }, F.events.map((e) => h("li", null, h("b", null, fmt(e.date) + ". "), gradeChip(e.grade), " ", e.text, " ", evs(e.refs)))));
 }
 function renderRecords() {
   const R = D.records, host = $("#rec-body");

@@ -862,9 +862,24 @@ def residents_bundle(ev, used):
     years = list(csv.reader(open(path("research", "public-comment-by-year.csv"), encoding="utf-8")))
     posted = dict(zip(years[0][1:], map(int, years[-1][1:])))
     check(sum(posted.values()) == 106, "residents: the chart should cover the 106 Board meetings with posted minutes (AR01, AR02)")
-    for k in ("title", "lede", "chart_title", "chart_sub", "chart_note", "case_title", "case_not_shown", "case_ask", "other_title"):
+    for k in ("title", "lede", "chart_title", "chart_sub", "chart_note", "case_title", "case_not_shown", "case_ask", "other_title",
+              "flood_title", "flood_head", "flood_sub", "flood_band_label", "flood_ask"):
         check(not BANNED.search(spec[k]), f"residents {k} uses a banned word")
-    return dict(title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
+    # the flood study in time: events in date order inside the drawn span, the promise date among them
+    events = spec["flood_events"]
+    dates = [e["date"] for e in events]
+    lo, hi = spec["flood_domain"]
+    check(dates == sorted(dates) and lo <= dates[0] and dates[-1] <= hi, "residents: flood events out of order or outside the drawn span")
+    check(spec["flood_promised"] in dates and spec["flood_asof"] == dates[-1], "residents: the flood promise and today must be events on the timeline")
+    check(all(e["kind"] in ("twp", "said", "gap") for e in events), "residents: flood event kind must be twp, said or gap")
+    years = (dt.date.fromisoformat(spec["flood_asof"]) - dt.date.fromisoformat(spec["flood_promised"])).days // 365
+    words = {3: "Three", 4: "Four", 5: "Five", 6: "Six"}
+    check(years in words, "residents: years since the flood promise out of range")
+    flood_events = [dict(f, date=e["date"], kind=e["kind"]) for e, f in zip(events, checked_facts(ev, used, events, "residents flood"))]
+    flood = dict(title=spec["flood_title"], head=spec["flood_head"].format(years=words[years]), sub=spec["flood_sub"], promised=spec["flood_promised"],
+                 domain=spec["flood_domain"], band_label=spec["flood_band_label"], events=flood_events,
+                 more=checked_facts(ev, used, spec["flood_more"], "residents flood"), ask=spec["flood_ask"])
+    return dict(flood=flood, title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
                 chart_refs=resolve_refs(ev, used, spec["chart_refs"], "residents chart"), topics=topics, posted=posted,
                 case_title=spec["case_title"], case=checked_facts(ev, used, spec["case"], "residents case"),
                 case_not_shown=spec["case_not_shown"], case_not_shown_refs=resolve_refs(ev, used, spec["case_not_shown_refs"], "residents case"),
@@ -888,6 +903,8 @@ def outline_bundle(ev, used, our_view):
         else:
             strength, anchor = {"grade": a["grade"]}, a["anchor"]
         out.append(dict(name=a["name"], text=a["text"], strength=strength, anchor=anchor, refs=resolve_refs(ev, used, a.get("refs", []), where)))
+    count = {10: "Ten", 11: "Eleven", 12: "Twelve", 13: "Thirteen", 14: "Fourteen", 15: "Fifteen"}.get(len(out), str(len(out)))
+    check(spec["intro"].startswith(count + " areas"), f"outline intro should start '{count} areas'")
     return dict(title=spec["title"], intro=spec["intro"], areas=out, not_found=spec["not_found"])
 
 

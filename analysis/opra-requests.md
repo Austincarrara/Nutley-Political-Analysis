@@ -225,3 +225,20 @@ Added October 27, 2026. Background is in `analysis/tactics.md` (card 4) and `res
 2. **Certifications.** The Business Entity Disclosure Certification and political contribution disclosure filed with each original award and with each change order for these two firms.
 3. **Rules.** Any written policy or procedure the Township follows to approve change orders to professional services contracts.
 
+
+## P. Flooding, the flood study, and the Kingsland Street / ON3 terms
+
+Added October 30, 2026. Background is in `analysis/whole-review.md` (sections 3 and 3a) and `research/resident-concerns.csv` (RC14 to RC24).
+
+1. **The flood study.** Under Resolution 28-22 (January 18, 2022), Pennoni Associates was awarded $85,000 for a township-wide hydraulic and hydrologic study of the drainage system, with a term ending January 31, 2023. Ask for:
+   - every draft and the final report of the study, with any maps, models and recommendations;
+   - Pennoni's invoices under the contract and any change order or extension;
+   - any memo or presentation of the study's findings to the Board of Commissioners.
+2. **Stormwater rules and spending.** Ask for:
+   - the Township's current Municipal Stormwater Management Plan and stormwater control ordinance, with the dates adopted;
+   - the capital budget lines and contracts for drainage, storm sewers and flood mitigation, by year, 2021 to 2026, including the Memorial Park pond work under Resolution 339-24 and the Third River embankment work under Resolution 326-22;
+   - any application for State or federal flood-mitigation money since Hurricane Ida, and its result.
+3. **The Prism settlement.** Ask for the Prism/Nutley Global Settlement Agreement authorized by Resolution 141-25 (June 3, 2025) and re-authorized by Resolution 190-25 (July 15, 2025), with every exhibit and amendment, and the date it was given to each commissioner.
+4. **The ON3 tax exemption.** Ask for the "Proposed PILOT Terms" referred to in Ordinance 3600, the executed financial agreement, the application, and any fiscal-impact or cost-benefit analysis the Board received.
+5. **Windsor Place.** For Ordinance 3591 (July 15, 2025), ask for the request from the Prism entity, any appraisal or valuation of the vacated portion, and any payment or other consideration the Township received.
+6. **Stormwater and traffic review for Kingsland Street.** Ask for any stormwater, flood or traffic study prepared or received for the Kingsland Street overlay zone (Ordinance 3589) or the ON3 redevelopment plan, including any Planning Board consistency review.

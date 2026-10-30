@@ -12,9 +12,24 @@
   "case": [
     {
       "grade": "A",
-      "text": "June 3, 2025: the Board authorized a settlement with Prism, the owner of the former Roche campus (ON3), ending the litigation between them.",
+      "text": "June 3, 2025: the Board authorized a settlement with Prism, the owner of the former Roche campus (ON3), ending the litigation between them. The agreement had been given to the commissioners on or about June 2. The Mayor moved it saying he assumed no one had questions, and it passed 5 to 0.",
       "refs": [
-        "RC03"
+        "RC03",
+        "RC22"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "The Township's special counsel for ON3, who presented the settlement, is from O'Toole Scrivo.",
+      "refs": [
+        "RC24"
+      ]
+    },
+    {
+      "grade": "C",
+      "text": "That firm's 2025 no-bid contract for the ON3 area was awarded at $50,000 and raised four times, to $148,516. In June 2024 two of its named partners had each given $1,000 to Commissioner Tucci's committee.",
+      "refs": [
+        "TX12"
       ]
     },
     {
@@ -26,9 +41,10 @@
     },
     {
       "grade": "A",
-      "text": "July 1, 2025: Ordinance 3589, introduced by Mayor Kelly, created an overlay zone so the Kingsland Street property can be redeveloped into a data center or other uses.",
+      "text": "July 1, 2025: Ordinance 3589, introduced by Mayor Kelly, created an overlay zone so the Kingsland Street property can be redeveloped into a data center or other uses. It passed 5 to 0. At the hearing, counsel for Nutley Lumber objected to the “overlooking of stormwater issues and flooding issues.”",
       "refs": [
-        "RC02"
+        "RC02",
+        "RC21"
       ]
     },
     {
@@ -40,17 +56,20 @@
     },
     {
       "grade": "C",
-      "text": "July 15, 2025: the Board released part of Windsor Place, a paper street, at a Prism entity's request. The posted ordinance states no payment.",
+      "text": "July 15, 2025: the Board released part of Windsor Place, a paper street, at a Prism entity's request, 5 to 0. The posted ordinance states no payment.",
       "refs": [
         "RC04",
-        "RC05"
+        "RC05",
+        "RC21"
       ]
     },
     {
       "grade": "A",
-      "text": "October 7, 2025: a long-term tax exemption for a Prism entity on ON3, on terms kept in a separate document that is not posted with the ordinance.",
+      "text": "October 7, 2025: Ordinance 3600 granted a Prism entity a long-term tax exemption on ON3, on terms kept in a separate document that is not posted with the ordinance. No member of the public spoke at the hearing, and it passed 5 to 0.",
       "refs": [
-        "RC06"
+        "RC06",
+        "RC23",
+        "RC21"
       ]
     },
     {
@@ -66,7 +85,7 @@
   "case_not_shown_refs": [
     "RC13"
   ],
-  "case_ask": "The settlement agreement, the PILOT terms, any traffic and stormwater studies for the Kingsland site, and the value of the vacated street.",
+  "case_ask": "The settlement agreement, the PILOT terms, the value of the vacated street, any traffic and stormwater studies for the Kingsland site, and O'Toole Scrivo's ON3 invoices (records requests O and P).",
   "other_title": "Other resident issues in 2026",
   "other": [
     {
@@ -83,5 +102,98 @@
         "RC12"
       ]
     }
-  ]
+  ],
+  "flood_title": "Flooding: a study promised, not posted",
+  "flood_head": "The flood study was due “within a month” in September 2022. {years} years later, no final report is in the Township’s posted files",
+  "flood_sub": "The Township’s flood study after Hurricane Ida, from the award to today. The numbers match the list below.",
+  "flood_promised": "2022-09-20",
+  "flood_asof": "2026-10-30",
+  "flood_domain": [
+    "2022-01-01",
+    "2026-12-31"
+  ],
+  "flood_band_label": "Report promised; not in the posted files",
+  "flood_events": [
+    {
+      "date": "2022-01-18",
+      "kind": "twp",
+      "grade": "A",
+      "text": "The Board awards Pennoni Associates, the firm of the Township’s current Municipal Engineer, $85,000 without bidding for a township-wide hydraulic and hydrologic study of the drainage system. Commissioner Scarpelli introduced it.",
+      "refs": [
+        "RC14",
+        "O029"
+      ]
+    },
+    {
+      "date": "2022-04-05",
+      "kind": "said",
+      "grade": "A",
+      "text": "Asked by a resident about flooding after Ida, Commissioner Scarpelli says the engineers are “going to be doing a whole study of the entire system.”",
+      "refs": [
+        "RC15"
+      ]
+    },
+    {
+      "date": "2022-09-20",
+      "kind": "said",
+      "grade": "A",
+      "text": "Asked again, Mayor Scarpelli says a first draft is due within a week or so and, “hopefully within … a month, we’ll have the final report.”",
+      "refs": [
+        "RC16"
+      ]
+    },
+    {
+      "date": "2023-01-31",
+      "kind": "twp",
+      "grade": "A",
+      "text": "The study contract’s term ends.",
+      "refs": [
+        "RC14"
+      ]
+    },
+    {
+      "date": "2023-09-05",
+      "kind": "said",
+      "grade": "A",
+      "text": "Asked again a year later, Mayor Scarpelli says: “We have a report that’s still in the draft.” It should be out shortly.",
+      "refs": [
+        "RC17"
+      ]
+    },
+    {
+      "date": "2024-11-21",
+      "kind": "twp",
+      "grade": "A",
+      "text": "The Board awards Joseph M. Sanzari, Inc. up to $580,000, through a Bergen County cooperative, for flood mitigation of a Memorial Park pond damaged by Ida. Commissioner Tucci introduced it.",
+      "refs": [
+        "RC20"
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "kind": "gap",
+      "grade": "C",
+      "text": "No final report of the study is in any posted Township file we collected (3,625 searched). That does not prove none exists; records request P asks for it.",
+      "refs": [
+        "RC18"
+      ]
+    }
+  ],
+  "flood_more": [
+    {
+      "grade": "C",
+      "text": "Residents raised flooding at 21 posted Board meetings since 2021. One resident asked for progress four times, from April 2022 to September 2023.",
+      "refs": [
+        "RC19"
+      ]
+    },
+    {
+      "grade": "C",
+      "text": "The Mayor’s June 2026 State of the Township address does not mention flooding or stormwater.",
+      "refs": [
+        "RC09"
+      ]
+    }
+  ],
+  "flood_ask": "The study itself, draft or final; Pennoni’s invoices under Resolution 28-22; the Township’s stormwater management plan; drainage capital spending since 2021; and any stormwater review for the Kingsland Street and ON3 plans (records request P)."
 }
