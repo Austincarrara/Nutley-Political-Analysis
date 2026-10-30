@@ -41,7 +41,7 @@ Each one can be checked by any resident in a few minutes, with a single document
 2. **"I recused myself."** The Commissioner said he recused from every vote on the building. The minutes show him seconding and voting Aye on three bill lists that paid the sellers $3.18 million. *Document:* the minutes.
 3. **The missing minutes.** In 2024 the Board posted minutes for 9 of 25 meetings. Belleville posted 17 of 17 and Lyndhurst 14 of 14. *Document:* each town's own website.
 4. **The flood study.** Promised "within a month" in 2022, paid in full, never posted. *Document:* the award notice and the minutes.
-5. **ON3 in six weeks.** In mid-2025 the Board did all of this, every vote 5-0:
+5. **ON3 in six weeks.** In mid-2025 the Board did all of this, every vote unanimous: 5-0, except the escrow payment, 4-0 with one commissioner absent:
    - adopted a settlement it had received the day before;
    - created two overlay zones;
    - vacated a street;

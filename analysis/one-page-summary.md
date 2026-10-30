@@ -28,7 +28,7 @@
    - In mid-2025 the Board adopted a settlement it had received the day before.
    - It then zoned the site for a data center, gave the developer part of a street and named it redeveloper.
    - Two weeks after the settlement it paid the developer $177,996.71.
-   - Every vote was 5-0. The settlement and the tax-break terms are not posted.
+   - Every vote was unanimous: 5-0, except the payment, 4-0 with one commissioner absent. The settlement and the tax-break terms are not posted.
    *(Resolutions and ordinances; case file `case-on3.md`)*
 
 ## Also in the record

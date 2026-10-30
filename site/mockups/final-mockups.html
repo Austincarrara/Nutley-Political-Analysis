@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final page mock-ups</title>
+<style>
+/* Colors are the resident page's tokens (site/src/style.css): orange is the point, gray is context, blue is the Township's money. */
+:root {
+  color-scheme: light;
+  --bg: #f4f3ee; --surface: #fcfcfb; --ink: #14130f; --ink2: #52514e; --muted: #6f6e68; --hair: #e1e0d9; --axis: #c3c2b7;
+  --blue: #2a78d6; --orange: #eb6834; --on-blue: #ffffff; --on-orange: #14130f; --seg-mid: #c3c2b7; --seg-dark: #6f6e68;
+  --band: rgba(235, 104, 52, .14); --note-bg: #fbf3df; --note-line: #e5cf94;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #a3a29a; --hair: #2c2c2a; --axis: #4a4945;
+    --blue: #3987e5; --orange: #d95926; --on-blue: #0d0d0d; --on-orange: #0d0d0d; --seg-mid: #4a4945; --seg-dark: #8b8a83;
+    --band: rgba(217, 89, 38, .18); --note-bg: #2a2418; --note-line: #5b4a22;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #a3a29a; --hair: #2c2c2a; --axis: #4a4945;
+  --blue: #3987e5; --orange: #d95926; --on-blue: #0d0d0d; --on-orange: #0d0d0d; --seg-mid: #4a4945; --seg-dark: #8b8a83;
+  --band: rgba(217, 89, 38, .18); --note-bg: #2a2418; --note-line: #5b4a22;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--sans); }
+.wrap { max-width: 1080px; margin: 0 auto; padding-block: 24px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.mock { border: 2px dashed var(--orange); border-radius: 10px; padding: 10px 14px; background: var(--surface); font-size: .9rem; color: var(--ink2); }
+.mock b { color: var(--ink); }
+h1 { font: 700 clamp(1.6rem, 4vw, 2.3rem)/1.2 var(--serif); margin: 22px 0 8px; text-wrap: balance; }
+h2 { font: 700 1.5rem/1.25 var(--serif); margin: 0 0 4px; text-wrap: balance; }
+.kicker { font: 600 .75rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+.stance { max-width: 70ch; border-left: 3px solid var(--orange); padding: 2px 0 2px 12px; margin: 10px 0; }
+.asof { color: var(--muted); font-size: .875rem; }
+section { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--hair); }
+.head { font-weight: 700; font-size: 1.125rem; line-height: 1.35; margin: 6px 0 4px; max-width: 72ch; text-wrap: balance; }
+.sub { color: var(--ink2); margin: 0 0 12px; max-width: 70ch; }
+.chip { display: inline-block; font: 600 11px/1 var(--mono); color: var(--ink2); border: 1px solid var(--hair); background: var(--surface); border-radius: 4px; padding: 3px 5px; margin: 0 2px 2px 0; }
+.grade { display: inline-block; font: 700 11px/1 var(--sans); border-radius: 4px; padding: 3px 5px; margin-right: 4px; background: var(--ink); color: var(--bg); }
+.grade.c { background: transparent; color: var(--ink); border: 1px dashed var(--ink2); }
+.note { font-size: .875rem; color: var(--ink2); max-width: 78ch; }
+.parts { display: grid; gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; max-width: 80ch; }
+.parts li { font-size: .9375rem; }
+.parts b { display: inline-block; min-width: 0; margin-right: 4px; }
+
+/* G1: five stat tiles */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--hair); border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.tile .k { font: 600 .75rem/1.2 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.tile .n { font: 700 1.9rem/1.1 var(--serif); color: var(--ink); }
+.tile .n .arrow { color: var(--orange); }
+.tile .t { font-size: .9rem; color: var(--ink2); flex: 1; }
+.tile a { font-weight: 600; color: var(--blue); text-decoration: none; font-size: .875rem; }
+.tile::before { content: ""; display: block; height: 4px; border-radius: 2px; background: var(--orange); margin: -4px 0 4px; width: 36px; }
+
+/* G4: said against did */
+.said-did { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 16px; margin-top: 12px; }
+@media (max-width: 760px) { .said-did { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--surface); border: 1px solid var(--hair); border-radius: 10px; padding: 16px; min-width: 0; }
+.panel h3 { margin: 0 0 8px; font: 700 .8rem/1.2 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+blockquote { margin: 0; font: 400 1.25rem/1.45 var(--serif); }
+blockquote::before { content: "“"; color: var(--orange); font-size: 2.2rem; line-height: 0; vertical-align: -.35em; margin-right: 2px; }
+.who { margin-top: 10px; font-size: .875rem; color: var(--ink2); }
+.votes { display: grid; gap: 10px; }
+.vote { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; gap: 10px; align-items: center; }
+.vote .d { font-weight: 600; font-size: .9rem; }
+.vote .bar { height: 18px; background: var(--hair); border-radius: 0 4px 4px 0; overflow: hidden; }
+.vote .bar i { display: block; height: 100%; background: var(--orange); border-radius: 0 4px 4px 0; }
+.vote .amt { font: 600 .9rem var(--sans); white-space: nowrap; }
+.vote .what { grid-column: 2 / 4; font-size: .85rem; color: var(--ink2); margin-top: -6px; }
+.aye { display: inline-block; font: 700 .75rem/1 var(--sans); padding: 3px 6px; border-radius: 4px; background: var(--orange); color: var(--on-orange); margin-left: 4px; }
+.total { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--hair); display: flex; justify-content: space-between; font-weight: 700; }
+@media (max-width: 420px) { .vote { grid-template-columns: 78px minmax(0, 1fr) auto; } }
+
+/* G7: ON3 years, then six weeks */
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .8125rem; color: var(--ink2); margin: 8px 0 10px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.sw.ctx { background: var(--surface); border: 2px solid var(--seg-dark); }
+.sw.pt { background: var(--orange); }
+.sw.money { background: var(--blue); }
+.rail { position: relative; height: 118px; margin: 4px 14px 0; }
+.rail .line { position: absolute; left: 0; right: 0; top: 49px; height: 2px; background: var(--axis); }
+.rail .six { position: absolute; top: 36px; height: 28px; background: var(--band); border-top: 2px solid var(--orange); border-bottom: 2px solid var(--orange); min-width: 10px; }
+.rail .six-lab { position: absolute; top: -2px; transform: translateX(-50%); font: 700 .8rem var(--sans); color: var(--ink); white-space: nowrap; background: var(--bg); padding: 0 4px; }
+.rail .m { position: absolute; top: 6px; transform: translateX(-50%); width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font: 700 11px var(--sans); background: var(--surface); color: var(--ink); border: 2px solid var(--seg-dark); }
+.rail .m.lo { top: 70px; }
+.rail .m::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: 13px; background: var(--axis); }
+.rail .m.lo::after { top: auto; bottom: 100%; height: 15px; }
+.rail .yr { position: absolute; top: 100px; padding-left: 3px; border-left: 1px solid var(--axis); font: 11px/12px var(--sans); color: var(--muted); }
+.zoom { margin-top: 6px; border: 2px solid var(--orange); border-radius: 10px; background: var(--surface); padding: 12px; }
+.zoom-h { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; font-weight: 700; margin-bottom: 10px; }
+.zoom-h span { font-weight: 400; color: var(--ink2); font-size: .875rem; }
+.days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 820px) { .days { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 460px) { .days { grid-template-columns: minmax(0, 1fr); } }
+.day { border-top: 4px solid var(--orange); background: var(--bg); border-radius: 0 0 8px 8px; padding: 10px; min-width: 0; }
+.day.money { border-top-color: var(--blue); }
+.day .dt { font: 700 .95rem var(--sans); }
+.day ul { margin: 6px 0 8px; padding-left: 1.1em; font-size: .9rem; }
+.tally { display: inline-block; font: 700 .8rem/1 var(--sans); padding: 4px 7px; border-radius: 4px; background: var(--orange); color: var(--on-orange); }
+.day.money .tally { background: var(--blue); color: var(--on-blue); }
+.after { margin-top: 10px; font-size: .9rem; color: var(--ink2); }
+.early { margin: 10px 0 0; padding-left: 1.6em; font-size: .9rem; display: grid; gap: 3px; }
+details.tv { margin-top: 10px; }
+details.tv summary { cursor: pointer; color: var(--blue); font-weight: 600; font-size: .9rem; }
+.tbl { overflow-x: auto; }
+table { border-collapse: collapse; font-size: .875rem; min-width: 560px; margin-top: 8px; }
+th, td { text-align: left; border-bottom: 1px solid var(--hair); padding: 6px 8px; vertical-align: top; }
+.decide { margin-top: 40px; background: var(--note-bg); border: 1px solid var(--note-line); border-radius: 10px; padding: 14px 16px; }
+.decide h2 { font-size: 1.15rem; }
+.decide ol { margin: 6px 0 0; padding-left: 1.3em; display: grid; gap: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<p class="mock"><b>Mock-up for approval, not the final page.</b> Three of the new lead graphics from <code>analysis/final-version-plan.md</code>: the one-minute summary (G1), the recusal panel (G4) and the ON3 timeline (G7). Every number is from a verified research row; the evidence chips show which. Links and chips are not live here.</p>
+
+<header>
+  <h1>Nutley's Board of Commissioners: what the record shows</h1>
+  <p class="stance"><b>Our view:</b> the Board runs Nutley as an insiders' network. The public record cannot show a crime; investigators can, and we ask them to look.</p>
+  <p class="asof">As of October 30, 2026 · every number links to the Township's own record · corrections are listed at the end</p>
+</header>
+
+<!-- G1 -->
+<section aria-labelledby="g1">
+  <p class="kicker">G1 · The case in one minute</p>
+  <h2 id="g1">Five things you can check yourself</h2>
+  <div class="tiles">
+    <article class="tile"><span class="k">1 · 777 Bloomfield Avenue</span><span class="n">$1.8M <span class="arrow">→</span> $9.8M</span><span class="t">Bought in December 2023 for $1.8 million. Sold to the Township a year later for $9.8 million. $9.03 million paid before the Township held title.</span><span><span class="chip">TL16</span><span class="chip">TL17</span><span class="chip">F001</span><span class="chip">F014</span></span><a href="#">Read the proof →</a></article>
+    <article class="tile"><span class="k">2 · "I recused myself"</span><span class="n">3 Aye votes</span><span class="t">A commissioner said: "recused myself from every vote" on the building. The minutes show that commissioner seconding and voting Aye on three bill lists that paid the sellers $3.18 million.</span><span><span class="chip">V019</span><span class="chip">V007</span><span class="chip">V009</span><span class="chip">V014</span></span><a href="#g4">Read the proof →</a></article>
+    <article class="tile"><span class="k">3 · The missing minutes</span><span class="n">9 of 25</span><span class="t">Board meetings in 2024 with minutes posted. Belleville posted 17 of 17; Lyndhurst 14 of 14.</span><span><span class="chip">AR01</span><span class="chip">AR35</span></span><a href="#">Read the proof →</a></article>
+    <article class="tile"><span class="k">4 · The flood study</span><span class="n">$85,000</span><span class="t">A no-bid study promised "within a month" in 2022. Paid in full by 2025, on our match of the bill lists. No final report posted.</span><span><span class="chip">RC14</span><span class="chip">RC16</span><span class="chip">RC27</span><span class="chip">RC18</span></span><a href="#">Read the proof →</a></article>
+    <article class="tile"><span class="k">5 · Kingsland Street and ON3</span><span class="n">6 weeks</span><span class="t">A settlement, two zones, a street, a redeveloper and a $177,996.71 payment to the developer. Every vote unanimous.</span><span><span class="chip">RC22</span><span class="chip">OC18</span><span class="chip">OC31</span><span class="chip">OC33</span></span><a href="#g7">Read the proof →</a></article>
+  </div>
+  <p class="note" style="margin-top:10px">What we are not saying: no public record shows money paid for a vote, and we do not say anyone broke a law. Their side is given with each proof.</p>
+</section>
+
+<!-- G4 -->
+<section aria-labelledby="g4">
+  <p class="kicker">G4 · Proof 2</p>
+  <h2 id="g4">"I recused myself"</h2>
+  <p class="head">"I recused myself from every vote" — the minutes show the same commissioner seconding and voting Aye on three bill lists that paid the sellers $3.18 million</p>
+  <div class="said-did">
+    <div class="panel">
+      <h3>What was said · September 16, 2025</h3>
+      <blockquote>recused myself from every vote that had anything to do with any of that building.</blockquote>
+      <p class="who">Commissioner Mauro G. Tucci, answering a resident at a Board meeting. In the same answer: "I have a brother who is part of an investment group who actually purchased that property." <span class="chip">V019</span> <span class="chip">TL11</span></p>
+    </div>
+    <div class="panel">
+      <h3>What the minutes show · January to July 2025</h3>
+      <div class="votes" role="img" aria-label="Three bill lists the commissioner seconded and voted Aye on: January 21, 2025, $2,500,000 to 777 Nutley, LLC; April 1, 2025, $255,000; July 1, 2025, $425,000. Total $3,180,000.">
+        <div class="vote"><span class="d">Jan 21, 2025</span><span class="bar"><i style="width:100%"></i></span><span class="amt">$2,500,000</span><span class="what">Bill list paying 777 Nutley, LLC · seconded <span class="aye">Aye</span> <span class="chip">V007</span></span></div>
+        <div class="vote"><span class="d">Apr 1, 2025</span><span class="bar"><i style="width:10.2%"></i></span><span class="amt">$255,000</span><span class="what">Bill list paying 777 Nutley, LLC · seconded <span class="aye">Aye</span> <span class="chip">V009</span></span></div>
+        <div class="vote"><span class="d">Jul 1, 2025</span><span class="bar"><i style="width:17%"></i></span><span class="amt">$425,000</span><span class="what">Bill list paying 777 Nutley, LLC · seconded <span class="aye">Aye</span> <span class="chip">V014</span></span></div>
+      </div>
+      <div class="total"><span>Paid to the sellers on those three votes</span><span>$3,180,000</span></div>
+    </div>
+  </div>
+  <ul class="parts">
+    <li><b>Where the commissioner did step aside:</b> abstained on the purchase ordinance and the bond ordinance on January 7, 2025. <span class="chip">V002</span> <span class="chip">V004</span></li>
+    <li><b>Their side:</b> a bill list is one vote on many payments at once; the minutes record no exception for these lines. <span class="chip">V007</span></li>
+    <li><b>Check it yourself:</b> the minutes of January 21, April 1 and July 1, 2025, and the bill lists of those nights.</li>
+  </ul>
+</section>
+
+<!-- G7 -->
+<section aria-labelledby="g7">
+  <p class="kicker">G7 · Proof 5</p>
+  <h2 id="g7">Kingsland Street and ON3</h2>
+  <p class="head">Years of lawsuits and talks, then six weeks in 2025: a settlement, two zones, a street, a redeveloper and a $177,996.71 payment, every vote unanimous</p>
+  <div class="legend"><span><span class="sw ctx"></span>Earlier steps, 2021 to 2025</span><span><span class="sw pt"></span>The six weeks: votes</span><span><span class="sw money"></span>Township money paid to the developer</span></div>
+  <div class="rail" role="img" aria-label="Timeline 2021 to 2025: 1 April 2021 lawyers retained; 2 October 2021 the developer sues; 3 November 2021 condemnation studies and a government-relations retainer; 4 March 2022 county board upholds the escrow challenge; 5 June 2023 settlement talks; 6 February 2025 escrow refund; then June 3 to July 15, 2025, the six weeks; 7 October 2025 tax exemption.">
+    <div class="six" style="left:88.4%;width:2.3%"></div><span class="six-lab" style="left:89.6%">6 weeks</span>
+    <div class="line"></div>
+    <span class="yr" style="left:0%">2021</span><span class="yr" style="left:20.0%">2022</span><span class="yr" style="left:40.0%">2023</span><span class="yr" style="left:60.0%">2024</span><span class="yr" style="left:80.0%">2025</span>
+    <span class="m" style="left:5.2%">1</span><span class="m lo" style="left:15.9%">2</span><span class="m" style="left:16.8%">3</span><span class="m lo" style="left:24.4%">4</span><span class="m" style="left:49.3%">5</span><span class="m lo" style="left:81.9%">6</span><span class="m lo" style="left:95.3%">7</span>
+  </div>
+  <div class="zoom">
+    <div class="zoom-h">June 3 to July 15, 2025<span>four meetings, seven decisions</span></div>
+    <div class="days">
+      <div class="day"><div class="dt">June 3</div><ul><li>The settlement with the developer is adopted. It reached the commissioners "on or about June 2nd".</li></ul><span class="tally">5-0</span> <span class="chip">RC22</span></div>
+      <div class="day money"><div class="dt">June 17</div><ul><li>$177,996.71 paid to the developer, mostly for escrow charges a county board had found improper; escrow accounts closed. Paid the same night.</li></ul><span class="tally">4-0 · one absent</span> <span class="chip">OC18</span><span class="chip">OC27</span><span class="chip">OC31</span></div>
+      <div class="day"><div class="dt">July 1</div><ul><li>Kingsland Street overlay zone, "data center or other uses".</li><li>Roche Innovation Center overlay zone.</li></ul><span class="tally">5-0 each</span> <span class="chip">RC21</span><span class="chip">OC33</span></div>
+      <div class="day"><div class="dt">July 15</div><ul><li>Part of Windsor Place vacated; no payment stated.</li><li>The developer named redeveloper; redevelopment agreement authorized (not posted).</li><li>Settlement re-authorized.</li></ul><span class="tally">5-0 each</span> <span class="chip">RC21</span><span class="chip">OC20</span><span class="chip">OC21</span><span class="chip">OC33</span></div>
+    </div>
+    <p class="after"><b>Then, October 7, 2025:</b> a long-term tax exemption for the developer, on terms kept in a separate document. No member of the public spoke; 5-0. <span class="chip">RC06</span><span class="chip">RC23</span></p>
+  </div>
+  <ol class="early">
+    <li>April 2021: the Township keeps outside lawyers for litigation over the campus. <span class="chip">OC01</span></li>
+    <li>October 2021: the developer sues the Township over the Kingsland Street parcels. <span class="chip">OC04</span></li>
+    <li>November 2021: studies authorized in advance of condemnation of the campus; a no-bid government-relations retainer for the Roche site begins. <span class="chip">OC05</span><span class="chip">OC07</span></li>
+    <li>March 2022: a county board upholds the developer's challenge to $127,608.31 in escrow charges. <span class="chip">OC08</span></li>
+    <li>June 2023: lawyers hired to negotiate a settlement across six lawsuits. <span class="chip">OC11</span></li>
+    <li>February 2025: an escrow refund of $119,161.97 to the developer. <span class="chip">OC16</span></li>
+    <li>October 2025: the tax exemption (above).</li>
+  </ol>
+  <details class="tv"><summary>Show as a table</summary>
+    <div class="tbl"><table>
+      <thead><tr><th>Date</th><th>Decision</th><th>Vote</th><th>Rows</th></tr></thead>
+      <tbody>
+        <tr><td>Jun 3, 2025</td><td>Settlement adopted (Res. 141-25)</td><td>5-0</td><td>RC03, RC22</td></tr>
+        <tr><td>Jun 17, 2025</td><td>$177,996.71 to the developer (Res. 144-25)</td><td>4-0, one absent</td><td>OC18, OC31</td></tr>
+        <tr><td>Jul 1, 2025</td><td>Kingsland Street overlay (Ord. 3589); Roche Innovation Center overlay (Ord. 3590)</td><td>5-0 each</td><td>RC02, RC21, OC19, OC33</td></tr>
+        <tr><td>Jul 15, 2025</td><td>Windsor Place (Ord. 3591); redeveloper (Res. 188-25); agreement (Res. 189-25); settlement re-authorized (Res. 190-25)</td><td>5-0 each</td><td>RC04, RC21, OC20, OC21, OC33</td></tr>
+        <tr><td>Oct 7, 2025</td><td>Tax exemption (Ord. 3600)</td><td>5-0</td><td>RC06, RC23</td></tr>
+      </tbody>
+    </table></div>
+  </details>
+  <ul class="parts">
+    <li><b>Their side:</b> the settlement ended years of lawsuits and withdrew the truck warehouse residents had opposed. On the escrow payment, the Deputy Mayor said the question was "whether or not it was chargeable under the existing escrow agreements," not whether the charges were appropriate. <span class="chip">RC08</span> <span class="chip">OC32</span></li>
+    <li><b>Still not public:</b> the settlement, the redevelopment agreement, the tax-exemption terms and the value of the street. Records request P asks for them.</li>
+    <li><b>Check it yourself:</b> the resolutions and ordinances of June 3 to July 15, 2025, and the minutes of those meetings.</li>
+  </ul>
+  <p class="note">The second graphic in this section (not shown here) is the government-relations retainer: $359,000 paid since 2022, renewed through 2027.</p>
+</section>
+
+<div class="decide">
+  <h2>For your approval</h2>
+  <ol>
+    <li>Do the five tiles say the case in a way a neighbor would understand in one minute?</li>
+    <li>Is the recusal panel fair: the commissioner's own words, the three votes, where the commissioner did step aside, and their side?</li>
+    <li>Does the ON3 timeline make the six weeks stand out without hiding the years before?</li>
+  </ol>
+</div>
+
+</div>
+</body>
+</html>

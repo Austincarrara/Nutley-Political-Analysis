@@ -55,14 +55,14 @@ Rules for every graphic, from the page's chart rules and the data-visualization 
 
 | # | Graphic | Form, and why | Draft headline (numbers verified) | Data | Status |
 |---|---|---|---|---|---|
-| G1 | **Five stat tiles** | A single number is clearer than a chart for a summary: one big number, one line, one link | "$1.8M → $9.8M" · "3 Aye votes" · "9 of 25" · "$85,000, no report" · "6 weeks, 5-0" | TL16, F001, F014, V019, AR01, AR35, RC14, RC27, OC18 | New |
+| G1 | **Five stat tiles** | A single number is clearer than a chart for a summary: one big number, one line, one link | "$1.8M → $9.8M" · "3 Aye votes" · "9 of 25" · "$85,000, no report" · "6 weeks, all unanimous" | TL16, F001, F014, V019, AR01, AR35, RC14, RC27, OC18 | New |
 | G2 | What residents raise | Ranked bars, by number of different speakers; the two topics missing from the Mayor's address in orange | "Residents most often raise development, traffic, schools and safety" | `public-comment-topics.csv` | Exists. Trim to the top 8 plus "others"; sub-themes stay in their drop-down. |
 | G3 | 777: every value on one scale | Ranked bars in time order (a ladder): the clearest way to show the gap | "A year after the group paid $1.8 million, the Township agreed to pay $9.8 million" | TL, F rows | Exists. Keep as the lead graphic. |
 | G3b | 777: paid before title | A timeline with a running total and a shaded span with no deed | "The Township paid $9.03 million in eight months; the State's file shows no deed to the Township" | `payments.csv` | Exists. Second graphic in the section. |
 | G4 | **Said against did** | Not a chart. On the left, the quotation; on the right, three vote cards (date, amount paid, "Aye") | "'I recused myself from every vote' — the minutes show three Aye votes that paid the sellers $3.18 million" | V019 (the quotation and the votes), V007, V009, V014 | New |
 | G5 | Minutes, three towns | Bars, Nutley in orange, 2024 and five years together | "In 2024 Nutley posted minutes for 9 of 25 meetings; Belleville 17 of 17; Lyndhurst 14 of 14" | `minutes-benchmark.csv` | Exists. Make it the lead graphic; the six-board minutes grid moves into a drop-down. |
 | G6 | Flood study in time | The existing dated strip, plus a thin running total of money paid under it | "$85,000 paid; the report was due within a month; four years later it is not posted" | RC14 to RC27 | Exists. Add the money paid. |
-| G7 | **ON3: years, then six weeks** | A timeline in two parts: 2021 to 2024 compressed on the left, then a zoomed panel of June 3 to July 15, 2025 with a "5-0" mark on each vote | "Years of lawsuits and talks, then in six weeks: a settlement, two zones, a street, a redeveloper and a $177,996.71 payment, every vote 5-0" | `case-on3-timeline.csv`, RC rows | New. The current numbered list stays as the table view. |
+| G7 | **ON3: years, then six weeks** | A timeline in two parts: 2021 to 2024 compressed on the left, then a zoomed panel of June 3 to July 15, 2025 with the tally on each vote ("5-0", or "4-0, one absent" for the escrow payment) | "Years of lawsuits and talks, then in six weeks: a settlement, two zones, a street, a redeveloper and a $177,996.71 payment, every vote unanimous" | `case-on3-timeline.csv`, RC rows | New. The current numbered list stays as the table view. |
 | G8 | Change orders | Awarded against added, per contract | "10 no-bid contracts grew by half or more after the Board approved them" | `change-order-growth.csv` | Exists |
 | G9 | Government-relations retainer | Paid by year in orange, with the authorized 2026-27 contract as an outlined bar | "$359,000 paid since 2022 for 'government relations'; renewed through 2027 for up to $87,000" | OC25, OC29, `payments.csv` | Exists. Add the authorized bar and "their side" beneath it. |
 | G10 | **Who acted** | Five columns, one per commissioner; a mark for each action behind the case (introduced, seconded, voted Aye) | "All five commissioners introduced or voted for the actions behind these findings" | `actions.csv`, `vote-log.csv`, TX22 to TX26 | New (work-plan item 2) |
@@ -88,6 +88,7 @@ They are correct and useful to someone checking, but they are not the case.
   - "the former Roche campus (ON3)";
   - "the Board" for the Board of Commissioners;
   - "Commissioner Tucci" on first mention in each section.
+- **No pronouns the record does not state.** Name the official ("Commissioner Tucci", "the commissioner") instead of "he" or "his". Today's page and several analysis files use them; the words pass removes them.
 - **Evidence IDs stay, but quietly.** They become small "source" chips that open the quotation and link. A reader never has to know what "OC18" means.
 - **Grades in words.** On first use: "official record", "the party's own words or the press", "our count". The letters A, B, C appear only in the chips.
 - **Opinion is marked.** The stance sits in the header and in a boxed "Our view" at the end of each proof, never mixed into the evidence lines (the build already enforces the word rules).
@@ -97,7 +98,7 @@ They are correct and useful to someone checking, but they are not the case.
 
 **Content**
 - A content freeze date, and an "as of" date in the header and the footer.
-- A corrections box listing what changed after first publication. The corrections we have already made can open it: the 18 families, the public-comment recount, the bill-list columns, and the verification count.
+- A corrections box listing what changed after first publication. The corrections we have already made can open it: the 18 families, the public-comment recount, the bill-list columns, the verification count, and the June 2025 escrow vote (4-0, not 5-0).
 - Every number on the page traces to a research row. The build already stops on missing IDs, grades stronger than their sources, and banned words. Add one gate: **every graphic has a table view and a source line.**
 
 **People and privacy**
@@ -138,6 +139,27 @@ They are correct and useful to someone checking, but they are not the case.
 - **The flyer:** `one-page-summary.md`, with G1's five numbers along the top.
 - **Five share cards,** one per proof: the stat tile, the headline, the source, the page link. Each must stand alone and say what we do not claim.
 - **A slide version** for a residents' evening: one slide per proof, using G3, G4, G5, G6 and G7.
+
+## 6a. Mock-ups for approval
+
+`site/mockups/final-mockups.html` shows G1 (the five tiles), G4 (said against did) and G7 (ON3, years then six weeks), built from verified rows in the page's own colors. It has been checked at desktop and phone widths in light and dark themes: no overlaps, no sideways scrolling.
+
+## 7a. Decisions made (October 30, 2026)
+
+1. **Order: approved.** The stance in one line at the top, the evidence first, the full opinion after the proofs.
+2. **The five proofs: left to us.** We keep 777, recusal, minutes, flood and ON3:
+   - each can be checked with one document;
+   - together they touch residents' broadest concerns: development, schools, flooding, and public records.
+
+   The government-relations retainer becomes the second graphic in Proof 5 (G9), since it is paid for work on the same site. The change orders lead "Also on the record" (G8).
+
+**A correction made while preparing the mock-ups.** Our files said every ON3 vote in the six weeks was 5-0. Reading each roll call showed one exception, now corrected in every file:
+- the June 17, 2025 escrow payment passed 4-0, with Commissioner Petracco absent (OC31);
+- every other vote in the six weeks was 5-0 (OC33).
+
+The same minutes give the Board's reason for the payment, which now sits beside it (OC32). This correction goes in the page's corrections box.
+
+Decisions 3 to 6 below are still open.
 
 ## 7. Decisions needed before building
 
