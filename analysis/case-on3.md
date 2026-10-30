@@ -1,6 +1,6 @@
 # Case file: the former Roche campus (ON3) and Kingsland Street
 
-Prepared October 30, 2026. This file follows the Township's dealings with PB Nutclif Master, LLC and related entities, affiliates of Prism Capital Partners (vendor-owners O015) over the former Hoffmann-La Roche campus, from the 2021 lawsuits to the 2026 townhome plan. It is written in the same format as `case-777-bloomfield.md`. Every row cites `research/case-on3-timeline.csv` (OC01 to OC28), `research/resident-concerns.csv` (RC) or another research table.
+Prepared October 30, 2026. This file follows the Township's dealings with PB Nutclif Master, LLC and related entities, affiliates of Prism Capital Partners (vendor-owners O015) over the former Hoffmann-La Roche campus, from the 2021 lawsuits to the 2026 townhome plan. It is written in the same format as `case-777-bloomfield.md`. Every row cites `research/case-on3-timeline.csv` (OC01 to OC30), `research/resident-concerns.csv` (RC) or another research table.
 
 Grades: A official record, B a party's own statement or the press, C our reading or arithmetic.
 
@@ -36,6 +36,8 @@ Grades: A official record, B a party's own statement or the press, C our reading
 | Nov 17, 2025 | O'Toole Scrivo retained for 2026 ($35,000) because carrying out the settlement requires legal work. | A | OC23 |
 | Jun 11, 2026 | The Mayor tells residents no data-center application has been filed. | A | RC07 |
 | Jul 7, 2026 | Ordinance 3617: Roche Townhome Redevelopment Plan. | A | OC24 |
+| Oct 6 and 20, 2026 | Still no data-center application. Asked whether the new stormwater ordinance (3626) covers the site, officials say it depends on when a complete application is filed. Residents ask for a town hall at a fourth straight meeting. No minutes posted for either meeting. | B, A | RC35, RC34, AR36 |
+| Oct 20, 2026 | Greco retainer renewed for a sixth year: $7,250 a month, up to $87,000 to October 2027, charged to all five departments. Officials, as reported, say the split reflects township-wide publicity, "not to obscure spending". | A, B | OC29, OC30 |
 
 ## 2. The money around the deal
 
@@ -91,3 +93,5 @@ The record gives the Board's reasons in its resolutions:
 - the escrow settlement followed a county board's order.
 
 The Mayor said in June 2026 that any data-center application would be carefully reviewed (RC07). Each person and firm named will be asked to respond before publication.
+
+On the Greco retainer, officials said at the October 20, 2026 meeting, as the Government Through Line newsletter reports it, that the cost is split across departments because the firm publicizes events for all of them, "not to obscure spending" (OC30, B). The Board has posted no minutes for that meeting.

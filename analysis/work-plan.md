@@ -12,6 +12,7 @@ Prepared October 30, 2026, at the publisher's request to keep reviewing, plan ah
 | Checks | The build now fails if two tables share an evidence ID, if the outline's count drifts, or if a timeline is out of order. The quotation count was corrected (648 plus the sweep table). | `scripts/build_graph.py`; `whole-review.md` 4 |
 | Residents' concerns | Classifier corrected (park verb, "Public Safety", speakers vs meetings); sub-themes; each concern set against the record. The broadest concerns (development, traffic, flooding, taxes) meet in the ON3 and 777 decisions; parks and policing show no pattern. | `resident-concerns.md`; RC28 to RC31 |
 | Explaining the case | The case in one paragraph, the five proofs, how to say it, formats, the investigation steps and agencies; a one-page summary for residents. | `explaining-the-case.md`; `one-page-summary.md` |
+| Outside newsletter reviewed | Government Through Line checked figure by figure against Township and school documents: all matched. Added the sixth Greco renewal ($87,000) and the Board's stated reason for split funding, the September and October minutes gap, the April 2026 warehouse ban, the 2026 stormwater ordinance and the school forensic audit. | `source-review-thruline.md`; OC29, OC30, RC32 to RC35, AR36, BE39 to BE43 |
 
 ## 2. Next: research the record can settle
 
@@ -22,6 +23,7 @@ Prepared October 30, 2026, at the publisher's request to keep reviewing, plan ah
 | 3 | **Is Nutley unusual?** *Posted minutes done October 30:* in 2024 Belleville posted 17 of 17 and Lyndhurst 14 of 14 against Nutley's 9 of 25 (AR35; `research/minutes-benchmark.csv`). Next: no-bid share and change orders. | The same two towns' 2023 to 2025 resolutions and published contract notices. | …Nutley's no-bid share sits in the middle; the page reports it either way. | Second comparison chart in "What the Township posts" or card 4 | Medium |
 | 4 | **What did the Ida bond buy?** Ordinance 3481, $5.7 million for storm damage. | Bill lists and capital budgets 2021 to 2024; the Third River embankment (Res. 326-22). | …spending matches the bond's stated purposes. | Rows in `resident-concerns.csv`; flood section | Medium |
 | 5 | **The Greco retainer's work.** | Minutes and Township press releases 2021 to 2026 for any presentation, report or release credited to the firm. | …work product appears in the record. | Row in `case-on3-timeline.csv` | Low |
+| 5a | **Dassa-Haines in 2026.** Six actions adding up to $90,900: four awards, a change order and an extension; two no-bid awards over $17,500. | `research/actions.csv`, bill lists | …the awards are for separate buildings and scopes; the split-award test in `tactics.md` decides. | Row in `tactics.md` test 4 | Low |
 | 6 | Payments to Inglesino Taylor by year (the 2025 peak) | Tactics fact TX21 | — | Small chart under card 4 | Low |
 | 7 | Minutes posted: Board against Planning Board | `research/minutes-posting.csv` | — | Line chart in "What the Township posts" | Low |
 

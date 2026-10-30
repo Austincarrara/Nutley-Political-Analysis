@@ -54,6 +54,17 @@ The district's debt service levy was $2,604,638, $2,356,467 and $2,511,650 in 20
 
 What the district says caused it is in its own FAQ: budgets built on "multiple misstated revenue expectations, expenditures and unbudgeted expenses" over two cycles, with the business office "consistently" minimizing the position (BE02, BE03). The audits describe what happened to the numbers (a revenue shortfall, overspent lines, a deficit) and do not assign fault. I make no claim beyond them.
 
+### 4a. The forensic audit (October 26, 2026)
+
+The district's forensic audit of fiscal years 2021 to 2024 was presented on October 26, 2026. Its presentation and the State Monitor's are posted. They report:
+- a $6.774 million decrease in the General Fund balance in 2022-23 (BE39);
+- the $9 million advance of future State aid in 2023-24, of which about $7.8 million was needed at once (BE40);
+- repayment in minimum annual installments of $1 million, the first in 2025-26, with no interest (BE42);
+- an unrestricted fund balance of $2,670,477 at the end of 2024-25 (BE43);
+- about 42 positions and $11.31 million cut from salaries and benefits since 2023-24.
+
+The audit says the full Board of Education "became aware in Fall of 2023" (BE41). The school board's vote to seek preschool expansion aid came on December 11, 2023, a week before the 777 Bloomfield Avenue sale (TL37, TL16). The audit does not discuss 777.
+
 ## 5. Where the Township and the district meet
 
 **Crossing guards.** The Township's budgets show the district paying toward crossing guards in some years and not others, and the Township booking it late:

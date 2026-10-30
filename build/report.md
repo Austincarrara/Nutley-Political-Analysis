@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 573,667 bytes.
+Bundle `site/data/site-data.json`: 580,983 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 573,667 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 359 |
+| evidence rows cited | 366 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -48,7 +48,7 @@ Bundle `site/data/site-data.json`: 573,667 bytes.
 | Departments: who decides and plain lines | 267 | 8.0 |
 | Departments: statements | 730 | 7.1 |
 | Departments: not shown and ask | 241 | 6.8 |
-| What the Township posts | 300 | 4.8 |
+| What the Township posts | 316 | 4.9 |
 | Our view: intro, thesis and how to read | 130 | 6.2 |
 | Our view: tactic cards (plain line and parts) | 1186 | 7.8 |
 | Our view: judgments and who acted | 415 | 8.6 |
