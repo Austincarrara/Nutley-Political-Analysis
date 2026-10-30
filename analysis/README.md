@@ -6,6 +6,7 @@ Start with the case. The evidence files below it are written as plain reports of
 
 | File | What it is |
 |---|---|
+| [final-version-plan.md](final-version-plan.md) | **Plan, not yet built:** how the final page carries the case with nine lead graphics (five proofs first), what moves to a collapsed Reference, the words and layout rules, the checklist for a clean release, and the decisions needed first. |
 | [one-page-summary.md](one-page-summary.md) | **For residents.** The case on one page: our view, five things anyone can check with one document each, what we are not saying, and what to do. |
 | [explaining-the-case.md](explaining-the-case.md) | **How to investigate further and explain the case to Nutley:** the case in one paragraph; what is shown, read or unknown; starting from residents' own questions; the five proofs to lead with; how to say it; formats; the investigation steps and agencies; what to avoid. |
 | [resident-concerns.md](resident-concerns.md) | **What residents raise, concern by concern,** from the Board's verbatim minutes (with a correction to the first count), and what the record shows on each: development, traffic, schools, safety, parks, taxes, flooding, contracts and records. |

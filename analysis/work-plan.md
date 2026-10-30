@@ -14,6 +14,8 @@ Prepared October 30, 2026, at the publisher's request to keep reviewing, plan ah
 | Explaining the case | The case in one paragraph, the five proofs, how to say it, formats, the investigation steps and agencies; a one-page summary for residents. | `explaining-the-case.md`; `one-page-summary.md` |
 | Outside newsletter reviewed | Government Through Line checked figure by figure against Township and school documents: all matched. Added the sixth Greco renewal ($87,000) and the Board's stated reason for split funding, the September and October minutes gap, the April 2026 warehouse ban, the 2026 stormwater ordinance and the school forensic audit. | `source-review-thruline.md`; OC29, OC30, RC32 to RC35, AR36, BE39 to BE43 |
 
+**The final version is planned in `final-version-plan.md`:** five proofs first, nine lead graphics, the rest collapsed, and a clean-release checklist. The build waits on the decisions in its section 7.
+
 ## 2. Next: research the record can settle
 
 | # | Question | Where to look | Test (it fails if…) | Deliverable | Cost |
