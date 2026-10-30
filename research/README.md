@@ -74,7 +74,7 @@ Pulled from the Election Law Enforcement Commission's public e-file site (`scrip
 
 ## New ties found by the research sweeps
 
-`new-ties.csv` holds ties proposed by the research sweeps. Each was checked by a separate agent (`verdict`: confirmed, modified or rejected). For "modified" ties, the `fixes` column says what must change before the tie is accepted. Residential addresses are replaced with "[residential address]". A tie with a `privacy` note stays off the maps.
+`new-ties.csv` holds ties proposed by the research sweeps. Each was checked by a separate agent. On October 30, 2026 every tie not accepted as stated was removed unless another file cites it: 221 confirmed ties and 15 cited "modified" ones remain. For "modified" ties, the `fixes` column says what must change before the tie is accepted. Residential addresses are replaced with "[residential address]". A tie with a `privacy` note stays off the maps.
 
 
 Sweeps done so far, and where their verification stands:

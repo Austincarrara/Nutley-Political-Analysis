@@ -4,7 +4,7 @@ Prepared October 30, 2026, at the publisher's request: review the whole project,
 
 ## 1. The whole case in one paragraph
 
-Nutley's five commissioners make the big money and land decisions together, usually 5-0, often with the key papers kept out of public view. The people who gain are often connected to the Board:
+Nutley's five commissioners make the big money and land decisions together, often with the key papers kept out of public view. Every vote we checked in the ON3 decisions of 2025 was unanimous. The people who gain are often connected to the Board:
 - a group that includes a commissioner's brother sold the Township a building for $9.8 million, a year after buying it for $1.8 million;
 - no-bid lawyers' contracts grow by change order;
 - a political consultant is paid from every commissioner's department.

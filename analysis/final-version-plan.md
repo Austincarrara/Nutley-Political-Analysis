@@ -159,7 +159,18 @@ They are correct and useful to someone checking, but they are not the case.
 
 The same minutes give the Board's reason for the payment, which now sits beside it (OC32). This correction goes in the page's corrections box.
 
-Decisions 3 to 6 below are still open.
+**Decisions 3 to 6, left to us (October 30, 2026):**
+3. **The tactic cards are folded into the proofs.** Each proof gets its published standard and our judgment in a boxed "Our view" at its end. The card text moves, unchanged, into Reference.
+4. **The title is "Nutley's Board of Commissioners: what the record shows".** "We" means the publisher. A group can be named later if others sign on.
+5. **The page stays private until the release checklist is done:** the lawyer's read, the ten-day replies, the deed images and the accessibility pass. Where the public copy lives is the publisher's call at that point.
+6. **The Government Through Line newsletter is credited by name.** It is used only as the source for what was said at meetings with no posted minutes (grade B), with a link to the recording.
+
+**Unsupported claims removed (October 30):**
+- 131 proposed connections that a checker had not accepted as stated, and that nothing else used, were removed from `research/new-ties.csv`. They remain in the history.
+- Two summary lines that said the Board decides things "usually 5-0" or "made 5-0" were reworded; we have not counted that, and the 777 purchase votes had an abstention.
+- The "Start here" line on family ties now cites its five rows.
+
+Every page statement was walked. Those without a source chip are either computed from the research tables, marked as not public, or recommendations.
 
 ## 7. Decisions needed before building
 

@@ -3,15 +3,65 @@
   "start": {
     "title": "Start here: the short version",
     "items": [
-      {"k": "Who runs Nutley", "t": "Five elected commissioners vote together as the Board. Each one also runs a department, such as police and fire or public works. They write the budget, choose who gets contracts and pass the town’s rules.", "refs": ["RF15"]},
-      {"k": "What a home pays", "t": "In 2026 the average home, assessed at {assessed}, pays {bill_total} in property tax. The commissioners set only the town’s part, {bill_muni}, about {muni_share} of the bill. The schools, the county and the library are set by others.", "refs": ["RF01", "RF06", "RF09"]},
-      {"k": "Where the money goes", "t": "Of every $100 the Township paid out since 2021, ${pt_pct} passed through to school and county taxes, benefits, pensions and debt. About ${sup_pct} went to suppliers and individuals.", "refs": []},
-      {"k": "How contracts are chosen", "t": "About half of new contracts ({nobid} of {items}) were given without bidding. State law allows that for professional services, such as lawyers, engineers and architects.", "refs": []},
-      {"k": "Campaign gifts and contracts", "t": "A State rule bars a no-bid contract over $17,500 if the business gave a reportable gift to an official’s campaign in the year before. The Board’s resolutions say each firm gave none. This page lines up the gift records and the contract records, shows where they sit close together, and says what a resident cannot see.", "refs": ["S043", "S047"]},
-      {"k": "Family ties", "t": "The records document family ties for four of the five commissioners: a son, brothers, a late wife and a family business. Each is shown with exactly what its record says. A shared last name is never treated as proof.", "refs": []},
-      {"k": "What this page is not", "t": "Its evidence sections do not say anyone broke a rule, and they do not guess at motives. “Our view,” near the end, is marked as opinion and says what we conclude. The people and firms named have not yet been asked to respond.", "refs": []}
+      {
+        "k": "Who runs Nutley",
+        "t": "Five elected commissioners vote together as the Board. Each one also runs a department, such as police and fire or public works. They write the budget, choose who gets contracts and pass the town’s rules.",
+        "refs": [
+          "RF15"
+        ]
+      },
+      {
+        "k": "What a home pays",
+        "t": "In 2026 the average home, assessed at {assessed}, pays {bill_total} in property tax. The commissioners set only the town’s part, {bill_muni}, about {muni_share} of the bill. The schools, the county and the library are set by others.",
+        "refs": [
+          "RF01",
+          "RF06",
+          "RF09"
+        ]
+      },
+      {
+        "k": "Where the money goes",
+        "t": "Of every $100 the Township paid out since 2021, ${pt_pct} passed through to school and county taxes, benefits, pensions and debt. About ${sup_pct} went to suppliers and individuals.",
+        "refs": []
+      },
+      {
+        "k": "How contracts are chosen",
+        "t": "About half of new contracts ({nobid} of {items}) were given without bidding. State law allows that for professional services, such as lawyers, engineers and architects.",
+        "refs": []
+      },
+      {
+        "k": "Campaign gifts and contracts",
+        "t": "A State rule bars a no-bid contract over $17,500 if the business gave a reportable gift to an official’s campaign in the year before. The Board’s resolutions say each firm gave none. This page lines up the gift records and the contract records, shows where they sit close together, and says what a resident cannot see.",
+        "refs": [
+          "S043",
+          "S047"
+        ]
+      },
+      {
+        "k": "Family ties",
+        "t": "The records document family ties for four of the five commissioners: a son, brothers, a late wife and a family business. Each is shown with exactly what its record says. A shared last name is never treated as proof.",
+        "refs": [
+          "FT01b",
+          "FT02a",
+          "FT03a",
+          "FT04a",
+          "FT05b"
+        ]
+      },
+      {
+        "k": "What this page is not",
+        "t": "Its evidence sections do not say anyone broke a rule, and they do not guess at motives. “Our view,” near the end, is marked as opinion and says what we conclude. The people and firms named have not yet been asked to respond.",
+        "refs": []
+      }
     ],
-    "quote": {"t": "posting a document is not the same as explaining it", "who": "Commissioner Thomas J. Evans, in the Township’s 2026 budget presentation", "refs": ["RF14"], "after": "This page tries to explain records that are posted but spread over hundreds of files."}
+    "quote": {
+      "t": "posting a document is not the same as explaining it",
+      "who": "Commissioner Thomas J. Evans, in the Township’s 2026 budget presentation",
+      "refs": [
+        "RF14"
+      ],
+      "after": "This page tries to explain records that are posted but spread over hundreds of files."
+    }
   },
   "timeline_guide": {
     "title": "How to read these timelines",
@@ -27,40 +77,203 @@
   "glossary": {
     "title": "Words used on this page",
     "terms": [
-      {"t": "Board of Commissioners", "d": "The five elected officials who run Nutley together. Each also directs one department. This is the commission form of government.", "refs": ["RF15"]},
-      {"t": "Mayor", "d": "One of the five commissioners, chosen by the Board. The Mayor appoints some board members, such as the Library trustees.", "refs": ["FT01k"]},
-      {"t": "Ordinance and resolution", "d": "An ordinance is a local law. A resolution is a formal decision, such as awarding a contract. The Board votes on both at public meetings.", "refs": []},
-      {"t": "Bill list", "d": "The list of payments the Board approves at its meetings.", "refs": []},
-      {"t": "Assessed value and tax rate", "d": "Your home’s value for tax purposes, and the dollars charged per $100 of it. Your municipal tax is the assessed value divided by 100, times the municipal rate.", "refs": ["RF08"]},
-      {"t": "Tax levy", "d": "The total the town raises from property taxes after subtracting its other income.", "refs": ["RF26"]},
-      {"t": "Pass-through", "d": "My word for money the Township pays on to someone else: school and county taxes, health benefits, pensions and debt. The bill lists do not use the term.", "refs": []},
-      {"t": "PILOT", "d": "“Payment in lieu of taxes.” A yearly payment from a property instead of ordinary property tax.", "refs": ["RF27"]},
-      {"t": "No-bid award", "d": "A contract given without public bidding. State law allows it for professional services such as law, engineering and architecture.", "refs": []},
-      {"t": "Bid limit", "d": "The dollar amount above which a town must advertise and take bids. It is $17,500, or up to $53,000 for a town with a Qualified Purchasing Agent (since July 1, 2025).", "refs": ["RF30", "RF31"]},
-      {"t": "Qualified Purchasing Agent", "d": "A certified person who runs a town’s buying. Having one raises the bid limit. Nutley’s staff directory lists one.", "refs": ["RF30"]},
-      {"t": "Pay-to-play rule", "d": "A State law that bars a business from a no-bid public contract over $17,500 if it gave a reportable gift to an official’s campaign in the year before. Since 2023 a gift to a party committee no longer counts.", "refs": ["S043", "S047"]},
-      {"t": "Reportable gift", "d": "A campaign gift above the line at which it must be itemized. The line is $200 since 2023.", "refs": ["S043"]},
-      {"t": "Certification", "d": "A form the business signs saying it made no gift that would bar the contract. The Board’s resolutions recite that each firm signed one.", "refs": []},
-      {"t": "ELEC", "d": "New Jersey’s Election Law Enforcement Commission. It publishes every campaign’s gifts and spending, and anyone can search them.", "refs": ["RF56"]},
-      {"t": "Campaign committee", "d": "The account a candidate uses to raise and spend campaign money.", "refs": []},
-      {"t": "Itemized gift and lump sum", "d": "Gifts above the reporting line are listed by donor. Small gifts can be reported as one lump sum with no names.", "refs": []},
-      {"t": "OPRA", "d": "The Open Public Records Act. It lets anyone ask for government records. In Nutley the Municipal Clerk handles requests.", "refs": ["RF54"]},
-      {"t": "Recuse and abstain", "d": "To step aside from a vote. An abstention is recorded in the minutes.", "refs": []},
-      {"t": "Financial Disclosure Statement", "d": "A yearly form that lists an official’s income sources over $2,000, business interests over 10% and property, plus those of a spouse or dependent child in the home. It is a public record filed with the Municipal Clerk.", "refs": ["RF34", "RF35", "RF36", "RF38"]},
-      {"t": "Immediate family and immediate relative", "d": "The State form counts only a spouse or a dependent child in the same household. The Township’s nepotism policy lists many more relatives.", "refs": ["RF32", "RF41"]},
-      {"t": "Grades A to D", "d": "A is an official record. B is a company or press statement. C is my inference. D is weak. The grade says how solid the record is, not how important it is.", "refs": []}
+      {
+        "t": "Board of Commissioners",
+        "d": "The five elected officials who run Nutley together. Each also directs one department. This is the commission form of government.",
+        "refs": [
+          "RF15"
+        ]
+      },
+      {
+        "t": "Mayor",
+        "d": "One of the five commissioners, chosen by the Board. The Mayor appoints some board members, such as the Library trustees.",
+        "refs": [
+          "FT01k"
+        ]
+      },
+      {
+        "t": "Ordinance and resolution",
+        "d": "An ordinance is a local law. A resolution is a formal decision, such as awarding a contract. The Board votes on both at public meetings.",
+        "refs": []
+      },
+      {
+        "t": "Bill list",
+        "d": "The list of payments the Board approves at its meetings.",
+        "refs": []
+      },
+      {
+        "t": "Assessed value and tax rate",
+        "d": "Your home’s value for tax purposes, and the dollars charged per $100 of it. Your municipal tax is the assessed value divided by 100, times the municipal rate.",
+        "refs": [
+          "RF08"
+        ]
+      },
+      {
+        "t": "Tax levy",
+        "d": "The total the town raises from property taxes after subtracting its other income.",
+        "refs": [
+          "RF26"
+        ]
+      },
+      {
+        "t": "Pass-through",
+        "d": "My word for money the Township pays on to someone else: school and county taxes, health benefits, pensions and debt. The bill lists do not use the term.",
+        "refs": []
+      },
+      {
+        "t": "PILOT",
+        "d": "“Payment in lieu of taxes.” A yearly payment from a property instead of ordinary property tax.",
+        "refs": [
+          "RF27"
+        ]
+      },
+      {
+        "t": "No-bid award",
+        "d": "A contract given without public bidding. State law allows it for professional services such as law, engineering and architecture.",
+        "refs": []
+      },
+      {
+        "t": "Bid limit",
+        "d": "The dollar amount above which a town must advertise and take bids. It is $17,500, or up to $53,000 for a town with a Qualified Purchasing Agent (since July 1, 2025).",
+        "refs": [
+          "RF30",
+          "RF31"
+        ]
+      },
+      {
+        "t": "Qualified Purchasing Agent",
+        "d": "A certified person who runs a town’s buying. Having one raises the bid limit. Nutley’s staff directory lists one.",
+        "refs": [
+          "RF30"
+        ]
+      },
+      {
+        "t": "Pay-to-play rule",
+        "d": "A State law that bars a business from a no-bid public contract over $17,500 if it gave a reportable gift to an official’s campaign in the year before. Since 2023 a gift to a party committee no longer counts.",
+        "refs": [
+          "S043",
+          "S047"
+        ]
+      },
+      {
+        "t": "Reportable gift",
+        "d": "A campaign gift above the line at which it must be itemized. The line is $200 since 2023.",
+        "refs": [
+          "S043"
+        ]
+      },
+      {
+        "t": "Certification",
+        "d": "A form the business signs saying it made no gift that would bar the contract. The Board’s resolutions recite that each firm signed one.",
+        "refs": []
+      },
+      {
+        "t": "ELEC",
+        "d": "New Jersey’s Election Law Enforcement Commission. It publishes every campaign’s gifts and spending, and anyone can search them.",
+        "refs": [
+          "RF56"
+        ]
+      },
+      {
+        "t": "Campaign committee",
+        "d": "The account a candidate uses to raise and spend campaign money.",
+        "refs": []
+      },
+      {
+        "t": "Itemized gift and lump sum",
+        "d": "Gifts above the reporting line are listed by donor. Small gifts can be reported as one lump sum with no names.",
+        "refs": []
+      },
+      {
+        "t": "OPRA",
+        "d": "The Open Public Records Act. It lets anyone ask for government records. In Nutley the Municipal Clerk handles requests.",
+        "refs": [
+          "RF54"
+        ]
+      },
+      {
+        "t": "Recuse and abstain",
+        "d": "To step aside from a vote. An abstention is recorded in the minutes.",
+        "refs": []
+      },
+      {
+        "t": "Financial Disclosure Statement",
+        "d": "A yearly form that lists an official’s income sources over $2,000, business interests over 10% and property, plus those of a spouse or dependent child in the home. It is a public record filed with the Municipal Clerk.",
+        "refs": [
+          "RF34",
+          "RF35",
+          "RF36",
+          "RF38"
+        ]
+      },
+      {
+        "t": "Immediate family and immediate relative",
+        "d": "The State form counts only a spouse or a dependent child in the same household. The Township’s nepotism policy lists many more relatives.",
+        "refs": [
+          "RF32",
+          "RF41"
+        ]
+      },
+      {
+        "t": "Grades A to D",
+        "d": "A is an official record. B is a company or press statement. C is my inference. D is weak. The grade says how solid the record is, not how important it is.",
+        "refs": []
+      }
     ]
   },
   "actions": {
     "title": "What you can do",
     "intro": "None of these steps needs a lawyer or a political group. They are the ordinary tools every resident has.",
     "steps": [
-      {"k": "Go to a Board meeting", "t": "Regular meetings are on Tuesdays at 7:00 p.m. The agenda names the place: usually Commission Chambers at 1 Kennedy Drive, third floor, or the Parks and Recreation Building at 44 Park Avenue, Room 201. Public comment is “on agenda items only,” three minutes. Come to the podium and state your name. Questions about an agenda go to the Municipal Clerk at 973-284-4955.", "refs": ["RF50", "RF51", "RF52", "RF53"]},
-      {"k": "Read the papers first", "t": "Agendas, resolutions and bill lists are posted on nutleynj.org before each meeting. A resolution tells you what the Board will decide and who asked for it.", "refs": ["RF53"]},
-      {"k": "Ask the Clerk for a record", "t": "The Municipal Clerk keeps the Township’s records and handles every OPRA request. The office is in the Municipal Building, first floor, open 8 a.m. to 4 p.m., Monday to Friday. This project drafted requests for the records that would settle the open questions: analysis/opra-requests.md.", "refs": ["RF54", "RF55"]},
-      {"k": "Look up who funds a campaign", "t": "The State’s search site lists every gift and expense by candidate or committee: njelecefilesearch.com.", "refs": ["RF56"]},
-      {"k": "Ask to see a Financial Disclosure Statement", "t": "These yearly forms are public records. The original is filed with the Municipal Clerk. They show income sources over $2,000 and business interests over 10% for an official and a spouse or dependent child in the home.", "refs": ["RF35", "RF36", "RF34", "RF38"]},
-      {"k": "Know where a complaint goes", "t": "For an ethics concern, the State’s Local Finance Board accepts a signed written complaint from any person and must acknowledge it within 30 days. A town may have its own ethics board instead. Talk to a lawyer first. This page does not say anyone broke a rule.", "refs": ["RF37"]}
+      {
+        "k": "Go to a Board meeting",
+        "t": "Regular meetings are on Tuesdays at 7:00 p.m. The agenda names the place: usually Commission Chambers at 1 Kennedy Drive, third floor, or the Parks and Recreation Building at 44 Park Avenue, Room 201. Public comment is “on agenda items only,” three minutes. Come to the podium and state your name. Questions about an agenda go to the Municipal Clerk at 973-284-4955.",
+        "refs": [
+          "RF50",
+          "RF51",
+          "RF52",
+          "RF53"
+        ]
+      },
+      {
+        "k": "Read the papers first",
+        "t": "Agendas, resolutions and bill lists are posted on nutleynj.org before each meeting. A resolution tells you what the Board will decide and who asked for it.",
+        "refs": [
+          "RF53"
+        ]
+      },
+      {
+        "k": "Ask the Clerk for a record",
+        "t": "The Municipal Clerk keeps the Township’s records and handles every OPRA request. The office is in the Municipal Building, first floor, open 8 a.m. to 4 p.m., Monday to Friday. This project drafted requests for the records that would settle the open questions: analysis/opra-requests.md.",
+        "refs": [
+          "RF54",
+          "RF55"
+        ]
+      },
+      {
+        "k": "Look up who funds a campaign",
+        "t": "The State’s search site lists every gift and expense by candidate or committee: njelecefilesearch.com.",
+        "refs": [
+          "RF56"
+        ]
+      },
+      {
+        "k": "Ask to see a Financial Disclosure Statement",
+        "t": "These yearly forms are public records. The original is filed with the Municipal Clerk. They show income sources over $2,000 and business interests over 10% for an official and a spouse or dependent child in the home.",
+        "refs": [
+          "RF35",
+          "RF36",
+          "RF34",
+          "RF38"
+        ]
+      },
+      {
+        "k": "Know where a complaint goes",
+        "t": "For an ethics concern, the State’s Local Finance Board accepts a signed written complaint from any person and must acknowledge it within 30 days. A town may have its own ethics board instead. Talk to a lawyer first. This page does not say anyone broke a rule.",
+        "refs": [
+          "RF37"
+        ]
+      }
     ],
     "questions_title": "Questions you could ask at the microphone",
     "questions_note": "Public comment is limited to agenda items, so tie each question to an item on that night’s agenda. Each takes under a minute.",

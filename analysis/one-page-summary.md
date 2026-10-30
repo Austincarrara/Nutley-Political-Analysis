@@ -2,7 +2,7 @@
 
 *A one-page summary for residents. Every number below comes from the Township's own records or the State's; the full sources are at the end of each line. The conclusion is our opinion and is marked as such.*
 
-**Our view.** The Board runs Nutley as an insiders' network: big decisions made 5-0, with key papers kept out of view, and benefits that reach people connected to it. In the everyday sense of the word, that is corruption. Whether any of it is a crime, the public record cannot say. Investigators can, and we ask them to look.
+**Our view.** The Board runs Nutley as an insiders' network: big decisions made together, with key papers kept out of view, and benefits that reach people connected to it. In the everyday sense of the word, that is corruption. Whether any of it is a crime, the public record cannot say. Investigators can, and we ask them to look.
 
 ## Five things you can check yourself
 
