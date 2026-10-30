@@ -71,24 +71,28 @@
     },
     {
       "name": "Kingsland Street and ON3",
-      "grade": "A",
+      "grade": "C",
       "anchor": "residents",
-      "text": "A settlement with the ON3 developer reached the commissioners a day before their 5-0 vote. A data-center zone, a vacated street and a long-term tax exemption for the same developer followed, each 5-0; the settlement and the exemption's terms are not posted.",
+      "text": "A settlement with the ON3 developer reached the commissioners a day before their 5-0 vote. A data-center zone, a vacated street and a long-term tax exemption followed, each 5-0, on terms not posted. The Township paid the developer $177,996.71 to close escrow charges a county board had found improper, and $359,000 since 2022 to a government-relations retainer on the site.",
       "refs": [
         "RC22",
         "RC02",
         "RC21",
-        "RC06"
+        "RC06",
+        "OC18",
+        "OC08",
+        "OC25"
       ]
     },
     {
       "name": "The flood study",
       "grade": "C",
       "anchor": "residents",
-      "text": "An $85,000 no-bid study of the drainage system was promised “within a month” in September 2022. No final report is in the Township's posted files; residents raised flooding at 21 meetings.",
+      "text": "An $85,000 no-bid study of the drainage system was promised “within a month” in September 2022. A matching purchase order was paid in full by July 2025; no final report is in the Township's posted files. Residents raised flooding at 21 meetings.",
       "refs": [
         "RC14",
         "RC16",
+        "RC27",
         "RC18",
         "RC19"
       ]

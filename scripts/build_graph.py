@@ -87,8 +87,16 @@ def check(cond, msg):
 
 
 # ---------------------------------------------------------------- evidence
+class EvidenceIndex(dict):
+    """Evidence by ID. Two tables may not use the same ID: a later table would silently replace the earlier row."""
+    def __setitem__(self, k, v):
+        if k in self and self[k]["table"] != v["table"]:
+            check(False, f"evidence ID {k} is used in both {self[k]['table']} and {v['table']}")
+        super().__setitem__(k, v)
+
+
 def load_evidence():
-    ev = {}
+    ev = EvidenceIndex()
     for r in rows("key-statements.csv"):
         ev[r["statement_id"]] = dict(id=r["statement_id"], table="key-statements.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date=r["meeting_date"],
                                      who=r["speaker"], note=r["why_it_matters"], page=r["page"])
@@ -128,6 +136,9 @@ def load_evidence():
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
     for r in rows("case-777-timeline.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="case-777-timeline.csv", quote=r["quote"].replace(" ... ", " … "), url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("case-on3-timeline.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="case-on3-timeline.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
     for r in rows("tactics-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="tactics-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
@@ -879,7 +890,26 @@ def residents_bundle(ev, used):
     flood = dict(title=spec["flood_title"], head=spec["flood_head"].format(years=words[years]), sub=spec["flood_sub"], promised=spec["flood_promised"],
                  domain=spec["flood_domain"], band_label=spec["flood_band_label"], events=flood_events,
                  more=checked_facts(ev, used, spec["flood_more"], "residents flood"), ask=spec["flood_ask"])
-    return dict(flood=flood, title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
+    # ON3 advisers: bill-list payments by year to the firms whose only recorded Township work is the Roche/ON3 site
+    y0, y1 = (int(y) for y in spec["adv_years"])
+    years = [str(y) for y in range(y0, y1 + 1)]
+    firms = []
+    for f in spec["adv_firms"]:
+        by = {y: 0 for y in years}
+        for r in rows("payments.csv"):
+            if r["vendor"].upper().startswith(f["payee"]) and r["meeting_date"][:4] in by:
+                by[r["meeting_date"][:4]] += round(float(r["amount"]) * 100)
+        check(sum(by.values()) > 0, f"residents: no payments found for {f['payee']}")
+        firms.append(dict(name=f["name"], focus=f["focus"], cents=[by[y] for y in years]))
+    total = sum(sum(f["cents"]) for f in firms)
+    check(total == spec["adv_total_cents"], f"residents: ON3 adviser payments total {total} cents, expected {spec['adv_total_cents']} (fact ON25)")
+    focus = [f for f in firms if f["focus"]]
+    check(len(focus) == 1, "residents: exactly one adviser should be the focus")
+    check(not BANNED.search(spec["adv_head"] + spec["adv_sub"] + spec["adv_note"] + spec["adv_title"] + spec["case_before_title"]), "residents adviser text uses a banned word")
+    adv = dict(title=spec["adv_title"], head=spec["adv_head"].format(focus="${:,.0f}".format(sum(focus[0]["cents"]) / 100)), sub=spec["adv_sub"],
+               note=spec["adv_note"], years=years, firms=firms, refs=resolve_refs(ev, used, spec["adv_refs"], "residents advisers"),
+               more=checked_facts(ev, used, spec["adv_more"], "residents advisers"))
+    return dict(flood=flood, adv=adv, case_before_title=spec["case_before_title"], case_before=checked_facts(ev, used, spec["case_before"], "residents case before"), title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
                 chart_refs=resolve_refs(ev, used, spec["chart_refs"], "residents chart"), topics=topics, posted=posted,
                 case_title=spec["case_title"], case=checked_facts(ev, used, spec["case"], "residents case"),
                 case_not_shown=spec["case_not_shown"], case_not_shown_refs=resolve_refs(ev, used, spec["case_not_shown_refs"], "residents case"),

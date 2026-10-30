@@ -41,10 +41,20 @@
     },
     {
       "grade": "A",
-      "text": "July 1, 2025: Ordinance 3589, introduced by Mayor Kelly, created an overlay zone so the Kingsland Street property can be redeveloped into a data center or other uses. It passed 5 to 0. At the hearing, counsel for Nutley Lumber objected to the “overlooking of stormwater issues and flooding issues.”",
+      "text": "June 17, 2025: two weeks after the settlement the Board agreed to pay Prism’s company $177,996.71, most of it for escrow charges that a county appeals board had found improper in 2022, and to close its escrow accounts. It was paid the same evening.",
+      "refs": [
+        "OC18",
+        "OC08",
+        "OC27"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "July 1, 2025: Ordinance 3589, introduced by Mayor Kelly, created an overlay zone so the Kingsland Street property can be redeveloped into a data center or other uses. It passed 5 to 0, with a second overlay zone for the Roche Innovation Center (Ordinance 3590). At the hearing, counsel for Nutley Lumber objected to the “overlooking of stormwater issues and flooding issues.”",
       "refs": [
         "RC02",
-        "RC21"
+        "RC21",
+        "OC19"
       ]
     },
     {
@@ -56,11 +66,13 @@
     },
     {
       "grade": "C",
-      "text": "July 15, 2025: the Board released part of Windsor Place, a paper street, at a Prism entity's request, 5 to 0. The posted ordinance states no payment.",
+      "text": "July 15, 2025: the Board released part of Windsor Place, a paper street, at a Prism entity’s request, 5 to 0; the posted ordinance states no payment. The same evening it named Prism’s company redeveloper of the Kingsland Street parcels and authorized a redevelopment agreement that is not posted.",
       "refs": [
         "RC04",
         "RC05",
-        "RC21"
+        "RC21",
+        "OC20",
+        "OC21"
       ]
     },
     {
@@ -121,6 +133,7 @@
       "text": "The Board awards Pennoni Associates, the firm of the Township’s current Municipal Engineer, $85,000 without bidding for a township-wide hydraulic and hydrologic study of the drainage system. Commissioner Scarpelli introduced it.",
       "refs": [
         "RC14",
+        "RC25",
         "O029"
       ]
     },
@@ -170,6 +183,15 @@
       ]
     },
     {
+      "date": "2025-07-15",
+      "kind": "twp",
+      "grade": "C",
+      "text": "The last payment on the Pennoni purchase order that matches the study: $85,000.00 in 11 payments since September 2022, the contract’s full limit. $59,500 of it had been paid before the September 2023 answer that the report was still a draft.",
+      "refs": [
+        "RC27"
+      ]
+    },
+    {
       "date": "2026-10-30",
       "kind": "gap",
       "grade": "C",
@@ -195,5 +217,100 @@
       ]
     }
   ],
-  "flood_ask": "The study itself, draft or final; Pennoni’s invoices under Resolution 28-22; the Township’s stormwater management plan; drainage capital spending since 2021; and any stormwater review for the Kingsland Street and ON3 plans (records request P)."
+  "flood_ask": "The study itself, draft or final; Pennoni’s invoices under Resolution 28-22 and purchase order 22-00266; the Township’s stormwater management plan; drainage capital spending since 2021; and any stormwater review for the Kingsland Street and ON3 plans (records request P).",
+  "case_before_title": "Before the settlement, 2021 to 2024",
+  "case_before": [
+    {
+      "grade": "A",
+      "text": "October 2021: Prism’s company sued the Township over the same Kingsland Street parcels, and the Board hired outside lawyers to defend it.",
+      "refs": [
+        "OC04"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "November 4, 2021: on Commissioner Tucci’s resolution, the Board authorized studies and negotiations in advance of condemnation proceedings to take the former Roche campus parcels. The record does not show proceedings were filed.",
+      "refs": [
+        "OC05"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "November 30, 2021: the Board retained Thomas Greco Publishing, a Nutley firm, without bidding, for government relations on the Roche redevelopment. It has been renewed every year since.",
+      "refs": [
+        "OC07",
+        "OC22"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "March 22, 2022: the Essex County Construction Board of Appeals upheld Prism’s appeal that $127,608.31 in invoices had been improperly charged to its escrow accounts with the Township.",
+      "refs": [
+        "OC08"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "June 20, 2023: the Board hired Inglesino Taylor to negotiate a settlement with Prism’s company and the City of Clifton across six lawsuits over the campus.",
+      "refs": [
+        "OC11"
+      ]
+    }
+  ],
+  "adv_title": "Who is paid while the ON3 deal is made",
+  "adv_head": "Since 2022 the Township has paid a Nutley publisher {focus} for “government relations” on the Roche site, in equal shares from all five commissioners’ departments",
+  "adv_sub": "Bill-list payments by year to the four advisers whose only Township work in the record is the Roche/ON3 site. Lawyers and planners who also do other Township work are left out, so this is the smallest total, not the whole cost.",
+  "adv_note": "Our sums of the posted bill lists (grade C). The contracts themselves are official records (A).",
+  "adv_firms": [
+    {
+      "name": "Thomas Greco Publishing (government relations)",
+      "payee": "THOMAS GRECO PUBLISHING",
+      "focus": true
+    },
+    {
+      "name": "Sam Schwartz Consulting (traffic)",
+      "payee": "SAM SCHWARTZ CONSULTING",
+      "focus": false
+    },
+    {
+      "name": "Topology (planning)",
+      "payee": "TOPOLOGY",
+      "focus": false
+    },
+    {
+      "name": "Klein Traffic Consulting (traffic)",
+      "payee": "KLEIN TRAFFIC CONSULTING",
+      "focus": false
+    }
+  ],
+  "adv_years": [
+    "2021",
+    "2026"
+  ],
+  "adv_total_cents": 55305539,
+  "adv_refs": [
+    "OC25",
+    "OC10",
+    "OC13",
+    "OC22"
+  ],
+  "adv_more": [
+    {
+      "grade": "B",
+      "text": "What the firm is: trade press describes Thomas Greco Publishing, Inc. as a publisher of automotive trade-association magazines, with Thomas Greco as its president. No record collected shows it publishing local news about the Township, or what it delivered for the retainer.",
+      "refs": [
+        "OC26"
+      ]
+    },
+    {
+      "grade": "C",
+      "text": "Before the first retainer, Thomas Greco, who gives Thomas Greco Publishing as employer, gave $500 to Commissioner Tucci’s committee in 2019 and again in 2020, and $500 each to Commissioners Petracco and Scarpelli.",
+      "refs": [
+        "F042",
+        "F043",
+        "F044",
+        "F045"
+      ]
+    }
+  ]
 }

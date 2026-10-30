@@ -1,0 +1,50 @@
+# Work plan: what to do next, in order
+
+Prepared October 30, 2026, at the publisher's request to keep reviewing, plan ahead and carry the plan out. It is updated at the end of each round. Items are ranked by what they add to the case, how likely the public record is to settle them, and what they cost. Each research item is written to the template in `research-prompts.md`.
+
+## 1. Done in the latest rounds
+
+| Item | Result | Where |
+|---|---|---|
+| The flood study | Promised "within a month" in 2022; no final report in the posted files. A purchase order matching the study was paid **exactly $85,000.00**, the full contract, by July 2025, with $59,500 paid before the "still in the draft" answer (C). | `whole-review.md` 3a; RC14 to RC27; page timeline |
+| Kingsland Street votes | Settlement adopted a day after the Board received it; every ON3 vote 5-0; no public speaker on the tax exemption. | RC21 to RC24 |
+| **ON3 case file** | 27 sourced rows: 2021 condemnation resolution; a county board upholding Prism's challenge to $127,608.31 in escrow charges; $177,996.71 paid to close the escrow; $553,055 to four ON3-only advisers, $359,000 of it to a government-relations retainer funded by all five departments. | `case-on3.md`; `research/case-on3-timeline.csv`; page chart |
+| Checks | The build now fails if two tables share an evidence ID, if the outline's count drifts, or if a timeline is out of order. The quotation count was corrected (648 plus the sweep table). | `scripts/build_graph.py`; `whole-review.md` 4 |
+
+## 2. Next: research the record can settle
+
+| # | Question | Where to look | Test (it fails if…) | Deliverable | Cost |
+|---|---|---|---|---|---|
+| 1 | **Who billed the escrow charges the county found improper?** | Bill lists 2020 to 2022 for payments from the developer trust accounts named in Res. 144-25; Planning and Zoning Board escrow resolutions. | …the trust-fund columns do not name payees; then it goes to records request P. The June 17, 2025 bill list shows the $177,996.71 split across two fund columns (OC27), so trust columns are there to parse. | Rows OC27 onward; `case-on3.md` section 2 | Low |
+| 2 | **Who introduced what.** One column per commissioner: purchases, no-bid awards, change orders, appointments, ON3 actions. | `research/actions.csv`, `vendor-awards.csv` | …introductions follow departments evenly; the page would say so. | Chart in "Our view", beside "All five commissioners" | Low |
+| 3 | **Is Nutley unusual?** Posted minutes first, then no-bid share and change orders. | Two or three similar Essex and Bergen towns, 2023 to 2025; check each one's form of government first. | …Nutley sits in the middle; the page reports it either way. | One comparison chart; text in `#nothing` or `#view` | Medium |
+| 4 | **What did the Ida bond buy?** Ordinance 3481, $5.7 million for storm damage. | Bill lists and capital budgets 2021 to 2024; the Third River embankment (Res. 326-22). | …spending matches the bond's stated purposes. | Rows in `resident-concerns.csv`; flood section | Medium |
+| 5 | **The Greco retainer's work.** | Minutes and Township press releases 2021 to 2026 for any presentation, report or release credited to the firm. | …work product appears in the record. | Row in `case-on3-timeline.csv` | Low |
+| 6 | Payments to Inglesino Taylor by year (the 2025 peak) | Tactics fact TX21 | — | Small chart under card 4 | Low |
+| 7 | Minutes posted: Board against Planning Board | `research/minutes-posting.csv` | — | Line chart in "What the Township posts" | Low |
+
+## 3. Next: steps only the publisher can take
+
+1. **Send the records requests.** In order of value:
+   - P: the flood study, the stormwater plan, the ON3 settlement and PILOT terms, escrow invoices;
+   - A: the 777 purchase agreement and appraisal;
+   - B: the missing minutes;
+   - O: the change-order invoices;
+   - G: pay-to-play certifications;
+   - I: family and nepotism records.
+
+   The Township must answer within seven business days, or say why not.
+2. **Right of reply.** The letters can be drafted from the page as it stands; say "draft the reply letters" (`research-prompts.md`, request 4). Each person and firm named gets ten business days.
+3. **A New Jersey lawyer's read** of the opinion section and the ON3 file.
+4. **The 777 deed images** from the Essex County Register of Deeds (Book 20230, Pages 76852 to 76854).
+5. **Decide the page order:** opinion first, or reference first (`improvement-review.md` 3.1).
+
+## 4. Not planned
+
+- Restoring any claim from the "18 families" file that the audit found contradicted or unsupported.
+- Any link that rests on a shared surname alone.
+- Any wording that says a crime was committed. The record does not show one.
+
+## 5. If credits are short
+
+Do research item 1 (escrow payees), then the reply letters. They are cheap and they finish the strongest new thread.

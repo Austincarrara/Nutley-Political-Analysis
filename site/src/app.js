@@ -539,14 +539,42 @@ function renderResidents() {
       h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Topic"), h("th", { class: "n" }, "Meetings"), h("th", { class: "n" }, "Times raised"))),
         h("tbody", null, T.map((t) => h("tr", null, h("td", null, t.topic), h("td", { class: "n" }, String(t.meetings)), h("td", { class: "n" }, String(t.turns))))))))),
     h("h3", null, R.case_title),
+    h("details", { class: "res-before" }, h("summary", null, R.case_before_title + " (" + R.case_before.length + " records)"),
+      h("ol", { class: "res-case" }, R.case_before.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))))),
     h("ol", { class: "res-case" }, R.case.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
     h("p", { class: "small" }, h("b", null, "Not shown: "), R.case_not_shown, " ", evs(R.case_not_shown_refs)),
     h("p", { class: "small" }, h("b", null, "What would settle it: "), R.case_ask),
+    h("h3", null, R.adv.title), advChart(R.adv),
+    h("ul", { class: "res-case" }, R.adv.more.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
     h("h3", null, R.flood.title), floodStrip(R.flood),
     h("ul", { class: "res-case" }, R.flood.more.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
     h("p", { class: "small" }, h("b", null, "What would settle it: "), R.flood.ask),
     h("h3", null, R.other_title),
     h("ul", { class: "res-case" }, R.other.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))));
+}
+/* ON3 advisers: payments by year, the government-relations retainer in orange, the traffic and planning advisers in gray */
+function advChart(A) {
+  const tot = A.years.map((_, i) => A.firms.reduce((t, f) => t + f.cents[i], 0)), max = Math.max(...tot);
+  const usd = (c) => "$" + Math.round(c / 100).toLocaleString("en-US"), short = (n) => n.replace(/ \(.*/, "");
+  const focus = A.firms.find((f) => f.focus), rest = A.firms.filter((f) => !f.focus);
+  return h("figure", { class: "t-fig adv-fig" },
+    h("h4", null, A.head),
+    h("p", { class: "fig-sub" }, A.sub),
+    figKey([["k-gap", focus.name], ["k-ctx", "Traffic and planning advisers (" + rest.map((f) => short(f.name)).join(", ") + ")"]]),
+    h("div", { class: "bars ladder adv-bars", role: "img", "aria-label": A.years.map((y, i) => y + ": " + usd(tot[i]) + ", of which " + short(focus.name) + " " + usd(focus.cents[i])).join("; ") },
+      A.years.map((y, i) => {
+        const row = h("div", { class: "bar-row", tabindex: "0" }, h("span", null, y),
+          h("div", { class: "track" }, A.firms.filter((f) => f.cents[i]).map((f) => h("div", { class: "seg " + (f.focus ? "k-gap" : "k-ctx"), style: "width:" + (100 * f.cents[i] / max) + "%" }))),
+          h("span", { class: "val" }, usd(tot[i])));
+        tipOn(row, () => [h("b", null, y + ": " + usd(tot[i])), A.firms.filter((f) => f.cents[i]).map((f) => [h("br"), short(f.name) + ": " + usd(f.cents[i])])]);
+        return row;
+      })),
+    h("figcaption", { class: "small" }, A.note, " ", evs(A.refs)),
+    h("details", { class: "tv" }, h("summary", null, "Show as a table"),
+      h("div", { class: "tbl-wrap" }, h("table", null,
+        h("thead", null, h("tr", null, h("th", null, "Adviser"), A.years.map((y) => h("th", { class: "n" }, y)), h("th", { class: "n" }, "Total"))),
+        h("tbody", null, A.firms.map((f) => h("tr", null, h("td", null, f.name), f.cents.map((c) => h("td", { class: "n" }, c ? usd(c) : "–")), h("td", { class: "n" }, usd(f.cents.reduce((x, c) => x + c, 0)))))),
+          h("tr", null, h("th", null, "All four"), tot.map((c) => h("td", { class: "n" }, usd(c))), h("td", { class: "n" }, h("b", null, usd(tot.reduce((x, c) => x + c, 0)))))))));
 }
 /* the flood study in time: numbered events on one line, the span after the promised date shaded */
 function floodStrip(F) {

@@ -74,6 +74,8 @@ All A unless marked.
 
 **What would settle it.** The settlement agreement, the PILOT terms, the value of the vacated street, and any traffic and stormwater studies for the site: records request P.
 
+**Followed further (October 30):** the full ON3 record from 2021 is in `case-on3.md`. It adds the 2021 condemnation resolution, the county board's 2022 ruling on Prism's escrow charges, the $177,996.71 paid to close the escrow two weeks after the settlement, and $553,055 paid to four ON3-only advisers, $359,000 of it to a government-relations retainer funded by all five departments.
+
 ## 3a. Flooding: a study promised, not posted
 
 Residents raised flooding at 21 posted Board meetings, more than garbage, water and sewer, or spills. The record of the Township's answer:
@@ -83,13 +85,14 @@ Residents raised flooding at 21 posted Board meetings, more than garbage, water 
 | January 18, 2022 | The Board awards Pennoni Associates, the firm of the Township's current Municipal Engineer, $85,000 without bidding for a township-wide hydraulic and hydrologic study of the drainage system (Res. 28-22, introduced by Commissioner Scarpelli). Term to January 31, 2023. | A | RC14, O029 |
 | April 5, 2022 | Asked by a resident about flooding after Ida, Commissioner Scarpelli says the engineers are "going to be doing a whole study of the entire system." | A | RC15 |
 | September 20, 2022 | Asked again, Mayor Scarpelli: a first draft within a week or so, and "hopefully within the - a month, we'll have the final report." | A | RC16 |
+| September 20, 2022 to July 15, 2025 | One Pennoni purchase order for Public Works opened in 2022 (22-00266) is paid exactly $85,000.00 in 11 payments, the study's limit; $59,500 of it by July 18, 2023. The bill lists do not describe the work, so the match is ours. | C | RC27 |
 | September 5, 2023 | Asked again, seven months after the contract term ended: "We have a report that's still in the draft." | A | RC17 |
 | November 21, 2024 | The Board awards Joseph M. Sanzari, Inc. up to $580,000, through a Bergen County cooperative, for flood mitigation of a Memorial Park pond damaged by Ida (Res. 339-24, Commissioner Tucci). The bill lists show $560,000 paid in 2025 (our sum). | A | RC20 |
 | October 30, 2026 | No final report is in any of the 3,625 posted Township files collected. Absence from the files does not prove the report does not exist. | C | RC18 |
 
 One resident asked for progress four times, from April 2022 to September 2023 (RC19; not named). The Mayor's 2026 address does not mention flooding (RC09).
 
-**What it shows.** A no-bid study paid for in 2022 and promised within a month has not reached the public four years later, while residents kept asking. The firm that holds the contract is the firm of the Township's current Municipal Engineer.
+**What it shows.** A no-bid study awarded in 2022, promised within a month and, on our match, paid in full, has not reached the public four years later, while residents kept asking. The firm that holds the contract is the firm of the Township's current Municipal Engineer.
 
 **What it does not show.** That the study was never finished, or that its findings were withheld on purpose. The Township may hold a final report it has not posted.
 

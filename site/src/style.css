@@ -637,3 +637,11 @@ details.outline > summary { cursor: pointer; font-weight: 700; }
 .ftl-m.k-gap { background: var(--orange); color: var(--on-orange); }
 .sw.k-band { background: color-mix(in srgb, var(--orange) 15%, transparent); border-top: 2px solid var(--orange); }
 @media (max-width: 520px) { .ftl-band span { display: none; } }
+/* ON3 advisers */
+.adv-bars .track { display: flex; gap: 2px; }
+.adv-bars .seg { height: 18px; min-width: 2px; }
+.adv-bars .seg:last-child { border-radius: 0 4px 4px 0; }
+.adv-bars .seg.k-gap { background: var(--orange); }
+.adv-bars .seg.k-ctx { background: var(--seg-mid); }
+.res-before { margin: 4px 0 10px; max-width: 86ch; }
+.res-before > summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
