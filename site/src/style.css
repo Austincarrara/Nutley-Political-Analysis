@@ -645,3 +645,8 @@ details.outline > summary { cursor: pointer; font-weight: 700; }
 .adv-bars .seg.k-ctx { background: var(--seg-mid); }
 .res-before { margin: 4px 0 10px; max-width: 86ch; }
 .res-before > summary { cursor: pointer; font-weight: 600; color: var(--ink2); }
+/* neighboring towns' minutes */
+.bench-fig { margin-top: 24px; }
+.bench-block + .bench-block { margin-top: 10px; }
+.bench-lab { margin: 6px 0 2px; font-weight: 600; font-size: .875rem; color: var(--ink2); }
+.bench-fig .bar-row { grid-template-columns: minmax(90px, 140px) 1fr auto; }

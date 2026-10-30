@@ -115,6 +115,7 @@
       "standard": {"quote": "requires public bodies to make their meeting minutes \"promptly available.\"", "who": "New Jersey’s Open Public Meetings Act, as an open-government project sums it up; a court once read “promptly” as within 45 days", "refs": ["AR04", "AR05"]},
       "parts": [
         {"status": "reading", "grade": "C", "text": "Minutes are missing for 35 of the 141 Board meetings held from January 2021 to late August 2026, and for 16 of the 25 in 2024, the year the 777 deal took shape.", "refs": ["AR01", "AR02"]},
+        {"status": "reading", "grade": "C", "text": "Two neighboring towns posted minutes for every 2024 meeting they list: Belleville 17 of 17, Lyndhurst 14 of 14. Nutley posted 9 of 25.", "refs": ["AR35"]},
         {"status": "reading", "grade": "C", "text": "They include the two meetings that introduced the 777 purchase, and two nights that approved payments to the sellers.", "refs": ["TL13", "AR02"]},
         {"status": "reading", "grade": "C", "text": "The $8.2 million garbage contract was adopted at a session with no posted agenda or minutes.", "refs": ["AR21", "AR22"]},
         {"status": "reading", "grade": "C", "text": "The Board voted 74 times to meet in private. We found no vote releasing those minutes.", "refs": ["AR15"]},

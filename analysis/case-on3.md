@@ -1,6 +1,6 @@
 # Case file: the former Roche campus (ON3) and Kingsland Street
 
-Prepared October 30, 2026. This file follows the Township's dealings with PB Nutclif Master, LLC and related entities, affiliates of Prism Capital Partners (vendor-owners O015) over the former Hoffmann-La Roche campus, from the 2021 lawsuits to the 2026 townhome plan. It is written in the same format as `case-777-bloomfield.md`. Every row cites `research/case-on3-timeline.csv` (OC01 to OC27), `research/resident-concerns.csv` (RC) or another research table.
+Prepared October 30, 2026. This file follows the Township's dealings with PB Nutclif Master, LLC and related entities, affiliates of Prism Capital Partners (vendor-owners O015) over the former Hoffmann-La Roche campus, from the 2021 lawsuits to the 2026 townhome plan. It is written in the same format as `case-777-bloomfield.md`. Every row cites `research/case-on3-timeline.csv` (OC01 to OC28), `research/resident-concerns.csv` (RC) or another research table.
 
 Grades: A official record, B a party's own statement or the press, C our reading or arithmetic.
 
@@ -27,7 +27,7 @@ Grades: A official record, B a party's own statement or the press, C our reading
 | Feb 4, 2025 | Stipulation with PB Nutclif: escrow refund of $119,161.97. Introduced by Deputy Mayor Evans. | A | OC16 |
 | May 6, 2025 | FAR Planning retained ($75,000) for architectural planning on the campus; renewed for 2026. | A | OC17 |
 | Jun 3, 2025 | The global settlement, given to the Board "on or about June 2nd", is adopted 5-0 without a question. O'Toole Scrivo presents it. | A | RC03, RC22, RC24 |
-| Jun 17, 2025 | The Board agrees to pay PB Nutclif $177,996.71: $141,893.52 for the two escrow appeals and a disputed sum, plus $36,103.19 in remaining escrow balances; the escrow accounts are closed. The payment is on that evening's bill list. | A | OC18, OC27 |
+| Jun 17, 2025 | The Board agrees to pay PB Nutclif $177,996.71: $141,893.52 for the two escrow appeals and a disputed sum, plus $36,103.19 in remaining escrow balances; the escrow accounts are closed. The payment is on that evening's bill list. The resolution names two accounts numbered 4-01 and three numbered T-15 to fund it, without the split. | A | OC18, OC27, OC28 |
 | Jul 1, 2025 | Two overlay zones adopted 5-0: Kingsland Street (Ordinance 3589, data center or other uses) and the Roche Innovation Center (Ordinance 3590). Counsel for Nutley Lumber objects to the "overlooking of stormwater issues and flooding issues". | A | RC02, RC21, OC19 |
 | Jul 15, 2025 | Part of Windsor Place vacated at a Prism entity's request (5-0; no payment stated). PB Nutclif designated redeveloper of the Kingsland Street parcels; a redevelopment agreement authorized (not posted). | A, C | RC04, RC05, OC20, OC21 |
 | Aug 5 to Sep 2, 2025 | The first two change orders to O'Toole Scrivo's ON3 contract ($45,000, $35,000). | A | TX12 |
@@ -58,7 +58,7 @@ This is the smallest total, not the whole cost. Five more firms hold ON3 contrac
 
 **What the Township paid Prism's company:** $119,161.97 in February 2025 and $177,996.71 in June 2025, mostly to settle escrow charges a county board had found improper (OC16, OC18). What the Township received in the settlement is not public.
 
-**Gifts.** Thomas Greco, who gives Thomas Greco Publishing as employer, gave $500 to Commissioner Tucci's committee in 2019 and again in 2020. The same donor gave $500 each to Commissioners Petracco and Scarpelli, all before the first retainer (F042 to F045; the link from donor to firm is the stated employer, C). No gift from Prism or its principals appears in the five commissioners' filings (RC13).
+**Gifts.** Thomas Greco, who gives Thomas Greco Publishing as employer, gave $500 to Commissioner Tucci's committee in 2019 and again in 2020. The same donor gave $500 each to Commissioners Petracco and Scarpelli, all before the first retainer (F042 to F045; the link from donor to firm is the stated employer, C). No gift from Prism or its principals appears in the five commissioners' filings (RC13). All four gifts came more than a year before the first award (November 30, 2021), so they fall outside the one-year look-back of the State's rule on no-bid contracts and campaign gifts [S043, S044]; the firm's certification to that effect is read into the minutes.
 
 ## 3. What it shows
 
@@ -80,6 +80,8 @@ Records request P (items 3 to 6) and these additions to it:
 - the stipulation authorized by Resolution 45-25;
 - the Thomas Greco Publishing proposals, monthly invoices and any work product, 2021 to 2026;
 - the redevelopment agreement authorized by Resolution 189-25.
+
+**Not in the posted record.** The posted bill lists are arranged by department and have no trust or escrow section. Prism's February 2025 escrow refund of $119,161.97 appears on none of them (OC27). So which professionals were paid from Prism's escrow, including the charges the county found improper, cannot be traced from the public files; records request P item 7 asks.
 
 ## 6. Their side
 

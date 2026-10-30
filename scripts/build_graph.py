@@ -638,6 +638,18 @@ def records_bundle(ev, used):
     check((sum(r["minutes_posted"] == "no" for r in old), len(old)) == (35, 141), "records: the Commissioners' totals do not match AR02")
     pb = [r for r in held if r["body"] == "Planning Board"]
     check((sum(r["minutes_posted"] == "yes" for r in pb), len(pb)) == (137, 138), "records: the Planning Board totals do not match AR03")
+    # neighboring towns: posted minutes for the governing body, from research/minutes-benchmark.csv; Nutley's rows must match the grid
+    bench = {}
+    for r in rows("minutes-benchmark.csv"):
+        t = bench.setdefault(r["town"], {})
+        c = t.setdefault(r["meeting_date"][:4], [0, 0])
+        c[0] += r["minutes_posted"] == "yes"; c[1] += 1
+    for y, c in bench["Nutley"].items():
+        check(tuple(c) == (boc[y]["minutes"], boc[y]["held"]), f"records: benchmark Nutley {y} {c} does not match the minutes grid")
+    check((bench["Belleville"]["2024"], bench["Lyndhurst"]["2024"]) == ([17, 17], [14, 14]), "records: benchmark 2024 counts do not match AR35")
+    bench_rows = [dict(town=t, y2024=bench[t]["2024"], all=[sum(c[0] for c in bench[t].values()), sum(c[1] for c in bench[t].values())])
+                  for t in ("Nutley", "Belleville", "Lyndhurst")]
+    check(not BANNED.search(spec["bench_title"] + spec["bench_note"]), "records benchmark text uses a banned word")
     labels = spec["status_labels"]
     out_rows = []
     for r in spec["rows"]:
@@ -651,7 +663,9 @@ def records_bundle(ev, used):
         check(not BANNED.search(t), "records text uses a banned word")
     return dict(title=spec["title"], lede=spec["lede"], grid_title=spec["grid_title"], grid_takeaway=takeaway, grid_note=spec["grid_note"], grid_refs=resolve_refs(ev, used, spec["grid_refs"], "records grid"),
                 years=years, grid=grid, checked_on=M[0]["checked_on"], callout=callout, rows_title=spec["rows_title"], labels=labels, rows=out_rows,
-                ask=spec["ask"], ask_refs=resolve_refs(ev, used, spec["ask_refs"], "records ask"))
+                ask=spec["ask"], ask_refs=resolve_refs(ev, used, spec["ask_refs"], "records ask"),
+                bench=dict(title=spec["bench_title"], note=spec["bench_note"], refs=resolve_refs(ev, used, spec["bench_refs"], "records benchmark"),
+                           years=sorted(bench["Nutley"]), rows=bench_rows))
 
 
 # ---------------------------------------------------------------- our view (opinion)

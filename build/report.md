@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 561,633 bytes.
+Bundle `site/data/site-data.json`: 563,815 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 561,633 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 354 |
+| evidence rows cited | 355 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -26,7 +26,7 @@ Bundle `site/data/site-data.json`: 561,633 bytes.
 | One Nutley blocks / statements | 4 / 19 |
 | department cards / statements / offices listed in the cards (parts of the web placed) | 7 / 40 / 113 (125 of 125) |
 | records rows / minutes grid bodies x years | 11 / 6 x 8 |
-| Our view (opinion): tactic cards / parts shown, our reading, not public | 7 / 16, 16, 7 |
+| Our view (opinion): tactic cards / parts shown, our reading, not public | 7 / 16, 17, 7 |
 | average-bill lines checked (parts add to total; 11 municipal lines add to the municipal tax) | yes |
 | glossary terms / action steps | 22 / 6 |
 
@@ -50,7 +50,7 @@ Bundle `site/data/site-data.json`: 561,633 bytes.
 | Departments: not shown and ask | 241 | 6.8 |
 | What the Township posts | 300 | 4.8 |
 | Our view: intro, thesis and how to read | 130 | 6.2 |
-| Our view: tactic cards (plain line and parts) | 1162 | 7.8 |
+| Our view: tactic cards (plain line and parts) | 1186 | 7.8 |
 | Our view: judgments and who acted | 415 | 8.6 |
 | Our view: their side, checks, limits, next steps | 607 | 7.9 |
 

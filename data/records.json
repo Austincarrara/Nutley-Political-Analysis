@@ -4,28 +4,150 @@
   "lede": "You can only check what you can see. This counts what the Township's meeting website shows for each board, checked on October 26, 2026. It also lists other records a resident might look for, and where they are.",
   "grid_title": "Minutes posted, by board and year",
   "grid_note": "Each box shows the meetings with posted minutes out of the meetings held. A meeting counts as held if its agenda or minutes are posted. Minutes usually appear after the board approves them, so the newest meetings are expected to lack them. 2026 runs to October 20. Cancelled meetings and continued sessions are not counted.",
-  "grid_refs": ["AR01", "AR03", "AR22"],
+  "grid_refs": [
+    "AR01",
+    "AR03",
+    "AR22"
+  ],
   "callout": {
     "title": "The votes can be heard, but not read",
     "text": "Recordings are posted for almost every Board meeting, so you can listen to a vote. But the written record of votes is missing for 35 meetings. They include two that approved payments for 777 Bloomfield Avenue, and the session that adopted the garbage contract.",
     "grade": "C",
-    "refs": ["AR02", "AR21", "AR22", "AR30"]
+    "refs": [
+      "AR02",
+      "AR21",
+      "AR22",
+      "AR30"
+    ]
   },
   "rows_title": "Other records, and where they are",
-  "status_labels": {"posted": "Posted", "partly": "Partly", "missing": "Not found", "state": "State site"},
+  "status_labels": {
+    "posted": "Posted",
+    "partly": "Partly",
+    "missing": "Not found",
+    "state": "State site"
+  },
   "rows": [
-    {"record": "Agendas", "where": "Township meeting website", "status": "posted", "grade": "C", "text": "For all 145 Board meetings since January 2021.", "refs": ["AR29"]},
-    {"record": "Recordings", "where": "Township meeting website", "status": "posted", "grade": "C", "text": "Video or audio for 141 of those 145 meetings.", "refs": ["AR30"]},
-    {"record": "Bill lists", "where": "Township meeting website", "status": "posted", "grade": "C", "text": "For 132 of the 145 meetings; workshops and special meetings may not carry one.", "refs": ["AR31"]},
-    {"record": "Minutes", "where": "Township meeting website", "status": "partly", "grade": "C", "text": "Missing for 35 of the 141 Board meetings held from January 2021 to late August 2026. Meetings since then are left out, because new minutes take time. See the grid above.", "refs": ["AR02"]},
-    {"record": "Closed-session minutes", "where": "Not posted", "status": "missing", "grade": "C", "text": "The Board voted 74 times since 2021 to meet in closed session. I found no vote to release those minutes.", "refs": ["AR15"]},
-    {"record": "Budgets and audits", "where": "Township website", "status": "posted", "grade": "A", "text": "Adopted budgets and yearly audits, through the 2025 audit.", "refs": ["AR34", "GB-POLICE"]},
-    {"record": "Monthly department reports", "where": "With the Board's meetings", "status": "posted", "grade": "C", "text": "232 reports: code enforcement, public safety, shade tree and public works.", "refs": ["AR20"]},
-    {"record": "Police complaint and discipline reports", "where": "Township website, police page", "status": "posted", "grade": "A", "text": "Yearly, from 2015 to 2025, with a complaint form in eleven languages.", "refs": ["AR07", "AR08"]},
-    {"record": "Officials' financial disclosure forms", "where": "The State's website", "status": "state", "grade": "A", "text": "Public as soon as they are filed. Search by name.", "refs": ["AR06"]},
-    {"record": "Library trustees' minutes and budget", "where": "Not on the Library's trustees page", "status": "missing", "grade": "C", "text": "The page gives the meeting schedule and the members only.", "refs": ["AR19"]},
-    {"record": "The 777 lease and appraisal, and the One Nutley agreement", "where": "Not posted", "status": "missing", "grade": "C", "text": "None of the three is among the posted files.", "refs": ["AR33"]}
+    {
+      "record": "Agendas",
+      "where": "Township meeting website",
+      "status": "posted",
+      "grade": "C",
+      "text": "For all 145 Board meetings since January 2021.",
+      "refs": [
+        "AR29"
+      ]
+    },
+    {
+      "record": "Recordings",
+      "where": "Township meeting website",
+      "status": "posted",
+      "grade": "C",
+      "text": "Video or audio for 141 of those 145 meetings.",
+      "refs": [
+        "AR30"
+      ]
+    },
+    {
+      "record": "Bill lists",
+      "where": "Township meeting website",
+      "status": "posted",
+      "grade": "C",
+      "text": "For 132 of the 145 meetings; workshops and special meetings may not carry one.",
+      "refs": [
+        "AR31"
+      ]
+    },
+    {
+      "record": "Minutes",
+      "where": "Township meeting website",
+      "status": "partly",
+      "grade": "C",
+      "text": "Missing for 35 of the 141 Board meetings held from January 2021 to late August 2026. Meetings since then are left out, because new minutes take time. See the grid above.",
+      "refs": [
+        "AR02"
+      ]
+    },
+    {
+      "record": "Closed-session minutes",
+      "where": "Not posted",
+      "status": "missing",
+      "grade": "C",
+      "text": "The Board voted 74 times since 2021 to meet in closed session. I found no vote to release those minutes.",
+      "refs": [
+        "AR15"
+      ]
+    },
+    {
+      "record": "Budgets and audits",
+      "where": "Township website",
+      "status": "posted",
+      "grade": "A",
+      "text": "Adopted budgets and yearly audits, through the 2025 audit.",
+      "refs": [
+        "AR34",
+        "GB-POLICE"
+      ]
+    },
+    {
+      "record": "Monthly department reports",
+      "where": "With the Board's meetings",
+      "status": "posted",
+      "grade": "C",
+      "text": "232 reports: code enforcement, public safety, shade tree and public works.",
+      "refs": [
+        "AR20"
+      ]
+    },
+    {
+      "record": "Police complaint and discipline reports",
+      "where": "Township website, police page",
+      "status": "posted",
+      "grade": "A",
+      "text": "Yearly, from 2015 to 2025, with a complaint form in eleven languages.",
+      "refs": [
+        "AR07",
+        "AR08"
+      ]
+    },
+    {
+      "record": "Officials' financial disclosure forms",
+      "where": "The State's website",
+      "status": "state",
+      "grade": "A",
+      "text": "Public as soon as they are filed. Search by name.",
+      "refs": [
+        "AR06"
+      ]
+    },
+    {
+      "record": "Library trustees' minutes and budget",
+      "where": "Not on the Library's trustees page",
+      "status": "missing",
+      "grade": "C",
+      "text": "The page gives the meeting schedule and the members only.",
+      "refs": [
+        "AR19"
+      ]
+    },
+    {
+      "record": "The 777 lease and appraisal, and the One Nutley agreement",
+      "where": "Not posted",
+      "status": "missing",
+      "grade": "C",
+      "text": "None of the three is among the posted files.",
+      "refs": [
+        "AR33"
+      ]
+    }
   ],
   "ask": "Anything not posted can be requested from the Municipal Clerk, who handles all records requests. See “What you can do.”",
-  "ask_refs": ["RF54"]
+  "ask_refs": [
+    "RF54"
+  ],
+  "bench_title": "Do neighboring towns post their minutes?",
+  "bench_note": "Our count of each town's own meeting listing, October 30, 2026 (grade C); every listed minutes file was opened. Each town is counted by the meetings it lists; Nutley's list includes continued and special sessions the others may not list.",
+  "bench_refs": [
+    "AR35"
+  ]
 }

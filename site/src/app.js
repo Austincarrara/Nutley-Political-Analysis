@@ -600,6 +600,22 @@ function floodStrip(F) {
         }))),
     h("ol", { class: "tl-events" }, F.events.map((e) => h("li", null, h("b", null, fmt(e.date) + ". "), gradeChip(e.grade), " ", e.text, " ", evs(e.refs)))));
 }
+/* neighboring towns: share of governing-body meetings with posted minutes, 2024 and the five years together; Nutley in orange */
+function benchFig(B) {
+  const pct = (c) => Math.round(100 * c[0] / c[1]), y0 = B.years[0], y1 = B.years[B.years.length - 1];
+  const N = B.rows.find((r) => r.town === "Nutley"), others = B.rows.filter((r) => r.town !== "Nutley");
+  const block = (label, key) => h("div", { class: "bench-block" }, h("p", { class: "bench-lab" }, label),
+    h("div", { class: "bars ladder res-bars", role: "img", "aria-label": label + ": " + B.rows.map((r) => r.town + " " + r[key][0] + " of " + r[key][1]).join("; ") },
+      B.rows.map((r) => h("div", { class: "bar-row" }, h("span", null, r.town),
+        h("div", { class: "track" }, h("div", { class: "fill " + (r.town === "Nutley" ? "k-gap" : "k-ctx"), style: "width:" + pct(r[key]) + "%" })),
+        h("span", { class: "val" }, r[key][0] + " of " + r[key][1])))));
+  return h("figure", { class: "t-fig bench-fig" },
+    h("h4", null, "In 2024 Nutley's Board posted minutes for " + N.y2024[0] + " of " + N.y2024[1] + " meetings; " + others.map((r) => r.town + " posted " + r.y2024[0] + " of " + r.y2024[1]).join(" and ")),
+    h("p", { class: "fig-sub" }, B.title + " Governing-body meetings with minutes posted on each town's own website."),
+    figKey([["k-gap", "Nutley Board of Commissioners"], ["k-ctx", "Belleville Town Council and Lyndhurst Board of Commissioners"]]),
+    block("2024", "y2024"), block(y0 + " to " + y1 + " together", "all"),
+    h("figcaption", { class: "small" }, B.note, " ", evs(B.refs)));
+}
 function renderRecords() {
   const R = D.records, host = $("#rec-body");
   $("#h-rec").textContent = R.title; $("#rec-lede").textContent = R.lede;
@@ -618,6 +634,7 @@ function renderRecords() {
     h("div", { class: "mg-key small" }, h("span", null, h("span", { class: "sw on" }), "minutes posted"), h("span", null, h("span", { class: "sw off" }), "no minutes posted")),
     h("p", { class: "small", style: "margin-top:8px;max-width:78ch" }, R.grid_note, " ", evs(R.grid_refs)),
     h("div", { class: "mynote2" }, h("b", null, R.callout.title), h("p", { style: "margin:4px 0 6px" }, gradeChip(R.callout.grade), " ", R.callout.text, " ", evs(R.callout.refs))));
+  host.append(benchFig(R.bench));
   host.append(h("h3", { style: "margin-top:28px" }, R.rows_title),
     h("ul", { class: "rec-list" }, R.rows.map((r) => h("li", null,
       h("span", { class: "st-chip st-" + r.status }, R.labels[r.status]),
