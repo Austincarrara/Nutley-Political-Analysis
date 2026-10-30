@@ -520,24 +520,29 @@ function renderDepartments() {
 /* ---------- what the Township posts ---------- */
 /* ---------- what residents raise (public comment) and one issue followed through the record ---------- */
 const NOT_IN_ADDRESS = new Set(["Flooding and stormwater", "Records, minutes and transparency"]);
-const TOPIC_SHORT = { "Parks, fields and trees": "parks and trees", "Police, fire and safety": "public safety", "Development and redevelopment": "development", "Traffic, parking and speeding": "traffic and parking", "Records, minutes and transparency": "public records", "Taxes and the budget": "taxes", "Schools and the Board of Education": "schools", "Flooding and stormwater": "flooding" };
+const TOPIC_SHORT = { "Parks, fields and trees": "parks and trees", "Police, fire and safety": "public safety", "Development and redevelopment": "development", "Traffic, parking and speeding": "traffic and parking", "Records, minutes and transparency": "public records", "Taxes and the budget": "taxes", "Schools and the Board of Education": "schools", "Flooding and stormwater": "flooding", "Contracts, bills and lawyers' fees": "contracts and bills" };
 function renderResidents() {
   const R = D.residents, host = $("#res-body");
   $("#h-res").textContent = R.title; $("#res-lede").textContent = R.lede;
-  const T = R.topics.filter((t) => t.meetings > 0), max = Math.max(...T.map((t) => t.meetings)), n = Object.values(R.posted).reduce((a, b) => a + b, 0);
+  const T = R.topics.filter((t) => t.speakers > 0), max = Math.max(...T.map((t) => t.speakers));
   const top = T.slice(0, 4).map((t) => TOPIC_SHORT[t.topic] || t.topic.toLowerCase()), gap = T.filter((t) => NOT_IN_ADDRESS.has(t.topic)).map((t) => TOPIC_SHORT[t.topic]);
   host.append(h("figure", { class: "t-fig res-fig" },
     h("h4", null, "Residents most often raise " + top.slice(0, 3).join(", ") + " and " + top[3] + "; " + gap.join(" and ") + " are missing from the Mayor's 2026 address"),
     h("p", { class: "fig-sub" }, R.chart_sub),
     figKey([["k-gap", "Raised by residents, not mentioned in the June 2026 State of the Township address"], ["k-ctx", "Other topics"]]),
-    h("div", { class: "bars ladder res-bars", role: "img", "aria-label": T.map((t) => t.topic + ": " + t.meetings + " meetings").join("; ") },
+    h("div", { class: "bars ladder res-bars", role: "img", "aria-label": T.map((t) => t.topic + ": " + t.speakers + " speakers").join("; ") },
       T.map((t) => h("div", { class: "bar-row", tabindex: "0" }, h("span", null, t.topic),
-        h("div", { class: "track" }, h("div", { class: "fill " + (NOT_IN_ADDRESS.has(t.topic) ? "k-gap" : "k-ctx"), style: "width:" + (100 * t.meetings / max) + "%" })),
-        h("span", { class: "val" }, t.meetings + " of " + n)))),
+        h("div", { class: "track" }, h("div", { class: "fill " + (NOT_IN_ADDRESS.has(t.topic) ? "k-gap" : "k-ctx"), style: "width:" + (100 * t.speakers / max) + "%" })),
+        h("span", { class: "val" }, t.speakers + (t.speakers === 1 ? " speaker" : " speakers"))))),
     h("figcaption", { class: "small" }, R.chart_note, " ", evs(R.chart_refs), " ", evs(["RC09"])),
     h("details", { class: "tv" }, h("summary", null, "Show as a table"),
-      h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Topic"), h("th", { class: "n" }, "Meetings"), h("th", { class: "n" }, "Times raised"))),
-        h("tbody", null, T.map((t) => h("tr", null, h("td", null, t.topic), h("td", { class: "n" }, String(t.meetings)), h("td", { class: "n" }, String(t.turns))))))))),
+      h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Topic"), h("th", { class: "n" }, "Speakers"), h("th", { class: "n" }, "Meetings"), h("th", { class: "n" }, "Meetings by the most active speaker"), h("th", { class: "n" }, "Times raised"))),
+        h("tbody", null, T.map((t) => h("tr", null, h("td", null, t.topic), h("td", { class: "n" }, String(t.speakers)), h("td", { class: "n" }, String(t.meetings)), h("td", { class: "n" }, String(t.busiest)), h("td", { class: "n" }, String(t.turns))))))))),
+    h("details", { class: "res-before" }, h("summary", null, "What residents ask within the five broadest topics"),
+      h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Topic"), h("th", null, "Sub-theme"), h("th", { class: "n" }, "Speakers"), h("th", { class: "n" }, "Meetings"))),
+        h("tbody", null, R.subtopics.map((s) => h("tr", null, h("td", null, TOPIC_SHORT[s.topic] || s.topic), h("td", null, s.subtopic), h("td", { class: "n" }, String(s.speakers)), h("td", { class: "n" }, String(s.meetings)))))))),
+    h("h3", null, R.concerns_title),
+    h("ul", { class: "res-concerns" }, R.concerns.map((c) => h("li", null, h("b", null, c.ask), h("p", null, gradeChip(c.grade), " ", c.text, " ", evs(c.refs))))),
     h("h3", null, R.case_title),
     h("details", { class: "res-before" }, h("summary", null, R.case_before_title + " (" + R.case_before.length + " records)"),
       h("ol", { class: "res-case" }, R.case_before.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))))),

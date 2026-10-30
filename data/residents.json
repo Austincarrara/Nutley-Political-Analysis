@@ -3,8 +3,8 @@
   "title": "What residents raise, and what the record shows",
   "lede": "What people say at the microphone during Board meetings, counted from the posted minutes, and one resident issue followed through the Township's own records.",
   "chart_title": "Topics residents raised at Board meetings, 2021 to 2026",
-  "chart_sub": "Each bar counts the posted meetings at which at least one member of the public raised the topic. A meeting can count for several topics.",
-  "chart_note": "Our keyword reading of the speakers' words in the verbatim minutes (grade C). It counts what was raised, not what people think, and covers only the 106 meetings with posted minutes; 35 of 141 meetings since 2021 have none. Names and addresses are not stored.",
+  "chart_sub": "Each bar counts the different members of the public who raised the topic at the microphone. The table adds the number of meetings, and how many of them the most active single speaker accounts for.",
+  "chart_note": "Our keyword reading of the speakers' words in the verbatim minutes (grade C). Speakers are told apart by the surname in the transcript, so the counts are approximate. It counts what was raised, not what people think, and covers only the 106 meetings with posted minutes; 35 of 141 meetings since 2021 have none. Names and addresses are not stored.",
   "chart_refs": [
     "RC01"
   ],
@@ -310,6 +310,72 @@
         "F043",
         "F044",
         "F045"
+      ]
+    }
+  ],
+  "concerns_title": "What residents ask, and what the record answers",
+  "concerns": [
+    {
+      "ask": "Development (39 speakers): apartments, the Roche campus, a data center",
+      "grade": "A",
+      "text": "The ON3 settlement reached the commissioners a day before their 5-0 vote; a data-center zone, a vacated street, a redeveloper designation and a tax exemption followed, every vote 5-0, on terms not posted.",
+      "refs": [
+        "RC22",
+        "RC21",
+        "OC20"
+      ]
+    },
+    {
+      "ask": "Traffic and parking (34 speakers)",
+      "grade": "C",
+      "text": "The Board changed its traffic rules 43 times since 2021, but the only traffic engineers it hired worked on the Roche/ON3 redevelopment; no town-wide traffic or parking study appears.",
+      "refs": [
+        "RC29"
+      ]
+    },
+    {
+      "ask": "Schools (31 speakers)",
+      "grade": "A",
+      "text": "Asked in 2025 whether the 777 school building renovation was bid, a commissioner said bidding was not required because the deal was a capital purchase. The Township paid $9.03 million before it held title.",
+      "refs": [
+        "RC28",
+        "F014"
+      ]
+    },
+    {
+      "ask": "Police, fire and safety (30 speakers)",
+      "grade": "A",
+      "text": "The police post their yearly internal-affairs summaries and discipline forms. Nothing found here bears on the case.",
+      "refs": [
+        "AR07"
+      ]
+    },
+    {
+      "ask": "Parks, fields and trees (28 speakers)",
+      "grade": "C",
+      "text": "The four largest Parks and Public Property awards since 2021 were each bid, bought through a public cooperative or awarded fair and open. No finding against them.",
+      "refs": [
+        "RC30"
+      ]
+    },
+    {
+      "ask": "Flooding (20 speakers)",
+      "grade": "C",
+      "text": "An $85,000 no-bid flood study was promised “within a month” in 2022; a matching purchase order was paid in full by 2025; no final report is posted.",
+      "refs": [
+        "RC16",
+        "RC27",
+        "RC18"
+      ]
+    },
+    {
+      "ask": "Contracts, bills and records (a few regular speakers, at 33 and 25 meetings)",
+      "grade": "C",
+      "text": "These are the questions the record backs most: 37 change orders worth $1.13 million, and minutes for 9 of 25 meetings in 2024, when two neighboring towns posted all of theirs.",
+      "refs": [
+        "RC31",
+        "TX10",
+        "AR35"
       ]
     }
   ]

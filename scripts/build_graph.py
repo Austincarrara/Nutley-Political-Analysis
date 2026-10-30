@@ -882,7 +882,12 @@ def network_bundle():
 def residents_bundle(ev, used):
     """What residents raise at Board meetings (counts from research/public-comment-topics.csv) and one issue followed through the record."""
     spec = json.load(open(path("data", "residents.json"), encoding="utf-8"))
-    topics = [dict(topic=r["topic"], meetings=int(r["meetings"]), turns=int(r["resident_turns"])) for r in rows("public-comment-topics.csv")]
+    topics = [dict(topic=r["topic"], meetings=int(r["meetings"]), speakers=int(r["speakers"]), busiest=int(r["most_active_speaker_meetings"]),
+                   turns=int(r["resident_turns"])) for r in rows("public-comment-topics.csv")]
+    check([t["speakers"] for t in topics] == sorted((t["speakers"] for t in topics), reverse=True), "residents: topics should be ranked by speakers")
+    subtopics = [dict(topic=r["topic"], subtopic=r["subtopic"], meetings=int(r["meetings"]), speakers=int(r["speakers"]), busiest=int(r["most_active_speaker_meetings"]))
+                 for r in rows("public-comment-subtopics.csv")]
+    check({s["topic"] for s in subtopics} <= {t["topic"] for t in topics}, "residents: a sub-theme names an unknown topic")
     check(all(t["meetings"] >= 0 for t in topics) and topics, "residents: public-comment-topics.csv is empty")
     years = list(csv.reader(open(path("research", "public-comment-by-year.csv"), encoding="utf-8")))
     posted = dict(zip(years[0][1:], map(int, years[-1][1:])))
@@ -923,7 +928,9 @@ def residents_bundle(ev, used):
     adv = dict(title=spec["adv_title"], head=spec["adv_head"].format(focus="${:,.0f}".format(sum(focus[0]["cents"]) / 100)), sub=spec["adv_sub"],
                note=spec["adv_note"], years=years, firms=firms, refs=resolve_refs(ev, used, spec["adv_refs"], "residents advisers"),
                more=checked_facts(ev, used, spec["adv_more"], "residents advisers"))
-    return dict(flood=flood, adv=adv, case_before_title=spec["case_before_title"], case_before=checked_facts(ev, used, spec["case_before"], "residents case before"), title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
+    concerns = [dict(ask=c["ask"], **f) for c, f in zip(spec["concerns"], checked_facts(ev, used, spec["concerns"], "residents concerns"))]
+    check(not BANNED.search(spec["concerns_title"] + " ".join(c["ask"] for c in spec["concerns"])), "residents concerns use a banned word")
+    return dict(concerns_title=spec["concerns_title"], concerns=concerns, subtopics=subtopics, flood=flood, adv=adv, case_before_title=spec["case_before_title"], case_before=checked_facts(ev, used, spec["case_before"], "residents case before"), title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
                 chart_refs=resolve_refs(ev, used, spec["chart_refs"], "residents chart"), topics=topics, posted=posted,
                 case_title=spec["case_title"], case=checked_facts(ev, used, spec["case"], "residents case"),
                 case_not_shown=spec["case_not_shown"], case_not_shown_refs=resolve_refs(ev, used, spec["case_not_shown_refs"], "residents case"),

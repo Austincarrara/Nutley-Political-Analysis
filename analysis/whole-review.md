@@ -29,14 +29,15 @@ What fell away with the file: the claim that commissioners place each other's re
 
 **From the record.** `scripts/public_comment.py` reads the speakers' words in the posted verbatim minutes. It covers 106 Board meetings since 2021; members of the public spoke at 86. Each turn is tagged by topic. Names and addresses are not stored. The topics, by the number of meetings at which residents raised them (`research/public-comment-topics.csv`, grade C):
 
-| Topic | Meetings | Topic | Meetings |
-|---|---|---|---|
-| Parks, fields and trees | 36 | Schools and the Board of Education | 23 |
-| Police, fire and safety | 35 | Contracts, bids and lawyers' fees | 21 |
-| Development and redevelopment | 30 | Flooding and stormwater | 21 |
-| Traffic, parking and speeding | 30 | Garbage and recycling | 12 |
-| Records, minutes and transparency | 25 | Water and sewer | 10 |
-| Taxes and the budget | 23 | Spills and contamination | 8 |
+**Corrected October 30** (`resident-concerns.md` section 1): the first count read "park" as a verb and "Public Safety" bill-list items as safety talk, and ranked by meetings only. Ranked now by how many different people raised each topic:
+
+| Topic | Speakers | Meetings | Topic | Speakers | Meetings |
+|---|---|---|---|---|---|
+| Development and redevelopment | 39 | 30 | Taxes and the budget | 23 | 23 |
+| Traffic, parking and speeding | 34 | 30 | Flooding and stormwater | 20 | 21 |
+| Schools and the Board of Education | 31 | 23 | Garbage and recycling | 17 | 12 |
+| Police, fire and safety | 30 | 30 | Contracts, bills and lawyers' fees | 14 | 33 |
+| Parks, fields and trees | 28 | 26 | Records, minutes and transparency | 12 | 25 |
 
 Two observations, both from the counts:
 - **777 Bloomfield Avenue came up from the public at only one posted meeting.** The meetings that introduced the purchase, and two that paid for it, have no posted minutes, so residents' words at those meetings cannot be counted.

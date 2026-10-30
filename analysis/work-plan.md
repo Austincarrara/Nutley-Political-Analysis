@@ -10,6 +10,8 @@ Prepared October 30, 2026, at the publisher's request to keep reviewing, plan ah
 | Kingsland Street votes | Settlement adopted a day after the Board received it; every ON3 vote 5-0; no public speaker on the tax exemption. | RC21 to RC24 |
 | **ON3 case file** | 27 sourced rows: 2021 condemnation resolution; a county board upholding Prism's challenge to $127,608.31 in escrow charges; $177,996.71 paid to close the escrow; $553,055 to four ON3-only advisers, $359,000 of it to a government-relations retainer funded by all five departments. | `case-on3.md`; `research/case-on3-timeline.csv`; page chart |
 | Checks | The build now fails if two tables share an evidence ID, if the outline's count drifts, or if a timeline is out of order. The quotation count was corrected (648 plus the sweep table). | `scripts/build_graph.py`; `whole-review.md` 4 |
+| Residents' concerns | Classifier corrected (park verb, "Public Safety", speakers vs meetings); sub-themes; each concern set against the record. The broadest concerns (development, traffic, flooding, taxes) meet in the ON3 and 777 decisions; parks and policing show no pattern. | `resident-concerns.md`; RC28 to RC31 |
+| Explaining the case | The case in one paragraph, the five proofs, how to say it, formats, the investigation steps and agencies; a one-page summary for residents. | `explaining-the-case.md`; `one-page-summary.md` |
 
 ## 2. Next: research the record can settle
 
