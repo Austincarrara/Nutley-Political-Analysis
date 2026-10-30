@@ -1,0 +1,14 @@
+{
+  "_about": "The page's opening: the stance in one line and the five proofs as one-minute tiles (final-version-plan.md, G1). Each tile states its grade and cites research rows; scripts/build_graph.py checks every reference, the grade against the weakest source, and the word rules. 'href' is where the proof is shown on the page.",
+  "title": "The case in one minute",
+  "lede": "Five things anyone can check with one document each. Every number links to the Township's own record.",
+  "stance": "Our view: the Board runs Nutley as an insiders' network. The public record cannot show a crime; investigators can, and we ask them to look.",
+  "not_saying": "What we are not saying: no public record shows money paid for a vote, and we do not say anyone broke a law. Their side is given with each proof.",
+  "tiles": [
+    {"k": "777 Bloomfield Avenue", "n": "$1.8M → $9.8M", "grade": "A", "text": "Bought in December 2023 for $1.8 million. Sold to the Township a year later for $9.8 million. $9.03 million was paid before the Township held title.", "refs": ["TL16", "TL17", "F001", "F014"], "href": "t-buy"},
+    {"k": "\"I recused myself\"", "n": "3 Aye votes", "grade": "A", "text": "A commissioner said: \"recused myself from every vote\" on the building. The minutes show that commissioner seconding and voting Aye on three bill lists that paid the sellers $3.18 million.", "refs": ["V019", "V007", "V009", "V014"], "href": "t-recuse"},
+    {"k": "The missing minutes", "n": "9 of 25", "grade": "C", "text": "Board meetings in 2024 with minutes posted. Belleville posted 17 of 17; Lyndhurst 14 of 14.", "refs": ["AR01", "AR35"], "href": "records"},
+    {"k": "The flood study", "n": "$85,000", "grade": "C", "text": "A no-bid study promised \"within a month\" in 2022. Paid in full by 2025, on our match of the bill lists. No final report is posted.", "refs": ["RC14", "RC16", "RC27", "RC18"], "href": "flood"},
+    {"k": "Kingsland Street and ON3", "n": "6 weeks", "grade": "A", "text": "A settlement, two zones, a street, a redeveloper and a $177,996.71 payment to the developer, in six weeks of 2025. Every vote unanimous.", "refs": ["RC22", "RC21", "OC18", "OC31", "OC33"], "href": "kingsland"}
+  ]
+}

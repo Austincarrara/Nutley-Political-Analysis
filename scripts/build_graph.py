@@ -937,6 +937,18 @@ def residents_bundle(ev, used):
                 case_ask=spec["case_ask"], other_title=spec["other_title"], other=checked_facts(ev, used, spec["other"], "residents other"))
 
 
+def proofs_bundle(ev, used):
+    """The page's opening: the stance and five one-minute tiles, each graded no stronger than its weakest source."""
+    spec = json.load(open(path("data", "proofs.json"), encoding="utf-8"))
+    check(len(spec["tiles"]) == 5, "proofs: the opening has five tiles, one per proof")
+    tiles = [dict(k=t["k"], n=t["n"], href=t["href"], **f) for t, f in zip(spec["tiles"], checked_facts(ev, used, spec["tiles"], "proofs tile"))]
+    for t in spec["tiles"]:
+        check(not BANNED.search(t["k"] + " " + t["n"]), f"proofs tile {t['k']} uses a banned word")
+    check(not BANNED.search(spec["title"] + spec["lede"] + spec["not_saying"]), "proofs text uses a banned word")
+    check(not VIEW_BANNED.search(spec["stance"].replace("The public record cannot show a crime", "")), "proofs stance alleges a crime")
+    return dict(title=spec["title"], lede=spec["lede"], stance=spec["stance"], not_saying=spec["not_saying"], tiles=tiles)
+
+
 def outline_bundle(ev, used, our_view):
     """'Review the case area by area': each area names its claim, its strength and where it is on the page.
     Strength comes from the tactic card when the area has one, so the outline cannot drift from the cards."""
@@ -1017,6 +1029,7 @@ def main():
     our_view = our_view_bundle(ev, used)
     outline = outline_bundle(ev, used, our_view)
     residents = residents_bundle(ev, used)
+    proofs = proofs_bundle(ev, used)
     nums = dict(assessed=usd(household["assessed"]), bill_total=usd(household["total"]), bill_muni=usd(household["muni_total"]),
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
@@ -1025,7 +1038,7 @@ def main():
     network["guide"] = web_cases_bundle(ev, used, network)
     evidence.update({i: ev[i] for i in used})
     bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-26"), summary=tiles, plain=plain, household=household,
-                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records, our_view=our_view, outline=outline, residents=residents,
+                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records, our_view=our_view, outline=outline, residents=residents, proofs=proofs,
                   evidence=evidence, network=network)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

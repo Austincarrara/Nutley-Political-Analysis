@@ -382,6 +382,19 @@ function renderCases() {
 
 /* ---------- plain-language layer: start here, tax bill, family, what you can do, words ---------- */
 const evs = (refs) => (refs || []).map((r) => [evBtn(r), " "]);
+/* the opening: the stance in one line and the five proofs as tiles, each linking to where its proof is shown */
+function renderCase() {
+  const P = D.proofs, host = $("#case-body");
+  $("#h-case").textContent = P.title; $("#case-lede").textContent = P.lede;
+  host.append(h("p", { class: "stance" }, P.stance),
+    h("div", { class: "proof-tiles" }, P.tiles.map((t, i) => h("article", { class: "proof-tile" },
+      h("span", { class: "pt-k" }, (i + 1) + " · " + t.k),
+      h("span", { class: "pt-n" }, t.n),
+      h("p", { class: "pt-t" }, gradeChip(t.grade), " ", t.text),
+      h("span", { class: "pt-refs" }, evs(t.refs)),
+      h("a", { class: "pt-go", href: "#" + t.href, on: { click: () => setTimeout(openFromHash, 0) } }, "See the record →")))),
+    h("p", { class: "small", style: "margin-top:10px;max-width:78ch" }, P.not_saying));
+}
 function renderStart() {
   const P = D.plain.start;
   $("#h-start").textContent = P.title;
@@ -543,7 +556,7 @@ function renderResidents() {
         h("tbody", null, R.subtopics.map((s) => h("tr", null, h("td", null, TOPIC_SHORT[s.topic] || s.topic), h("td", null, s.subtopic), h("td", { class: "n" }, String(s.speakers)), h("td", { class: "n" }, String(s.meetings)))))))),
     h("h3", null, R.concerns_title),
     h("ul", { class: "res-concerns" }, R.concerns.map((c) => h("li", null, h("b", null, c.ask), h("p", null, gradeChip(c.grade), " ", c.text, " ", evs(c.refs))))),
-    h("h3", null, R.case_title),
+    h("h3", { id: "kingsland" }, R.case_title),
     h("details", { class: "res-before" }, h("summary", null, R.case_before_title + " (" + R.case_before.length + " records)"),
       h("ol", { class: "res-case" }, R.case_before.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))))),
     h("ol", { class: "res-case" }, R.case.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
@@ -589,7 +602,7 @@ function floodStrip(F) {
   for (let y = +F.domain[0].slice(0, 4); y <= +F.domain[1].slice(0, 4); y++) years.push(y);
   const KIND = { twp: "Township decision", said: "What the Board said when residents asked", gap: "Today: no final report posted" };
   const fmt = (d) => new Date(t(d)).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
-  return h("figure", { class: "t-fig flood-fig" },
+  return h("figure", { class: "t-fig flood-fig", id: "flood" },
     h("h4", null, F.head),
     h("p", { class: "fig-sub" }, F.sub),
     figKey([["k-twp", KIND.twp], ["k-said", KIND.said], ["k-gap", KIND.gap], ["k-band", F.band_label]]),
@@ -1028,7 +1041,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph") renderExplorer(); }
 
 try {
-  renderStart(); renderTiles(); renderBill(); renderSchematic(); renderDepartments(); renderRecords(); renderResidents(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderOurView(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
+  renderCase(); renderStart(); renderTiles(); renderBill(); renderSchematic(); renderDepartments(); renderRecords(); renderResidents(); renderMoney(); renderGuide(); renderCases(); renderFamily(); renderOneNutley(); renderCards(); renderNothing(); renderOurView(); renderAct(); renderExplorer(); renderWords(); setupTheme(); setupNav();
   renderCharts();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
   addEventListener("hashchange", openFromHash);
