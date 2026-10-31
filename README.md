@@ -6,25 +6,64 @@ The Board: Mayor John V. Kelly III (Public Affairs and Health), Deputy Mayor Tho
 
 Every point below rests on an official record (grade A) or on our own count or check of official records (grade C), cited by ID to a row in `research/` that holds the source link and an exact quotation. Anything that rests only on a party's statement or a press report (grade B) is not used as a point; where it appears it is labeled "not an official record". The conclusions are ours and are labeled as opinion.
 
-## What the record shows
+## The argument, in five chapters
 
-**1. 777 Bloomfield Avenue.** In 2021, on Mayor Tucci's resolution, the Township put the property under a redevelopment study [TL01]. On December 11, 2023 the school board voted to seek State preschool expansion aid [TL37]. A week later the property and the corner lot sold for $1.8 million, by the State's own sale records [TL16, TL17]. The buyers were the two companies that later sold it to the Township [TL23, TL24]. Commissioner Tucci told a public meeting: "I have a brother who is part of an investment group who actually purchased that property" [TL11]. The group's disclosure lists four owners at a quarter each, one of them Gerard Tucci [TL10]. A year later the Board agreed to buy both for $9.8 million, about $7 million of it for renovation work that was never bid [F001, S002, S003]. The Township paid $9.03 million, 92% of the price, before it held title [F014]. The price is above every value the Township itself put on the property [TL31].
+The page (`site/`) and this summary follow the same order: our view first, then one chapter per claim, each with the records that prove it.
 
-**2. Recusal in words, votes in the record.** Commissioner Tucci told the same meeting of having "recused myself from every vote that had anything to do with any of that building." The posted minutes show the Commissioner seconding and voting Aye on three bill lists that carried $3.18 million to that group [V019, V007, V009, V014].
+### 1. The 777 deal: a commissioner's brother's group sells to the Township
 
-**3. Small awards that grow.** The Clerk posted 37 change orders from 2021 to 2026, worth $1.13 million; one law firm, Inglesino Taylor, got almost half the money, and was paid $1.75 million in all [TX10, TX21]. Its 2025 contract for advice on the open-records and open-meetings laws went from $75,000 to $182,800 [TX15, TX19]. O'Toole Scrivo's 2025 contract went from $50,000 to $148,516 [TX12].
+In 2021, on Mayor Tucci's resolution, the Township put 777 Bloomfield Avenue under a redevelopment study [TL01]. On December 18, 2023 two new companies bought it and the corner lot for $1.8 million, by the State's own sale records [TL16, TL17, TL23]. Commissioner Tucci told a public meeting: "I have a brother who is part of an investment group who actually purchased that property" [TL11]. One of the group's four quarter-owners is Gerard Tucci [TL10]. A year later the Board agreed to buy both for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding [F001, S002, S003], and paid $9.03 million before it held title [F014]. The Commissioner spoke of having "recused myself from every vote" on the building; the minutes show the Commissioner seconding and voting Aye on three bill lists that paid the group $3.18 million [V019, V007, V009, V014].
 
-**4. Gifts near contracts.** Nine no-bid awards over $17,500 went to four firms with a same-name gift in the year before or during the contract. The Township Attorney's own firm is the Township's outside counsel in a lawsuit against it. In January 2024 the Board repealed its own stricter local rule on gifts and contracts [findings P1 to P4, L2; S037, S049].
+### 2. Kingsland Street and ON3: settled with the owner, then made law in weeks
 
-**5. A relative on the other side.** By Commissioner Tucci's own statement, a brother is in the group that sold 777 to the Township [TL11]. The Township's own nepotism policy counts siblings as relatives [RF40, RF41]. Other reported family ties, including a commissioner's son in Township posts, rest on the son's own published biography and on press reports, not on an official record. They are shown, labeled, in the family section and are not counted as findings [FT01b].
+The Board adopted the settlement with the ON3 owner on June 3, 2025, the evening after receiving it; the Mayor moved it with the words "I assume no one has any questions" [RC22]. The plan the settlement required (Ordinance 3589, adopted 5-0 on July 1) lets a data center be built by right on 11.5 acres next to homes, and bars changes for 30 years without the owner's consent [DA01, DA14, DA15, DA19, KP01, KP02]. Neither the settlement nor the "Proposed PILOT Terms" behind the ON3 tax break is posted [RC06]. The warehouse residents fought was withdrawn, with prejudice, only after the owner's other approval was secured [KP25, KP26]. Since 2022 the Township has also paid a Nutley firm $359,000, without bidding, for "government relations" on the Roche site, in equal shares from all five departments [S038]. Details: `analysis/data-center-review.md`, `analysis/kingsland-property.md`.
 
-**6. A thin public record.** Minutes are missing for 35 of the 141 Board meetings from January 2021 to August 2026, and for 16 of the 25 in 2024, the year the 777 deal took shape. The Board voted 74 times to meet in private [AR01, AR02, AR15].
+### 3. No-bid contracts and campaign gifts, in one circle
 
-**7. All five commissioners are on these records.** Each one introduced, seconded or voted for the actions behind these findings. On September 16, 2025 all five voted Aye on the first change order to the open-records counsel contract [TX18, TX22 to TX26].
+Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State's own filings show gifts from the firm or its partners to a commissioner's committee in or near those windows [findings P1 to P4]. In January 2024, on Commissioner Evans's ordinance, the Board repealed Nutley's stricter local gift rule after the State loosened its own [L2; S048, S050]. Small legal contracts then grew by change orders: Inglesino Taylor's 2025 open-records contract went from $75,000 to $182,800, and O'Toole Scrivo's 2025 contract from $50,000 to $148,516 [TX15, TX19, TX12].
+
+### 4. Relatives on both sides, and rules that cannot see them
+
+By Commissioner Tucci's own statement, a brother is in the group that sold 777 to the Township [TL11]. In March 2026 one of that group's four owners bought a surplus Township vehicle on a $200 bid, an item in the same commissioner's department [FT02d]. The State's disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all; Nutley's nepotism policy reaches siblings, but only in hiring and promotion [RF32, RF40, RF41]. Other reported ties rest on biographies and press reports, not official records; they are shown, labeled, and not counted as findings [FT01b].
+
+### 5. A record kept thin
+
+Minutes are posted for 7 of the 21 Board meetings held in 2026, and for none of the seven since July 7 [AR37]. In 2024, the year the 777 deal took shape, 9 of 25 were posted, while Belleville posted 17 of 17 and Lyndhurst 14 of 14 [AR01, AR35]. The $85,000 flood study promised "within a month" in 2022 has never been posted [RC14, RC16, RC18]. The Board voted 74 times to meet in private [AR15].
+
+### All five commissioners are on these records
+
+Each one introduced, seconded or voted for the actions behind these chapters. On July 1, 2025 all five voted for the Kingsland Street plan, and on September 16, 2025 all five voted Aye on the first change order to the open-records counsel contract [RC21, TX18, TX22 to TX26].
+
+## What should happen
+
+- Publish the 777 agreement, appraisal, lease and deeds, the ON3 settlement and tax-break terms, the flood study, the vote tally sheets, and every missing set of minutes.
+- Refer the 777 deal and the no-bid professional contracts to the State Comptroller and to the Attorney General's Office of Public Integrity and Accountability.
+- Restore a local limit on gifts from contractors; adopt a plain rule that no official votes on any payment to a relative's firm; post minutes within 45 days.
 
 ## What we are not saying
 
 No public record shows money paid for a vote or a contract, and we do not claim it. We do not say a law was broken; that is for a lawyer, the Local Finance Board or a court. Each person named has a side, and their answers will be published with this case. Their side, as the records give it so far, is in `analysis/our-view.md`.
+
+<details>
+<summary><b>Words used here</b></summary>
+
+- **Board of Commissioners.** The five elected officials who run Nutley together; each also directs one department (the commission form of government).
+- **Ordinance / resolution.** An ordinance is a local law; a resolution is a formal decision, such as awarding a contract.
+- **Bill list.** The list of payments the Board approves at each meeting.
+- **No-bid award.** A contract given without public bidding, which State law allows for professional services.
+- **Pay-to-play rule.** The State rule that bars a no-bid contract over $17,500 to a firm that gave a reportable campaign gift in the year before.
+- **Change order.** A later approval that raises a contract's amount after it was awarded.
+- **Recuse / abstain.** To step aside from a decision because of a personal interest / to decline to vote.
+- **Redevelopment plan.** A plan the Board adopts for an area "in need of redevelopment"; it replaces the normal zoning there.
+- **Permitted by right.** Allowed outright by the zoning; the Planning Board reviews only how it is built.
+- **PILOT.** A payment in lieu of taxes: a long-term tax break under which a developer pays an agreed charge instead of property tax.
+- **Settlement agreement.** A signed deal that ends a lawsuit.
+- **Withdrawn with prejudice.** Withdrawn so that the same application cannot be filed again.
+- **Minutes.** The official written record of a meeting: who moved, who seconded, how each member voted.
+- **OPRA.** New Jersey's Open Public Records Act, the law residents use to request records.
+- **Grades.** A: an official record. C: our own count or check of official records. B: a party's statement or the press, never a headline. D: a lead only.
+
+</details>
 
 ## Where to look
 
@@ -33,6 +72,7 @@ No public record shows money paid for a vote or a contract, and we do not claim 
 | [`analysis/one-page-summary.md`](analysis/one-page-summary.md) | **For residents:** the case on one page, five things anyone can check |
 | [`analysis/case-outline.md`](analysis/case-outline.md) | **Start here to review the case:** each area, its claim, its strength, where to look on the page and in `research/`, and what would settle it |
 | [`analysis/our-view.md`](analysis/our-view.md) | The full case, signed as opinion: seven tactics, each measured against a published standard, with our judgment on each |
+| [`analysis/data-center-review.md`](analysis/data-center-review.md), [`analysis/kingsland-property.md`](analysis/kingsland-property.md) | Chapter 2 in depth: every Board action on the Kingsland Street data center, what the plan changed, and the land itself |
 | [`analysis/work-plan.md`](analysis/work-plan.md) | What comes next, in order, and what only the publisher can do |
 | [`analysis/`](analysis/) | The evidence by topic: the 777 and ON3 case files, vendors and owners, campaign money, family ties, budgets, the school district, and the records requests that would settle what is still open |
 | [`research/`](research/) | The evidence tables: every row with its source link, an exact quotation where the source has one, and a grade (A official record, B a party's own statement or the press, C our reading or arithmetic) |

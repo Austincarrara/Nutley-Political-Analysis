@@ -53,28 +53,25 @@ def stats(texts):
 
 
 def blocks(d):
-    p, f = d["plain"], d["family"]
+    """The resident-facing wording the page shows: the opinion first, then the chapters and what supports them."""
+    p, f, ch = d["plain"], d["family"], d["chapters"]
+    shown = {b for c in ch["chapters"] for b in c["family"]}
+    cards = {x for c in ch["chapters"] for x in c["cards"]}
     out = {
-        "Start here (seven points)": [i["t"] for i in p["start"]["items"]],
-        "Cards: plain sentence": [c["plain"] for c in d["cards"]["cards"] if c.get("plain")],
-        "Cards: why it matters": [c["sowhat"] for c in d["cards"]["cards"] if c.get("sowhat")],
-        "Cards: exact wording (for comparison)": [c["headline"] for c in d["cards"]["cards"]],
-        "Glossary definitions": [t["d"] for t in p["glossary"]["terms"]],
-        "What you can do": [s["t"] for s in p["actions"]["steps"]] + p["actions"]["questions"],
-        "Timeline guide": p["timeline_guide"]["steps"],
-        "Family: framing": [f["lede"], f["definitions"]["so_what"], f["definitions"]["example"], f["others"]["text"]],
-        "Family: statements": [x["text"] for b in f["blocks"] for x in b["facts"]],
-        "Family: chart check": [f["chart"]["intro"], f["chart"]["fails_note"], f["chart"]["main"]["text"]] + [x["text"] for x in f["chart"]["holds"] + f["chart"]["fails"]],
-        "One Nutley": [d["one_nutley"]["lede"], d["one_nutley"]["short"]] + [x["text"] for b in d["one_nutley"]["blocks"] for x in b["facts"]],
-        "Departments: who decides and plain lines": [d["departments"]["lede"]] + [w["t"] for w in d["departments"]["who"]] + [c["plain"] for c in d["departments"]["cards"]],
-        "Departments: statements": [x["text"] for c in d["departments"]["cards"] for x in c["facts"]],
-        "Departments: not shown and ask": [c["not_shown"] for c in d["departments"]["cards"]] + [c["ask"] for c in d["departments"]["cards"]],
-        "What the Township posts": [d["records"]["lede"], d["records"]["grid_note"], d["records"]["callout"]["text"], d["records"]["ask"]] + [r["text"] for r in d["records"]["rows"]],
-        "Our view: intro, thesis and how to read": [d["our_view"]["intro"], d["our_view"]["thesis"], d["our_view"]["how_to_read"], d["our_view"]["how_note"]],
-        "Our view: tactic cards (plain line and parts)": [t["plain"] for t in d["our_view"]["tactics"]] + [p["text"] for t in d["our_view"]["tactics"] for p in t["parts"]],
+        "Headline and the argument, chapter by chapter": [ch["headline"], ch["sub"]] + [c["claim"] for c in ch["chapters"]],
+        "Chapter points": [c["point"]["text"] for c in ch["chapters"]],
+        "Our view: thesis and how to read": [d["our_view"]["thesis"], d["our_view"]["how_to_read"], d["our_view"]["how_note"]],
+        "Our view: tactic cards (plain line and parts)": [t["plain"] for t in d["our_view"]["tactics"]] + [p_["text"] for t in d["our_view"]["tactics"] for p_ in t["parts"]],
         "Our view: judgments and who acted": [t["judgment"] for t in d["our_view"]["tactics"]] + [d["our_view"]["who_lede"]] + [w["text"] for w in d["our_view"]["who"]] + [d["our_view"]["who_all"]["text"]],
         "Our view: their side, checks, limits, next steps": [t["their_side"] for t in d["our_view"]["tactics"]] + [t["check"] for t in d["our_view"]["tactics"]]
             + [x["text"] for x in d["our_view"]["tested"] + d["our_view"]["not_saying"] + d["our_view"]["should"]],
+        "Finding cards in the chapters: plain sentence": [c["plain"] for c in d["cards"]["cards"] if c["id"] in cards and c.get("plain")],
+        "Finding cards in the chapters: why it matters": [c["sowhat"] for c in d["cards"]["cards"] if c["id"] in cards and c.get("sowhat")],
+        "Family: framing and statements shown": [f["lede"], f["definitions"]["so_what"], f["definitions"]["example"]] + [x["text"] for b in f["blocks"] if b["id"] in shown for x in b["facts"]],
+        "Glossary definitions": [t["d"] for t in p["glossary"]["terms"]] + [t["d"] for t in ch["glossary_add"]],
+        "What you can do": [s_["t"] for s_ in p["actions"]["steps"]] + p["actions"]["questions"],
+        "Timeline guide": p["timeline_guide"]["steps"],
+        "What the Township posts": [d["records"]["lede"], d["records"]["grid_note"], d["records"]["callout"]["text"], d["records"]["ask"]] + [r["text"] for r in d["records"]["rows"]],
     }
     return out
 

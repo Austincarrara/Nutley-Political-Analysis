@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 695,594 bytes.
+Bundle `site/data/site-data.json`: 646,359 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 695,594 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 431 |
+| evidence rows cited | 434 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -34,25 +34,19 @@ Bundle `site/data/site-data.json`: 695,594 bytes.
 
 | Block | Words | Grade |
 |---|---:|---:|
-| Start here (seven points) | 270 | 6.7 |
-| Cards: plain sentence | 499 | 8.2 |
-| Cards: why it matters | 517 | 6.2 |
-| Cards: exact wording (for comparison) | 492 | 11.1 |
-| Glossary definitions | 507 | 6.1 |
-| What you can do | 311 | 7.4 |
-| Timeline guide | 114 | 2.8 |
-| Family: framing | 249 | 7.2 |
-| Family: statements | 539 | 8.7 |
-| Family: chart check | 592 | 7.4 |
-| One Nutley | 830 | 9.2 |
-| Departments: who decides and plain lines | 267 | 8.0 |
-| Departments: statements | 730 | 7.1 |
-| Departments: not shown and ask | 241 | 6.8 |
-| What the Township posts | 316 | 4.9 |
-| Our view: intro, thesis and how to read | 130 | 6.2 |
+| Headline and the argument, chapter by chapter | 160 | 8.2 |
+| Chapter points | 371 | 9.5 |
+| Our view: thesis and how to read | 92 | 6.2 |
 | Our view: tactic cards (plain line and parts) | 1212 | 8.4 |
 | Our view: judgments and who acted | 411 | 9.2 |
 | Our view: their side, checks, limits, next steps | 611 | 8.0 |
+| Finding cards in the chapters: plain sentence | 286 | 7.1 |
+| Finding cards in the chapters: why it matters | 308 | 6.4 |
+| Family: framing and statements shown | 606 | 8.9 |
+| Glossary definitions | 731 | 6.4 |
+| What you can do | 311 | 7.4 |
+| Timeline guide | 114 | 2.8 |
+| What the Township posts | 316 | 4.9 |
 
 ## Checks
 

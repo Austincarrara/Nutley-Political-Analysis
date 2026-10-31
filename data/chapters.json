@@ -1,0 +1,237 @@
+{
+  "_about": "How the page is organized: the opinion first, then one chapter per claim, each with its proof. Chapter points are opinion-framed but every fact in them cites records graded A or C. Checked by scripts/build_graph.py (chapters_bundle): every tactic card appears in exactly one chapter, every card and family block named here exists, and no text alleges a crime.",
+  "headline": "Nutley’s Board runs the town as an insiders’ network. The Township’s own records show how.",
+  "sub": "An opinion, built on official records you can open from this page. Five chapters, one claim each, then what should happen.",
+  "claims_title": "The argument, chapter by chapter",
+  "chapters": [
+    {
+      "id": "ch-deal",
+      "n": "1",
+      "short": "The 777 deal",
+      "title": "777 Bloomfield Avenue: a commissioner’s brother’s group sells to the Township",
+      "claim": "A group a commissioner says includes a brother bought a building for $1.8 million; a year later the Township agreed to pay that group $9.8 million, and the commissioner voted on the bills that paid it.",
+      "point": {
+        "grade": "A",
+        "text": "Two new companies bought 777 Bloomfield Avenue and the corner lot for $1.8 million in December 2023. A year later the Township agreed to buy them for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding, and paid $9.03 million before it held title. Commissioner Tucci says a brother is in the buying group, and seconded and voted Aye on three bill lists that paid it $3.18 million.",
+        "refs": [
+          "TL16",
+          "TL17",
+          "F001",
+          "S003",
+          "F014",
+          "FT02a",
+          "V007",
+          "V009",
+          "V014"
+        ]
+      },
+      "tactics": [
+        "t-buy",
+        "t-build",
+        "t-recuse"
+      ],
+      "flow": true,
+      "cards": [],
+      "family": [],
+      "payee": true
+    },
+    {
+      "id": "kingsland",
+      "n": "2",
+      "short": "Kingsland Street and ON3",
+      "title": "Kingsland Street and ON3: settled with the owner, then made law in weeks",
+      "claim": "The biggest land decision in years was negotiated with the owner and passed in six weeks, on documents the public still cannot read.",
+      "point": {
+        "grade": "A",
+        "text": "The Board adopted the settlement with the ON3 owner the evening after receiving it; the Mayor moved it with the words “I assume no one has any questions.” The plan the settlement required lets a data center be built by right on 11.5 acres next to homes, and bars changes for 30 years without the owner’s consent. The settlement and the tax-break terms are not posted. The warehouse residents fought was withdrawn only after the owner’s other approval was secured.",
+        "refs": [
+          "RC22",
+          "DA01",
+          "DA14",
+          "DA15",
+          "DA19",
+          "KP01",
+          "KP02",
+          "RC06",
+          "KP25",
+          "KP26"
+        ]
+      },
+      "tactics": [],
+      "flow": false,
+      "cards": [],
+      "family": []
+    },
+    {
+      "id": "ch-money",
+      "n": "3",
+      "short": "Contracts and gifts",
+      "title": "No-bid contracts and campaign gifts, in one circle",
+      "claim": "Four firms that gave to commissioners’ campaigns won no-bid work whose resolutions say they gave nothing that counts, and the Board repealed Nutley’s stricter gift rule.",
+      "point": {
+        "grade": "C",
+        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to a commissioner’s committee in or near those windows. In January 2024, on Commissioner Evans’s ordinance, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts then grew by change orders the Board approved later.",
+        "refs": [
+          "S043",
+          "S051",
+          "S052",
+          "S056",
+          "S057",
+          "S050",
+          "S048",
+          "TX11"
+        ]
+      },
+      "tactics": [
+        "t-grow",
+        "t-gifts"
+      ],
+      "flow": false,
+      "cards": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "L2",
+        "G5",
+        "R1"
+      ],
+      "family": []
+    },
+    {
+      "id": "family",
+      "n": "4",
+      "short": "Relatives",
+      "title": "Relatives on both sides, and rules that cannot see them",
+      "claim": "A commissioner’s relative sits on the other side of Township deals, and the State’s disclosure rules are not built to show it.",
+      "point": {
+        "grade": "A",
+        "text": "Commissioner Tucci says a brother is in the group that sold 777 to the Township. In March 2026 one of that group’s four owners bought a surplus Township vehicle on a $200 bid, an item in the same commissioner’s department. The State’s disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all. Nutley’s own nepotism policy reaches siblings, but only in hiring and promotion.",
+        "refs": [
+          "FT02a",
+          "TL10",
+          "FT02d",
+          "RF32",
+          "RF41"
+        ]
+      },
+      "tactics": [
+        "t-family"
+      ],
+      "flow": false,
+      "cards": [],
+      "family": [
+        "tucci",
+        "scarpelli"
+      ]
+    },
+    {
+      "id": "records",
+      "n": "5",
+      "short": "A thin record",
+      "title": "A record kept thin",
+      "claim": "Residents cannot check the Board, because the minutes, studies and agreements they would need are not posted.",
+      "point": {
+        "grade": "C",
+        "text": "Minutes are posted for 7 of the 21 Board meetings held in 2026, and for none of the seven meetings since July 7. Neighboring Belleville and Lyndhurst post nearly all of theirs. The flood study paid for in 2022 has never been posted. The ON3 settlement and its tax-break terms are not posted, and the PSE&G power study the Deputy Mayor described is not in the Board’s hands.",
+        "refs": [
+          "AR37",
+          "AR35",
+          "RC18",
+          "RC27",
+          "DA01",
+          "RC06",
+          "DA33"
+        ]
+      },
+      "tactics": [
+        "t-dark"
+      ],
+      "flow": false,
+      "cards": [
+        "G1",
+        "G2",
+        "G4",
+        "P6"
+      ],
+      "family": []
+    }
+  ],
+  "should_id": "act",
+  "fair": {
+    "title": "Fair play: their side, and what we are not saying",
+    "lede": "An opinion is only worth reading if it is fair. Each chapter gives the named officials’ side where they have stated it. None of them has yet been asked to respond to this page; each will be, with ten business days to answer, before it is released.",
+    "tested_title": "What we tested and did not find",
+    "not_found_title": "Searches that came back empty"
+  },
+  "glossary_add": [
+    {
+      "t": "Redevelopment area and redevelopment plan",
+      "d": "Land the Board declares “in need of redevelopment” under State law. The Board then adopts a plan that replaces the normal zoning there and picks a redeveloper. A designation “with condemnation” lets the Township take property by eminent domain.",
+      "refs": [
+        "KP15"
+      ]
+    },
+    {
+      "t": "Permitted by right",
+      "d": "A use the zoning allows outright. The Planning Board can review how it is built, but not whether it is allowed.",
+      "refs": [
+        "DA15"
+      ]
+    },
+    {
+      "t": "Conditional use",
+      "d": "A use allowed only if it meets conditions written into the zoning, such as a substation limited to part of a site.",
+      "refs": [
+        "DA17"
+      ]
+    },
+    {
+      "t": "Settlement agreement",
+      "d": "A signed deal that ends a lawsuit. Nutley’s 2025 settlement with the ON3 owner required the Kingsland Street plan; its text is not posted.",
+      "refs": [
+        "DA01"
+      ]
+    },
+    {
+      "t": "Withdrawn with prejudice",
+      "d": "Withdrawn so that the same application cannot be filed again.",
+      "refs": [
+        "KP26"
+      ]
+    },
+    {
+      "t": "Escrow",
+      "d": "Money a developer deposits with the Township to pay the Township’s lawyers, planners and engineers who review its application.",
+      "refs": [
+        "OC16"
+      ]
+    },
+    {
+      "t": "Change order",
+      "d": "A later approval that raises a contract’s amount or changes its work after it was awarded.",
+      "refs": [
+        "TX11"
+      ]
+    },
+    {
+      "t": "Equalized (tax-book) value",
+      "d": "A property’s assessment divided by the State’s ratio of assessed to true value for that year. It is how the tax books estimate market value.",
+      "refs": [
+        "TL30"
+      ]
+    },
+    {
+      "t": "Government relations retainer",
+      "d": "A monthly fee paid to an outside firm for advice and contacts on a project. Nutley’s, for the Roche site, is awarded each year without bidding.",
+      "refs": [
+        "S038"
+      ]
+    },
+    {
+      "t": "Minutes",
+      "d": "The official written record of a meeting: who moved and seconded each item, how each member voted, and what the public said.",
+      "refs": []
+    }
+  ]
+}

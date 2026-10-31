@@ -220,7 +220,7 @@ def money_bundle():
         focus = None
         if r["payee"] == "777NUTLEY":
             how = [["Property purchase by ordinance and resolutions", 0]]
-            focus = dict(note="The company that sold the Township 777 Bloomfield Avenue. Gerard Tucci owns a quarter of it, and Commissioner Tucci has said a brother of his is one of its investors.",
+            focus = dict(note="The company that sold the Township 777 Bloomfield Avenue. Gerard Tucci owns a quarter of it, and Commissioner Tucci has said a brother is one of its investors.",
                          refs=["TL10", "TL11", "F014"])
         elif mix:
             how = mix
@@ -1045,6 +1045,42 @@ def proofs_bundle(ev, used):
     return dict(title=spec["title"], lede=spec["lede"], stance=spec["stance"], not_saying=spec["not_saying"], tiles=tiles)
 
 
+def chapters_bundle(ev, used, our_view, cards, family):
+    """How the page is organized: the opinion first, then one chapter per claim. Every tactic card sits in exactly one chapter,
+    every card and family block named exists, each chapter's point rests on confirmed records (A) or our counts of them (C),
+    and no text alleges a crime."""
+    spec = json.load(open(path("data", "chapters.json"), encoding="utf-8"))
+    for k in ("headline", "sub", "claims_title"):
+        check(not VIEW_BANNED.search(spec[k]), f"chapters {k} alleges a crime")
+    tactic_ids = [t["id"] for t in our_view["tactics"]]
+    card_ids = {c["id"] for c in cards["cards"]}
+    block_ids = {b["id"] for b in family["blocks"]}
+    placed = []
+    out = []
+    for c in spec["chapters"]:
+        where = "chapter " + c["id"]
+        for k in ("short", "title", "claim"):
+            check(bool(c.get(k)) and not VIEW_BANNED.search(c[k]), f"{where} {k} is missing or alleges a crime")
+        point = checked_facts(ev, used, [c["point"]], where + " point", VIEW_BANNED)[0]
+        for t in c["tactics"]:
+            check(t in tactic_ids, f"{where}: unknown tactic card {t}")
+        placed += c["tactics"]
+        for x in c["cards"]:
+            check(x in card_ids, f"{where}: unknown finding card {x}")
+        for b in c["family"]:
+            check(b in block_ids, f"{where}: unknown family block {b}")
+        out.append(dict(id=c["id"], n=c["n"], short=c["short"], title=c["title"], claim=c["claim"], point=point, tactics=c["tactics"],
+                        flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"]))
+    check(sorted(placed) == sorted(tactic_ids), "chapters: every tactic card must sit in exactly one chapter")
+    fr = spec["fair"]
+    for k in ("title", "lede", "tested_title", "not_found_title"):
+        check(not VIEW_BANNED.search(fr[k]), f"chapters fair {k} alleges a crime")
+    gloss = [dict(t=g["t"], d=g["d"], refs=resolve_refs(ev, used, g["refs"], "glossary " + g["t"])) for g in spec["glossary_add"]]
+    for g in gloss:
+        check(not BANNED.search(g["t"] + " " + g["d"]), f"glossary {g['t']} uses a banned word")
+    return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss)
+
+
 def outline_bundle(ev, used, our_view):
     """'Review the case area by area': each area names its claim, its strength and where it is on the page.
     Strength comes from the tactic card when the area has one, so the outline cannot drift from the cards."""
@@ -1126,6 +1162,7 @@ def main():
     outline = outline_bundle(ev, used, our_view)
     residents = residents_bundle(ev, used)
     proofs = proofs_bundle(ev, used)
+    chapters = chapters_bundle(ev, used, our_view, cards, family)
     nums = dict(assessed=usd(household["assessed"]), bill_total=usd(household["total"]), bill_muni=usd(household["muni_total"]),
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
@@ -1134,16 +1171,19 @@ def main():
     headline = ([("proof tile " + t["k"], t) for t in proofs["tiles"]] + [("case timeline", c) for c in residents["case"]] +
                 [("outside check " + o["who"], o) for o in records["outside"]] + [("flow link", e) for e in our_view["flow"]["edges"]] +
                 [("who acted " + w["name"], w) for w in our_view["who"]] +
-                [("card " + t["id"], p) for t in our_view["tactics"] for p in t["parts"] if p.get("grade")])
+                [("card " + t["id"], p) for t in our_view["tactics"] for p in t["parts"] if p.get("grade")] +
+                [("chapter point " + c["id"], c["point"]) for c in chapters["chapters"]])
     for where, f in headline:
         check(f["grade"] in "AC", f"{where}: a headline point graded {f['grade']}; only confirmed records (A) or our counts of them (C) may be headlines")
         check(all(ev[r]["grade"][:1] in "AC" for r in f["refs"]), f"{where}: rests on a record graded B or D; move it out of the headlines or find the official record")
     network = network_bundle()
     network["guide"] = web_cases_bundle(ev, used, network)
     evidence.update({i: ev[i] for i in used})
-    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-26"), summary=tiles, plain=plain, household=household,
-                  money=money, committees=comm, cases=cases, cards=cards, family=family, one_nutley=one_nutley, departments=departments, records=records, our_view=our_view, outline=outline, residents=residents, proofs=proofs,
-                  evidence=evidence, network=network)
+    # the page leads with the opinion and keeps only what proves it: the tax-bill, department, One Nutley, campaign-totals and
+    # six-number panels are still built and checked above (their notes stay in analysis/), but they are not sent to the page
+    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-31"), plain=plain,
+                  money=dict(top_title=money["top_title"], top=money["suppliers"][0]), cases=cases, cards=cards, family=family, records=records, our_view=our_view,
+                  residents=residents, proofs=proofs, chapters=chapters, evidence=evidence, network=network)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     size = os.path.getsize(a.out)
