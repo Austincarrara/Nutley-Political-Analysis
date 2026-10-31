@@ -13,6 +13,7 @@ Prepared October 30, 2026, at the publisher's request to keep reviewing, plan ah
 | Residents' concerns | Classifier corrected (park verb, "Public Safety", speakers vs meetings); sub-themes; each concern set against the record. The broadest concerns (development, traffic, flooding, taxes) meet in the ON3 and 777 decisions; parks and policing show no pattern. | `resident-concerns.md`; RC28 to RC31 |
 | Explaining the case | The case in one paragraph, the five proofs, how to say it, formats, the investigation steps and agencies; a one-page summary for residents. | `explaining-the-case.md`; `one-page-summary.md` |
 | Outside newsletter reviewed | Government Through Line checked figure by figure against Township and school documents: all matched. Added the sixth Greco renewal ($87,000) and the Board's stated reason for split funding, the September and October minutes gap, the April 2026 warehouse ban, the 2026 stormwater ordinance and the school forensic audit. | `source-review-thruline.md`; OC29, OC30, RC32 to RC35, AR36, BE39 to BE43 |
+| Ties and methods | The eight methods that found the ties were run across every deal, gift, payee, staff post and professional firm. 777 stays unique. Franklin Avenue is a third deal with the same steps but no insider tie. Three local firms work on both sides. | `tie-methods-review.md`; TR01 to TR11; requests P11, P12 |
 
 **The final version is planned in `final-version-plan.md`:** five proofs first, nine lead graphics, the rest collapsed, and a clean-release checklist. The build waits on the decisions in its section 7.
 

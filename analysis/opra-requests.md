@@ -246,3 +246,11 @@ Added October 30, 2026. Background is in `analysis/whole-review.md` (sections 3 
 8. **The redevelopment agreement.** Ask for the redevelopment agreement with PB Nutclif Master, LLC authorized by Resolution 189-25, and the redeveloper designation papers under Resolution 188-25.
 9. **The government-relations retainer.** Ask for Thomas Greco Publishing's proposals, monthly invoices and any reports, releases or other work product under Resolutions 323-21, 127-22, 270-22, 230-23, 299-24 and 282-25.
 10. **Flood study payments.** Ask for the purchase order and invoices under purchase order 22-00266 to Pennoni Associates, and confirm whether it is the order for the Resolution 28-22 study.
+11. **Franklin Avenue.** For the Franklin Avenue redevelopment (Nutley Town Center Redevelopers Urban Renewal Entity, LLC), ask for:
+    - any appraisal of the Township land being sold;
+    - the redevelopment agreement (Res. 382-24) with its First Amendment (Res. 212-25);
+    - the Developer's Agreement (Res. 118-26) and the financial agreement under Ordinance 3571;
+    - the developer's May 21, 2025 application to waive residential development fees, and the amount of the fees waived under Res. 139-25.
+
+    Background: `analysis/tie-methods-review.md` (TR06 to TR08).
+12. **The Zoning Board lawsuits.** Ask for the complaints in the matters for which Gaccione & Pomaco was retained (Res. 168-23 and 10-25). Ask which case carries docket number ESX-L-002816-23, since the two resolutions give that one number to two different lawsuits (TR04).
