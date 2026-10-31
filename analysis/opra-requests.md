@@ -287,3 +287,17 @@ Background: `analysis/venezia-data-center.md` (DC01 to DC15).
 2. **Contacts about Kingsland Street.** Ask for any correspondence since January 2025 between the Township (the Board, the Township Attorney, redevelopment counsel or the code office) and Prism, PB Nutclif, any data-center developer or the Assemblyman's office about a data center on Kingsland Street. Ask also for any confidentiality agreement.
 3. **Consultants.** Ask for any contract, proposal or purchase order for engineering, noise, utility or other review of a possible data center.
 4. **Benefit and tax terms.** Ask for any draft community benefits agreement, PILOT term sheet or financial agreement for the Kingsland Street site, and the "Proposed PILOT Terms" behind Ordinance 3600 (also P4).
+
+## S. The Kingsland Street data-center zoning
+
+Background: `analysis/data-center-review.md` (DA01 to DA43).
+
+1. **The settlement.** Ask for the global settlement agreement with PB Nutclif Master, LLC (Res. 141-25, June 3, 2025; re-authorized by Res. 190-25, July 15, 2025) and the changes made between the two, including every term on the Kingsland Street parcels and the redevelopment plan.
+2. **The plan as introduced.** Ask for the "Roche Southside Kingsland Street Redevelopment Plan" as introduced on June 17, 2025, and a list of the "de minimis modifications" made before adoption on July 1. The copies posted for both meetings are the adopted version.
+3. **The comparison.** Ask for the comparison of the M-O zone with the plan that FAR Planning presented to the Planning Board on June 18, 2025 and to the Board on July 1, 2025, and for the M-O bulk schedule (Chapter 700, Attachment 4).
+4. **Power.** Ask for any PSE&G study or correspondence on power for a data center at Kingsland Street. Deputy Mayor Evans described one on December 2, 2025.
+5. **The experts.** Ask for the engagement letters and invoices of any data-center experts retained directly or through counsel (Mayor Kelly, July 7, 2026).
+6. **The redevelopment agreement.** Ask for any draft redevelopment agreement for the Kingsland Street parcels (Res. 188-25), and correspondence with the redeveloper about it.
+7. **Traffic.** Ask for the Stonefield Engineering report of May 23, 2025, on which the plan bases all traffic improvements, and the Township traffic consultant's review of it.
+8. **The objection and petition.** Ask for Nutley Lumber's written objection and exhibits of July 1, 2025, its protest-petition calculation, and any later opinion of redevelopment counsel on whether the protest-petition rule applied.
+9. **Stormwater.** Ask for the Township's 2024 municipal stormwater management plan, and any opinion on whether Chapter 622 and Ordinance 3626 apply to an application under the Kingsland plan.

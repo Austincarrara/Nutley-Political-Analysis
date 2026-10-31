@@ -155,6 +155,9 @@ def load_evidence():
     for r in rows("tie-replication.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="tie-replication.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["method"], note=r["note"], page="", what=r["fact"])
+    for r in rows("data-center-actions.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="data-center-actions.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
     for r in rows("data-center-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="data-center-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
@@ -992,11 +995,20 @@ def residents_bundle(ev, used):
     fl = sorted((r["meeting_date"], round(float(r["amount"]) * 100), r["bill_list_url"]) for r in rows("payments.csv") if r["po"] == spec["flood_po"])
     check(sum(c for _, c, _ in fl) == 8500000, "residents flood: purchase order 22-00266 should total $85,000.00 (RC27)")
     flood["paid"] = [dict(date=d_, cents=c, url=u) for d_, c, u in fl]
+    # the Kingsland Street plan against the zone it replaced: every row cites the plan, the hearing or the code
+    dc_rows = []
+    for r in spec["dc_law_rows"]:
+        f = checked_facts(ev, used, [dict(grade=r["grade"], text=r["what"] + ": " + r["before"] + "; " + r["after"], refs=r["refs"])], "residents data-center law " + r["what"])[0]
+        dc_rows.append(dict(what=r["what"], before=r["before"], after=r["after"], grade=f["grade"], refs=f["refs"]))
+    for t in (spec["dc_law_title"], spec["dc_law_lede"], spec["dc_open_title"]):
+        check(not BANNED.search(t), "residents data-center text uses a banned word")
     return dict(on3_tl=on3_tl, concerns_title=spec["concerns_title"], concerns=concerns, subtopics=subtopics, flood=flood, adv=adv, case_before_title=spec["case_before_title"], case_before=checked_facts(ev, used, spec["case_before"], "residents case before"), title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
                 chart_refs=resolve_refs(ev, used, spec["chart_refs"], "residents chart"), topics=topics, posted=posted,
                 case_title=spec["case_title"], case=checked_facts(ev, used, spec["case"], "residents case"),
                 case_not_shown=spec["case_not_shown"], case_not_shown_refs=resolve_refs(ev, used, spec["case_not_shown_refs"], "residents case"),
-                case_ask=spec["case_ask"], other_title=spec["other_title"], other=checked_facts(ev, used, spec["other"], "residents other"))
+                case_ask=spec["case_ask"], other_title=spec["other_title"], other=checked_facts(ev, used, spec["other"], "residents other"),
+                dc_law_title=spec["dc_law_title"], dc_law_lede=spec["dc_law_lede"], dc_law_rows=dc_rows,
+                dc_open_title=spec["dc_open_title"], dc_open=checked_facts(ev, used, spec["dc_open"], "residents data-center open questions"))
 
 
 def proofs_bundle(ev, used):

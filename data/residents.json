@@ -554,5 +554,193 @@
       "OC22"
     ]
   },
-  "flood_po": "22-00266"
+  "flood_po": "22-00266",
+
+  "dc_law_title": "What the Board changed in the law for the Kingsland Street site",
+  "dc_law_lede": "Ordinance 3589 (July 1, 2025, 5-0) adopted a redevelopment plan that replaced the old industrial zoning on about 11.5 acres. The settlement with the site's owner required it. Rows compare the old zone with the new plan.",
+  "dc_law_rows": [
+    {
+      "what": "Data centers",
+      "before": "Not a listed use (manufacturing, warehouses, printing, greenhouses, laboratories, offices)",
+      "after": "Permitted by right, first on the list, with senior and assisted living, offices, laboratories and self storage",
+      "grade": "B",
+      "refs": [
+        "DA29",
+        "DA15"
+      ]
+    },
+    {
+      "what": "Generators and substations",
+      "before": "—",
+      "after": "Part of the data-center definition; substations a conditional use on up to 40% of the site, able to serve the grid",
+      "grade": "A",
+      "refs": [
+        "DA16",
+        "DA17"
+      ]
+    },
+    {
+      "what": "Height",
+      "before": "100 feet",
+      "after": "75 feet",
+      "grade": "A",
+      "refs": [
+        "DA30",
+        "DA23"
+      ]
+    },
+    {
+      "what": "Building coverage and paving",
+      "before": "50% coverage; no limit on paved area",
+      "after": "40% coverage; up to 75% paved or built over",
+      "grade": "A",
+      "refs": [
+        "DA30",
+        "DA23"
+      ]
+    },
+    {
+      "what": "Setback next to homes",
+      "before": "50 feet",
+      "after": "The greater of 50 feet or the building's height (the posted draft said the lesser, until a resident caught it)",
+      "grade": "A",
+      "refs": [
+        "DA30",
+        "DA23",
+        "DA07"
+      ]
+    },
+    {
+      "what": "Parking for a data center",
+      "before": "—",
+      "after": "One space per 10,000 square feet",
+      "grade": "A",
+      "refs": [
+        "DA24"
+      ]
+    },
+    {
+      "what": "Environmental measures",
+      "before": "—",
+      "after": "Mostly 'should' (optional): non-diesel generators, air monitoring, solar, cool roofs",
+      "grade": "A",
+      "refs": [
+        "DA25"
+      ]
+    },
+    {
+      "what": "Noise",
+      "before": "—",
+      "after": "Noise study with the site plan; generator testing weekdays 8 a.m. to 10 p.m.",
+      "grade": "A",
+      "refs": [
+        "DA26"
+      ]
+    },
+    {
+      "what": "Traffic",
+      "before": "—",
+      "after": "All improvements based on a May 2025 report by a firm whose reports the owner submits",
+      "grade": "A",
+      "refs": [
+        "DA28"
+      ]
+    },
+    {
+      "what": "Who decides the use",
+      "before": "—",
+      "after": "Already decided by the plan; the Planning Board reviews only the site plan",
+      "grade": "A",
+      "refs": [
+        "DA34",
+        "DA18"
+      ]
+    },
+    {
+      "what": "Who may apply",
+      "before": "—",
+      "after": "Only the designated redeveloper with a signed redevelopment agreement; the Board reviews first",
+      "grade": "A",
+      "refs": [
+        "DA20"
+      ]
+    },
+    {
+      "what": "Changing the rules later",
+      "before": "—",
+      "after": "Not for at least 30 years without the owner's consent",
+      "grade": "A",
+      "refs": [
+        "DA19"
+      ]
+    },
+    {
+      "what": "Tax break",
+      "before": "—",
+      "after": "The plan anticipates a PILOT if the project starts within five years",
+      "grade": "A",
+      "refs": [
+        "DA22"
+      ]
+    }
+  ],
+  "dc_open_title": "What the record leaves open",
+  "dc_open": [
+    {
+      "grade": "A",
+      "text": "The settlement that required the plan is not posted.",
+      "refs": [
+        "DA01",
+        "DA02"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "No redevelopment agreement for Kingsland Street has been approved. It must come before any site plan, and the Board votes on it.",
+      "refs": [
+        "DA31",
+        "DA32",
+        "DA20"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "The Zoning Board asked three years running for code definitions covering data centers. None has been adopted townwide.",
+      "refs": [
+        "DA40"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "In June 2026 the Planning Board, with two commissioners voting, recommended a noise ordinance because a data center may come. By August it had been deferred for lack of a certified noise officer.",
+      "refs": [
+        "DA41",
+        "DA42"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "Owners within 200 feet were not mailed notice of the plan; counsel said the law does not require it. Whether a neighbor's protest petition required a larger majority was left unclear. The vote was 5-0.",
+      "refs": [
+        "DA11",
+        "DA12",
+        "DA14"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "Deputy Mayor Evans said PSE&G had studied the power supply for a 65-megawatt data center, but the Board does not have that study.",
+      "refs": [
+        "DA33"
+      ]
+    },
+    {
+      "grade": "C",
+      "text": "The plan relies on the State's stormwater rules. Whether the Township's own rules, and the 2026 warehouse ban, reach this site is a question for a lawyer.",
+      "refs": [
+        "DA27",
+        "DA43"
+      ]
+    }
+  ]
 }

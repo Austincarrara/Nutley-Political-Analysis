@@ -394,7 +394,12 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 .facts li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: start; }
 .facts li .grade { margin-top: 3px; }
 .facts li .gwrap { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; max-width: 6.5rem; }
-.facts li .gwrap .gtag { margin: 0; }
+.facts li .gwrap /* the data-center law table: the new plan column leads */
+.dc-law { min-width: 640px; }
+.dc-law th[scope="row"] { text-align: left; font-weight: 600; white-space: nowrap; }
+.dc-law td:nth-child(3) { color: var(--ink); }
+.dc-law td, .dc-law th { vertical-align: top; }
+.gtag { margin: 0; }
 .fam-block .ns, .fam-block .st { margin: 4px 0 0; font-size: .9rem; color: var(--ink2); }
 .fam-others { margin-top: 22px; max-width: 78ch; }
 .fam-chart { margin-top: 22px; }
