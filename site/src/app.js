@@ -595,6 +595,10 @@ function renderResidents() {
     h("p", { class: "hint" }, "Swipe the table sideways on a phone."),
     h("h4", null, R.dc_open_title),
     h("ul", { class: "res-case" }, R.dc_open.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
+    // the land under the plan: who owns it, what it was, what it pays, and what other towns did
+    h("h3", { id: "kingsland-site" }, R.site.title), h("p", { class: "takeaway" }, R.site.lede, " ", evs(R.site.lede_refs)),
+    siteCompare(R.site.cmp),
+    h("ul", { class: "res-case" }, R.site.facts.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
     h("h3", null, R.adv.title), advChart(R.adv),
     h("ul", { class: "res-case" }, R.adv.more.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
     h("h3", null, R.flood.title), floodStrip(R.flood),
@@ -602,6 +606,27 @@ function renderResidents() {
     h("p", { class: "small" }, h("b", null, "What would settle it: "), R.flood.ask),
     h("h3", null, R.other_title),
     h("ul", { class: "res-case" }, R.other.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))));
+}
+/* two lots of about 11 acres in the M-O zone: assessed value and the prior year's tax, each bar opens its records */
+function siteCompare(C) {
+  const usd = (v) => "$" + Math.round(v).toLocaleString("en-US");
+  const measures = [["Assessed value, 2026", "value"], ["Prior year's tax, on the 2026 list", "tax"]];
+  const group = ([label, k]) => {
+    const max = Math.max(...C.rows.map((r) => r[k]));
+    return h("div", { class: "sc-group" }, h("h5", null, label),
+      h("div", { class: "bars sc-bars" }, C.rows.map((r) => srcMark(h("div", { class: "bar-row sc-" + r.key },
+        h("span", null, r.label + " · " + r.acres + " acres"),
+        h("div", { class: "track" }, h("div", { class: "fill", style: "width:" + (100 * r[k] / max).toFixed(1) + "%" })),
+        h("span", { class: "val" }, usd(r[k]))), r.label + ": " + label + ", " + usd(r[k]), r.refs))));
+  };
+  return h("figure", { class: "site-cmp" },
+    h("figcaption", null, h("b", null, C.title), h("span", { class: "small" }, C.sub)),
+    ...measures.map(group),
+    h("p", { class: "small" }, C.note, " ", evs(C.note_refs)),
+    h("details", { class: "tv" }, h("summary", null, "Show as a table"),
+      h("div", { class: "tbl-wrap" }, h("table", null,
+        h("thead", null, h("tr", null, h("th", { scope: "col" }, "Lot"), h("th", { scope: "col", class: "n" }, "Acres"), h("th", { scope: "col", class: "n" }, "Assessed, 2026"), h("th", { scope: "col", class: "n" }, "Prior year's tax"), h("th", { scope: "col" }, "Records"))),
+        h("tbody", null, C.rows.map((r) => h("tr", null, h("td", null, r.label), h("td", { class: "n" }, String(r.acres)), h("td", { class: "n" }, usd(r.value)), h("td", { class: "n" }, usd(r.tax)), h("td", null, evs(r.refs)))))))));
 }
 /* ON3 in time: earlier steps on a line (numbered), the six weeks drawn large; every step opens its records */
 function on3Timeline(T) {

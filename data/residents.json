@@ -555,7 +555,6 @@
     ]
   },
   "flood_po": "22-00266",
-
   "dc_law_title": "What the Board changed in the law for the Kingsland Street site",
   "dc_law_lede": "Ordinance 3589 (July 1, 2025, 5-0) adopted a redevelopment plan that replaced the old industrial zoning on about 11.5 acres. The settlement with the site's owner required it. Rows compare the old zone with the new plan.",
   "dc_law_rows": [
@@ -742,5 +741,89 @@
         "DA43"
       ]
     }
+  ],
+  "site_title": "The Kingsland Street site itself",
+  "site_lede": "Four tax lots, about 11.5 acres, with homes on two sides. Roche treated its wastewater here. The warehouse fight ended in November 2025, and the plan now lists data centers first.",
+  "site_cmp": {
+    "title": "Two lots of about 11 acres in the same M-O zone, on the 2026 tax books",
+    "sub": "The Kingsland Street site against 492 River Road, a built lot of 11.8 acres in the same zone. Click a bar for its records.",
+    "note": "Assessed value and the prior year's tax, from the State's 2026 tax list. The River Road lot's owner describes it as a data center; that description is the owner's, not an official record. What a Kingsland Street project would pay depends on any tax-break agreement (PILOT) the Board signs.",
+    "refs_k": [
+      "KP04",
+      "KP08",
+      "KP10"
+    ],
+    "refs_r": [
+      "KP36"
+    ],
+    "refs_note": [
+      "KP37",
+      "KP35",
+      "DA22"
+    ]
+  },
+  "site_facts": [
+    {
+      "grade": "A",
+      "text": "The 7.54-acre lot was the site of Roche's wastewater treatment. In 2015 the Township's study called it an “antiquated wastewater treatment facility” with unused pavement.",
+      "refs": [
+        "KP12",
+        "KP13"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "In March 2015 the Board declared the whole Nutley part of the Roche campus an area in need of redevelopment, with the power to condemn.",
+      "refs": [
+        "KP15"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "The Zoning Board refused the 147,900-square-foot warehouse 7-0 in May 2021. The fight went to court, and in November 2025 the owner withdrew the plan for good (“with prejudice”).",
+      "refs": [
+        "KP17",
+        "KP19",
+        "KP21",
+        "KP26"
+      ]
+    },
+    {
+      "grade": "C",
+      "text": "The adopted plan has no section on the old contamination or its cleanup, and no rule on how much water a data center may use or how it is cooled.",
+      "refs": [
+        "KP29",
+        "KP30"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "In March 2025 the Planning Board received PSE&G correspondence about a State flood-hazard permit. The minutes do not say which site it concerns.",
+      "refs": [
+        "KP31"
+      ]
+    },
+    {
+      "grade": "A",
+      "text": "In June 2026 East Rutherford and Mansfield Township adopted ordinances that bar data centers in their zones.",
+      "refs": [
+        "KP38",
+        "KP39"
+      ]
+    },
+    {
+      "grade": "C",
+      "text": "No Nutley ordinance since the July 2025 plan mentions data centers.",
+      "refs": [
+        "KP40"
+      ]
+    }
+  ],
+  "site_lede_refs": [
+    "KP01",
+    "KP02",
+    "KP12",
+    "KP26",
+    "DA15"
   ]
 }

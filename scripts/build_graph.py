@@ -164,6 +164,9 @@ def load_evidence():
     for r in rows("oversight-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="oversight-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("kingsland-property.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="kingsland-property.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who="Kingsland Street site: " + r["topic"], note=r["note"], page="", what=r["fact"])
     # the government web: GW-<node> is the document that places a part of the government, GB-<node> its 2026 budget line
     for n in json.load(open(path("data", "government-web.json"), encoding="utf-8"))["nodes"]:
         if n.get("evidence"):
@@ -1002,13 +1005,32 @@ def residents_bundle(ev, used):
         dc_rows.append(dict(what=r["what"], before=r["before"], after=r["after"], grade=f["grade"], refs=f["refs"]))
     for t in (spec["dc_law_title"], spec["dc_law_lede"], spec["dc_open_title"]):
         check(not BANNED.search(t), "residents data-center text uses a banned word")
+    # the site itself: the four Kingsland lots against 492 River Road on the State's 2026 tax list (KP08, KP10, KP36)
+    tax26 = [r for r in rows("state-property-records.csv") if r["record"].startswith("tax list") and r["tax_year"] == "2026"]
+    king = [r for r in tax26 if (r["block"], r["lot"]) in (("2000", "1"), ("2000", "4"), ("2000", "5"), ("2101", "1"))]
+    river = [r for r in tax26 if (r["block"], r["lot"]) == ("1100", "1")]
+    check(len(king) == 4 and len(river) == 1, "residents site: the 2026 tax list should hold the four Kingsland lots and 492 River Road")
+    k_val, k_tax = sum(float(r["net"]) for r in king), sum(float(r["last_year_tax"]) for r in king)
+    r_val, r_tax = float(river[0]["net"]), float(river[0]["last_year_tax"])
+    check(abs(k_val - 12756800) < 1 and abs(k_tax - 344306.03) < 0.01, "residents site: Kingsland values moved; update KP08 and KP10")
+    check(abs(r_val - 31589000) < 1 and abs(r_tax - 852587.11) < 0.01, "residents site: River Road values moved; update KP36")
+    k_ac, r_ac = sum(float(r["acres"]) for r in king), float(river[0]["acres"])
+    sc = spec["site_cmp"]
+    for t in (spec["site_title"], spec["site_lede"], sc["title"], sc["sub"], sc["note"]):
+        check(not BANNED.search(t), "residents site text uses a banned word")
+    site = dict(title=spec["site_title"], lede=spec["site_lede"], lede_refs=resolve_refs(ev, used, spec["site_lede_refs"], "residents site lede"),
+                cmp=dict(title=sc["title"], sub=sc["sub"], note=sc["note"], note_refs=resolve_refs(ev, used, sc["refs_note"], "residents site note"),
+                         rows=[dict(key="k", label="Kingsland Street site (four lots)", acres=round(k_ac, 2), value=k_val, tax=round(k_tax, 2), refs=resolve_refs(ev, used, sc["refs_k"], "residents site Kingsland")),
+                               dict(key="r", label="492 River Road", acres=round(r_ac, 2), value=r_val, tax=round(r_tax, 2), refs=resolve_refs(ev, used, sc["refs_r"], "residents site River Road"))]),
+                facts=checked_facts(ev, used, spec["site_facts"], "residents site facts"))
+    check(all(f["grade"] in ("A", "C") for f in site["facts"]), "residents site: the site list shows confirmed records only (A or C)")
     return dict(on3_tl=on3_tl, concerns_title=spec["concerns_title"], concerns=concerns, subtopics=subtopics, flood=flood, adv=adv, case_before_title=spec["case_before_title"], case_before=checked_facts(ev, used, spec["case_before"], "residents case before"), title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
                 chart_refs=resolve_refs(ev, used, spec["chart_refs"], "residents chart"), topics=topics, posted=posted,
                 case_title=spec["case_title"], case=checked_facts(ev, used, spec["case"], "residents case"),
                 case_not_shown=spec["case_not_shown"], case_not_shown_refs=resolve_refs(ev, used, spec["case_not_shown_refs"], "residents case"),
                 case_ask=spec["case_ask"], other_title=spec["other_title"], other=checked_facts(ev, used, spec["other"], "residents other"),
                 dc_law_title=spec["dc_law_title"], dc_law_lede=spec["dc_law_lede"], dc_law_rows=dc_rows,
-                dc_open_title=spec["dc_open_title"], dc_open=checked_facts(ev, used, spec["dc_open"], "residents data-center open questions"))
+                dc_open_title=spec["dc_open_title"], dc_open=checked_facts(ev, used, spec["dc_open"], "residents data-center open questions"), site=site)
 
 
 def proofs_bundle(ev, used):

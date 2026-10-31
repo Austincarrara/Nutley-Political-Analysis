@@ -1,4 +1,4 @@
-"""Pull the State's own sale and tax-list records for the 777 Bloomfield Avenue parcels.
+"""Pull the State's own sale and tax-list records for the 777 Bloomfield Avenue and Kingsland Street parcels.
 
 Two public files from the New Jersey Division of Taxation
 (https://www.nj.gov/treasury/taxation/lpt/statdata.shtml):
@@ -11,7 +11,10 @@ Two public files from the New Jersey Division of Taxation
 The public versions leave out owner and party names. This script keeps only the
 Nutley (district 0716) rows for Block 2304, Lots 17 and 18 (777 and 789
 Bloomfield Avenue, 413 Kingsland Street) and Block 2100, Lot 9, units C0001 and
-C0002 (800 Bloomfield Avenue), and writes research/state-property-records.csv.
+C0002 (800 Bloomfield Avenue), and the four Kingsland Street redevelopment parcels
+(Block 2000, Lots 1, 4 and 5, and Block 2101, Lot 1, the ON3 land covered by Ordinance 3589),
+and 492 River Road (Block 1100, Lot 1), the data center already operating in Nutley,
+and writes research/state-property-records.csv.
 
 Owner mailing addresses are withheld except a corporate headquarters address
 that identifies a company; city and state are kept.
@@ -34,7 +37,7 @@ SALES = {"Sales2023.zip": "2022-07 to 2023-06", "Sales2024.zip": "2023-07 to 202
          "Sales2025.zip": "2024-07 to 2025-06", "YTDSR1A2026.zip": "2025-07 to 2026-06"}
 MODIV = ["2023", "2024", "2025", "2026"]
 # addresses that identify a company rather than a person (shown in full)
-CORPORATE = ("1 DNA WAY",)
+CORPORATE = ("1 DNA WAY", "310 KINGSLAND ST", "340 KINGSLAND ST", "4 EMBARCADERO CENTER")
 
 # SR1A extract layout (lpt/SR1Afilelayout.pdf), 1-based inclusive
 SR1A = [("block", 351, 355), ("lot", 360, 364), ("lot_sfx", 365, 368), ("location", 298, 322),
@@ -47,7 +50,8 @@ MOD = [("block", 5, 13), ("lot", 14, 22), ("qual", 23, 33), ("class", 56, 58), (
        ("owner_street", 211, 235), ("owner_city", 236, 260), ("deed_book", 296, 300), ("deed_page", 301, 305),
        ("deed_date", 307, 312), ("price", 313, 321), ("epl_own", 360, 361), ("epl_use", 362, 363),
        ("epl_desc", 364, 366), ("statute", 379, 390), ("facility", 391, 410), ("land", 421, 429),
-       ("improvement", 430, 438), ("net", 439, 447), ("old_id", 522, 550)]
+       ("improvement", 430, 438), ("net", 439, 447), ("old_id", 522, 550), ("acres", 119, 127),
+       ("zoning", 168, 171), ("last_tax", 601, 609)]
 
 
 def cut(line, spec):
@@ -57,6 +61,10 @@ def cut(line, spec):
 def wanted(block, lot, qual=""):
     b, l = block.lstrip("0"), lot.lstrip("0")
     if b == "2304" and l.split(".")[0] in ("17", "18"):
+        return True
+    if (b == "2000" and l in ("1", "4", "5")) or (b == "2101" and l == "1"):
+        return True
+    if b == "1100" and l == "1":  # 492 River Road, the data center already in Nutley
         return True
     return b == "2100" and l == "9" and qual.strip() in ("C0001", "C0002")
 
@@ -80,6 +88,29 @@ def money(s, cents=False):
         return ""
     v = float(s) if "." in s else (int(s) / 100 if cents else int(s))
     return f"{v:.2f}"
+
+
+def acres(s):
+    """MOD-IV acreage carries four implied decimals."""
+    s = s.strip()
+    return f"{int(s) / 10000:.4f}" if s.isdigit() and int(s) else ""
+
+
+def signed_cents(s):
+    """A MOD-IV tax amount in cents, whose last character may carry the sign as an overpunch."""
+    s = s.strip()
+    if not s:
+        return ""
+    pos, neg = "{ABCDEFGHI", "}JKLMNOPQR"
+    last, sign = s[-1], 1
+    if last in pos:
+        last = str(pos.index(last))
+    elif last in neg:
+        last, sign = str(neg.index(last)), -1
+    digits = s[:-1] + last
+    if not digits.isdigit():
+        return ""
+    return f"{sign * int(digits) / 100:.2f}"
 
 
 def fetch(url, dest):
@@ -147,7 +178,8 @@ def main():
                             location=r["location"], prop_class=r["class"], deed_book=r["deed_book"], deed_page=r["deed_page"].lstrip("0"),
                             deed_date=ymd(r["deed_date"]), recorded=ymd(r["recorded"]), price=money(r["price"]),
                             transfer_fee=money(r["rtf"], cents=True), nu_code=r["nu_code"], land="", improvement="", net=money(r["assessed"]),
-                            owner_mail="", exempt="", names_in_file="no" if not (r["grantor"] or r["grantee"]) else "yes"))
+                            owner_mail="", exempt="", acres="", zoning="", last_year_tax="",
+                            names_in_file="no" if not (r["grantor"] or r["grantee"]) else "yes"))
     for year in MODIV:
         url = BASE + f"pdf/lpt/modiv-{year}.zip"
         for _, line in source(url, f"modiv-{year}.zip", f"nutley-{year}.txt", args.work, args.have, lambda n: "essex" in n.lower()):
@@ -165,7 +197,8 @@ def main():
                             location=r["location"], prop_class=r["class"], deed_book=r["deed_book"], deed_page=r["deed_page"].lstrip("0"),
                             deed_date=mdy(r["deed_date"]), recorded="", price=money(r["price"]), transfer_fee="", nu_code="",
                             land=money(r["land"]), improvement=money(r["improvement"]), net=money(r["net"]),
-                            owner_mail=(shown + ", " + r["owner_city"]).strip(", "), exempt=exempt, names_in_file="no"))
+                            owner_mail=(shown + ", " + r["owner_city"]).strip(", "), exempt=exempt,
+                            acres=acres(r["acres"]), zoning=r["zoning"], last_year_tax=signed_cents(r["last_tax"]), names_in_file="no"))
     out.sort(key=lambda d: (d["record"], d["tax_year"] or d["recorded"], d["block"], d["lot"], d["qual"]))
     path = os.path.join(ROOT, "research", "state-property-records.csv")
     with open(path, "w", newline="", encoding="utf-8") as fh:

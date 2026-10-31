@@ -301,3 +301,18 @@ Background: `analysis/data-center-review.md` (DA01 to DA43).
 7. **Traffic.** Ask for the Stonefield Engineering report of May 23, 2025, on which the plan bases all traffic improvements, and the Township traffic consultant's review of it.
 8. **The objection and petition.** Ask for Nutley Lumber's written objection and exhibits of July 1, 2025, its protest-petition calculation, and any later opinion of redevelopment counsel on whether the protest-petition rule applied.
 9. **Stormwater.** Ask for the Township's 2024 municipal stormwater management plan, and any opinion on whether Chapter 622 and Ordinance 3626 apply to an application under the Kingsland plan.
+
+## T. The Kingsland Street land itself
+
+Background: `analysis/kingsland-property.md` (KP01 to KP42).
+
+1. **The deed.** From the Essex County Register of Deeds: the deed at Book 20160, Page 84354, dated September 29, 2016. It is on all four Kingsland Street lots and nine other Nutley lots, at a price of $60,630,068 (KP07). Ask what it conveyed and whether the price covers land in Clifton.
+2. **The State cleanup file.** From NJDEP: the case file for the Roche site (program interest 009949, per the Township's 2013 FAQ). Ask:
+   - whether the former wastewater-treatment area on Block 2101, Lot 1 (KP12) has a Response Action Outcome;
+   - whether there is a deed notice, an engineering control such as a cap, or a groundwater Classification Exception Area;
+   - what a new building there would have to do.
+3. **The PSE&G letter.** From the Planning Board: PSE&G's letter of March 14, 2025 on a flood-hazard-area individual permit (KP31), and which site it concerns.
+4. **The court record.** From the Township: the trial-court decision of February 4, 2025 in the warehouse case, the Township's notice of appeal, and the dismissal under the June 2025 settlement (KP20, KP21).
+5. **The withdrawn application.** From the Planning Board: the written withdrawal of the 275 Kingsland Street site plan (November 6, 2025) and the escrow ledger for its review (KP26, KP27).
+6. **The flood zone.** From the code office: the FEMA flood-zone determination for Block 2000, Lots 1, 4 and 5, and Block 2101, Lot 1.
+7. **The River Road building.** From the code office: the certificate of occupancy and zoning file for 492 River Road, to confirm its use as a data center and under what zoning it operates (KP35, KP36).

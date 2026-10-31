@@ -82,6 +82,7 @@ Keep each question short and answerable on the record. Each one asks for a docum
 ## 7. Next steps
 
 - The full record of the Board's own data-center actions, and what Ordinance 3589 changed in Nutley's law, is in `data-center-review.md`.
+- The land itself, its taxes and its history are in `kingsland-property.md`.
 
 - Check the Township's posted agenda for November 5 when it appears, and move DC14 to section 3 only if the agenda confirms it.
 - After the meeting, ask the Clerk for the recording and the minutes.

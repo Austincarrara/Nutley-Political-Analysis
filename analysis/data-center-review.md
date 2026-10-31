@@ -4,6 +4,8 @@ Prepared October 31, 2026, at the publisher's request: review the data center in
 
 Rows are in `research/data-center-actions.csv` (DA01 to DA43). Every quotation there was checked against the cached source: the plan itself, the ordinances, the resolutions, and the Board's and Planning Board's transcripts and minutes. Grades: A official record, C our own comparison or count of official records, B a party's statement or a copy that is not the official record. B items are marked and are never used as points.
 
+The land itself (the four lots, the deed, taxes, Roche's old wastewater plant, the warehouse fight and its withdrawal, and what the plan omits on contamination and water) is in `kingsland-property.md`.
+
 ## The short answer
 
 - **The data center exists in Nutley's law because of one ordinance.** Ordinance 3589, adopted 5-0 on July 1, 2025, replaced the old industrial zoning on about 11.5 acres of the former Roche campus on Kingsland Street. It made data centers the first permitted use there. The ordinance says the Township's settlement with the site's owner required the plan (DA01). That settlement is not posted.
