@@ -146,6 +146,51 @@
   "ask_refs": [
     "RF54"
   ],
+  "outside_title": "When someone outside looked",
+  "outside_lede": "Four times since 2022 a court, a county board, the State or the Township's own outside auditor looked closely at something here, and each time it found a problem with records or money. Three of the four looked only because someone pushed: a family went to court, a developer appealed, a school deficit brought in the State. The fourth is the yearly audit the State requires.",
+  "outside": [
+    {
+      "who": "A Superior Court judge",
+      "when": "February 2022",
+      "said": "not ongoing in any usual or common understanding of that term",
+      "grade": "A",
+      "text": "The police department withheld its investigation files on a 1996 missing-person case, saying the case was still open. The judge read the files, disagreed and ordered them released. The Township appealed, then settled for $22,500 without admitting fault.",
+      "refs": ["OV07", "OV08"],
+      "links": [["The court's decision", "https://images.law.com/contrib/content/uploads/documents/399/74937/Merchant-v.-Nutley-Decision-Feb-2022-1.pdf"], ["Resolution 116-22, the settlement", "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/373.pdf"]]
+    },
+    {
+      "who": "The Essex County Construction Board of Appeals",
+      "when": "March 2022",
+      "said": "the Township accepted the decision by the Board finding in favor of PB Nutclif",
+      "grade": "A",
+      "text": "The county board ruled that $127,608.31 in bills had been improperly charged to the ON3 developer's escrow account with the Township. In June 2025 the Township paid the developer $177,996.71 to settle two escrow appeals and close the accounts.",
+      "refs": ["OC08", "OV20", "OC18"],
+      "links": [["Resolution 144-25, the escrow settlement", "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1097.pdf"]]
+    },
+    {
+      "who": "The State Department of Education",
+      "when": "May 2024 to October 2026",
+      "said": "Full Board became aware in Fall of 2023",
+      "grade": "A",
+      "text": "After a deficit, the State put a monitor over the Board of Education, a separate elected board, and lent the district $9 million against future State aid, repaid at least $1 million a year. The forensic audit presented in October 2026 found the school fund balance fell $6.774 million in 2022-23.",
+      "refs": ["BE09", "BE12", "BE39", "BE41", "BE42"],
+      "links": [["The forensic audit presentation, October 26, 2026", "https://boe.nutleyschools.org/sites/default/files/boeagendas/2026-10-26ForensicAuditPresentation.pdf"]]
+    },
+    {
+      "who": "The Township's outside auditor",
+      "when": "2023 to 2025 audits",
+      "said": "there were two instances where public contracts law was not properly followed",
+      "grade": "A",
+      "text": "After two years with no recommendations, the auditors reported a payroll tax error (2023), no copy of a signed tax-abatement agreement (2024), and in 2025 backup records for some expenses not kept on file and two contracts that did not follow the public contracts law. Commissioner Evans called the 2025 items \u201cNone of them significant.\u201d",
+      "refs": ["OV11", "OV12", "OV15", "OV16", "OV17", "S016"],
+      "links": [["2025 audit", "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2025-audit.pdf"], ["2024 audit", "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2024%20Audit.pdf"]]
+    }
+  ],
+  "outside_cleared": {
+    "grade": "C",
+    "text": "Where outside checks found nothing, we say so too: the State's records council has not ruled against the Township in any of the 11 complaints we found, and the 2021 and 2022 audits made no recommendations.",
+    "refs": ["OV10", "OV17"]
+  },
   "bench_title": "Do neighboring towns post their minutes?",
   "bench_note": "Our count of each town's own meeting listing, October 30, 2026 (grade C); every listed minutes file was opened. Each town is counted by the meetings it lists; Nutley's list includes continued and special sessions the others may not list.",
   "bench_refs": [

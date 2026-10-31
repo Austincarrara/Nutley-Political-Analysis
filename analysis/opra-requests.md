@@ -254,3 +254,36 @@ Added October 30, 2026. Background is in `analysis/whole-review.md` (sections 3 
 
     Background: `analysis/tie-methods-review.md` (TR06 to TR08).
 12. **The Zoning Board lawsuits.** Ask for the complaints in the matters for which Gaccione & Pomaco was retained (Res. 168-23 and 10-25). Ask which case carries docket number ESX-L-002816-23, since the two resolutions give that one number to two different lawsuits (TR04).
+
+## Q. Outside checks and the warehouse application
+
+Background: `analysis/state-oversight-review.md` (OV01 to OV20).
+
+1. **The warehouse application.** For application PB-26-00002 (536-544 Washington Avenue), ask for:
+   - the complete file as received on April 7, 2026;
+   - the date the application was found complete;
+   - any written opinion of the Township Attorney or Planning Board attorney on whether Ordinance 3608 applies to it;
+   - the affidavits of publication for Ordinance 3608 after adoption. Its two posted copies give April 8 and April 16.
+2. **The 2025 audit's two contracts.** Ask for the corrective action plan approved by Resolution 169-26 (July 7, 2026), and the 2023 and 2024 plans. Ask which two transactions the 2025 audit found did not follow the public contracts law.
+3. **The police records case.** Ask for:
+   - the settlement agreement authorized by Resolution 116-22 (April 19, 2022);
+   - the invoices of the outside lawyers who handled docket ESX-L-5996-20 and appeal A-1821-21;
+   - a statement of whether the records were released.
+4. **The Township's records-request log.** For 2021 to 2026, ask for the number of records requests received, granted, partly granted and denied, and the response times. Ask also for the invoices under the open-records and open-meetings counsel contracts (Res. 265-23, 291-24, 301-25 and their change orders), with matter descriptions; privileged content may be redacted.
+5. **The State Best Practices answers.** Ask for the Township's completed Best Practices Inventory for each year from 2021 to 2026. The Township may also be asked to post them.
+6. **The Franklin Avenue waiver hearing.** For Resolution 139-25 (June 3, 2025), ask for:
+   - any notice of a public hearing on the waiver;
+   - the findings required by Township Code § 285-4(C)(3);
+   - the amount of residential development fees waived;
+   - the text of Chapter 285 before Ordinance 3578.
+7. **The 2025 to 2035 housing numbers.** Ask for any resolution, filing or court order since January 2025 on the State's fourth-round affordable-housing obligation.
+8. **From the State, not the Township.** Order a business entity status report for Galaxy Invest Inc. (entity 0101030250) from the Division of Revenue and Enterprise Services. It lists the officers and the registered agent, for a small fee.
+
+## R. The data center and the November 5 meeting
+
+Background: `analysis/venezia-data-center.md` (DC01 to DC15).
+
+1. **The meeting itself.** Ask for the agenda, the recording and the minutes of the November 5, 2026 meeting, and any slides or handouts the Assemblyman or Township staff presented.
+2. **Contacts about Kingsland Street.** Ask for any correspondence since January 2025 between the Township (the Board, the Township Attorney, redevelopment counsel or the code office) and Prism, PB Nutclif, any data-center developer or the Assemblyman's office about a data center on Kingsland Street. Ask also for any confidentiality agreement.
+3. **Consultants.** Ask for any contract, proposal or purchase order for engineering, noise, utility or other review of a possible data center.
+4. **Benefit and tax terms.** Ask for any draft community benefits agreement, PILOT term sheet or financial agreement for the Kingsland Street site, and the "Proposed PILOT Terms" behind Ordinance 3600 (also P4).

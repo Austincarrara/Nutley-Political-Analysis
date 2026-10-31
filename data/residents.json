@@ -12,7 +12,7 @@
   "case": [
     {
       "grade": "A",
-      "text": "June 3, 2025: the Board authorized a settlement with Prism, the owner of the former Roche campus (ON3), ending the litigation between them. The agreement had been given to the commissioners on or about June 2. The Mayor moved it saying he assumed no one had questions, and it passed 5 to 0.",
+      "text": "June 3, 2025: the Board authorized a settlement with Prism, the owner of the former Roche campus (ON3), ending the litigation between them. The agreement had been given to the commissioners on or about June 2. The Mayor moved it, saying “I assume no one has any questions,” and it passed 5 to 0.",
       "refs": [
         "RC03",
         "RC22"
@@ -27,7 +27,7 @@
     },
     {
       "grade": "C",
-      "text": "That firm's 2025 no-bid contract for the ON3 area was awarded at $50,000 and raised four times, to $148,516. In June 2024 two of its named partners had each given $1,000 to Commissioner Tucci's committee.",
+      "text": "That firm's 2025 no-bid contract for the ON3 area was awarded at $50,000 and raised four times, to $148,516.",
       "refs": [
         "TX12"
       ]
@@ -60,13 +60,6 @@
       ]
     },
     {
-      "grade": "B",
-      "text": "Prism then said the 11-acre site can accommodate a major data center.",
-      "refs": [
-        "RC10"
-      ]
-    },
-    {
       "grade": "C",
       "text": "July 15, 2025: the Board released part of Windsor Place, a paper street, at a Prism entity’s request, 5 to 0; the posted ordinance states no payment. The same evening it named Prism’s company redeveloper of the Kingsland Street parcels and authorized a redevelopment agreement that is not posted.",
       "refs": [
@@ -96,9 +89,8 @@
     },
     {
       "grade": "C",
-      "text": "October 2026: still no data-center application. Asked whether the new stormwater ordinance covers the Kingsland site, officials said it depends on when a complete application is filed. Residents asked for a town hall at a fourth straight meeting. No minutes are posted for those meetings.",
+      "text": "October 6, 2026: the Board introduced Ordinance 3626, new stormwater rules under its State permit, with its hearing set for October 20. No minutes are posted for either meeting, so what officials told residents about Kingsland Street is not on the Township's record.",
       "refs": [
-        "RC35",
         "RC34",
         "AR36"
       ]
@@ -120,17 +112,17 @@
     },
     {
       "grade": "B",
-      "text": "Warehouses: residents opposed a proposed 27,000-square-foot warehouse on Washington Avenue before the Zoning Board in August 2026.",
+      "text": "Warehouses: residents opposed a proposed 27,000-square-foot warehouse on Washington Avenue before the Planning Board in August 2026.",
       "refs": [
         "RC12"
       ]
     },
     {
-      "grade": "B",
-      "text": "Warehouses: on April 7, 2026 the Board banned commercial warehouses, truck terminals and fulfillment centers as a principal use in every zone. A newsletter reports that the Washington Avenue application was filed the same day and is grandfathered; that date is not yet confirmed from a Township record.",
+      "grade": "A",
+      "text": "Warehouses: on April 7, 2026 the Board banned commercial warehouses, truck terminals and fulfillment centers as a principal use in every zone. The Washington Avenue warehouse application was filed the same day, by the Township's own date stamp.",
       "refs": [
         "RC32",
-        "RC33"
+        "OV01"
       ]
     }
   ],
@@ -394,10 +386,10 @@
     {
       "ask": "Flooding (20 speakers)",
       "grade": "C",
-      "text": "An $85,000 no-bid flood study was promised “within a month” in 2022; a matching purchase order was paid in full by 2025; no final report is posted.",
+      "text": "An $85,000 no-bid flood study was promised “within a month” in 2022; no final report is posted.",
       "refs": [
+        "RC14",
         "RC16",
-        "RC27",
         "RC18"
       ]
     },

@@ -8,7 +8,7 @@
     {"k": "777 Bloomfield Avenue", "n": "$1.8M → $9.8M", "grade": "A", "text": "Bought in December 2023 for $1.8 million. Sold to the Township a year later for $9.8 million. $9.03 million was paid before the Township held title.", "refs": ["TL16", "TL17", "F001", "F014"], "href": "t-buy"},
     {"k": "\"I recused myself\"", "n": "3 Aye votes", "grade": "A", "text": "A commissioner said: \"recused myself from every vote\" on the building. The minutes show that commissioner seconding and voting Aye on three bill lists that paid the sellers $3.18 million.", "refs": ["V019", "V007", "V009", "V014"], "href": "t-recuse"},
     {"k": "The missing minutes", "n": "9 of 25", "grade": "C", "text": "Board meetings in 2024 with minutes posted. Belleville posted 17 of 17; Lyndhurst 14 of 14.", "refs": ["AR01", "AR35"], "href": "records"},
-    {"k": "The flood study", "n": "$85,000", "grade": "C", "text": "A no-bid study promised \"within a month\" in 2022. Paid in full by 2025, on our match of the bill lists. No final report is posted.", "refs": ["RC14", "RC16", "RC27", "RC18"], "href": "flood"},
+    {"k": "The flood study", "n": "$85,000", "grade": "C", "text": "A no-bid flood study promised \"within a month\" in 2022. Four years later no final report is in the Township's posted files.", "refs": ["RC14", "RC16", "RC18"], "href": "flood"},
     {"k": "Kingsland Street and ON3", "n": "6 weeks", "grade": "A", "text": "A settlement, two zones, a street, a redeveloper and a $177,996.71 payment to the developer, in six weeks of 2025. Every vote unanimous.", "refs": ["RC22", "RC21", "OC18", "OC31", "OC33"], "href": "kingsland"}
   ]
 }

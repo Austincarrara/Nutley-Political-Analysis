@@ -48,7 +48,8 @@ Every figure that could be checked against a Township or school-district documen
 4. **Warehouses (A and B).**
    - The ban on warehouses and truck terminals as a principal use was adopted April 7, 2026 (RC32, A).
    - The newsletter reports that the Washington Avenue application was filed the same day, and that the Township Attorney said it is grandfathered (RC33, B).
-   - If confirmed, this is a question of timing for the applicant and the Township, not a finding against the Board. The record shows the ban was introduced March 5 and adopted 33 days later.
+   - **Confirmed October 31, 2026:** the application form's staff box and the Code Enforcement received stamp both read April 7, 2026 (OV01, A). The Attorney's statement is still reported only by the newsletter.
+   - This is a question of timing for the applicant and the Township, not a finding against the Board. The record shows the ban was introduced March 5 and adopted 33 days later. The owners and the open questions are in `state-oversight-review.md` section 1.
 5. **School finances and 777 (A).** The district's forensic audit says the full Board of Education "became aware in Fall of 2023" of the financial problem (BE41). The school board voted to seek preschool aid on December 11, 2023, a week before the 777 Bloomfield Avenue sale (TL37, TL16). The $9 million State aid advance followed in 2023-24 (BE40). This fills in the background to the 777 deal; it does not change the case.
 6. **Contractors in staff roles, renewed again (A).**
    - The purchasing agent's firm: $18,000 (Res. 275-26).

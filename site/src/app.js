@@ -31,8 +31,10 @@ const fd = (iso) => { if (!iso) return ""; const [y, m, d] = iso.slice(0, 10).sp
 const fm = (ym) => { const [y, m] = ym.split("-"); return MON[+m - 1] + " " + y; };
 const pct = (v) => Math.round(v) + "%";
 const day = (iso) => new Date(iso.slice(0, 10) + "T00:00:00");
-const GT = { A: "A: official record", B: "B: company or press statement", C: "C: my inference", D: "D: weak" };
-const gradeChip = (g) => h("span", { class: "grade g-" + g, title: GT[g] || g }, g);
+const GT = { A: "A: official record", B: "B: a party’s own statement or the press, not an official record", C: "C: our count, check or reading of official records", D: "D: a lead only" };
+// B and D carry a visible label, so nothing unconfirmed can pass for a confirmed point
+const GTAG = { B: "not an official record", D: "lead only, not confirmed" };
+const gradeChip = (g) => { const c = h("span", { class: "grade g-" + g, title: GT[g] || g }, g); return GTAG[g] ? h("span", { class: "gwrap" }, c, h("span", { class: "gtag" }, GTAG[g])) : c; };
 const grades = (list) => h("span", { class: "grades" }, list.map(([g, what]) => h("span", { class: "g" }, gradeChip(g), what)));
 const evBtn = (id) => h("button", { class: "ev", type: "button", "data-ev": id, "aria-label": "Open the record " + id }, id);
 const dayDiff = (a, b) => Math.round((day(a) - day(b)) / 86400000);
@@ -667,7 +669,7 @@ function floodStrip(F) {
         }))),
     (() => { let run = 0; const total = F.paid.reduce((s, p) => s + p.cents, 0);
       return h("div", { class: "ftl-pay" },
-        h("p", { class: "bench-lab" }, "Paid on the purchase order that matches the study: " + F.paid.length + " payments, $" + (total / 100).toLocaleString("en-US", { minimumFractionDigits: 2 }) + " by " + fmt(F.paid[F.paid.length - 1].date) + " (our match, grade C). Each mark is one payment; its height shows how much of the contract had been paid by then. Click a mark for its bill list. ", evs(["RC27"])),
+        h("p", { class: "bench-lab" }, "Not yet confirmed: payments on the one Pennoni purchase order whose total matches the study, " + F.paid.length + " payments, $" + (total / 100).toLocaleString("en-US", { minimumFractionDigits: 2 }) + " by " + fmt(F.paid[F.paid.length - 1].date) + ". The bill lists do not say what the order was for; our match rests on the firm, the department and the amount, and records request P10 would settle it. Each mark is one payment; click a mark for its bill list. ", evs(["RC27"])),
         h("div", { class: "ftl-pay-in", role: "img", "aria-label": "Payments: " + F.paid.map((p) => fmt(p.date) + " $" + (p.cents / 100).toLocaleString("en-US")).join("; ") },
           h("div", { class: "ftl-pay-line" }),
           F.paid.map((p) => { run += p.cents; const pctDone = Math.round(100 * run / total);
@@ -715,6 +717,14 @@ function renderRecords() {
     h("p", { class: "small", style: "margin-top:8px;max-width:78ch" }, R.grid_note, " ", evs(R.grid_refs)),
     h("div", { class: "mynote2" }, h("b", null, R.callout.title), h("p", { style: "margin:4px 0 6px" }, gradeChip(R.callout.grade), " ", R.callout.text, " ", evs(R.callout.refs))));
   host.append(benchFig(R.bench));
+  // outside checks: what a court, a county board, the State and the auditor found; each card opens its documents and records
+  host.append(h("h3", { id: "outside", style: "margin-top:28px" }, R.outside_title), h("p", { class: "takeaway" }, R.outside_lede),
+    h("ol", { class: "out-list" }, R.outside.map((o) => h("li", { class: "out-card" },
+      h("p", { class: "out-who" }, h("b", null, o.who), h("span", { class: "small muted" }, " · " + o.when)),
+      h("blockquote", { class: "q out-q" }, "“" + o.said + "”"),
+      h("p", { class: "small" }, gradeChip(o.grade), " ", o.text),
+      h("button", { class: "btn out-btn", type: "button", on: { click: () => openSources(o.who + ", " + o.when, o.refs, o.links) } }, "Read the documents (" + o.refs.length + " records)")))),
+    h("p", { class: "small", style: "max-width:78ch" }, gradeChip(R.outside_cleared.grade), " ", R.outside_cleared.text, " ", evs(R.outside_cleared.refs)));
   host.append(h("h3", { style: "margin-top:28px" }, R.rows_title),
     h("ul", { class: "rec-list" }, R.rows.map((r) => h("li", null,
       h("span", { class: "st-chip st-" + r.status }, R.labels[r.status]),

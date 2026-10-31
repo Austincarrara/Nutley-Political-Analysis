@@ -5,7 +5,7 @@ Prepared October 30, 2026, at the publisher's request: review the whole project,
 ## 1. The whole case in one paragraph
 
 Nutley's five commissioners make the big money and land decisions together, often with the key papers kept out of public view. Every vote we checked in the ON3 decisions of 2025 was unanimous. The people who gain are often connected to the Board:
-- a group that includes a commissioner's brother sold the Township a building for $9.8 million, a year after buying it for $1.8 million;
+- a group that, by a commissioner's own statement, includes the commissioner's brother sold the Township a building for $9.8 million, a year after buying it for $1.8 million;
 - no-bid lawyers' contracts grow by change order;
 - a political consultant is paid from every commissioner's department.
 
@@ -27,9 +27,9 @@ Residents do not come to meetings about "corruption". They come about developmen
 
 | A resident asks | The record answers | Row |
 |---|---|---|
-| "What happened to the flood study after Ida?" | $85,000, no-bid, promised "within a month" in 2022; paid in full by 2025; no final report posted. | RC14 to RC27 |
+| "What happened to the flood study after Ida?" | $85,000, no-bid, promised "within a month" in 2022; no final report posted four years later. | RC14 to RC18 |
 | "Why a data center on Kingsland Street?" | The settlement reached the Board a day before its 5-0 vote; the zone, the street, the redeveloper and the tax break followed, all 5-0; the terms are not posted. | RC21 to RC24, OC18 to OC21 |
-| "Why is my tax bill up?" | The Board spends on a $9.8 million building bought from a group that includes a commissioner's brother; on no-bid lawyers whose contracts grow; on a $359,000 consultant retainer. | F001, F014, TX10, OC25 |
+| "Why is my tax bill up?" | The Board spends on a $9.8 million building bought from a group that, by the commissioner's own statement, includes a brother; on no-bid lawyers whose contracts grow; on a $359,000 consultant retainer. | F001, F014, TX10, OC25 |
 | "Was the school building bid?" | The Board says it was not required to bid because the deal was a capital purchase; $9.03 million was paid before the Township held title. | RC28, F014 |
 | "Why can't I find the minutes?" | 9 of 25 meetings in 2024 have posted minutes; Belleville posted 17 of 17 and Lyndhurst 14 of 14. | AR01, AR35 |
 
@@ -40,7 +40,7 @@ Each one can be checked by any resident in a few minutes, with a single document
 1. **777 Bloomfield Avenue.** Bought by the sellers for $1.8 million in December 2023 (the State's own sale record). Sold to the Township for $9.8 million. $9.03 million paid before title. Commissioner Tucci says a brother is one of the investors. *Document:* the State's sale record and the bill lists.
 2. **"I recused myself."** The Commissioner said he recused from every vote on the building. The minutes show him seconding and voting Aye on three bill lists that paid the sellers $3.18 million. *Document:* the minutes.
 3. **The missing minutes.** In 2024 the Board posted minutes for 9 of 25 meetings. Belleville posted 17 of 17 and Lyndhurst 14 of 14. *Document:* each town's own website.
-4. **The flood study.** Promised "within a month" in 2022, paid in full, never posted. *Document:* the award notice and the minutes.
+4. **The flood study.** Promised "within a month" in 2022, never posted. (A purchase order matching its amount was paid in full, but the bill lists do not say what the order was for, so that is not used as a point until records request P10 confirms it.) *Document:* the award notice and the minutes.
 5. **ON3 in six weeks.** In mid-2025 the Board did all of this, every vote unanimous: 5-0, except the escrow payment, 4-0 with one commissioner absent:
    - adopted a settlement it had received the day before;
    - created two overlay zones;

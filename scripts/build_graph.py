@@ -149,6 +149,18 @@ def load_evidence():
     for r in rows("area-review-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="area-review-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("boe-facts.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="boe-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who="Board of Education: " + r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("tie-replication.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="tie-replication.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who=r["method"], note=r["note"], page="", what=r["fact"])
+    for r in rows("data-center-facts.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="data-center-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("oversight-facts.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="oversight-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
     # the government web: GW-<node> is the document that places a part of the government, GB-<node> its 2026 budget line
     for n in json.load(open(path("data", "government-web.json"), encoding="utf-8"))["nodes"]:
         if n.get("evidence"):
@@ -660,11 +672,20 @@ def records_bundle(ev, used):
         out_rows.append(dict(record=r["record"], where=r["where"], status=r["status"], **f))
     co = spec["callout"]
     callout = dict(title=co["title"], **checked_facts(ev, used, [dict(grade=co["grade"], text=co["text"], refs=co["refs"])], "records callout")[0])
-    for t in (spec["title"], spec["lede"], spec["grid_title"], spec["grid_note"], co["title"], spec["rows_title"], spec["ask"]):
+    # outside checks: each card's short quotation must be in one of its own records
+    outside = []
+    for o in spec["outside"]:
+        f = checked_facts(ev, used, [dict(grade=o["grade"], text=o["text"], refs=o["refs"])], "records outside " + o["who"])[0]
+        check(any(squash_quotes(o["said"]) in squash_quotes(ev[r]["quote"]) for r in f["refs"]), f"records outside {o['who']}: the quotation is not in its records")
+        check(not BANNED.search(o["who"] + " " + o["when"]), f"records outside {o['who']} uses a banned word")
+        outside.append(dict(who=o["who"], when=o["when"], said=o["said"], links=o["links"], **f))
+    cleared = checked_facts(ev, used, [spec["outside_cleared"]], "records outside cleared")[0]
+    for t in (spec["title"], spec["lede"], spec["grid_title"], spec["grid_note"], co["title"], spec["rows_title"], spec["ask"], spec["outside_title"], spec["outside_lede"]):
         check(not BANNED.search(t), "records text uses a banned word")
     return dict(title=spec["title"], lede=spec["lede"], grid_title=spec["grid_title"], grid_takeaway=takeaway, grid_note=spec["grid_note"], grid_refs=resolve_refs(ev, used, spec["grid_refs"], "records grid"),
                 years=years, grid=grid, checked_on=M[0]["checked_on"], callout=callout, rows_title=spec["rows_title"], labels=labels, rows=out_rows,
                 ask=spec["ask"], ask_refs=resolve_refs(ev, used, spec["ask_refs"], "records ask"),
+                outside_title=spec["outside_title"], outside_lede=spec["outside_lede"], outside=outside, outside_cleared=cleared,
                 bench=dict(title=spec["bench_title"], note=spec["bench_note"], refs=resolve_refs(ev, used, spec["bench_refs"], "records benchmark"),
                            years=sorted(bench["Nutley"]), rows=bench_rows))
 
@@ -1075,6 +1096,14 @@ def main():
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
     plain = plain_bundle(ev, used, nums)
+    # the headline points may rest only on official records (A) and our counts or checks of them (C): nothing a party or the press says (B), no lead (D)
+    headline = ([("proof tile " + t["k"], t) for t in proofs["tiles"]] + [("case timeline", c) for c in residents["case"]] +
+                [("outside check " + o["who"], o) for o in records["outside"]] + [("flow link", e) for e in our_view["flow"]["edges"]] +
+                [("who acted " + w["name"], w) for w in our_view["who"]] +
+                [("card " + t["id"], p) for t in our_view["tactics"] for p in t["parts"] if p.get("grade")])
+    for where, f in headline:
+        check(f["grade"] in "AC", f"{where}: a headline point graded {f['grade']}; only confirmed records (A) or our counts of them (C) may be headlines")
+        check(all(ev[r]["grade"][:1] in "AC" for r in f["refs"]), f"{where}: rests on a record graded B or D; move it out of the headlines or find the official record")
     network = network_bundle()
     network["guide"] = web_cases_bundle(ev, used, network)
     evidence.update({i: ev[i] for i in used})
