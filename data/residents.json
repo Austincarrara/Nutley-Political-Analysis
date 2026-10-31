@@ -411,5 +411,156 @@
         "AR35"
       ]
     }
-  ]
+  ],
+  "on3_tl": {
+    "head": "Years of lawsuits and talks, then six weeks in 2025: a settlement, two zones, a street, a redeveloper and a $177,996.71 payment, every vote unanimous",
+    "sub": "Earlier steps on the line, numbered; the six weeks drawn large below it. Click any step to open its records.",
+    "domain": [
+      "2021-01-01",
+      "2026-01-01"
+    ],
+    "six": [
+      "2025-06-03",
+      "2025-07-15"
+    ],
+    "early": [
+      {
+        "date": "2021-04-06",
+        "grade": "A",
+        "text": "The Township keeps outside lawyers for litigation over the campus.",
+        "refs": [
+          "OC01"
+        ]
+      },
+      {
+        "date": "2021-10-19",
+        "grade": "A",
+        "text": "The developer sues the Township over the Kingsland Street parcels.",
+        "refs": [
+          "OC04"
+        ]
+      },
+      {
+        "date": "2021-11-04",
+        "grade": "A",
+        "text": "Studies authorized in advance of condemnation of the campus; weeks later a no-bid government-relations retainer for the Roche site begins.",
+        "refs": [
+          "OC05",
+          "OC07"
+        ]
+      },
+      {
+        "date": "2022-03-22",
+        "grade": "A",
+        "text": "A county board upholds the developer's challenge to $127,608.31 in escrow charges.",
+        "refs": [
+          "OC08"
+        ]
+      },
+      {
+        "date": "2023-06-20",
+        "grade": "A",
+        "text": "Lawyers hired to negotiate a settlement across six lawsuits.",
+        "refs": [
+          "OC11"
+        ]
+      },
+      {
+        "date": "2025-02-04",
+        "grade": "A",
+        "text": "An escrow refund of $119,161.97 to the developer.",
+        "refs": [
+          "OC16"
+        ]
+      },
+      {
+        "date": "2025-10-07",
+        "grade": "A",
+        "text": "A long-term tax exemption for the developer; no member of the public spoke; 5-0.",
+        "refs": [
+          "RC06",
+          "RC23"
+        ]
+      }
+    ],
+    "days": [
+      {
+        "date": "2025-06-03",
+        "grade": "A",
+        "items": [
+          "The settlement is adopted. It reached the commissioners “on or about June 2nd”."
+        ],
+        "tally": "5-0",
+        "money": false,
+        "refs": [
+          "RC22",
+          "RC03"
+        ]
+      },
+      {
+        "date": "2025-06-17",
+        "grade": "A",
+        "items": [
+          "$177,996.71 paid to the developer, mostly for escrow charges a county board had found improper; escrow accounts closed. Paid the same night."
+        ],
+        "tally": "4-0, one absent",
+        "money": true,
+        "refs": [
+          "OC18",
+          "OC27",
+          "OC31"
+        ]
+      },
+      {
+        "date": "2025-07-01",
+        "grade": "A",
+        "items": [
+          "Kingsland Street overlay zone, “data center or other uses”.",
+          "Roche Innovation Center overlay zone."
+        ],
+        "tally": "5-0 each",
+        "money": false,
+        "refs": [
+          "RC02",
+          "RC21",
+          "OC19",
+          "OC33"
+        ]
+      },
+      {
+        "date": "2025-07-15",
+        "grade": "C",
+        "items": [
+          "Part of Windsor Place vacated; no payment stated.",
+          "The developer named redeveloper; redevelopment agreement authorized (not posted).",
+          "Settlement re-authorized."
+        ],
+        "tally": "5-0 each",
+        "money": false,
+        "refs": [
+          "RC04",
+          "RC05",
+          "RC21",
+          "OC20",
+          "OC21",
+          "OC33"
+        ]
+      }
+    ]
+  },
+  "adv_split": {
+    "text": "How the 2025-26 retainer was charged: $16,800 from each of the five commissioners’ departments, $84,000 in all.",
+    "per": 16800,
+    "depts": [
+      "Public Affairs",
+      "Revenue & Finance",
+      "Public Safety",
+      "Public Works",
+      "Parks & Public Property"
+    ],
+    "refs": [
+      "OC22"
+    ]
+  },
+  "flood_po": "22-00266"
 }

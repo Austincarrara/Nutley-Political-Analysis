@@ -95,6 +95,23 @@ function openEvidence(id) {
   const e = D.evidence[id];
   if (e) showDrawer("Record " + id, evidenceNodes(e));
 }
+/* any chart mark can open its own sources: the records behind it, and links to the documents themselves */
+function openSources(title, refs, links, lead) {
+  const nodes = [];
+  if (lead) nodes.push(...(Array.isArray(lead) ? lead : [h("p", null, lead)]));
+  if (links && links.length) nodes.push(h("ul", { class: "src-links" }, links.map(([label, url]) => h("li", null, extLink(url, label)))));
+  (refs || []).forEach((id) => { const e = D.evidence[id]; if (e) nodes.push(h("section", { class: "src-item" }, h("h4", null, "Record " + id), ...evidenceNodes(e))); });
+  if (!nodes.length) nodes.push(h("p", null, "No separate record for this mark."));
+  showDrawer(title, nodes);
+}
+function srcMark(el, title, refs, links, lead) {
+  el.setAttribute("tabindex", "0"); el.setAttribute("role", "button"); el.classList.add("srcable");
+  el.setAttribute("aria-label", title + ". Open its sources.");
+  const go = () => { hideTip(); openSources(title, refs, links, lead); };
+  el.addEventListener("click", go);
+  el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+  return el;
+}
 document.addEventListener("click", (ev) => {
   const b = ev.target.closest("[data-ev]");
   if (b) { ev.preventDefault(); openEvidence(b.getAttribute("data-ev")); }
@@ -544,9 +561,14 @@ function renderResidents() {
     h("p", { class: "fig-sub" }, R.chart_sub),
     figKey([["k-gap", "Raised by residents, not mentioned in the June 2026 State of the Township address"], ["k-ctx", "Other topics"]]),
     h("div", { class: "bars ladder res-bars", role: "img", "aria-label": T.map((t) => t.topic + ": " + t.speakers + " speakers").join("; ") },
-      T.map((t) => h("div", { class: "bar-row", tabindex: "0" }, h("span", null, t.topic),
-        h("div", { class: "track" }, h("div", { class: "fill " + (NOT_IN_ADDRESS.has(t.topic) ? "k-gap" : "k-ctx"), style: "width:" + (100 * t.speakers / max) + "%" })),
-        h("span", { class: "val" }, t.speakers + (t.speakers === 1 ? " speaker" : " speakers"))))),
+      T.map((t) => { const subs = R.subtopics.filter((x) => x.topic === t.topic);
+        return srcMark(h("div", { class: "bar-row" }, h("span", null, t.topic),
+          h("div", { class: "track" }, h("div", { class: "fill " + (NOT_IN_ADDRESS.has(t.topic) ? "k-gap" : "k-ctx"), style: "width:" + (100 * t.speakers / max) + "%" })),
+          h("span", { class: "val" }, t.speakers + (t.speakers === 1 ? " speaker" : " speakers"))),
+          t.topic + ": " + t.speakers + " speakers at " + t.meetings + " meetings", R.chart_refs,
+          [["First posted meeting where a resident raised it (" + fd(t.first) + ")", t.first_url], ...subs.filter((x) => x.example).map((x) => ["First meeting for “" + x.subtopic + "” (" + fd(x.first) + ")", x.example])],
+          [h("p", null, t.speakers + " different speakers raised this at " + t.meetings + " posted meetings; the most active speaker at " + t.busiest + " of them."),
+           subs.length ? h("ul", null, subs.map((x) => h("li", null, x.subtopic + ": " + x.speakers + " speakers, " + x.meetings + " meetings"))) : null]); })),
     h("figcaption", { class: "small" }, R.chart_note, " ", evs(R.chart_refs), " ", evs(["RC09"])),
     h("details", { class: "tv" }, h("summary", null, "Show as a table"),
       h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Topic"), h("th", { class: "n" }, "Speakers"), h("th", { class: "n" }, "Meetings"), h("th", { class: "n" }, "Meetings by the most active speaker"), h("th", { class: "n" }, "Times raised"))),
@@ -556,7 +578,7 @@ function renderResidents() {
         h("tbody", null, R.subtopics.map((s) => h("tr", null, h("td", null, TOPIC_SHORT[s.topic] || s.topic), h("td", null, s.subtopic), h("td", { class: "n" }, String(s.speakers)), h("td", { class: "n" }, String(s.meetings)))))))),
     h("h3", null, R.concerns_title),
     h("ul", { class: "res-concerns" }, R.concerns.map((c) => h("li", null, h("b", null, c.ask), h("p", null, gradeChip(c.grade), " ", c.text, " ", evs(c.refs))))),
-    h("h3", { id: "kingsland" }, R.case_title),
+    h("h3", { id: "kingsland" }, R.case_title), on3Timeline(R.on3_tl),
     h("details", { class: "res-before" }, h("summary", null, R.case_before_title + " (" + R.case_before.length + " records)"),
       h("ol", { class: "res-case" }, R.case_before.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))))),
     h("ol", { class: "res-case" }, R.case.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
@@ -569,6 +591,27 @@ function renderResidents() {
     h("p", { class: "small" }, h("b", null, "What would settle it: "), R.flood.ask),
     h("h3", null, R.other_title),
     h("ul", { class: "res-case" }, R.other.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))));
+}
+/* ON3 in time: earlier steps on a line (numbered), the six weeks drawn large; every step opens its records */
+function on3Timeline(T) {
+  const t = (d) => Date.parse(d + "T12:00:00Z"), [a, b] = T.domain.map(t), x = (d) => (100 * (t(d) - a) / (b - a)).toFixed(2) + "%";
+  const years = []; for (let y = +T.domain[0].slice(0, 4); y < +T.domain[1].slice(0, 4); y++) years.push(y);
+  return h("figure", { class: "t-fig o3-fig" },
+    h("h4", null, T.head), h("p", { class: "fig-sub" }, T.sub),
+    figKey([["k-said", "Earlier steps, 2021 to 2025"], ["k-gap", "The six weeks: votes"], ["k-twp", "Township money paid to the developer"]]),
+    h("div", { class: "ftl", role: "img", "aria-label": T.early.map((e, i) => (i + 1) + ", " + fd(e.date)).join("; ") + "; the six weeks from " + fd(T.six[0]) + " to " + fd(T.six[1]) + "." },
+      h("div", { class: "ftl-in" },
+        h("div", { class: "ftl-band o3-six", style: "left:" + x(T.six[0]) + ";width:calc(" + x(T.six[1]) + " - " + x(T.six[0]) + ")" }),
+        h("span", { class: "o3-six-lab", style: "left:" + x(T.six[0]) }, "6 weeks"),
+        h("div", { class: "ftl-line" }),
+        years.map((y) => h("span", { class: "ftl-yr", style: "left:" + x(y + "-01-01") }, String(y))),
+        T.early.map((e, i) => { const m = h("span", { class: "ftl-m k-said" + (i % 2 ? " lo" : ""), style: "left:" + x(e.date) }, String(i + 1));
+          tipOn(m, () => [h("b", null, fd(e.date) + "."), " ", e.text]); return srcMark(m, fd(e.date) + ": " + e.text, e.refs); }))),
+    h("div", { class: "o3-zoom" }, h("div", { class: "o3-zoom-h" }, fd(T.six[0]).replace(/, \d{4}$/, "") + " to " + fd(T.six[1]), h("span", null, T.days.length + " meetings")),
+      h("div", { class: "o3-days" }, T.days.map((d) => srcMark(h("div", { class: "o3-day" + (d.money ? " money" : "") },
+        h("div", { class: "o3-dt" }, fd(d.date).replace(/, \d{4}$/, "")), h("ul", null, d.items.map((it) => h("li", null, it))),
+        h("span", { class: "o3-tally" }, d.tally), " ", gradeChip(d.grade)), fd(d.date) + ": " + d.items.join(" "), d.refs)))),
+    h("ol", { class: "tl-events" }, T.early.map((e) => h("li", null, h("b", null, fd(e.date) + ". "), gradeChip(e.grade), " ", e.text, " ", evs(e.refs)))));
 }
 /* ON3 advisers: payments by year, the government-relations retainer in orange, the traffic and planning advisers in gray */
 function advChart(A) {
@@ -585,9 +628,14 @@ function advChart(A) {
           h("div", { class: "track" }, A.firms.filter((f) => f.cents[i]).map((f) => h("div", { class: "seg " + (f.focus ? "k-gap" : "k-ctx"), style: "width:" + (100 * f.cents[i] / max) + "%" }))),
           h("span", { class: "val" }, usd(tot[i])));
         tipOn(row, () => [h("b", null, y + ": " + usd(tot[i])), A.firms.filter((f) => f.cents[i]).map((f) => [h("br"), short(f.name) + ": " + usd(f.cents[i])])]);
+        srcMark(row, y + ": " + usd(tot[i]) + " to the four advisers", A.refs,
+          A.firms.flatMap((f) => f.lines.filter((l) => l.date.startsWith(y)).map((l) => [short(f.name) + ", " + fd(l.date) + ", " + usd(l.cents), l.url])));
         return row;
       })),
-    h("figcaption", { class: "small" }, A.note, " ", evs(A.refs)),
+    h("div", { class: "adv-split" }, h("p", { class: "bench-lab" }, A.split.text, " ", evs(A.split.refs)),
+      h("div", { class: "split-row", role: "img", "aria-label": A.split.depts.map((d) => d + " $" + A.split.per.toLocaleString("en-US")).join("; ") },
+        A.split.depts.map((d) => h("div", { class: "split-cell" }, h("span", { class: "split-d" }, d), h("span", { class: "split-v" }, "$" + A.split.per.toLocaleString("en-US")))))),
+    h("figcaption", { class: "small" }, A.note, " Click a year for every payment and its bill list. ", evs(A.refs)),
     h("details", { class: "tv" }, h("summary", null, "Show as a table"),
       h("div", { class: "tbl-wrap" }, h("table", null,
         h("thead", null, h("tr", null, h("th", null, "Adviser"), A.years.map((y) => h("th", { class: "n" }, y)), h("th", { class: "n" }, "Total"))),
@@ -614,8 +662,18 @@ function floodStrip(F) {
         F.events.map((e, i) => {
           const m = h("span", { class: "ftl-m k-" + e.kind + (i % 2 ? " lo" : ""), style: "left:" + x(e.date), tabindex: "0" }, String(i + 1));
           tipOn(m, () => [h("b", null, fmt(e.date) + "."), " ", e.text]);
+          srcMark(m, fmt(e.date) + ": " + e.text, e.refs);
           return m;
         }))),
+    (() => { let run = 0; const total = F.paid.reduce((s, p) => s + p.cents, 0);
+      return h("div", { class: "ftl-pay" },
+        h("p", { class: "bench-lab" }, "Paid on the purchase order that matches the study: " + F.paid.length + " payments, $" + (total / 100).toLocaleString("en-US", { minimumFractionDigits: 2 }) + " by " + fmt(F.paid[F.paid.length - 1].date) + " (our match, grade C). Each mark is one payment; its height shows how much of the contract had been paid by then. Click a mark for its bill list. ", evs(["RC27"])),
+        h("div", { class: "ftl-pay-in", role: "img", "aria-label": "Payments: " + F.paid.map((p) => fmt(p.date) + " $" + (p.cents / 100).toLocaleString("en-US")).join("; ") },
+          h("div", { class: "ftl-pay-line" }),
+          F.paid.map((p) => { run += p.cents; const pctDone = Math.round(100 * run / total);
+            const mk = h("span", { class: "ftl-p", style: "left:" + x(p.date) + ";height:" + (6 + 0.18 * pctDone) + "px" });
+            tipOn(mk, () => [h("b", null, fmt(p.date)), ": $" + (p.cents / 100).toLocaleString("en-US") + "; " + pctDone + "% of the contract paid"]);
+            return srcMark(mk, "Payment of $" + (p.cents / 100).toLocaleString("en-US") + " on " + fmt(p.date) + " (" + pctDone + "% paid)", ["RC27"], [["Bill list, " + fmt(p.date), p.url]]); }))); })(),
     h("ol", { class: "tl-events" }, F.events.map((e) => h("li", null, h("b", null, fmt(e.date) + ". "), gradeChip(e.grade), " ", e.text, " ", evs(e.refs)))));
 }
 /* neighboring towns: share of governing-body meetings with posted minutes, 2024 and the five years together; Nutley in orange */
@@ -624,14 +682,18 @@ function benchFig(B) {
   const N = B.rows.find((r) => r.town === "Nutley"), others = B.rows.filter((r) => r.town !== "Nutley");
   const block = (label, key) => h("div", { class: "bench-block" }, h("p", { class: "bench-lab" }, label),
     h("div", { class: "bars ladder res-bars", role: "img", "aria-label": label + ": " + B.rows.map((r) => r.town + " " + r[key][0] + " of " + r[key][1]).join("; ") },
-      B.rows.map((r) => h("div", { class: "bar-row" }, h("span", null, r.town),
+      B.rows.map((r) => srcMark(h("div", { class: "bar-row" }, h("span", null, r.town),
         h("div", { class: "track" }, h("div", { class: "fill " + (r.town === "Nutley" ? "k-gap" : "k-ctx"), style: "width:" + pct(r[key]) + "%" })),
-        h("span", { class: "val" }, r[key][0] + " of " + r[key][1])))));
+        h("span", { class: "val" }, r[key][0] + " of " + r[key][1])),
+        r.town + ", " + label + ": minutes posted for " + r[key][0] + " of " + r[key][1] + " meetings", r.town === "Nutley" ? ["AR01", ...B.refs] : B.refs, [[r.town + "'s own meeting listing", r.url]]))));
   return h("figure", { class: "t-fig bench-fig" },
     h("h4", null, "In 2024 Nutley's Board posted minutes for " + N.y2024[0] + " of " + N.y2024[1] + " meetings; " + others.map((r) => r.town + " posted " + r.y2024[0] + " of " + r.y2024[1]).join(" and ")),
     h("p", { class: "fig-sub" }, B.title + " Governing-body meetings with minutes posted on each town's own website."),
     figKey([["k-gap", "Nutley Board of Commissioners"], ["k-ctx", "Belleville Town Council and Lyndhurst Board of Commissioners"]]),
     block("2024", "y2024"), block(y0 + " to " + y1 + " together", "all"),
+    h("details", { class: "tv" }, h("summary", null, "Show as a table"),
+      h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Town"), h("th", { class: "n" }, "2024"), h("th", { class: "n" }, y0 + " to " + y1), h("th", null, "Listing"))),
+        h("tbody", null, B.rows.map((r) => h("tr", null, h("td", null, r.town), h("td", { class: "n" }, r.y2024[0] + " of " + r.y2024[1]), h("td", { class: "n" }, r.all[0] + " of " + r.all[1]), h("td", null, extLink(r.url, "open"))))))) ),
     h("figcaption", { class: "small" }, B.note, " ", evs(B.refs)));
 }
 function renderRecords() {
@@ -684,6 +746,7 @@ function viewLadder(F) {
         const row = h("div", { class: "bar-row", tabindex: "0" }, h("span", null, r.label),
           h("div", { class: "track" }, h("div", { class: "fill k-" + r.kind, style: "width:" + (100 * r.value / max) + "%" })), h("span", { class: "val" + (r.kind === "books" ? "" : " strong") }, usdS(r.value)));
         tipOn(row, () => [h("b", null, usd2(r.value)), " ", r.label.toLowerCase(), ". ", KIND[r.kind], "."]);
+        srcMark(row, r.label + ": " + usd2(r.value), r.refs);
         return ANN[r.key] ? [row, h("div", { class: "bar-row ann-row" }, h("span"), h("p", { class: "ann" }, ANN[r.key]), h("span"))] : [row];
       })),
     h("figcaption", { class: "small" }, "Tax-book values are the assessment divided by the State’s ratio for that year. The 2023 value is from before the sale."),
@@ -715,14 +778,16 @@ function viewTimeline(F) {
     let run = 0; const pts = [[x(day(T.domain[0])), y(0)], [x(day(T.payments[0].date)), y(0)]];
     T.payments.forEach((p) => { pts.push([x(day(p.date)), y(run)]); run += p.amount; pts.push([x(day(p.date)), y(run)]); });
     pts.push([W - m.r, y(run)]);
-    svg.append(sv("path", { class: "tl-paid", d: "M" + pts.map((q) => q.join(",")).join("L") }),
+    let cum = 0; const dots = T.payments.map((p) => { cum += p.amount; const c = sv("circle", { class: "tl-paydot", cx: x(day(p.date)), cy: y(cum), r: 5 });
+      tipOn(c, () => [h("b", null, fd(p.date)), ": " + f0(p.amount) + " to the sellers. Click for the bill list."]); return srcMark(c, "Payment of " + f0(p.amount) + " on the bill list of " + fd(p.date), ["F014"], [["Bill list, " + fd(p.date), p.url]]); });
+    svg.append(sv("path", { class: "tl-paid", d: "M" + pts.map((q) => q.join(",")).join("L") }), ...dots,
       sv("text", { class: "tl-lab", x: x(day(last)) + 6, y: y(run) + 16 }, (narrow ? usdS(total).replace(" million", "M") : usd2(total)) + " paid"));
     // numbered events on a strip above
     const x0 = x(day(T.domain[0]));
     T.events.forEach((e, i) => { const early = day(e.date) < day(T.domain[0]), xx = early ? x0 : x(day(e.date)), yy = 12 + (i % 3) * 14;
       if (early) svg.append(sv("text", { class: "tl-ax", x: x0 + 11, y: yy + 4 }, "← " + e.date.slice(0, 4)));
       const g = sv("g", { class: "tl-ev", transform: "translate(" + xx + "," + yy + ")" }, sv("circle", { r: 8 }), sv("text", { y: 4, "text-anchor": "middle" }, String(i + 1)));
-      svg.append(sv("line", { class: "tl-tick", x1: xx, x2: xx, y1: yy + 8, y2: H - m.b }), g); tipOn(g, () => [h("b", null, fd(e.date)), " ", e.text]); });
+      svg.append(sv("line", { class: "tl-tick", x1: xx, x2: xx, y1: yy + 8, y2: H - m.b }), g); tipOn(g, () => [h("b", null, fd(e.date)), " ", e.text]); srcMark(g, fd(e.date) + ": " + e.text, e.refs); });
     host.append(svg);
   };
   host.__draw = draw;
@@ -734,9 +799,28 @@ function viewTimeline(F) {
     h("ol", { class: "tl-events" }, T.events.map((e) => h("li", null, h("b", null, fd(e.date) + ". "), e.text, " ", evs(e.refs)))),
     h("details", { class: "tv" }, h("summary", null, "Show the payments as a table"),
       h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, h("th", null, "Bill list"), h("th", { class: "n" }, "Paid"), h("th", { class: "n" }, "Running total"))),
-        h("tbody", null, (() => { let r = 0; return T.payments.map((p) => { r += p.amount; return h("tr", null, h("td", null, fd(p.date)), h("td", { class: "n" }, f0(p.amount)), h("td", { class: "n" }, f0(r))); }); })())))));
+        h("tbody", null, (() => { let r = 0; return T.payments.map((p) => { r += p.amount; return h("tr", null, h("td", null, extLink(p.url, fd(p.date))), h("td", { class: "n" }, f0(p.amount)), h("td", { class: "n" }, f0(r))); }); })())))));
 }
 /* change orders: what each no-bid contract was awarded at, and what was added later */
+/* recusal: the statement beside the three bill-list votes that paid the sellers */
+function viewRecusal(F) {
+  const R = F.recusal, max = Math.max(...R.votes.map((v) => v.amount)), total = R.votes.reduce((t, v) => t + v.amount, 0);
+  return h("figure", { class: "t-fig rc-fig" },
+    h("h4", null, "“I recused myself from every vote” — the minutes show the same commissioner seconding and voting Aye on three bill lists that paid the sellers " + usdS(total)),
+    h("p", { class: "fig-sub" }, "What was said, beside what the minutes record. Click a vote or the quotation for its record."),
+    h("div", { class: "rc-grid" },
+      srcMark(h("div", { class: "rc-panel rc-said" }, h("p", { class: "rc-h" }, "What was said · " + fd(R.date)), h("blockquote", { class: "rc-q" }, /[.!?]$/.test(R.quote) ? R.quote : R.quote + "."),
+        h("p", { class: "small" }, "Commissioner Tucci, answering a resident at a Board meeting. In the same answer: a brother is part of the group that bought the property.")),
+        "The statement of " + fd(R.date), [R.ref, ...R.also]),
+      h("div", { class: "rc-panel" }, h("p", { class: "rc-h" }, "What the minutes show · " + fd(R.votes[0].date).replace(/, \d{4}$/, "") + " to " + fd(R.votes[R.votes.length - 1].date)),
+        h("div", { class: "rc-votes", role: "img", "aria-label": R.votes.map((v) => fd(v.date) + ": " + f0(v.amount) + ", seconded and voted Aye").join("; ") },
+          R.votes.map((v) => srcMark(h("div", { class: "rc-vote" }, h("span", { class: "rc-d" }, fd(v.date)), h("span", { class: "rc-bar" }, h("i", { style: "width:" + (100 * v.amount / max) + "%" })),
+            h("span", { class: "rc-amt" }, f0(v.amount)), h("span", { class: "rc-what" }, "Bill list paying 777 Nutley, LLC · seconded ", h("span", { class: "rc-aye" }, "Aye"))),
+            fd(v.date) + ": " + f0(v.amount) + " to the sellers; seconded and voted Aye", [v.ref], [["Minutes of " + fd(v.date), v.url]]))),
+        h("div", { class: "rc-total" }, h("span", null, "Paid to the sellers on those three votes"), h("span", null, f0(total))))),
+    h("figcaption", { class: "small" }, "Where the commissioner did step aside: abstained on the purchase and bond ordinances on January 7, 2025. ", evs(R.stepped_aside),
+      " Their side: a bill list is one vote on many payments at once; the minutes record no exception for these lines."));
+}
 function viewGrowth(F) {
   const max = Math.max(...F.growth.map((g) => g.awarded + g.added)), L = F.law_totals;
   return h("figure", { class: "t-fig" },
@@ -752,6 +836,8 @@ function viewGrowth(F) {
             h("div", { class: "seg k-rest", style: "flex:" + (max - g.awarded - g.added) + " 1 0" })),
           h("span", { class: "val" }, f0(g.awarded + g.added), h("span", { class: "small muted add" }, "+" + f0(g.added))));
         tipOn(row, () => [h("b", null, shortFirm(g.firm)), " (" + g.year + "): awarded ", h("b", null, f0(g.awarded)), ", then ", String(g.steps), g.steps === 1 ? " change order adding " : " change orders adding ", h("b", null, f0(g.added)), "."]);
+        srcMark(row, shortFirm(g.firm) + ", Res. " + g.resolution + ": " + f0(g.awarded) + " awarded, " + f0(g.added) + " added", F.growth_refs,
+          [...(g.orig_url ? [["Award resolution " + g.resolution, g.orig_url]] : []), ...g.notices.map((u, k) => ["Change-order notice " + (k + 1) + " of " + g.notices.length, u])]);
         return row;
       })),
     h("figcaption", { class: "small" }, "From the Clerk’s posted change-order notices, 2021 to 2026, matched to each award resolution. ", evs(F.growth_refs)),
@@ -784,7 +870,7 @@ function tacticCard(t, i, V) {
     h("ol", { class: "t-parts" }, t.parts.map((p) => h("li", { class: "t-" + p.status },
       h("span", { class: "t-mark t-" + p.status, title: V.marks[p.status] }, MARK[p.status], h("span", { class: "sr" }, V.marks[p.status] + ": ")),
       h("span", null, p.grade ? [gradeChip(p.grade), " "] : null, p.text, " ", evs(p.refs))))),
-    t.figure.split("+").filter(Boolean).map((f) => ({ ladder: viewLadder, growth: viewGrowth, timeline: viewTimeline })[f](V.figures)),
+    t.figure.split("+").filter(Boolean).map((f) => ({ ladder: viewLadder, growth: viewGrowth, timeline: viewTimeline, recusal: viewRecusal })[f](V.figures)),
     h("p", { class: "op-their" }, h("b", null, "Their side: "), t.their_side, " ", evs(t.their_refs)),
     h("p", { class: "t-check" }, h("b", null, "Check it yourself: "), t.check, " ", evs(t.check_refs)),
     h("p", { class: "t-judge" }, h("b", null, V.judgment_label + ": "), t.judgment));

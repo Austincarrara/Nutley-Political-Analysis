@@ -647,7 +647,8 @@ def records_bundle(ev, used):
     for y, c in bench["Nutley"].items():
         check(tuple(c) == (boc[y]["minutes"], boc[y]["held"]), f"records: benchmark Nutley {y} {c} does not match the minutes grid")
     check((bench["Belleville"]["2024"], bench["Lyndhurst"]["2024"]) == ([17, 17], [14, 14]), "records: benchmark 2024 counts do not match AR35")
-    bench_rows = [dict(town=t, y2024=bench[t]["2024"], all=[sum(c[0] for c in bench[t].values()), sum(c[1] for c in bench[t].values())])
+    LIST = {"Nutley": "https://www.nutleynj.org/agendas/691/", "Belleville": "https://www.bellevillenj.org/Meetings", "Lyndhurst": "https://www.lyndhurstnj.org/Meetings"}
+    bench_rows = [dict(town=t, y2024=bench[t]["2024"], all=[sum(c[0] for c in bench[t].values()), sum(c[1] for c in bench[t].values())], url=LIST[t])
                   for t in ("Nutley", "Belleville", "Lyndhurst")]
     check(not BANNED.search(spec["bench_title"] + spec["bench_note"]), "records benchmark text uses a banned word")
     labels = spec["status_labels"]
@@ -703,12 +704,13 @@ def view_figures():
             firm = re.sub(r",? (LLC|Inc\.?)( located at.*)?$|,? located at.*$", "", firm, flags=re.I).strip()
             growth.append(dict(firm=firm, resolution=r["original_resolution"], year=r["award_date"][:4],
                                awarded=float(r["original_amount"]), added=float(r["change_order_total"]), steps=int(r["change_orders"]),
-                               orders=r["change_order_resolutions"]))
+                               orders=r["change_order_resolutions"], orig_url=r["original_url"],
+                               notices=[u.strip() for u in r["notice_urls"].split(";") if u.strip()]))
     growth.sort(key=lambda g: -(g["awarded"] + g["added"]))
     law = [r for r in rows("change-order-growth.csv") if r["process"] == "no-bid professional or other" and re.search(r"inglesino|toole", r["awardee"], re.I)]
     totals = dict(awarded=sum(float(r["original_amount"]) for r in law), added=sum(float(r["change_order_total"]) for r in law), contracts=len(law))
     # 777 in time: the dated record, and the payments to the sellers climbing while no deed to the Township is recorded
-    pay = [dict(date=r["meeting_date"], amount=float(r["amount"])) for r in rows("payments.csv")
+    pay = [dict(date=r["meeting_date"], amount=float(r["amount"]), url=r["bill_list_url"]) for r in rows("payments.csv")
            if re.sub(r"\W", "", r["vendor"].upper()).startswith("777NUTLEY") and r["meeting_date"] <= "2025-12-31"]
     check(abs(sum(x["amount"] for x in pay) - 9030000) < 1, "Our view timeline: the 2025 payments to the 777 sellers should total $9,030,000 (money-flows F014)")
     events = [dict(date="2021-04-06", text="The Board, on Mayor Tucci's resolution, orders a redevelopment study that includes 777", refs=["TL01"]),
@@ -721,7 +723,17 @@ def view_figures():
               dict(date="2025-10-01", text="Two $1 deeds split the old condominium between its owners", refs=["TL32"]),
               dict(date="2026-06-30", text="The State's sales file, through this date, shows no deed to the Township", refs=["TL36"])]
     timeline = dict(payments=pay, events=events, price=9800000, domain=["2023-09-01", "2026-09-30"])
-    return dict(ladder=ladder, growth=growth, growth_refs=["TX10", "TX11", "TX12", "TX13"], law_totals=totals, timeline=timeline)
+    # recusal, said against did: the statement (V019) beside the three bill-list votes that paid the sellers (V007, V009, V014)
+    vl = {r["vote_id"]: r for r in rows("vote-log.csv")}
+    said = vl["V019"]
+    votes = []
+    for vid in ("V007", "V009", "V014"):
+        r = vl[vid]
+        amt = float(re.findall(r"\$([\d,]+\.\d\d)", r["item"])[-1].replace(",", ""))
+        votes.append(dict(date=r["meeting_date"], amount=amt, vote=r["recorded_vote"], ref=vid, url=r["source_url"]))
+    check(abs(sum(v["amount"] for v in votes) - 3180000) < 1, "recusal figure: the three bill lists should carry $3,180,000 to the sellers")
+    recusal = dict(quote=said["quote"].split(" ... ")[0], date=said["meeting_date"], ref="V019", also=["TL11", "FT02a"], votes=votes, stepped_aside=["V002", "V004"])
+    return dict(ladder=ladder, growth=growth, growth_refs=["TX10", "TX11", "TX12", "TX13"], law_totals=totals, timeline=timeline, recusal=recusal)
 
 
 def our_view_bundle(ev, used):
@@ -755,7 +767,7 @@ def our_view_bundle(ev, used):
             f = checked_facts(ev, used, [pt], pw, VIEW_BANNED)[0]
             parts.append(dict(status=pt["status"], **f))
         check(any(p["status"] == "missing" for p in parts), f"{where}: every card must say what the record does not show")
-        check(all(f in ("ladder", "growth", "timeline") for f in t["figure"].split("+") if f), f"{where}: unknown figure")
+        check(all(f in ("ladder", "growth", "timeline", "recusal") for f in t["figure"].split("+") if f), f"{where}: unknown figure")
         tactics.append(dict(id=t["id"], name=t["name"], plain=t["plain"], standard=dict(quote=st["quote"], who=st["who"], refs=st_refs), parts=parts,
                             figure=t["figure"], their_side=t["their_side"], their_refs=resolve_refs(ev, used, t["their_refs"], where),
                             check=t["check"], check_refs=resolve_refs(ev, used, t["check_refs"], where), judgment=t["judgment"]))
@@ -774,6 +786,15 @@ def our_view_bundle(ev, used):
                 edges=[dict(src=e["from"], dst=e["to"], **checked_facts(ev, used, [dict(grade=e["grade"], text=e["label"], refs=e["refs"])], f"Our view flow {e['from']} to {e['to']}", VIEW_BANNED)[0])
                        for e in fl["edges"]])
     # the change-order totals quoted in the cards must be the ones the table gives
+    rc = figures["recusal"]
+    for r in [rc["ref"], *rc["also"], *rc["stepped_aside"], *[v["ref"] for v in rc["votes"]]]:
+        if check(r in ev, f"recusal figure: {r} not found"): used.add(r)
+    for e in figures["timeline"]["events"]:
+        for r in e["refs"]:
+            if check(r in ev, f"777 timeline: {r} not found"): used.add(r)
+    for r in figures["ladder"]:
+        for x in r["refs"]:
+            if check(x in ev, f"777 ladder: {x} not found"): used.add(x)
     law = figures.pop("law_totals")
     for amt in (law["awarded"], law["added"]):
         txt = "${:,.0f}".format(amt)
@@ -883,9 +904,9 @@ def residents_bundle(ev, used):
     """What residents raise at Board meetings (counts from research/public-comment-topics.csv) and one issue followed through the record."""
     spec = json.load(open(path("data", "residents.json"), encoding="utf-8"))
     topics = [dict(topic=r["topic"], meetings=int(r["meetings"]), speakers=int(r["speakers"]), busiest=int(r["most_active_speaker_meetings"]),
-                   turns=int(r["resident_turns"])) for r in rows("public-comment-topics.csv")]
+                   turns=int(r["resident_turns"]), first=r["first_meeting"], first_url=r["first_meeting_url"]) for r in rows("public-comment-topics.csv")]
     check([t["speakers"] for t in topics] == sorted((t["speakers"] for t in topics), reverse=True), "residents: topics should be ranked by speakers")
-    subtopics = [dict(topic=r["topic"], subtopic=r["subtopic"], meetings=int(r["meetings"]), speakers=int(r["speakers"]), busiest=int(r["most_active_speaker_meetings"]))
+    subtopics = [dict(topic=r["topic"], subtopic=r["subtopic"], meetings=int(r["meetings"]), speakers=int(r["speakers"]), busiest=int(r["most_active_speaker_meetings"]), example=r["example_meeting"], first=r["first_meeting"])
                  for r in rows("public-comment-subtopics.csv")]
     check({s["topic"] for s in subtopics} <= {t["topic"] for t in topics}, "residents: a sub-theme names an unknown topic")
     check(all(t["meetings"] >= 0 for t in topics) and topics, "residents: public-comment-topics.csv is empty")
@@ -919,7 +940,9 @@ def residents_bundle(ev, used):
             if r["vendor"].upper().startswith(f["payee"]) and r["meeting_date"][:4] in by:
                 by[r["meeting_date"][:4]] += round(float(r["amount"]) * 100)
         check(sum(by.values()) > 0, f"residents: no payments found for {f['payee']}")
-        firms.append(dict(name=f["name"], focus=f["focus"], cents=[by[y] for y in years]))
+        lines = sorted((r["meeting_date"], round(float(r["amount"]) * 100), r["bill_list_url"]) for r in rows("payments.csv")
+                       if r["vendor"].upper().startswith(f["payee"]) and r["meeting_date"][:4] in by)
+        firms.append(dict(name=f["name"], focus=f["focus"], cents=[by[y] for y in years], lines=[dict(date=d, cents=c, url=u) for d, c, u in lines]))
     total = sum(sum(f["cents"]) for f in firms)
     check(total == spec["adv_total_cents"], f"residents: ON3 adviser payments total {total} cents, expected {spec['adv_total_cents']} (fact ON25)")
     focus = [f for f in firms if f["focus"]]
@@ -930,7 +953,25 @@ def residents_bundle(ev, used):
                more=checked_facts(ev, used, spec["adv_more"], "residents advisers"))
     concerns = [dict(ask=c["ask"], **f) for c, f in zip(spec["concerns"], checked_facts(ev, used, spec["concerns"], "residents concerns"))]
     check(not BANNED.search(spec["concerns_title"] + " ".join(c["ask"] for c in spec["concerns"])), "residents concerns use a banned word")
-    return dict(concerns_title=spec["concerns_title"], concerns=concerns, subtopics=subtopics, flood=flood, adv=adv, case_before_title=spec["case_before_title"], case_before=checked_facts(ev, used, spec["case_before"], "residents case before"), title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
+    # ON3 in time: earlier steps on a line, the six weeks drawn large; every step graded no stronger than its records
+    O = spec["on3_tl"]
+    early = [dict(date=e["date"], **f) for e, f in zip(O["early"], checked_facts(ev, used, O["early"], "residents ON3 timeline"))]
+    days = [dict(date=x["date"], items=x["items"], tally=x["tally"], money=x["money"], **f)
+            for x, f in zip(O["days"], checked_facts(ev, used, [dict(grade=x["grade"], text=" ".join(x["items"]), refs=x["refs"]) for x in O["days"]], "residents ON3 six weeks"))]
+    dd = [e["date"] for e in early]
+    check(dd == sorted(dd) and O["domain"][0] <= dd[0] and dd[-1] <= O["domain"][1], "residents ON3 timeline: steps out of order or outside the line")
+    check(all(O["six"][0] <= x["date"] <= O["six"][1] for x in days), "residents ON3 timeline: a six-week step falls outside the six weeks")
+    check(not BANNED.search(O["head"] + O["sub"]), "residents ON3 timeline text uses a banned word")
+    on3_tl = dict(head=O["head"], sub=O["sub"], domain=O["domain"], six=O["six"], early=early, days=days)
+    # the retainer's equal split across the five departments (Res. 282-25)
+    sp = spec["adv_split"]
+    adv["split"] = dict(text=sp["text"], per=sp["per"], depts=sp["depts"], refs=resolve_refs(ev, used, sp["refs"], "residents adviser split"))
+    check(sp["per"] * len(sp["depts"]) == 84000, "residents adviser split: five shares should total $84,000 (OC22)")
+    # the flood study's matching purchase order, payment by payment, with each bill list (RC27)
+    fl = sorted((r["meeting_date"], round(float(r["amount"]) * 100), r["bill_list_url"]) for r in rows("payments.csv") if r["po"] == spec["flood_po"])
+    check(sum(c for _, c, _ in fl) == 8500000, "residents flood: purchase order 22-00266 should total $85,000.00 (RC27)")
+    flood["paid"] = [dict(date=d_, cents=c, url=u) for d_, c, u in fl]
+    return dict(on3_tl=on3_tl, concerns_title=spec["concerns_title"], concerns=concerns, subtopics=subtopics, flood=flood, adv=adv, case_before_title=spec["case_before_title"], case_before=checked_facts(ev, used, spec["case_before"], "residents case before"), title=spec["title"], lede=spec["lede"], chart_title=spec["chart_title"], chart_sub=spec["chart_sub"], chart_note=spec["chart_note"],
                 chart_refs=resolve_refs(ev, used, spec["chart_refs"], "residents chart"), topics=topics, posted=posted,
                 case_title=spec["case_title"], case=checked_facts(ev, used, spec["case"], "residents case"),
                 case_not_shown=spec["case_not_shown"], case_not_shown_refs=resolve_refs(ev, used, spec["case_not_shown_refs"], "residents case"),

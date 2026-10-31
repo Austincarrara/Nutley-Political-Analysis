@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 585,900 bytes.
+Bundle `site/data/site-data.json`: 641,890 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 585,900 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 369 |
+| evidence rows cited | 371 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |

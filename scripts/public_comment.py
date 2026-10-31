@@ -94,7 +94,7 @@ def main():
     hits = collections.defaultdict(set)          # topic -> meetings
     turns = collections.Counter()                # topic -> resident turns
     who = collections.defaultdict(collections.defaultdict)  # topic -> speaker label -> set of meetings (labels never written out)
-    sub_hits, sub_who = collections.defaultdict(set), collections.defaultdict(collections.defaultdict)
+    sub_hits, sub_who, sub_first = collections.defaultdict(set), collections.defaultdict(collections.defaultdict), {}
     by_year = collections.defaultdict(collections.Counter)
     first = {}
     with_public = set()
@@ -115,6 +115,7 @@ def main():
                     for sname, srx in SUBTOPICS.get(name, []):
                         if re.search(srx, said, re.I):
                             sub_hits[(name, sname)].add(u); sub_who[(name, sname)].setdefault(m.group(2), set()).add(u)
+                            sub_first.setdefault((name, sname), (date, u))   # documents are read in date order
                     turns[name] += 1
                     if u not in hits[name]:
                         hits[name].add(u); by_year[name][date[:4]] += 1
@@ -127,7 +128,8 @@ def main():
            for name, _ in TOPICS]
     out.sort(key=lambda r: (-r["speakers"], -r["meetings"]))
     subs = [dict(topic=t, subtopic=sname, meetings=len(sub_hits[(t, sname)]), speakers=len(sub_who[(t, sname)]),
-                 most_active_speaker_meetings=busiest(sub_who[(t, sname)]), example_meeting=min(sub_hits[(t, sname)], default=""), grade="C")
+                 most_active_speaker_meetings=busiest(sub_who[(t, sname)]), first_meeting=sub_first.get((t, sname), ("", ""))[0],
+                 example_meeting=sub_first.get((t, sname), ("", ""))[1], grade="C")
             for t, lst in SUBTOPICS.items() for sname, _ in lst]
     with open(os.path.join(R, "public-comment-subtopics.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(subs[0].keys())); w.writeheader(); w.writerows(subs)
