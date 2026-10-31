@@ -33,7 +33,7 @@ The people and firms the commissioners demonstrably deal with, from our tables:
 | The 777 Bloomfield Avenue sellers | 777 Nutley, LLC and 413 Nutley, LLC and their four listed owners | TL10 |
 | The ON3 developer | PB Nutclif Master, LLC; Prism Capital Partners | O015, OC rows |
 | Business donors to the five committees | the firms named in the gift-and-contract cases | `research/elec-contributions-nutley.csv` |
-| Documented relatives in public roles | the commissioner's brother who chaired the Passaic Valley Sewerage Commission | FT03 |
+| Documented relatives in public roles | Thomas Tucci Jr., reported as Commissioner Tucci's brother, who chaired the Passaic Valley Sewerage Commission | FT03 |
 | The five commissioners themselves | | |
 
 ## 3. What was checked, and what it found

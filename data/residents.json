@@ -12,7 +12,7 @@
   "case": [
     {
       "grade": "A",
-      "text": "June 3, 2025: the Board authorized a settlement with Prism, the owner of the former Roche campus (ON3), ending the litigation between them. The agreement had been given to the commissioners on or about June 2. The Mayor moved it, saying “I assume no one has any questions,” and it passed 5 to 0.",
+      "text": "June 3, 2025: the Board authorized a settlement with Prism, the owner of the former Roche campus (ON3), ending the litigation between them. The agreement had been given to all five commissioners on or about June 2. The Mayor moved it, saying “I assume no one has any questions,” and it passed 5 to 0.",
       "refs": [
         "RC03",
         "RC22"
@@ -343,7 +343,7 @@
     {
       "ask": "Development (39 speakers): apartments, the Roche campus, a data center",
       "grade": "A",
-      "text": "The ON3 settlement reached the commissioners a day before their 5-0 vote; a data-center zone, a vacated street, a redeveloper designation and a tax exemption followed, every vote 5-0, on terms not posted.",
+      "text": "The ON3 settlement reached all five commissioners a day before their 5-0 vote; a data-center zone, a vacated street, a redeveloper designation and a tax exemption followed, every vote 5-0, on terms not posted.",
       "refs": [
         "RC22",
         "RC21",
@@ -361,7 +361,7 @@
     {
       "ask": "Schools (31 speakers)",
       "grade": "A",
-      "text": "Asked in 2025 whether the 777 school building renovation was bid, a commissioner said bidding was not required because the deal was a capital purchase. The Township paid $9.03 million before it held title.",
+      "text": "Asked in 2025 whether the 777 school building renovation was bid, Commissioner Evans said bidding was not required because the deal was a capital purchase. The Township paid $9.03 million before it held title.",
       "refs": [
         "RC28",
         "F014"
@@ -480,7 +480,7 @@
         "date": "2025-06-03",
         "grade": "A",
         "items": [
-          "The settlement is adopted. It reached the commissioners “on or about June 2nd”."
+          "The settlement is adopted. It reached all five commissioners “on or about June 2nd”."
         ],
         "tally": "5-0",
         "money": false,
@@ -711,7 +711,7 @@
     },
     {
       "grade": "A",
-      "text": "In June 2026 the Planning Board, with two commissioners voting, recommended a noise ordinance because a data center may come. By August it had been deferred for lack of a certified noise officer.",
+      "text": "In June 2026 the Planning Board, with Mayor Kelly and Commissioner Scarpelli voting, recommended a noise ordinance because a data center may come. By August it had been deferred for lack of a certified noise officer.",
       "refs": [
         "DA41",
         "DA42"

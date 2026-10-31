@@ -53,7 +53,7 @@ Two days before signing, the State sent every town guidance on negotiating with 
 | The Assemblyman will present the law at the Thursday, November 5, 2026 Board meeting, and Senators Timberlake and Ruiz were invited | The Government Through Line newsletter calls the presentation "roughly 99% confirmed" (DC14, B) | The Township's posted agenda; no agenda was posted when we checked on October 31 |
 | The Assemblyman was mayor of Bloomfield from 2014 to January 2024 and took office in the Assembly on January 9, 2024 | Ballotpedia and Wikipedia (DC15, B) | The Legislature's member page |
 | The Assemblyman works for the Essex County Schools of Technology | Wikipedia only | A county payroll or staff record |
-| The Assemblyman is Bloomfield Democratic Chair, and the Nutley Democratic Chair is Commissioner Evans | A campaign's endorsement list on InsiderNJ (DC13, B) | A party or county clerk filing; that the Nutley chair is the commissioner is not confirmed by any record |
+| The Assemblyman is Bloomfield Democratic Chair, and the Nutley Democratic Chair is Commissioner Evans | A campaign's endorsement list on InsiderNJ (DC13, B) | A party or county clerk filing; that the Nutley chair is Commissioner Evans is not confirmed by any record |
 | The Assemblyman co-sponsored the July 2026 rate-class law for data centers | One search summary said so; the bill pages we could reach do not list the Assemblyman | The Legislature's bill page for A796 |
 
 ## 6. What to ask on November 5

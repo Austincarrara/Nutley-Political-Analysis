@@ -247,10 +247,13 @@ function drawTimeline(host, c) {
   }
   host.append(svg);
 }
-function tlLegend() {
+function tlLegend(c) {
+  // name the commissioners this firm's gifts went to
+  const to = c ? [...new Set(c.gifts.map((g) => g.to))].map((n) => "Commissioner " + n + "’s") : [];
+  const giftLabel = to.length ? "Gift to " + (to.length > 1 ? to.slice(0, -1).join(", ") + " or " + to[to.length - 1] : to[0]) + " committee" : "Gift to a commissioner’s committee";
   const ico = (inner) => sv("svg", { viewBox: "0 0 22 14", "aria-hidden": "true" }, inner);
   return h("div", { class: "tl-legend" },
-    h("span", null, ico(sv("circle", { cx: 11, cy: 7, r: 5.5, fill: "var(--orange)", stroke: "var(--surface)", "stroke-width": 2 })), "Gift to a commissioner’s committee"),
+    h("span", null, ico(sv("circle", { cx: 11, cy: 7, r: 5.5, fill: "var(--orange)", stroke: "var(--surface)", "stroke-width": 2 })), giftLabel),
     h("span", null, ico(sv("rect", { x: 1, y: 3, width: 20, height: 8, rx: 4, fill: "var(--blue)" })), "Term of the award"),
     h("span", null, ico(sv("path", { d: "M11,1 l6,6 l-6,6 l-6,-6 z", fill: "var(--ink)" })), "The Board’s vote"),
     h("span", null, ico(sv("rect", { x: 1, y: 1, width: 20, height: 12, fill: "var(--band)" })), "The 12 months before the vote"),
@@ -274,7 +277,7 @@ function renderCases() {
       h("td", { class: "n" }, String(a.gifts_before.length)), h("td", { class: "n" }, a.start ? String(a.gifts_inside.length) : "–")));
     const art = h("article", { class: "case", id: "case-" + c.id },
       h("header", null, h("h3", null, c.title), h("div", { class: "meta" }, c.role + ". " + c.sponsors + "."), facts),
-      tl, tlLegend(),
+      tl, tlLegend(c),
       c.earlier_note ? h("p", { class: "note" }, c.earlier_note) : null,
       h("p", { class: "note" }, "Tap a dot or a row for the record behind it."),
       h("details", { class: "tv" }, h("summary", null, "Show the timeline as tables"), h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Date", "Amount", "To", "Donor, as filed", "Record"].map((t, i) => h("th", { class: i === 1 ? "n" : "" }, t)))), h("tbody", null, gt))),
@@ -612,7 +615,7 @@ function viewTimeline(F) {
 function viewRecusal(F) {
   const R = F.recusal, max = Math.max(...R.votes.map((v) => v.amount)), total = R.votes.reduce((t, v) => t + v.amount, 0);
   return h("figure", { class: "t-fig rc-fig" },
-    h("h4", null, "“I recused myself from every vote” — the minutes show the same commissioner seconding and voting Aye on three bill lists that paid the sellers " + usdS(total)),
+    h("h4", null, "“I recused myself from every vote” — the minutes show Commissioner Tucci seconding and voting Aye on three bill lists that paid the sellers " + usdS(total)),
     h("p", { class: "fig-sub" }, "What was said, beside what the minutes record. Click a vote or the quotation for its record."),
     h("div", { class: "rc-grid" },
       srcMark(h("div", { class: "rc-panel rc-said" }, h("p", { class: "rc-h" }, "What was said · " + fd(R.date)), h("blockquote", { class: "rc-q" }, /[.!?]$/.test(R.quote) ? R.quote : R.quote + "."),
@@ -624,7 +627,7 @@ function viewRecusal(F) {
             h("span", { class: "rc-amt" }, f0(v.amount)), h("span", { class: "rc-what" }, "Bill list paying 777 Nutley, LLC · seconded ", h("span", { class: "rc-aye" }, "Aye"))),
             fd(v.date) + ": " + f0(v.amount) + " to the sellers; seconded and voted Aye", [v.ref], [["Minutes of " + fd(v.date), v.url]]))),
         h("div", { class: "rc-total" }, h("span", null, "Paid to the sellers on those three votes"), h("span", null, f0(total))))),
-    h("figcaption", { class: "small" }, "Where the commissioner did step aside: abstained on the purchase and bond ordinances on January 7, 2025. ", evs(R.stepped_aside),
+    h("figcaption", { class: "small" }, "Where Commissioner Tucci did step aside: abstained on the purchase and bond ordinances on January 7, 2025. ", evs(R.stepped_aside),
       " Their side: a bill list is one vote on many payments at once; the minutes record no exception for these lines."));
 }
 function viewGrowth(F) {

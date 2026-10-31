@@ -95,7 +95,7 @@ Ordinance 3589 adopted the "Roche Southside Kingsland Street Redevelopment Plan"
 3. **Notice.** Were mailed notices to owners within 200 feet required (DA11)?
 4. **The protest petition.** Did it require a larger majority? The vote was 5-0, so any larger majority was met (DA12).
 5. **Stormwater and the warehouse ban.** Do the Township's own stormwater rules, including Ordinance 3626, and the 2026 warehouse ban apply to an application on this site (DA27, DA43)?
-6. **Commissioners on the Planning Board.** The Mayor and a commissioner sat on the Planning Board that reviewed the plan, then voted to adopt it. Is that permitted for a consistency review, as it appears to be?
+6. **Commissioners on the Planning Board.** Mayor Kelly and Commissioner Scarpelli sat on the Planning Board that reviewed the plan, then voted to adopt it. Is that permitted for a consistency review, as it appears to be?
 
 ## 5. Reported, not confirmed
 

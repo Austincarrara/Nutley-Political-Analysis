@@ -10,9 +10,9 @@ Every point below rests on an official record (grade A) or on our own count or c
 
 The page (`site/`) and this summary follow the same order: our view first, then one chapter per claim, each with the records that prove it.
 
-### 1. The 777 deal: a commissioner's brother's group sells to the Township
+### 1. The 777 deal: Commissioner Tucci's brother's group sells to the Township
 
-In 2021, on Mayor Tucci's resolution, the Township put 777 Bloomfield Avenue under a redevelopment study [TL01]. On December 18, 2023 two new companies bought it and the corner lot for $1.8 million, by the State's own sale records [TL16, TL17, TL23]. Commissioner Tucci told a public meeting: "I have a brother who is part of an investment group who actually purchased that property" [TL11]. One of the group's four quarter-owners is Gerard Tucci [TL10]. A year later the Board agreed to buy both for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding [F001, S002, S003], and paid $9.03 million before it held title [F014]. The Commissioner spoke of having "recused myself from every vote" on the building; the minutes show the Commissioner seconding and voting Aye on three bill lists that paid the group $3.18 million [V019, V007, V009, V014].
+In 2021, on Mayor Tucci's resolution, the Township put 777 Bloomfield Avenue under a redevelopment study [TL01]. On December 18, 2023 two new companies bought it and the corner lot for $1.8 million, by the State's own sale records [TL16, TL17, TL23]. Commissioner Tucci told a public meeting: "I have a brother who is part of an investment group who actually purchased that property" [TL11]. One of the group's four quarter-owners is Gerard Tucci [TL10]. A year later the Board agreed to buy both for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding [F001, S002, S003], and paid $9.03 million before it held title [F014]. Commissioner Tucci spoke of having "recused myself from every vote" on the building; the minutes show Commissioner Tucci seconding and voting Aye on three bill lists that paid the group $3.18 million [V019, V007, V009, V014].
 
 ### 2. Kingsland Street and ON3: settled with the owner, then made law in weeks
 
@@ -20,11 +20,11 @@ The Board adopted the settlement with the ON3 owner on June 3, 2025, the evening
 
 ### 3. No-bid contracts and campaign gifts, in one circle
 
-Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State's own filings show gifts from the firm or its partners to a commissioner's committee in or near those windows [findings P1 to P4]. In January 2024, on Commissioner Evans's ordinance, the Board repealed Nutley's stricter local gift rule after the State loosened its own [L2; S048, S050]. Small legal contracts then grew by change orders: Inglesino Taylor's 2025 open-records contract went from $75,000 to $182,800, and O'Toole Scrivo's 2025 contract from $50,000 to $148,516 [TX15, TX19, TX12].
+Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State's own filings show gifts from the firm or its partners to Commissioner Petracco's or Commissioner Tucci's committee in or near those windows [findings P1 to P4]. In January 2024, on Commissioner Evans's ordinance, the Board repealed Nutley's stricter local gift rule after the State loosened its own [L2; S048, S050]. Small legal contracts then grew by change orders: Inglesino Taylor's 2025 open-records contract went from $75,000 to $182,800, and O'Toole Scrivo's 2025 contract from $50,000 to $148,516 [TX15, TX19, TX12].
 
 ### 4. Relatives on both sides, and rules that cannot see them
 
-By Commissioner Tucci's own statement, a brother is in the group that sold 777 to the Township [TL11]. In March 2026 one of that group's four owners bought a surplus Township vehicle on a $200 bid, an item in the same commissioner's department [FT02d]. The State's disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all; Nutley's nepotism policy reaches siblings, but only in hiring and promotion [RF32, RF40, RF41]. Other reported ties rest on biographies and press reports, not official records; they are shown, labeled, and not counted as findings [FT01b].
+By Commissioner Tucci's own statement, a brother is in the group that sold 777 to the Township [TL11]. In March 2026 one of that group's four owners bought a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci's department [FT02d]. The State's disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all; Nutley's nepotism policy reaches siblings, but only in hiring and promotion [RF32, RF40, RF41]. Other reported ties rest on biographies and press reports, not official records; they are shown, labeled, and not counted as findings [FT01b].
 
 ### 5. A record kept thin
 

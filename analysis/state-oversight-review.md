@@ -164,7 +164,7 @@ The goal is not to make people angry. It is to make them **remember one idea and
 2. **One story at a time.** 777 Bloomfield Avenue is the clearest, and the numbers fit on a postcard:
    - the group paid $1.8 million;
    - a year later the Township agreed to pay $9.8 million;
-   - by a commissioner's own statement, a brother is in the selling group.
+   - by Commissioner Tucci's own statement, a brother is in the selling group.
 
    Tell that story whole, then point to the record that would answer it.
 3. **Neighbors as the yardstick.** In 2024, Belleville posted minutes for 17 of 17 meetings and Lyndhurst for 14 of 14; Nutley posted 9 of 25. A comparison with the next town needs no explanation and invites no argument about motives.

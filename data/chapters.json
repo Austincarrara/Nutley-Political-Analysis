@@ -8,8 +8,8 @@
       "id": "ch-deal",
       "n": "1",
       "short": "The 777 deal",
-      "title": "777 Bloomfield Avenue: a commissioner’s brother’s group sells to the Township",
-      "claim": "A group a commissioner says includes a brother bought a building for $1.8 million; a year later the Township agreed to pay that group $9.8 million, and the commissioner voted on the bills that paid it.",
+      "title": "777 Bloomfield Avenue: Commissioner Tucci’s brother’s group sells to the Township",
+      "claim": "A group Commissioner Tucci says includes a brother bought a building for $1.8 million; a year later the Township agreed to pay that group $9.8 million, and Commissioner Tucci voted on the bills that paid it.",
       "point": {
         "grade": "A",
         "text": "Two new companies bought 777 Bloomfield Avenue and the corner lot for $1.8 million in December 2023. A year later the Township agreed to buy them for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding, and paid $9.03 million before it held title. Commissioner Tucci says a brother is in the buying group, and seconded and voted Aye on three bill lists that paid it $3.18 million.",
@@ -67,10 +67,10 @@
       "n": "3",
       "short": "Contracts and gifts",
       "title": "No-bid contracts and campaign gifts, in one circle",
-      "claim": "Four firms that gave to commissioners’ campaigns won no-bid work whose resolutions say they gave nothing that counts, and the Board repealed Nutley’s stricter gift rule.",
+      "claim": "Four firms that gave, or whose partners gave, to Commissioner Petracco’s or Commissioner Tucci’s campaign won no-bid work whose resolutions say they gave nothing that counts, and the Board repealed Nutley’s stricter gift rule.",
       "point": {
         "grade": "C",
-        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to a commissioner’s committee in or near those windows. In January 2024, on Commissioner Evans’s ordinance, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts then grew by change orders the Board approved later.",
+        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows: Antonelli, Kantor and Rivera to Commissioner Petracco, who introduced its contracts; O’Toole Scrivo’s partners and Dassa-Haines to Commissioner Tucci; Iacullo, Martino & Reinitz to both. In January 2024, on Commissioner Evans’s ordinance, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts then grew by change orders the Board approved later.",
         "refs": [
           "S043",
           "S051",
@@ -79,7 +79,14 @@
           "S057",
           "S050",
           "S048",
-          "TX11"
+          "TX11",
+          "F032",
+          "F035",
+          "F036",
+          "F037",
+          "F040",
+          "S061",
+          "S060"
         ]
       },
       "tactics": [
@@ -103,10 +110,10 @@
       "n": "4",
       "short": "Relatives",
       "title": "Relatives on both sides, and rules that cannot see them",
-      "claim": "A commissioner’s relative sits on the other side of Township deals, and the State’s disclosure rules are not built to show it.",
+      "claim": "Commissioner Tucci’s brother sits on the other side of a Township deal, and the State’s disclosure rules are not built to show it.",
       "point": {
         "grade": "A",
-        "text": "Commissioner Tucci says a brother is in the group that sold 777 to the Township. In March 2026 one of that group’s four owners bought a surplus Township vehicle on a $200 bid, an item in the same commissioner’s department. The State’s disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all. Nutley’s own nepotism policy reaches siblings, but only in hiring and promotion.",
+        "text": "Commissioner Tucci says a brother is in the group that sold 777 to the Township. In March 2026 one of that group’s four owners bought a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci’s department. The State’s disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all. Nutley’s own nepotism policy reaches siblings, but only in hiring and promotion.",
         "refs": [
           "FT02a",
           "TL10",

@@ -132,7 +132,7 @@ Added October 24, 2026. The State disclosure form counts only a spouse or depend
 3. Any written conflict-of-interest, recusal or ethics advice given to a commissioner about a matter involving a relative, since January 1, 2021. (Commissioner Tucci said on September 16, 2025 that he recused himself from votes on the 777 Bloomfield Avenue building.)
 4. The roll-call tally sheets and approved minutes for the Board meeting of December 17, 2024 (Resolution 372-24, the Emergency Management Council appointments), showing how each commissioner voted.
 5. For the Senior Computer Service Technician position and the Assistant Water Operator designation: the job posting, the appointing resolution or personnel action and its date, and the title of the official who made the decision.
-6. The Zoning Board of Adjustment attorney appointment records for the years in which the Commissioner's late wife served as counsel.
+6. The Zoning Board of Adjustment attorney appointment records for the years in which Commissioner Evans's late wife served as counsel.
 
 ## J. How the Township chooses its bid limit
 

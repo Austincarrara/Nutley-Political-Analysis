@@ -116,13 +116,13 @@ Correction to the October 28 cleanup: that pass removed the "same full name in t
 
 ### 6. Commissioner Scarpelli's son
 
-**What the map shows.** Five links tie the Commissioner's son to Township posts:
+**What the map shows.** Five links tie Commissioner Scarpelli's son to Township posts:
 - an IT job (F05);
 - a role he describes as Assistant Water Operator in his father's department (F11);
 - a Library seat by the Mayor's appointment (F06);
-- the emergency management council, named on a resolution his father seconded (F12; TX26).
+- the emergency management council, named on a resolution Commissioner Scarpelli seconded (F12; TX26).
 
-The family tie rests on the Commissioner's own biography and an organization's page (F04; FT01a, FT01b; grade B).
+The family tie rests on Commissioner Scarpelli's own biography and an organization's page (F04; FT01a, FT01b; grade B).
 
 **What to note when checking.** The Township's nepotism policy counts sons (RF40, RF41). No public record shows how the IT job was filled.
 
@@ -130,7 +130,7 @@ The family tie rests on the Commissioner's own biography and an organization's p
 
 **What the map shows.**
 - Commissioner Tucci has chaired the Suburban Metro Joint Insurance Fund for 21 years. Nutley is a member, and the Fund is assigned to his department (R03, R04).
-- Thomas Tucci Jr., named in a 2015 report as the Commissioner's brother, chaired the Passaic Valley Sewerage Commission. It bills Nutley about $5 million a year, though Nutley does not choose it or set its charges (R01, R02, M03).
+- Thomas Tucci Jr., named in a 2015 report as Commissioner Tucci's brother, chaired the Passaic Valley Sewerage Commission. It bills Nutley about $5 million a year, though Nutley does not choose it or set its charges (R01, R02, M03).
 - Deputy Mayor Evans's biography lists the Hackensack University Medical Center Foundation Board. The Township bills a PILOT for the Hackensack Meridian medical school project (R06, M14). The financial agreement behind that PILOT is with Kingsland Street Urban Renewal, LLC.
 
 **What to note when checking.**

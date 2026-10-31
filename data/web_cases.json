@@ -38,7 +38,7 @@
       "notes": [
         {"text": "Bruno and Ferraro: the firm's own page lists the Township Attorney as a partner (C), and the firm is the Township's outside counsel in a lawsuit against the Township. A $300 gift under the firm's name went to Commissioner Petracco's committee.", "refs": ["G35", "M10", "S037", "X06", "F034"]},
         {"text": "O'Toole Scrivo: two named partners gave $1,000 each to Commissioner Tucci's committee seven months before the firm's 2025 award, which four change orders took from $50,000 to $148,516.", "refs": ["X05", "F035", "F036", "X04", "TX12"]},
-        {"text": "Antonelli Kantor Rivera: each award recites that the firm made no reportable gift in the prior year; ELEC lists two under the firm's name to the committee of the commissioner who introduced them.", "refs": ["X07", "S053", "X08", "F032", "F033"]},
+        {"text": "Antonelli Kantor Rivera: each award recites that the firm made no reportable gift in the prior year; ELEC lists two under the firm's name to the committee of Commissioner Petracco, who introduced them.", "refs": ["X07", "S053", "X08", "F032", "F033"]},
         {"text": "Inglesino Taylor: counsel to both the Township and the school board, with 10 of the 37 posted change orders and $1.75 million paid since 2021.", "refs": ["G33", "X21", "S023", "TX10", "TX21"]}
       ],
       "settle": {"text": "Each firm's signed Business Entity Disclosure Certification, and the invoices behind the change orders.", "refs": []}
@@ -51,7 +51,7 @@
       "notes": [
         {"text": "Check the dates. State law bars a no-bid award over $17,500 to a firm that gave a reportable gift in the year before; a gift outside that year, or to a smaller award, is not covered.", "refs": ["S043"]},
         {"text": "Antonelli Kantor Rivera's gifts and O'Toole Scrivo's partners' gifts fall inside the year before awards over $17,500. Bruno and Ferraro's awards are $15,000 each, under the line.", "refs": ["F032", "F033", "F035", "F036", "S062", "S063"]},
-        {"text": "Thomas Greco, who gives Thomas Greco Publishing as employer, gave $2,000 to three commissioners' committees in 2019 and 2020, from 20 months to almost three years before the firm's no-bid retainer began.", "refs": ["X10", "X11", "X12", "F042", "F043", "F044", "F045", "S039"]},
+        {"text": "Thomas Greco, who gives Thomas Greco Publishing as employer, gave $2,000 in 2019 and 2020 to the committees of Commissioners Tucci ($1,000), Petracco and Scarpelli ($500 each), from 20 months to almost three years before the firm's no-bid retainer began.", "refs": ["X10", "X11", "X12", "F042", "F043", "F044", "F045", "S039"]},
         {"text": "In January 2024 the Board repealed Nutley's own stricter pay-to-play rule.", "refs": ["R10", "S049"]}
       ],
       "settle": {"text": "Each award's signed certification and determination of value, and the firms' ELEC Business Entity reports.", "refs": []}
@@ -72,10 +72,10 @@
     {
       "id": "cfamily",
       "title": "Commissioner Scarpelli's son",
-      "summary": "Five links tie the Commissioner's son to Township posts: an IT job, a role he describes in his father's department, a Library seat by the Mayor's appointment, and the emergency council named on a resolution his father seconded.",
+      "summary": "Five links tie Commissioner Scarpelli's son to Township posts: an IT job, a role he describes in his father's department, a Library seat by the Mayor's appointment, and the emergency council named on a resolution his father seconded.",
       "nodes": ["SCARPELLI", "SSCARPELLI", "KELLY", "CTO", "PW", "LIB", "BOC"],
       "notes": [
-        {"text": "The family tie rests on the Commissioner's own biography and an organization's page (B).", "refs": ["F04", "FT01a", "FT01b"]},
+        {"text": "The family tie rests on Commissioner Scarpelli's own biography and an organization's page (B).", "refs": ["F04", "FT01a", "FT01b"]},
         {"text": "He holds a Township computer job and describes himself as Assistant Water Operator, in the department his father directs.", "refs": ["F05", "F11", "FT01c", "FT01d"]},
         {"text": "Commissioner Scarpelli seconded Resolution 372-24, which named his son to the emergency management council.", "refs": ["F12", "TX26", "FT01i"]},
         {"text": "The Mayor appoints Library trustees and appointed the son for 2025 to 2029.", "refs": ["F06", "FT01k"]},

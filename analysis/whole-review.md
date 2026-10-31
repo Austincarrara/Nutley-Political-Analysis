@@ -14,7 +14,7 @@ The case never depended on the file. Its strongest parts come from the Township'
 
 | Area | Status | Why it holds |
 |---|---|---|
-| 777 Bloomfield Avenue | Strongest | The State's sale records ($1.8 million, December 2023), the ordinances ($9.8 million), the bill lists ($9.03 million paid before any deed), and the Commissioner's own statement about his brother. |
+| 777 Bloomfield Avenue | Strongest | The State's sale records ($1.8 million, December 2023), the ordinances ($9.8 million), the bill lists ($9.03 million paid before any deed), and Commissioner Tucci's own statement about a brother. |
 | Recusal against the votes | Strong | The posted minutes show Aye votes on three bill lists that paid the sellers, against his statement that he recused himself from every vote on the building. |
 | No-bid work that grows | Strong on pattern | The Clerk's posted change-order notices: 37 change orders, $1.13 million; one firm with almost half. |
 | Role-linked contracting | Strong | Three directory posts bought from the post-holder's own firm; documented-tie firms received $10.4 million (`family-cluster-tests.csv`). |

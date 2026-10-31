@@ -118,11 +118,11 @@
       "plain_refs": ["GW-TUCCI", "GW-DEPT_PPP"],
       "facts": [
         {"grade": "A", "text": "Insurance and employee benefits are the largest line on this map: $15,095,904 in 2026.", "refs": ["GB-INSURANCE"]},
-        {"grade": "A", "text": "The Commissioner said in public that a brother is one of the investors in the 777 Bloomfield Avenue building and that he recused himself. The posted minutes show him voting Aye on three bill lists that carried payments for it.", "refs": ["V019", "V007", "V009", "V014"]},
-        {"grade": "A", "text": "In 2021, as Mayor, the Commissioner introduced the resolution that put that building and the corner lot under a redevelopment study.", "refs": ["TL01"]},
+        {"grade": "A", "text": "Commissioner Tucci said in public that a brother is one of the investors in the 777 Bloomfield Avenue building and that he recused himself. The posted minutes show him voting Aye on three bill lists that carried payments for it.", "refs": ["V019", "V007", "V009", "V014"]},
+        {"grade": "A", "text": "In 2021, as Mayor, Commissioner Tucci introduced the resolution that put that building and the corner lot under a redevelopment study.", "refs": ["TL01"]},
         {"grade": "C", "text": "His brother's group bought them in December 2023; the State's sale records show $1.8 million. A year later the Township's own appraisal valued them at about $2.8 million.", "refs": ["TL16", "TL17", "TL24", "TL12", "S002"]},
         {"grade": "A", "text": "Parks and playgrounds cost $1,221,629 in 2026, and recreation $418,700.", "refs": ["GB-PARKS", "GB-RECREATION"]},
-        {"grade": "A", "text": "The Commissioner appoints all five members of the Shade Tree Advisory Committee.", "refs": ["GW-SHADE_TREE_COMMITTEE"]}
+        {"grade": "A", "text": "Commissioner Tucci appoints all five members of the Shade Tree Advisory Committee.", "refs": ["GW-SHADE_TREE_COMMITTEE"]}
       ],
       "not_shown": "How many people the Township insures and what claims and settlements cost, and who gets time on the town's fields.",
       "ask": "How many employees, retirees and officials does the Township insure, and at what cost?",

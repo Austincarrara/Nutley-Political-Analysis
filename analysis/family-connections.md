@@ -26,16 +26,16 @@ Every statement below that quotes a record is in `research/family-ties.csv` with
 
 | Fact | Grade | Record |
 |---|---|---|
-| The Commissioner's official bio lists three children, including Salvatore. | A | FT01a, Township bio page |
+| Commissioner Scarpelli's official bio lists three children, including Salvatore. | A | FT01a, Township bio page |
 | The Nutley Music Boosters' biography of Salvatore Scarpelli says he "is the son of Commissioner Dr. Joseph Scarpelli and Suzanne Scarpelli." Together with FT01a the tie is B. | B | FT01b |
 | Salvatore Scarpelli is the Township's Senior Computer Service Technician (Office of Information Technology). | A | FT01c |
 | He is a Library trustee for 2025 to 2029. The Mayor appoints library trustees, so the appointing official is Mayor Kelly, not his father. | A | FT01g, FT01k |
 | His own biography says he "serves as the Assistant Water Operator for the Township." The Department of Public Works, which his father directs, runs the water system. No Township document in the files collected names an Assistant Water Operator. | B | FT01d, FT01e, FT01f |
 | Resolution 372-24 (December 17, 2024) lists him as Emergency Operations Center / Deputy Alert and Warning Coordinator for 2025 to 2027. The resolution shows his father as seconder. | A | FT01i |
 | 14 reimbursement-sized payments ($42.40 to $963.49, $2,184.27 in all) went to a payee named Salvatore Scarpelli from April 2021 to July 2026, charged to Public Works, the Water Utility, Parks and Public Property and Public Safety. Same name only. | C | FT01j |
-| The Commissioner's bio says his father was a Mayor with over 39 years on the Board and his grandfather a community activist. | A | FT01h |
+| Commissioner Scarpelli's bio says his father was a Mayor with over 39 years on the Board and his grandfather a community activist. | A | FT01h |
 
-**Not shown.** The Commissioner's only recorded abstention (May 17, 2022) was on his own election as Mayor. I found no abstention or recusal on anything that names his son. The minutes of December 17, 2024 are not among the files collected, so how the Commissioner voted on Resolution 372-24 is not shown. How the IT job and the water-operator role were filled is not in the files. **What would settle it:** the hiring and appointment records, any review under the Township nepotism policy, the Commissioner's Financial Disclosure Statement, and the December 17, 2024 roll call (records requests I.1 to I.5).
+**Not shown.** Commissioner Scarpelli's only recorded abstention (May 17, 2022) was on his own election as Mayor. I found no abstention or recusal on anything that names Salvatore Scarpelli. The minutes of December 17, 2024 are not among the files collected, so how Commissioner Scarpelli voted on Resolution 372-24 is not shown. How the IT job and the water-operator role were filled is not in the files. **What would settle it:** the hiring and appointment records, any review under the Township nepotism policy, Commissioner Scarpelli's Financial Disclosure Statement, and the December 17, 2024 roll call (records requests I.1 to I.5).
 
 **Legal note, hedged.** The State Ethics Law bars an official from acting where "a member of his immediate family" has a direct or indirect financial or personal involvement that might impair objectivity, and defines immediate family as a spouse or dependent child living in the same household (RF32, RF33). Whether that reaches an adult son depends on facts I do not have (his household) and is a question for the Township Attorney or the ethics board. The Township's own policy covers a "child" without the household condition, for hiring, promotion and transfer (RF41, RF40). Two other rules are not limited to immediate family: the Ethics Law's bar on using an office "to secure unwarranted privileges or advantages for himself or others" (RF57), and the courts' conflict rule, which looks at "whether there is a potential for conflict" and covers a vote that financially benefits a "family member" (RF58, RF59).
 
@@ -45,18 +45,18 @@ Every statement below that quotes a record is in `research/family-ties.csv` with
 |---|---|---|
 | September 16, 2025: "I have a brother who is part of an investment group who actually purchased that property" (777 Bloomfield Ave) and he "recused myself from every vote that had anything to do with any of that building." | A | FT02a, FT02b |
 | Planning Board minutes (August 27, 2025) introduce Gerard Tucci as the owners' representative; he is one of four named owners of four of the six condominium units. The Township agreed to buy the property for $9.8 million and paid $9.03 million to 777 Nutley, LLC in 2025. | A | FT02c, O003; case file `case-777-bloomfield.md` |
-| The minutes record the Commissioner seconding and voting Aye on three bill lists that carried $3.18 million of those payments (card P5). The Commissioner's recusal statement and the three recorded votes are both in the minutes; the reconciling possibilities are in the card. | A | V007, V009, V014 |
-| Resolution 43-26 (March 2026), in the Commissioner's own agenda section, sold a surplus 2020 Can-Am vehicle to Gerard Tucci on a $200 bid. The notice does not say whether anyone else bid. | A | FT02d |
+| The minutes record Commissioner Tucci seconding and voting Aye on three bill lists that carried $3.18 million of those payments (card P5). Commissioner Tucci's recusal statement and the three recorded votes are both in the minutes; the reconciling possibilities are in the card. | A | V007, V009, V014 |
+| Resolution 43-26 (March 2026), in Commissioner Tucci's own agenda section, sold a surplus 2020 Can-Am vehicle to Gerard Tucci on a $200 bid. The notice does not say whether anyone else bid. | A | FT02d |
 | A 2021 obituary for their father lists his children, including Tom, Mauro and Gerard. | B | O009 |
 | Thomas Tucci Jr. chaired the Passaic Valley Sewerage Commission from 2015; its April 17, 2025 agenda still names him Chairman, and by April 16, 2026 the Chairman is someone else. The Observer (2015) calls him a brother of "Nutley Township Councilman Dr. Mauro Tucci" (it gives the wrong title). The Township paid the Commission $17.5 million in 26 payments from January 2021 to October 2026, more than any supplier on the page's list ($9.03 million to 777 Nutley, LLC); the Township's 2026 budget deck says the sewer rate is "not set by Nutley". | B | FT03a to FT03d |
 
 **Why the Sewerage Commission is background, not a finding.** The Commission bills its member towns by formula. No Township vote chooses it as a supplier, and the tie is now historical. It is included because it is the largest payee on the list that is not a tax transfer, a benefits or pension fund, or debt.
 
-**What would settle it.** The bid file for Resolution 43-26; the Clerk's tally sheets for the three bill lists; any ethics advice the Commissioner received; his Financial Disclosure Statement (records requests A.8, A.9, B and I.2, I.3).
+**What would settle it.** The bid file for Resolution 43-26; the Clerk's tally sheets for the three bill lists; any ethics advice Commissioner Tucci received; his Financial Disclosure Statement (records requests A.8, A.9, B and I.2, I.3).
 
 ### Deputy Mayor Evans (Revenue and Finance) and his late wife
 
-The Commissioner's official bio says his late wife, Yolanda Perrotta Evans, was an attorney who served as counsel to the Zoning Board of Adjustment (A, FT04a). The bio gives no dates and does not say who appointed her. I found no relative of the Commissioner in a current Township role, vendor or deal. **What would settle it:** the Board of Adjustment attorney appointments for those years (request I.6).
+Commissioner Evans's official bio says his late wife, Yolanda Perrotta Evans, was an attorney who served as counsel to the Zoning Board of Adjustment (A, FT04a). The bio gives no dates and does not say who appointed her. I found no relative of Commissioner Evans in a current Township role, vendor or deal. **What would settle it:** the Board of Adjustment attorney appointments for those years (request I.6).
 
 ### Commissioner Petracco (Public Safety) and the family business
 

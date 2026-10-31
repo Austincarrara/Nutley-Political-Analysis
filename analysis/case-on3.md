@@ -73,7 +73,7 @@ This is the smallest total, not the whole cost. Five more firms hold ON3 contrac
 - That the settlement terms are unfavourable to the Township. They are not public, so nobody outside can tell.
 - Who billed the escrow charges the county board found improper, or why.
 - What Thomas Greco Publishing delivered for its retainer. Trade press describes the firm as a publisher of automotive trade-association magazines, with Thomas Greco as its president (OC26, B). No record collected shows it publishing local news about the Township.
-- Any gift from Prism to a commissioner. None appears.
+- Any gift from Prism to any of the five commissioners' committees. None appears.
 
 ## 5. What would settle it
 

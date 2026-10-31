@@ -57,7 +57,7 @@ The full table, one row for each of the 125 parts, is Appendix A. This section g
 - **Covered.** The Mayor's votes, statements and campaign money. The Planning Board's files in part: its minutes name the owners of 777 Bloomfield Avenue.
 - **Garbage, the largest service contract.** It is budgeted here at $2,543,144 for 2026. In September 2024 the Board awarded a five-year contract, November 2024 to October 2029, of up to $8,219,500 under the fair-and-open process. The item was tabled on September 3. It was adopted on September 20, at a continued session of the September 17 meeting, for which the portal posts a video but no agenda or minutes (AR11, AR21). Bids had been opened on July 24, 2024. The same hauler holds the recycling contract, and $8,239,975 has been paid to it since 2021 (AR12). The bids received and the previous contract's price are not in the files.
 - **Health.** The 2026 line is $897,425. In June 2023 the Board gave notice that it would leave its shared health-services agreement with the Township of Montclair, effective December 8, 2023 (AR13). What changed in services and cost is not in the files.
-- **The Library.** The 2026 line is $2,033,161. The Library's trustees page gives its schedule and members but links no minutes or budget (AR19). The Township pays for building work at the Library: HVAC, an elevator and a skylight. A commissioner's son is a Mayor-appointed trustee (family audit).
+- **The Library.** The 2026 line is $2,033,161. The Library's trustees page gives its schedule and members but links no minutes or budget (AR19). The Township pays for building work at the Library: HVAC, an elevator and a skylight. Salvatore Scarpelli, called Commissioner Scarpelli's son in a published biography, is a Mayor-appointed trustee (family audit).
 - **Land-use and housing boards.** The Zoning Board has 563 meeting files, little read, with gaps in its minutes. The Rent Leveling Board posted no minutes for 2021 to 2023, and the rent-control chapter was amended in 2023 (Ordinance 3533). The Historic Preservation Committee has 93 files, unread.
 - **Not studied.** The Registrar, Consumer Affairs, animal regulation ($68,000), the Veterans bureau and council, the Community Development Block Grant committee, the Senior Citizen Housing Program, and the Mayor's committees: the Cultural Inclusion and Diversity Council, Cultural Recognition, Civic Pride, Care, the Women's Initiative, the Wellness Campaign, Tree Lighting, Civic Celebrations and the Citizens Advisory Group. Several show no activity since 2024.
 - **Next steps.** Get the garbage bid tabulation and specifications. Run the land-use round on the Planning and Zoning Boards (section 4, item 3). Ask the Library for its minutes and budgets. Ask what the health-services change cost or saved.
@@ -121,10 +121,10 @@ The full table, one row for each of the 125 parts, is Appendix A. This section g
 
 ### 3.6 Parks & Public Property (Commissioner Mauro G. Tucci)
 
-- **Deep.** The 777 Bloomfield Avenue purchase. The Commissioner's recusal statement sits against the recorded votes, and a brother is among the sellers (`case-777-bloomfield.md`).
+- **Deep.** The 777 Bloomfield Avenue purchase. Commissioner Tucci's recusal statement sits against the recorded votes, and a brother is among the sellers (`case-777-bloomfield.md`).
 - **Partial.**
   - Insurance and employee benefits ($15,095,904, the largest line on the map). Since 2021, $8,738,314 has been paid to the joint insurance fund. Medicare refunds are area 6 of `areas-of-concern.md`.
-  - Information technology ($407,360). A commissioner's son holds an IT job (family audit).
+  - Information technology ($407,360). Salvatore Scarpelli, called Commissioner Scarpelli's son in a published biography, holds an IT job (family audit).
   - The Shade Tree Division ($395,000). The forester is also a vendor (card R1).
 - **Thin or none.** Recreation ($418,700), parks and playgrounds ($1,221,629), public buildings ($533,000, including the emergency roof award), senior services and transportation ($182,267), adult day care, Human Resources, the Memorial Parkway Committee, and the Shade Tree Advisory Committee. Every term on that committee's roster expired on May 1, 2023.
 - **Next steps.** Get benefit enrollment counts and the insurance fund's claims reports, field-use permits and fees, and hiring records (records request I).
@@ -406,7 +406,7 @@ Generated from `research/area-coverage.csv`. Priority 1 means next, 2 soon, 3 la
 | Public buildings and grounds | $533,000 | thin | 2026 line $533,000; the emergency roof award (family audit, OPRA M-4). | The emergency file. | OPRA M-4. | records request | 3 |
 | Shade Tree Division | $395,000 | partial | The Township forester is also a vendor (area 4); 54 monthly reports posted. | — | — | public now | 3 |
 | Shade Tree Advisory Committee | — | thin | All terms on the roster expired May 1, 2023; 5 meeting files. | Who sits on it now. | Ask the Clerk. | ask | 3 |
-| Office of Information Technology | $407,360 | partial | 2026 line $407,360; a commissioner's son's IT job (family audit). | How the job was filled. | Hiring records (OPRA I). | records request | 2 |
+| Office of Information Technology | $407,360 | partial | 2026 line $407,360; Salvatore Scarpelli's IT job (family audit). | How the job was filled. | Hiring records (OPRA I). | records request | 2 |
 | Senior citizen services and transportation | $182,267 | none | 2026 line $182,267. | Services and riders. | Annual report. | public now | 3 |
 | Adult day care | — | none | Listed in 2024. | — | — | public now | 3 |
 | Insurance and employee benefits | $15,095,904 | partial | 2026 line $15,095,904; $8,738,314 paid to the joint insurance fund since 2021; Medicare refunds (area 6). | Who is covered, the broker or consultant, claims and settlements. | Benefit enrollment counts and JIF claim reports. | records request | 2 |

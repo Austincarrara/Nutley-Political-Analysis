@@ -6,11 +6,11 @@
 
 Nutley's Board of Commissioners runs the town as an insiders' network.
 
-- **The clearest proof is 777 Bloomfield Avenue.** In 2021, while Mauro Tucci was Mayor, the Township put that property under a redevelopment study. Two years later an investment group that, by the Commissioner's own statement, includes a brother bought it. A year after that, the Township agreed to buy it from that group for $9.8 million. Its own appraisal valued what the group had just paid $1.8 million for at about $2.8 million. Most of the rest went to the sellers for renovation work that was never put out to bid.
+- **The clearest proof is 777 Bloomfield Avenue.** In 2021, while Mauro Tucci was Mayor, the Township put that property under a redevelopment study. Two years later an investment group that, by Commissioner Tucci's own statement, includes a brother bought it. A year after that, the Township agreed to buy it from that group for $9.8 million. Its own appraisal valued what the group had just paid $1.8 million for at about $2.8 million. Most of the rest went to the sellers for renovation work that was never put out to bid.
 - **Around that deal is a pattern.**
   - Work goes without bidding to donors and allies.
   - The Township Attorney's own law firm is hired as outside counsel.
-  - A commissioner says a brother is in the group that sold the Township a $9.8 million building.
+  - Commissioner Tucci says a brother is in the group that sold the Township a $9.8 million building.
   - The public record has gaps exactly where these decisions were made.
 
 In the everyday sense of the word, that is corruption: public power used so that insiders benefit, in ways residents cannot easily check. Whether any of it is a crime, the public record cannot say. Investigators with subpoena power can, and we ask them to look.
@@ -19,7 +19,7 @@ In the everyday sense of the word, that is corruption: public power used so that
 
 **What happened, in order:**
 
-1. **April 6, 2021.** The Board passed Resolution 83-21, "introduced by Mayor Mauro G. Tucci on Behalf of the Board of Commissioners." It ordered a redevelopment study of an area that includes 800 Bloomfield Avenue, 777 Bloomfield Avenue and 413 Kingsland Street. A week later a commissioner told the Planning Board that 777 was owned by Hoffmann-La Roche. [TL01, TL02]
+1. **April 6, 2021.** The Board passed Resolution 83-21, "introduced by Mayor Mauro G. Tucci on Behalf of the Board of Commissioners." It ordered a redevelopment study of an area that includes 800 Bloomfield Avenue, 777 Bloomfield Avenue and 413 Kingsland Street. A week later Commissioner Scarpelli told the Planning Board that 777 was owned by Hoffmann-La Roche. [TL01, TL02]
 2. **November 4, 2021.** A resident asked whether the Township was trying to buy the study-area property. Mayor Tucci: "No, we are not trying to purchase the property." [TL03]
 3. **2022.** An ad-hoc committee is formed to find solutions for school buildings. It later became One Nutley, and Commissioners Tucci and Evans were its members. [ON01, ON04]
 4. **December 11, 2023.** One week before the deeds, the Board of Education voted to apply for State Preschool Expansion Aid for the 2024-25 school year. Its minutes do not mention 777. The Township later said buying 777 gave the district "much-needed space" for that program. [TL37, TL38]
@@ -28,7 +28,7 @@ In the everyday sense of the word, that is corruption: public power used so that
    - Two 800 Bloomfield Avenue units also went for $1,700,000.
    - The corner lot at 413 Kingsland Street went for $100,000.
 
-   A transfer fee was paid on each deed's own price, so these were $3.5 million in all. A year later the Township's ordinance named 777 Nutley, LLC and 413 Nutley, LLC as the owners, and the State's records show no other sale in between. [TL08, TL23, TL24] 777 Nutley, LLC is owned 25% each by four people. One of them is Gerard Tucci. The Commissioner has said a brother is one of the investors. [TL10; FT02a; vendor-owners O008, O009]
+   A transfer fee was paid on each deed's own price, so these were $3.5 million in all. A year later the Township's ordinance named 777 Nutley, LLC and 413 Nutley, LLC as the owners, and the State's records show no other sale in between. [TL08, TL23, TL24] 777 Nutley, LLC is owned 25% each by four people. One of them is Gerard Tucci. Commissioner Tucci has said a brother is one of the investors. [TL10; FT02a; vendor-owners O008, O009]
 6. **December 2024.** The Board introduced ordinances to buy 777 and the corner lot for $9.8 million. The minutes of both meetings where this happened are not posted. No posted record from before December 2024 mentions buying the building. [TL13]
 7. **January 7, 2025.** The ordinances were adopted, with Commissioner Tucci abstaining. Commissioner Evans, who led the negotiations, explained the price:
    - The Township's appraisal valued the building "in the 2.2 range." The initial asset was "about $2.8 million."
@@ -37,17 +37,17 @@ In the everyday sense of the word, that is corruption: public power used so that
    [S002, S003; V001 to V005]
 8. **January to September 2025.** The Township paid the group $9,030,000, 92% of the price, before it held title. [F014, S007] The State's sales file, which runs to June 2026, still shows no deed to the Township. The only later deeds are two $1 deeds of October 1, 2025, which appear to split the old condominium between its two owners. [TL32 to TL36]
 9. **September 16, 2025.** Commissioner Tucci spoke of having "recused myself from every vote that had anything to do with any of that building."
-   - The posted minutes show the Commissioner seconding and voting Aye, with no exception recorded, on three bill lists. Those lists carried $3,180,000 of payments to that group. [V019, V007, V009, V014]
+   - The posted minutes show Commissioner Tucci seconding and voting Aye, with no exception recorded, on three bill lists. Those lists carried $3,180,000 of payments to that group. [V019, V007, V009, V014]
    - Two other payment nights have no posted minutes at all. [AR02]
    - He said the group answered "a for-sale sign." [TL11]
 
 **Why we call it an inside deal:**
 
-- **Value.** A public body bought property from a group that, by a sitting commissioner's own statement, includes the commissioner's brother. The group had bought it about a year earlier for $1.8 million, according to the State's own sale records. By the Township's own appraisal, the property was worth about $1.0 million more on paper, before any work was done. [TL12] By the Township's own tax books it was worth about $2.27 million when the deal was made, and the finished building about $8.55 million, $1.25 million under the price. [TL31]
-- **Who knew.** The parcels were not unknown to the commissioner, who introduced the 2021 resolution that put them under study and sat on the committee looking for school space when the group bought them. A week before that purchase, the school board voted to apply for State preschool expansion aid; the building now houses the district's expanded preschool. [TL37, TL38] We do not know whether the commissioner told anyone anything. Nobody should have to wonder.
+- **Value.** A public body bought property from a group that, by Commissioner Tucci's own statement, includes Commissioner Tucci's brother. The group had bought it about a year earlier for $1.8 million, according to the State's own sale records. By the Township's own appraisal, the property was worth about $1.0 million more on paper, before any work was done. [TL12] By the Township's own tax books it was worth about $2.27 million when the deal was made, and the finished building about $8.55 million, $1.25 million under the price. [TL31]
+- **Who knew.** The parcels were not unknown to Commissioner Tucci, who introduced the 2021 resolution that put them under study and sat on the committee looking for school space when the group bought them. A week before that purchase, the school board voted to apply for State preschool expansion aid; the building now houses the district's expanded preschool. [TL37, TL38] We do not know whether Commissioner Tucci told anyone anything. Nobody should have to wonder.
 - **No competition.** Most of the $9.8 million went to the sellers for renovation work that was never bid. No record shows that the Township looked at any other building. [S003, TL13]
 - **Money before title.** The Township paid 92% of the price before it owned the property. [F014]
-- **Words against the record.** The Commissioner's account of the recusal does not match the posted minutes. Neither does the Deputy Mayor's account of it. [V019, S006, V007, V009, V014]
+- **Words against the record.** Commissioner Tucci's account of the recusal does not match the posted minutes. Neither does the Deputy Mayor's account of it. [V019, S006, V007, V009, V014]
 - **The standard.** New Jersey's Supreme Court has said the question is "whether there is a potential for conflict," not whether the official gave in to it. It lists a vote that "financially benefits one closely tied to the official, such as an employer, or family member" among the situations that require an official to step aside. [RF59, RF58] The same court has let a vote stand where a councilman's brother held only a "lower echelon" job in the company that benefited. [RF60] A quarter share of the selling company is not a minor tie. In our view the potential for conflict here is plain. Whether it was a legal conflict on the bill-list votes is for a lawyer, the Local Finance Board or a court to decide.
 - **The papers are missing.** The appraisal, the purchase agreement, the lease and the minutes of the key meetings are not public. [AR33, AR02]
 
@@ -59,7 +59,7 @@ In the everyday sense of the word, that is corruption: public power used so that
 - The Township also says One Nutley avoided a $70 to $80 million school referendum. [ON18]
 - The State's campaign filings show no gifts from the LLC's owners to the Board, apart from $535 that Gerard Tucci gave to Commissioner Tucci's committee from 2013 to 2016. [TL39]
 
-Some of that may be true. None of it explains why residents should accept a $9.8 million purchase from a group that includes a commissioner's brother without seeing the appraisal, the agreement and the votes.
+Some of that may be true. None of it explains why residents should accept a $9.8 million purchase from a group that includes Commissioner Tucci's brother without seeing the appraisal, the agreement and the votes.
 
 ## 2. Work goes to donors, friends and the Township's own lawyer
 
@@ -75,7 +75,7 @@ Some of that may be true. None of it explains why residents should accept a $9.8
 - **The open-records lawyers.**
   - In October 2024 the Board gave Inglesino Taylor, its special development counsel, a no-bid 2025 contract for "compliance and procedural issues involving OPRA, OPMA," the open-records and open-meetings laws, and other legal matters, up to $75,000. [TX15]
   - Three change orders took it to $182,800, 2.4 times the award. [TX16, TX19]
-  - On September 16, 2025, all five commissioners voted Aye on the first one, $25,000, with Commissioner Tucci seconding. [TX18] On December 16, when the Commissioner seconded the second, $65,000, Deputy Mayor Evans interrupted: "You have to abstain to that." He did. The minutes do not say why. [TX17]
+  - On September 16, 2025, all five commissioners voted Aye on the first one, $25,000, with Commissioner Tucci seconding. [TX18] On December 16, when Commissioner Tucci seconded the second, $65,000, Deputy Mayor Evans interrupted: "You have to abstain to that." He did. The minutes do not say why. [TX17]
   - The bill lists show the Township paid the firm $1.75 million from 2021 to 2026, the most in 2025. Some increases to its contracts were approved after the contract year was over. [TX21, TX20]
 - **Gifts and no-bid awards.**
   - Nine no-bid awards over $17,500 went to four firms that had a same-name gift in the year before or during the contract. [findings P1 to P4]
@@ -92,8 +92,8 @@ None of these, by itself, proves that a gift bought a contract. Together they de
 - The Township's own nepotism policy counts siblings as relatives. [RF40, RF41]
 
 **Reported, not confirmed by an official record (not counted as findings):**
-- A Salvatore Scarpelli holds a Township information-technology job, a Library trustee seat by Mayor Kelly's appointment, and a place on the emergency management council by a resolution Commissioner Scarpelli seconded [FT01c, FT01k, FT01i]. That this is the Commissioner's son rests on the son's own biography on the Nutley Music Boosters site, and on the Commissioner's biography naming a child Salvatore [FT01b, FT01a]. The same biography says the son serves as Assistant Water Operator [FT01d]; no Township record shows that post.
-- Thomas Tucci Jr., who chaired the regional sewerage commission until 2025, is called the Commissioner's brother in a 2015 news report and an obituary [FT03a, O009]. Nutley does not choose that commission or set its charges [FT03d].
+- A Salvatore Scarpelli holds a Township information-technology job, a Library trustee seat by Mayor Kelly's appointment, and a place on the emergency management council by a resolution Commissioner Scarpelli seconded [FT01c, FT01k, FT01i]. That this is Commissioner Scarpelli's son rests on the son's own biography on the Nutley Music Boosters site, and on Commissioner Scarpelli's biography naming a child Salvatore [FT01b, FT01a]. The same biography says the son serves as Assistant Water Operator [FT01d]; no Township record shows that post.
+- Thomas Tucci Jr., who chaired the regional sewerage commission until 2025, is called Commissioner Tucci's brother in a 2015 news report and an obituary [FT03a, O009]. Nutley does not choose that commission or set its charges [FT03d].
 
 An official record that would confirm either tie is in records request I.
 
@@ -113,7 +113,7 @@ A government that wanted residents to check its work would not look like this.
 This is not one commissioner's doing. Under the commission form, each commissioner introduces the items for their own department and the Board votes on them together. The records behind the tactics name all five:
 
 - **Thomas J. Evans** moved both ordinances to buy 777. He introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O'Toole Scrivo's 2025 contract. [V002, V004, TX15, TX16, TX24]
-- **Mauro G. Tucci** seconded and voted Aye on three bill lists that paid the group the Commissioner says includes a brother; seconded the 2024 Inglesino Taylor award, and a change order for the firm whose partners gave to the Commissioner's committee. [TL11, V007, V009, V014, TX22, TX25]
+- **Mauro G. Tucci** seconded and voted Aye on three bill lists that paid the group Commissioner Tucci says includes a brother; seconded the 2024 Inglesino Taylor award, and a change order for the firm whose partners gave to Commissioner Tucci's committee. [TL11, V007, V009, V014, TX22, TX25]
 - **Joseph P. Scarpelli**, as Mayor, introduced the 2024 Inglesino Taylor award. [TX22]
 - **John V. Kelly III** introduced the 2025 Inglesino Taylor award, and the 2025 resolution waiving the Franklin Avenue redeveloper's development fees. [TX23, TR07]
 - **Alphonse Petracco** seconded the 2025 Inglesino Taylor award and the first change order to O'Toole Scrivo's 2025 contract. [TX23, TX24]
@@ -125,7 +125,7 @@ The page shows each tactic as a card: a published standard, quoted, and then the
 
 | # | Tactic | The standard it is measured against | What the record shows | Not in any public record |
 |---|---|---|---|---|
-| 1 | Buy before the Township buys | State Comptroller, Chesterfield report (2013): an official "improperly used his government position in facilitating a private land deal that brought him substantial profit" [TX07] | The 2021 study; the school board's preschool-aid vote a week before the sale [TL37]; the $1.8 million sale; the LLC a quarter owned by the Commissioner's brother; the $9.8 million purchase, above every value the Township itself put on the property [TL01, TL16, TL24, F001, TL31] | Whether anyone used the Township's plans |
+| 1 | Buy before the Township buys | State Comptroller, Chesterfield report (2013): an official "improperly used his government position in facilitating a private land deal that brought him substantial profit" [TX07] | The 2021 study; the school board's preschool-aid vote a week before the sale [TL37]; the $1.8 million sale; the LLC a quarter owned by Gerard Tucci, in the group Commissioner Tucci says includes a brother; the $9.8 million purchase, above every value the Township itself put on the property [TL01, TL16, TL24, F001, TL31] | Whether anyone used the Township's plans |
 | 2 | Build through the seller, pay before owning | Anti-corruption guide: improper no-bid awards are "commonly used to avoid competition and steer contracts to favored bidders" [TX04] | About $7 million of renovation not bid; $9.03 million paid by September 2025; no deed to the Township yet in the State's file [S003, F014, TL36] | The agreement, any bid or estimate |
 | 3 | Recuse in words, vote in the record | NJ Supreme Court: a vote that "financially benefits ... family member" requires stepping aside [RF58] | Abstained on the purchase; voted Aye on three bill lists carrying $3.18 million to the group; abstained on a $1,750 refund; voted Aye on an open-records counsel change order, then was told to abstain on the next [V003 to V005, V007, V009, V014, TL33, TX18, TX17] | Two payment nights with no minutes |
 | 4 | Award small, add later | Anti-corruption guide: "One or a few contractors receive a disproportionately high number of change orders" [TX02] | 37 change orders, $1.13 million; one firm got 47% of the money and $1.75 million in payments; eight contracts of two firms more than doubled; increases after the contract year [TX10, TX11, TX12, TX20, TX21] | The bills behind each increase |
@@ -177,7 +177,7 @@ The page shows each tactic as a card: a published standard, quoted, and then the
 
 | ID | Table | What it is |
 |---|---|---|
-| TL01 to TL39 | `research/case-777-timeline.csv` | The 2021 study, the December 2023 deeds (confirmed in the State's own sales file), the seller's and buyers' identities, the LLC's owners, the Commissioner's account, the Township's tax-book values, the October 2025 re-lotting, what the records show about title, the school board's December 2023 preschool-aid vote, and the owners' campaign gifts |
+| TL01 to TL39 | `research/case-777-timeline.csv` | The 2021 study, the December 2023 deeds (confirmed in the State's own sales file), the seller's and buyers' identities, the LLC's owners, Commissioner Tucci's account, the Township's tax-book values, the October 2025 re-lotting, what the records show about title, the school board's December 2023 preschool-aid vote, and the owners' campaign gifts |
 | TX01 to TX26 | `research/tactics-facts.csv` | The published standards quoted on the tactic cards; the change-order and amount tests; the open-records counsel contract and the December 2025 abstention; payments to the Inglesino firm; who introduced and seconded the actions |
 | AR01 to AR34 | `research/area-review-facts.csv` | Minutes, closed sessions, posted records, police reports |
 | S, V, F, ON, FT, RF | `key-statements.csv`, `vote-log.csv`, `money-flows.csv`, `one-nutley-facts.csv`, `family-ties.csv`, `resident-facts.csv` | Statements, votes, payments, One Nutley, family ties, rules |

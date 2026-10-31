@@ -88,7 +88,7 @@ They are correct and useful to someone checking, but they are not the case.
   - "the former Roche campus (ON3)";
   - "the Board" for the Board of Commissioners;
   - "Commissioner Tucci" on first mention in each section.
-- **No pronouns the record does not state.** Name the official ("Commissioner Tucci", "the commissioner") instead of "he" or "his". Today's page and several analysis files use them; the words pass removes them.
+- **No pronouns the record does not state.** Name the official ("Commissioner Tucci") instead of "he", "his", "the commissioner" or "a commissioner". Say "a commissioner" only for a rule that applies to any of the five. Today's page and several analysis files use them; the words pass removes them.
 - **Evidence IDs stay, but quietly.** They become small "source" chips that open the quotation and link. A reader never has to know what "OC18" means.
 - **Grades in words.** On first use: "official record", "the party's own words or the press", "our count". The letters A, B, C appear only in the chips.
 - **Opinion is marked.** The stance sits in the header and in a boxed "Our view" at the end of each proof, never mixed into the evidence lines (the build already enforces the word rules).

@@ -10,12 +10,12 @@ Of the 112 documented links on the connections map, most are ordinary structure:
 
 | Tie | Parties | Found by | Grade |
 |---|---|---|---|
-| A commissioner's brother among the sellers of a building the Township bought | 777 Nutley, LLC; Gerard Tucci; Commissioner Tucci | M1 | A (P01, F01 to F03, TL10, TL11) |
+| Commissioner Tucci's brother among the sellers of a building the Township bought | 777 Nutley, LLC; Gerard Tucci; Commissioner Tucci | M1 | A (P01, F01 to F03, TL10, TL11) |
 | The same investors in two deals | 777 sellers and Diamond Spring investors (same names and P.O. box) | M2 | C (P02, P11, P12) |
 | A donor's employer holds a no-bid Township contract | Thomas Greco Publishing; O'Toole Scrivo; Antonelli Kantor Rivera; Bruno and Ferraro; Iacullo Martino & Reinitz | M3 | A for the gifts and contracts; C for the link from donor to firm |
 | A Township post filled by someone paid through their own firm | Municipal Engineer (Pennoni); Township Forester (Shade Tree Department LLC); Purchasing Agent (Dynamic Municipal Consulting) | M4 | A (X13 to X19) |
 | Family in public posts | Commissioner Scarpelli's son; Commissioner Tucci's brother as chair of the regional sewerage commission | M5 | A and B (FT01, FT03) |
-| A commissioner's outside role at a body that does business with the Township | Essex County; Hackensack Meridian Health | M6 | A (R05, R06) |
+| Commissioner Scarpelli's and Commissioner Evans's outside roles at bodies that do business with the Township | Essex County; Hackensack Meridian Health | M6 | A (R05, R06) |
 | The same business paid by the campaigns and by the Township | Delgen Press | M7 | A amounts; C owner |
 | A professional on both sides | Pennoni reviews the 777 project while its employee is the Municipal Engineer; Dassa-Haines was the 777 applicant's planning consultant and holds Township contracts | M8 | A (X20, P09) |
 
@@ -43,7 +43,7 @@ Each tie came from matching one kind of public record against another:
 | M3 employers | All 993 itemized gifts to the five committees, against every Township payee | 22 employer-and-payee pairs. The four firms with contracts at issue were already on file. The rest are single gifts of $25 to $700 from people working for a plumber, a fence company, a fire-equipment dealer, public utilities and other towns (TR09). | Nothing new rises to a finding. Individual donors are not named. |
 | M4 staff | All 242 directory entries above rank-and-file, against award titles | Nothing new beyond the three known posts. Two documented dual roles were already on file: the Chief Financial Officer was an accounting contractor in 2025 before appointment in 2026 (O028); the Assistant Director of Public Works shares a name with the Board of Education President, a same-person question still open (DR04). | The staff pattern is the three posts already shown. |
 | M5 family | Not run as a sweep | Running it would require guessing kinship from surnames, which this project does not do. | Only documented ties are used. |
-| M6 own roles | The five commissioners' named businesses and employers, against payees | Nothing new. The payments under commissioners' names are Medicare premium refunds, paid under the Township code to about 80 people a year (areas-of-concern item 6). The family business named in a commissioner's bio is not a Township payee. | No new tie. |
+| M6 own roles | The five commissioners' named businesses and employers, against payees | Nothing new. The payments under commissioners' names are Medicare premium refunds, paid under the Township code to about 80 people a year (areas-of-concern item 6). The family business named in Commissioner Petracco's bio is not a Township payee. | No new tie. |
 | M7 campaign vendors | All 90 campaign payees, against Township payees | 16 businesses are paid by both. Delgen Press is by far the largest; the rest are local printers, sign makers, caterers and media (TR10). | Context about a small town, not a finding. |
 | M8 both sides | 20 professional firms, across 926 Planning and Zoning Board files | **Three firms** (TR01 to TR05): Dassa-Haines, Gaccione & Pomaco, and Bowman Consulting. Details below the table. | A recurring local pattern. The record shows no case of one firm on both sides of the same matter at the same time. |
 
