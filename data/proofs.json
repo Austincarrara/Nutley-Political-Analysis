@@ -1,5 +1,5 @@
 {
-  "_about": "The page's opening: the stance in one line and the five proofs as one-minute tiles (final-version-plan.md, G1). Each tile states its grade and cites research rows; scripts/build_graph.py checks every reference, the grade against the weakest source, and the word rules. 'href' is where the proof is shown on the page.",
+  "_about": "The page's opening: the stance in one line and the five proofs as one-minute tiles (analysis/archive/final-version-plan.md, G1). Each tile states its grade and cites research rows; scripts/build_graph.py checks every reference, the grade against the weakest source, and the word rules. 'href' is where the proof is shown on the page.",
   "title": "Our view in one minute",
   "lede": "What we conclude, the five proofs anyone can check with one document each, and the argument chapter by chapter.",
   "stance": "Our view: the Board runs Nutley as an insiders' network. The public record cannot show a crime; investigators can, and we ask them to look.",

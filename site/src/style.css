@@ -775,3 +775,14 @@ details.outline > summary { cursor: pointer; font-weight: 700; }
 .ch-note { max-width: 80ch; margin-top: 14px; }
 .chapter h3 { margin-top: 26px; margin-bottom: 8px; }
 #case-body > h3 { margin-top: 28px; margin-bottom: 8px; }
+
+/* final version: one quiet source button per line, and folded detail */
+.ev.src { font: 500 .72rem/1.2 var(--sans); letter-spacing: .02em; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--ring); color: var(--link); background: transparent; white-space: nowrap; vertical-align: 1px; }
+.ev.src:hover, .ev.src:focus-visible { background: var(--sel); border-color: var(--link); }
+details.fold { margin: 14px 0; border: 1px solid var(--ring); border-radius: 10px; background: var(--surface); max-width: 100%; }
+details.fold > summary { cursor: pointer; padding: 10px 14px; font-weight: 600; min-height: 40px; display: flex; align-items: center; }
+details.fold[open] > summary { border-bottom: 1px solid var(--hair); }
+details.fold > :not(summary) { margin-left: 14px; margin-right: 14px; }
+details.fold > :last-child { margin-bottom: 14px; }
+details.fold > .tbl-wrap { margin-top: 12px; }
+#explore-fold > #explorer { margin: 12px 14px 14px; }

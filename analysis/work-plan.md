@@ -6,16 +6,16 @@ Prepared October 30, 2026, at the publisher's request to keep reviewing, plan ah
 
 | Item | Result | Where |
 |---|---|---|
-| The flood study | Promised "within a month" in 2022; no final report in the posted files. A purchase order matching the study was paid **exactly $85,000.00**, the full contract, by July 2025, with $59,500 paid before the "still in the draft" answer (C). | `whole-review.md` 3a; RC14 to RC27; page timeline |
+| The flood study | Promised "within a month" in 2022; no final report in the posted files. A purchase order matching the study was paid **exactly $85,000.00**, the full contract, by July 2025, with $59,500 paid before the "still in the draft" answer (C). | `archive/whole-review.md` 3a; RC14 to RC27; page timeline |
 | Kingsland Street votes | Settlement adopted a day after the Board received it; every ON3 vote unanimous (5-0, except the June 2025 escrow payment, 4-0 with Commissioner Petracco absent); no public speaker on the tax exemption. | RC21 to RC24 |
 | **ON3 case file** | 27 sourced rows: 2021 condemnation resolution; a county board upholding Prism's challenge to $127,608.31 in escrow charges; $177,996.71 paid to close the escrow; $553,055 to four ON3-only advisers, $359,000 of it to a government-relations retainer funded by all five departments. | `case-on3.md`; `research/case-on3-timeline.csv`; page chart |
-| Checks | The build now fails if two tables share an evidence ID, if the outline's count drifts, or if a timeline is out of order. The quotation count was corrected (648 plus the sweep table). | `scripts/build_graph.py`; `whole-review.md` 4 |
+| Checks | The build now fails if two tables share an evidence ID, if the outline's count drifts, or if a timeline is out of order. The quotation count was corrected (648 plus the sweep table). | `scripts/build_graph.py`; `archive/whole-review.md` 4 |
 | Residents' concerns | Classifier corrected (park verb, "Public Safety", speakers vs meetings); sub-themes; each concern set against the record. The broadest concerns (development, traffic, flooding, taxes) meet in the ON3 and 777 decisions; parks and policing show no pattern. | `resident-concerns.md`; RC28 to RC31 |
 | Explaining the case | The case in one paragraph, the five proofs, how to say it, formats, the investigation steps and agencies; a one-page summary for residents. | `explaining-the-case.md`; `one-page-summary.md` |
 | Outside newsletter reviewed | Government Through Line checked figure by figure against Township and school documents: all matched. Added the sixth Greco renewal ($87,000) and the Board's stated reason for split funding, the September and October minutes gap, the April 2026 warehouse ban, the 2026 stormwater ordinance and the school forensic audit. | `source-review-thruline.md`; OC29, OC30, RC32 to RC35, AR36, BE39 to BE43 |
 | Ties and methods | The eight methods that found the ties were run across every deal, gift, payee, staff post and professional firm. 777 stays unique. Franklin Avenue is a third deal with the same steps but no insider tie. Three local firms work on both sides. | `tie-methods-review.md`; TR01 to TR11; requests P11, P12 |
 
-**The final version is planned in `final-version-plan.md`:** five proofs first, nine lead graphics, the rest collapsed, and a clean-release checklist. The build waits on the decisions in its section 7.
+**The final version is planned in `archive/final-version-plan.md`:** five proofs first, nine lead graphics, the rest collapsed, and a clean-release checklist. The build waits on the decisions in its section 7.
 
 ## 2. Next: research the record can settle
 
@@ -44,7 +44,7 @@ Prepared October 30, 2026, at the publisher's request to keep reviewing, plan ah
 2. **Right of reply.** The letters can be drafted from the page as it stands; say "draft the reply letters" (`research-prompts.md`, request 4). Each person and firm named gets ten business days.
 3. **A New Jersey lawyer's read** of the opinion section and the ON3 file.
 4. **The 777 deed images** from the Essex County Register of Deeds (Book 20230, Pages 76852 to 76854).
-5. **Decide the page order:** opinion first, or reference first (`improvement-review.md` 3.1).
+5. **Decide the page order:** opinion first, or reference first (`archive/improvement-review.md` 3.1).
 
 ## 4. Not planned
 

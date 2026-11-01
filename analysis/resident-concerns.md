@@ -8,7 +8,7 @@ Grades: A official record, B a party's own statement or the press, C our reading
 
 `scripts/public_comment.py` reads 106 posted Board minutes since 2021; members of the public spoke at 86 of them. Names and addresses are never stored. Every count can be checked against the transcripts, whose links are in `research/public-comment-topics.csv` and `research/public-comment-subtopics.csv`.
 
-**Correction.** The first version of this count, published October 30 and used in `whole-review.md`, had three faults found by reading samples:
+**Correction.** The first version of this count, published October 30 and used in `archive/whole-review.md`, had three faults found by reading samples:
 
 | Fault | Effect | Fix |
 |---|---|---|
@@ -119,7 +119,7 @@ Two kinds of concern show up:
 
 ### Flooding (20 speakers, 21 meetings)
 
-**What the record shows** (`whole-review.md` 3a; RC14 to RC27):
+**What the record shows** (`archive/whole-review.md` 3a; RC14 to RC27):
 - An $85,000 no-bid study was promised "within a month" in September 2022.
 - A matching purchase order was paid in full by July 2025.
 - No final report is in the Township's posted files.

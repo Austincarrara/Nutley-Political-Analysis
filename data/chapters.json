@@ -169,7 +169,41 @@
     "title": "Fair play: their side, and what we are not saying",
     "lede": "An opinion is only worth reading if it is fair. Each chapter gives the named officials’ side where they have stated it. None of them has yet been asked to respond to this page; each will be, with ten business days to answer, before it is released.",
     "tested_title": "What we tested and did not find",
-    "not_found_title": "Searches that came back empty"
+    "not_found_title": "Searches that came back empty",
+    "corrections_title": "Corrections we have made",
+    "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
+    "corrections": [
+      {
+        "text": "The June 17, 2025 payment of $177,996.71 to the ON3 developer passed 4-0, with Commissioner Petracco absent, not 5-0 as an earlier draft said.",
+        "refs": [
+          "OC31"
+        ]
+      },
+      {
+        "text": "The Washington Avenue warehouse is a Planning Board application. A news report called it a Zoning Board hearing, and an earlier draft repeated that.",
+        "refs": [
+          "RC12"
+        ]
+      },
+      {
+        "text": "The Franklin Avenue fee waiver (Resolution 139-25) was introduced by Mayor Kelly and seconded by Commissioner Tucci. An earlier note named Commissioner Petracco.",
+        "refs": [
+          "TR07"
+        ]
+      },
+      {
+        "text": "Our first count of residents' public comments had three faults, found by checking samples against the minutes. It was recounted.",
+        "refs": []
+      },
+      {
+        "text": "A payment row was corrected after we found a bill list's columns had been misread.",
+        "refs": []
+      },
+      {
+        "text": "A widely shared chart of “18 families” did not hold up: two of its 18 groups are documented family ties. This page uses only ties a document records.",
+        "refs": []
+      }
+    ]
   },
   "glossary_add": [
     {

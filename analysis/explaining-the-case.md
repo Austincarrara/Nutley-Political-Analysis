@@ -15,7 +15,7 @@ Meanwhile the record the public can check is thinner than in neighboring towns, 
 
 | Strength | What | Where |
 |---|---|---|
-| **Shown in official records (A)** | The 777 prices and payments; the recusal statement against the recorded votes; the change orders; the ON3 votes, escrow ruling and payments; the Greco retainer and how it is paid; the flood study promises | `case-777-bloomfield.md`, `case-on3.md`, `tactics.md`, `whole-review.md` 3a |
+| **Shown in official records (A)** | The 777 prices and payments; the recusal statement against the recorded votes; the change orders; the ON3 votes, escrow ruling and payments; the Greco retainer and how it is paid; the flood study promises | `case-777-bloomfield.md`, `case-on3.md`, `tactics.md`, `archive/whole-review.md` 3a |
 | **Our count or reading (C)** | Missing minutes and the neighboring-town comparison; gifts near contracts (name matches); the flood purchase order matching the study; adviser totals | `area-by-area-review.md`, `campaign-finance.md`, AR35, RC27, OC25 |
 | **Not in any public record** | Why each decision was made; the settlement and tax-break terms; who billed the improper escrow charges; what the retainer delivered; any money paid for a vote | Records requests A, B, O, P |
 

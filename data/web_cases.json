@@ -10,7 +10,7 @@
       "nodes": ["BOC", "TUCCI", "EVANS", "RF", "PPP", "GTUCCI", "GROGAN", "CANELLA", "GAMBINO", "L777", "L413", "P777", "PB", "DASSA", "PENNONI", "BOE"],
       "notes": [
         {"text": "Follow the line from Revenue and Finance to 777 Nutley, LLC: $9.03 million was paid before the Township held title.", "refs": ["X03", "F014", "TL36"]},
-        {"text": "Compare Commissioner Tucci's links. He abstained on the purchase, but seconded and voted Aye on three bill lists that paid the sellers, then said he had recused himself from every vote on the building.", "refs": ["X01", "V002", "V007", "V009", "V014", "V019"]},
+        {"text": "Compare Commissioner Tucci's links. Commissioner Tucci abstained on the purchase, but seconded and voted Aye on three bill lists that paid the sellers, then spoke of having recused from every vote on the building.", "refs": ["X01", "V002", "V007", "V009", "V014", "V019"]},
         {"text": "Dassa-Haines, which holds Township architecture contracts, is named as the sellers' planning consultant on their Planning Board application.", "refs": ["P09", "M08", "O011"]},
         {"text": "Pennoni Associates, the Township's own engineering consultant, set the conditions on the sellers' subdivision of the property the Township was buying.", "refs": ["X20"]},
         {"text": "The school board now occupies the building and pays the Township $220,000 a year in rent.", "refs": ["P10", "M02", "S005"]}
@@ -62,9 +62,9 @@
       "summary": "Three jobs listed in the Township's staff directories are bought from the person's own firm: the purchasing agent, the forester and the municipal engineer.",
       "nodes": ["BOC", "RF", "PPP", "PW", "QPA", "DMC", "LINSON", "STD", "RAJA", "PENNONI", "P777"],
       "notes": [
-        {"text": "The Qualified Purchasing Agent runs the Township's bidding and quotations. Her services are bought from her own firm on a non-fair-and-open award; her predecessor was an employee.", "refs": ["X13", "X14", "DR09", "DR01"]},
+        {"text": "The Qualified Purchasing Agent runs the Township's bidding and quotations. The Agent's services are bought from the Agent's own firm on a non-fair-and-open award; the previous Agent was an employee.", "refs": ["X13", "X14", "DR09", "DR01"]},
         {"text": "The Municipal Engineer appears for Pennoni Associates, the Township's engineering consultant, which also reviews private applications before the land-use boards, 777 included.", "refs": ["X18", "X19", "X20", "O029"]},
-        {"text": "The Township Forester's services are bought from his firm, after a request for qualifications.", "refs": ["X15", "X16", "DR08"]},
+        {"text": "The Township Forester's services are bought from the Forester's own firm, after a request for qualifications.", "refs": ["X15", "X16", "DR08"]},
         {"text": "When checking, ask who supervises each contract and whether the contractor also works for parties who come before the Township.", "refs": []}
       ],
       "settle": {"text": "The three contracts and their scopes, and any conflict waivers.", "refs": []}
@@ -72,12 +72,12 @@
     {
       "id": "cfamily",
       "title": "Commissioner Scarpelli's son",
-      "summary": "Five links tie Commissioner Scarpelli's son to Township posts: an IT job, a role he describes in his father's department, a Library seat by the Mayor's appointment, and the emergency council named on a resolution his father seconded.",
+      "summary": "Five links tie Commissioner Scarpelli's son to Township posts: an IT job, a role a published biography describes, in Commissioner Scarpelli's department, a Library seat by the Mayor's appointment, and the emergency council named on a resolution Commissioner Scarpelli seconded.",
       "nodes": ["SCARPELLI", "SSCARPELLI", "KELLY", "CTO", "PW", "LIB", "BOC"],
       "notes": [
         {"text": "The family tie rests on Commissioner Scarpelli's own biography and an organization's page (B).", "refs": ["F04", "FT01a", "FT01b"]},
-        {"text": "He holds a Township computer job and describes himself as Assistant Water Operator, in the department his father directs.", "refs": ["F05", "F11", "FT01c", "FT01d"]},
-        {"text": "Commissioner Scarpelli seconded Resolution 372-24, which named his son to the emergency management council.", "refs": ["F12", "TX26", "FT01i"]},
+        {"text": "Salvatore Scarpelli holds a Township computer job; a published biography describes the post of Assistant Water Operator, in the department Commissioner Scarpelli directs.", "refs": ["F05", "F11", "FT01c", "FT01d"]},
+        {"text": "Commissioner Scarpelli seconded Resolution 372-24, which named Salvatore Scarpelli to the emergency management council.", "refs": ["F12", "TX26", "FT01i"]},
         {"text": "The Mayor appoints Library trustees and appointed the son for 2025 to 2029.", "refs": ["F06", "FT01k"]},
         {"text": "The Township's nepotism policy counts sons. No public record shows how the IT job was filled.", "refs": ["RF40", "RF41"]}
       ],
@@ -89,7 +89,7 @@
       "summary": "Commissioner Tucci chairs the insurance pool Nutley belongs to; a brother named in a 2015 report chaired the sewerage commission that bills Nutley; Deputy Mayor Evans sits on a Hackensack Meridian foundation board while the Township bills a PILOT for the Hackensack Meridian medical school project.",
       "nodes": ["TUCCI", "JIF", "BOC", "PPP", "TTUCCIJR", "PVSC", "PW", "EVANS", "HMH", "ON3", "RF"],
       "notes": [
-        {"text": "Commissioner Tucci has chaired the Suburban Metro Joint Insurance Fund for 21 years, and the Fund is assigned to his department.", "refs": ["R03", "R04", "GW-JIF"]},
+        {"text": "Commissioner Tucci has chaired the Suburban Metro Joint Insurance Fund for 21 years, and the Fund is assigned to Commissioner Tucci's department.", "refs": ["R03", "R04", "GW-JIF"]},
         {"text": "Thomas Tucci Jr. chaired the Passaic Valley Sewerage Commission, which bills Nutley about $5 million a year. Nutley does not choose the commission or set its charges.", "refs": ["R01", "R02", "M03", "FT03a", "FT03b", "FT03d"]},
         {"text": "Deputy Mayor Evans's biography lists the Hackensack University Medical Center Foundation Board; the Township bills a PILOT for the Hackensack Meridian medical school project.", "refs": ["R06", "M14"]},
         {"text": "Each official's yearly Financial Disclosure Statement should list such roles. Check them, and check whether each official abstained when that body came before the Board.", "refs": ["AR06"]}

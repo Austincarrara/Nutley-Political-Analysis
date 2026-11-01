@@ -263,7 +263,7 @@ Added October 27, 2026. Background is in `analysis/tactics.md` (card 4) and `res
 
 ## P. Flooding, the flood study, and the Kingsland Street / ON3 terms
 
-Added October 30, 2026. Background is in `analysis/whole-review.md` (sections 3 and 3a) and `research/resident-concerns.csv` (RC14 to RC24).
+Added October 30, 2026. Background is in `analysis/archive/whole-review.md` (sections 3 and 3a) and `research/resident-concerns.csv` (RC14 to RC24).
 
 1. **The flood study.** Under Resolution 28-22 (January 18, 2022), Pennoni Associates was awarded $85,000 for a township-wide hydraulic and hydrologic study of the drainage system, with a term ending January 31, 2023. Ask for:
    - every draft and the final report of the study, with any maps, models and recommendations;

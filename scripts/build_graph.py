@@ -701,6 +701,30 @@ def records_bundle(ev, used):
 VIEW_BANNED = re.compile(r"\b(brib\w*|kickback\w*|illegal\w*|violat\w*|scheme\w*|cover-?up|crim\w*|fraud\w*|stole|steal\w*|theft)\b", re.I)
 
 
+QUOTED = re.compile(r"“[^”]*”|\"[^\"]*\"|(?<=[\s:(])'[^']*?'(?=[\s.,;)]|$)")
+WE = [(re.compile(r"\bMy (arithmetic|count|reading|total|sum|inference|classification|grouping|note)\b"), r"Our \1"),
+      (re.compile(r"\bmy (arithmetic|count|reading|total|sum|inference|classification|grouping)\b"), r"our \1"),
+      (re.compile(r"(^|[.!?]\s+)I (found|reached|hold|could|searched|read|checked|counted|matched|used|did|have|see)\b"), r"\1We \2"),
+      (re.compile(r"\bI (found|reached|hold|could|searched|read|checked|counted|matched|used|did|have|see)\b"), r"we \1")]
+
+
+def we_voice(t):
+    """The page speaks as 'we'. Our own notes on the records are converted when the page is built; quotations are left exactly as spoken."""
+    if not t:
+        return t
+    out, last = [], 0
+    for m in QUOTED.finditer(t):
+        out.append(("plain", t[last:m.start()])); out.append(("quote", m.group(0))); last = m.end()
+    out.append(("plain", t[last:]))
+    res = []
+    for kind, seg in out:
+        if kind == "plain":
+            for pat, rep in WE:
+                seg = pat.sub(rep, seg)
+        res.append(seg)
+    return "".join(res)
+
+
 def squash_quotes(t):
     return " ".join(t.replace("“", '"').replace("”", '"').replace("’", "'").replace("‘", "'").split())
 
@@ -1075,6 +1099,9 @@ def chapters_bundle(ev, used, our_view, cards, family):
     fr = spec["fair"]
     for k in ("title", "lede", "tested_title", "not_found_title"):
         check(not VIEW_BANNED.search(fr[k]), f"chapters fair {k} alleges a crime")
+    fr["corrections"] = [dict(text=c["text"], refs=resolve_refs(ev, used, c["refs"], "corrections")) for c in fr["corrections"]]
+    for c in fr["corrections"]:
+        check(not VIEW_BANNED.search(c["text"]), "chapters corrections alleges a crime")
     gloss = [dict(t=g["t"], d=g["d"], refs=resolve_refs(ev, used, g["refs"], "glossary " + g["t"])) for g in spec["glossary_add"]]
     for g in gloss:
         check(not BANNED.search(g["t"] + " " + g["d"]), f"glossary {g['t']} uses a banned word")
@@ -1179,6 +1206,9 @@ def main():
     network = network_bundle()
     network["guide"] = web_cases_bundle(ev, used, network)
     evidence.update({i: ev[i] for i in used})
+    for e in evidence.values():
+        if e.get("note"):
+            e["note"] = we_voice(e["note"])
     # the page leads with the opinion and keeps only what proves it: the tax-bill, department, One Nutley, campaign-totals and
     # six-number panels are still built and checked above (their notes stay in analysis/), but they are not sent to the page
     bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-31"), plain=plain,
