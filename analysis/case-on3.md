@@ -29,7 +29,7 @@ Grades: A official record, B a party's own statement or the press, C our reading
 | Jun 3, 2025 | The global settlement, given to the Board "on or about June 2nd", is adopted 5-0 without a question. O'Toole Scrivo presents it. | A | RC03, RC22, RC24 |
 | Jun 17, 2025 | The Board agrees to pay PB Nutclif $177,996.71: $141,893.52 for the two escrow appeals and a disputed sum, plus $36,103.19 in remaining escrow balances; the escrow accounts are closed. Passed 4-0, Commissioner Petracco absent. Deputy Mayor Evans said the question was "whether or not it was chargeable under the existing escrow agreements", not whether the charges were appropriate. The payment is on that evening's bill list. The resolution names two accounts numbered 4-01 and three numbered T-15 to fund it, without the split. | A | OC18, OC27, OC28, OC31, OC32 |
 | Jul 1, 2025 | Two overlay zones adopted 5-0: Kingsland Street (Ordinance 3589, data center or other uses) and the Roche Innovation Center (Ordinance 3590). Counsel for Nutley Lumber objects to the "overlooking of stormwater issues and flooding issues". | A | RC02, RC21, OC19 |
-| Jul 15, 2025 | Part of Windsor Place vacated at a Prism entity's request (5-0; no payment stated). PB Nutclif designated redeveloper of the Kingsland Street parcels; a redevelopment agreement authorized (not posted). | A, C | RC04, RC05, OC20, OC21 |
+| Jul 15, 2025 | Part of Windsor Place vacated at a Prism entity's request (5-0; no payment stated). PB Nutclif designated redeveloper of the Kingsland Street parcels, subject to an agreement still to be approved (Res. 188-25); a separate redevelopment agreement for the Roche Innovation Center plan authorized (Res. 189-25, not posted). | A, C | RC04, RC05, OC20, OC21, DA31 |
 | Aug 5 to Sep 2, 2025 | The first two change orders to O'Toole Scrivo's ON3 contract ($45,000, $35,000). | A | TX12 |
 | Oct 7, 2025 | Ordinance 3600: long-term tax exemption for PB ON3 One Molecule Urban Renewal, LLC, on terms in a separate document. No public speaker; adopted 5-0. | A | RC06, RC23 |
 | Oct 21, 2025 | Greco renewed: $84,000, $16,800 from each department. | A | OC22 |
@@ -81,7 +81,7 @@ Records request P (items 3 to 6) and these additions to it:
 - the Construction Board of Appeals orders of March 22, 2022, and on the second appeal, with the invoices in dispute and the firms that issued them;
 - the stipulation authorized by Resolution 45-25;
 - the Thomas Greco Publishing proposals, monthly invoices and any work product, 2021 to 2026;
-- the redevelopment agreement authorized by Resolution 189-25.
+- the redevelopment agreement for the Roche Innovation Center plan authorized by Resolution 189-25.
 
 **Not in the posted record.** The posted bill lists are arranged by department and have no trust or escrow section. Prism's February 2025 escrow refund of $119,161.97 appears on none of them (OC27). So which professionals were paid from Prism's escrow, including the charges the county found improper, cannot be traced from the public files; records request P item 7 asks.
 

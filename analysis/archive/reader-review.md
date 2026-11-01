@@ -67,3 +67,34 @@ We read the published draft from top to bottom with every dropdown closed, the w
 - All 325 source buttons open the right records, and every chart mark opens its sources.
 - The pronoun and naming scans show nothing new.
 - Every text block stays at or below a grade 11 reading level.
+
+## Corrections pass (Version 30, November 1, 2026)
+
+A second read, with every dropdown open, checked each line against its source.
+
+**Errors corrected** (each is also listed in the page's "Corrections we have made"):
+
+- **The July 15, 2025 agreement.** The page said the Board authorized a redevelopment agreement for Kingsland Street that night. It did not.
+  - The agreement authorized that night (Resolution 189-25) covers the Roche Innovation Center plan.
+  - Kingsland Street got only a redeveloper, "subject to the subsequent approval and execution of a redevelopment agreement" (Resolution 188-25).
+  - The timeline, the step list, the ON3 case file and records request P.8 now say so.
+- **The old zone.** The zoning table listed warehouses among the uses the old M-O zone allowed, from an unofficial copy of the code (B). The zoning officer's 2021 denial, read into the record (A), says warehouses were not a listed use there. The row and `analysis/data-center-review.md` are corrected.
+- **The retainer split.** The retainer chart said the whole $359,000 was split equally among the five departments. Only the 2022, 2023 and 2025 renewals say so; the 2021 award and the 2024 renewal do not.
+- **Evans's title and dates.** Chapter 1's "their side" put two statements under "Deputy Mayor Evans". The abstention claim is from September 2025, as Deputy Mayor. The savings claim is from January 2025, as Commissioner. A September 2025 line in a tactic card said "Commissioner Evans", and one line said plain "Tucci".
+- **Smaller fixes.**
+  - Proof tile 2 dropped the "I" from "I recused myself from every vote", and the recusal chart's quote did the same. The transcript has the "I" at the end of the line before.
+  - A dead pointer to finding card P5 was removed.
+  - A pointer to a "What's posted" section that no longer exists was fixed.
+  - Chapter 4 said the nepotism policy covers "only hiring"; it covers hiring, promotion and transfer.
+
+**Improvements:**
+
+- **Our answer covers the savings claim too.** The appraisal behind the $1.5 million figure is not among the posted files (C, AR33).
+- **More names.** The records name:
+  - who introduced the Greco retainer: Commissioner Tucci in 2021, then-Mayor Scarpelli for the 2022 and 2023 renewals, and Mayor Kelly for the 2025 and 2026 renewals. This is in the who-acted panel and the gift table.
+  - "the ON3 developer" as Prism or Prism's PB Nutclif;
+  - "a Nutley publishing firm" as Thomas Greco Publishing;
+  - "the Township Attorney's own law firm" as Bruno and Ferraro.
+- **A records list to act on.** "The records to ask the Clerk for first" gives the top five requests, each linked to its chapter. The six resident tools are now open, not folded.
+- **No repository file paths on the page.** They are gone from the finding cards and the empty-search list, along with internal request letters ("Records request C") that meant nothing to a reader.
+- **A repeat cut.** The flow chart's note repeated the $7 million renovation figure from the paragraph above it.

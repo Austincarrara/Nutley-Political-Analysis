@@ -8,7 +8,7 @@
   "how_to_read": "Each card names one tactic and quotes a published standard for it. Then it checks the tactic, part by part, against Nutley’s records.",
   "marks": {"shown": "Shown in the records", "reading": "Our reading of the records", "missing": "Not in any public record"},
   "how_note": "A pattern is a reason to look closer. It does not prove what anyone intended.",
-  "flow": {"title": "Follow the money: four links, all on the record", "lede": "Each arrow is one record. Start at the Township, top left, and follow the money around the loop.", "nodes": {"twp": "Township of Nutley", "llc": "777 Nutley, LLC and 413 Nutley, LLC", "gt": "A brother of Commissioner Tucci", "mt": "Commissioner Mauro G. Tucci"}, "edges": [{"from": "twp", "to": "llc", "label": "Paid $9.03 million in 2025, before it owned the building", "grade": "A", "refs": ["F014"]}, {"from": "gt", "to": "llc", "label": "Part of the investment group that bought the property, in Commissioner Tucci’s own words", "grade": "A", "refs": ["FT02a"]}, {"from": "mt", "to": "gt", "label": "Brothers, by Commissioner Tucci’s own statement at a public meeting, September 16, 2025", "grade": "A", "refs": ["TL11", "FT02a"]}, {"from": "mt", "to": "twp", "label": "Seconded and voted Aye on three bill lists that carried $3.18 million of those payments", "grade": "A", "refs": ["V007", "V009", "V014"]}], "note": "About $7 million of the $9.8 million price was for renovation the sellers would do, without public bidding.", "note_refs": ["F001", "S003"]},
+  "flow": {"title": "Follow the money: four links, all on the record", "lede": "Each arrow is one record. Start at the Township, top left, and follow the money around the loop.", "nodes": {"twp": "Township of Nutley", "llc": "777 Nutley, LLC and 413 Nutley, LLC", "gt": "A brother of Commissioner Tucci", "mt": "Commissioner Mauro G. Tucci"}, "edges": [{"from": "twp", "to": "llc", "label": "Paid $9.03 million in 2025, before it owned the building", "grade": "A", "refs": ["F014"]}, {"from": "gt", "to": "llc", "label": "Part of the investment group that bought the property, in Commissioner Tucci’s own words", "grade": "A", "refs": ["FT02a"]}, {"from": "mt", "to": "gt", "label": "Brothers, by Commissioner Tucci’s own statement at a public meeting, September 16, 2025", "grade": "A", "refs": ["TL11", "FT02a"]}, {"from": "mt", "to": "twp", "label": "Seconded and voted Aye on three bill lists that carried $3.18 million of those payments", "grade": "A", "refs": ["V007", "V009", "V014"]}], "note": "", "note_refs": []},
   "tactics": [
     {
       "id": "t-buy",
@@ -38,7 +38,7 @@
       "standard": {"quote": "commonly used to avoid competition and steer contracts to favored bidders", "who": "International Anti-Corruption Resource Center, on improper no-bid awards", "refs": ["TX04"]},
       "parts": [
         {"status": "shown", "grade": "A", "text": "About $7 million of the $9.8 million paid for renovation by the sellers’ builders. Commissioner Evans said the sellers could do it faster than under “public contracting law which we don’t have to do.”", "refs": ["S002", "S003", "F001"]},
-        {"status": "shown", "grade": "A", "text": "The Township paid the two companies $9.03 million, 92% of the price, by September 2025. That month Commissioner Evans said the Township was “about to” own the building.", "refs": ["F014", "S007"]},
+        {"status": "shown", "grade": "A", "text": "The Township paid the two companies $9.03 million, 92% of the price, by September 2025. That month Deputy Mayor Evans said the Township was “about to” own the building.", "refs": ["F014", "S007"]},
         {"status": "reading", "grade": "C", "text": "The State’s sale records, which run to June 2026, show no deed to the Township yet.", "refs": ["TL36", "TL32", "TL34"]},
         {"status": "missing", "text": "Any bid, estimate or second price for the renovation, and the purchase agreement itself. None of them is public.", "refs": ["AR33"]}
       ],
@@ -63,7 +63,7 @@
         {"status": "missing", "text": "How Commissioner Tucci voted on the two other nights that approved payments. Their minutes are not posted.", "refs": ["AR02"]}
       ],
       "figure": "recusal",
-      "their_side": "Deputy Mayor Evans said Tucci abstained on every payment to the group. A bill list is one vote on hundreds of payments.",
+      "their_side": "Deputy Mayor Evans said Commissioner Tucci abstained on every payment to the group. A bill list is one vote on hundreds of payments.",
       "their_refs": ["S006"],
       "check": "Recordings of most meetings are posted, so the bill-list votes of January 21, April 1 and July 1, 2025 can be heard.",
       "check_refs": ["AR30"],
@@ -95,9 +95,9 @@
       "plain": "Firms that get no-bid contracts, or the people behind them, give to the campaigns of the officials who award them.",
       "standard": {"quote": "shall not enter into a contract having an anticipated value in excess of $17,500", "who": "New Jersey pay-to-play law, as amended in 2023: the limit on no-bid contracts with firms that gave to the officials who award them", "refs": ["S043"]},
       "parts": [
-        {"status": "reading", "grade": "C", "text": "Nine no-bid awards over $17,500 since 2021 went to four firms with a gift under the same name in the year before or during the contract.", "refs": ["F032", "F035", "F036", "F037", "F040"]},
-        {"status": "reading", "grade": "C", "text": "The Township Attorney’s own law firm has been hired as outside counsel each year since 2023 at $15,000, without bidding. Two days after the first award, the firm gave $300 to Commissioner Petracco’s committee.", "refs": ["S062", "S063", "F034"]},
-        {"status": "reading", "grade": "C", "text": "A Nutley publishing firm has been paid $359,000 since 2022 for no-bid “government relations” work. Its namesake gave $2,000 in 2019 and 2020: $1,000 to Commissioner Tucci’s committee and $500 each to Commissioner Petracco’s and Commissioner Scarpelli’s.", "refs": ["S038", "S039", "F042", "F043", "F044", "F045"]},
+        {"status": "reading", "grade": "C", "text": "Nine no-bid awards over $17,500 since 2021 went to four firms that gave, or whose partners gave, in the year before or during the contract.", "refs": ["F032", "F035", "F036", "F037", "F040"]},
+        {"status": "reading", "grade": "C", "text": "Bruno and Ferraro, the Township Attorney’s own law firm, has been hired as outside counsel each year since 2023 at $15,000, without bidding. Two days after the first award, the firm gave $300 to Commissioner Petracco’s committee.", "refs": ["S062", "S063", "F034"]},
+        {"status": "reading", "grade": "C", "text": "Thomas Greco Publishing, of Nutley, has been paid $359,000 since 2022 for no-bid “government relations” work. Thomas Greco, who gives the firm as employer, gave $2,000 in 2019 and 2020: $1,000 to Commissioner Tucci’s committee and $500 each to Commissioner Petracco’s and Commissioner Scarpelli’s.", "refs": ["S038", "S039", "F042", "F043", "F044", "F045"]},
         {"status": "shown", "grade": "A", "text": "In January 2024, after the State loosened its rule, Nutley repealed its own stricter limit on gifts from contractors.", "refs": ["S046", "S048", "S049"]},
         {"status": "missing", "text": "Whether any gift was refunded, and whether the firms’ certifications were true. The Township holds the certifications.", "refs": []}
       ],
@@ -125,7 +125,7 @@
       "figure": "",
       "their_side": "Recordings are posted for almost every meeting, so votes can be heard.",
       "their_refs": ["AR30"],
-      "check": "The minutes grid in “What’s posted” shows every meeting. The Planning Board, on the same website, posted minutes for 137 of its 138.",
+      "check": "The grid “Minutes posted, by board and year” in chapter 5 shows every meeting. The Planning Board, on the same website, posted minutes for 137 of its 138.",
       "check_refs": ["AR03"],
       "judgment": "Nutley posted minutes for about a third of its 2024 meetings, yet its 2025 contract for legal advice on open records, open meetings and other compliance matters grew to $182,800. Those priorities are backwards."
     },
@@ -139,22 +139,31 @@
   "who_lede": "This is not one commissioner’s doing. Each of the five introduced, seconded or voted for actions behind these cards. Under the commission form, each commissioner introduces the items for their own department, and the Board votes on them together.",
   "who": [
     {"name": "Thomas J. Evans", "grade": "A", "text": "Moved both ordinances to buy 777. Introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O’Toole Scrivo’s 2025 contract.", "refs": ["V002", "V004", "TX15", "TX16", "TX24"]},
-    {"name": "Mauro G. Tucci", "grade": "A", "text": "Seconded and voted Aye on three bill lists that paid the group Commissioner Tucci says includes a brother. Seconded the 2024 Inglesino Taylor award, and a change order for O’Toole Scrivo, whose partners gave to Commissioner Tucci’s committee.", "refs": ["TL11", "V007", "V009", "V014", "TX22", "TX25"]},
-    {"name": "Joseph P. Scarpelli", "grade": "A", "text": "As Mayor, introduced the 2024 Inglesino Taylor award.", "refs": ["TX22"]},
-    {"name": "John V. Kelly III", "grade": "A", "text": "Introduced the 2025 Inglesino Taylor award, and the 2025 resolution waiving the Franklin Avenue redeveloper’s development fees.", "refs": ["TX23", "TR07"]},
+    {"name": "Mauro G. Tucci", "grade": "A", "text": "Seconded and voted Aye on three bill lists that paid the group Commissioner Tucci says includes a brother. Seconded the 2024 Inglesino Taylor award, and a change order for O’Toole Scrivo, whose partners gave to Commissioner Tucci’s committee. Introduced the first Thomas Greco Publishing retainer in November 2021.", "refs": ["TL11", "V007", "V009", "V014", "TX22", "TX25", "OC07"]},
+    {"name": "Joseph P. Scarpelli", "grade": "A", "text": "As Mayor, introduced the 2022 and 2023 renewals of the no-bid Thomas Greco Publishing retainer, and the 2024 Inglesino Taylor award.", "refs": ["OC10", "OC13", "TX22"]},
+    {"name": "John V. Kelly III", "grade": "A", "text": "Introduced the 2025 and 2026 renewals of the Thomas Greco Publishing retainer, the 2025 Inglesino Taylor award, and the 2025 resolution waiving the Franklin Avenue redeveloper’s development fees.", "refs": ["OC22", "OC29", "TX23", "TR07"]},
     {"name": "Alphonse Petracco", "grade": "A", "text": "Seconded the 2025 Inglesino Taylor award and the first change order to O’Toole Scrivo’s 2025 contract.", "refs": ["TX23", "TX24"]}
   ],
   "who_all": {"grade": "A", "text": "On September 16, 2025, all five voted Aye on the first change order to the open-records counsel contract.", "refs": ["TX18"]},
   "tested_title": "Tested and not found",
   "tested": [
     {"name": "Contracts set just under the limit", "text": "We checked whether no-bid awards cluster just under $17,500, where the State’s gift rule starts. They do not: of 108 no-bid awards since 2021 with a stated amount, one falls between $15,000 and $17,500. The most common amounts are round figures, $15,000 and $25,000.", "refs": ["TX14", "TX05"]},
-    {"name": "Gifts from the ON3 developer", "text": "No contribution from Prism Capital Partners, its PB entities or its named principal appears in the State’s filings for the five commissioners’ committees.", "refs": ["RC13"]}
+    {"name": "Gifts from Prism, the ON3 owner", "text": "No contribution from Prism Capital Partners, its PB entities or its named principal appears in the State’s filings for the five commissioners’ committees.", "refs": ["RC13"]}
   ],
   "not_saying_title": "What we are not saying",
   "not_saying": [
     {"text": "No public record shows money paid in exchange for a vote or a contract. We are not claiming that happened.", "refs": []},
     {"text": "We are not saying the law was broken. The State’s ethics law defines “immediate family” narrowly, as a spouse or a dependent child at home. But it also bars using an office to win “unwarranted privileges or advantages” for others, and the State Supreme Court lists a vote that financially benefits a “family member” among the conflicts that require an official to step aside. Whether that reaches the bill-list votes is for a lawyer or the Local Finance Board to say.", "refs": ["RF32", "RF57", "RF58", "RF60"]},
     {"text": "Openness is possible here. The Planning Board posts its minutes, and the police post their complaint reports.", "refs": ["AR03", "AR07"]}
+  ],
+  "requests_title": "The records to ask the Clerk for first",
+  "requests_lede": "Ranked by how much each would settle. Send one topic per request to the Municipal Clerk, who handles every records request.",
+  "requests": [
+    {"text": "The roll-call tally sheets for every meeting that approved a payment to 777 Nutley, LLC, and any written recusal or ethics advice about Commissioner Tucci and the building.", "ch": "ch-deal", "refs": ["V007", "V009", "V014", "AR02"]},
+    {"text": "The 777 purchase file: the signed purchase agreement, the appraisal, and the sign-off behind each of the eleven payments.", "ch": "ch-deal", "refs": ["F014", "AR33"]},
+    {"text": "The ON3 settlement with Prism and the “Proposed PILOT Terms” behind the ON3 tax break.", "ch": "kingsland", "refs": ["DA01", "RC06"]},
+    {"text": "The minutes and tally sheets for the 14 Board meetings of 2026 with none posted.", "ch": "records", "refs": ["AR37"]},
+    {"text": "The five commissioners’ Financial Disclosure Statements, 2021 to 2025.", "ch": "family", "refs": ["RF35", "RF36", "RF34", "RF38"]}
   ],
   "should_title": "What should happen",
   "should_lede": "Five steps, each drawn from the chapters above. Below them are the ordinary tools any resident can use; none needs a lawyer.",

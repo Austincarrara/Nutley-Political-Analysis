@@ -872,7 +872,8 @@ def our_view_bundle(ev, used):
                 who_title=spec["who_title"], who_lede=spec["who_lede"], who=who, who_all=who_all,
                 tested_title=spec["tested_title"], tested=items(spec["tested"], "tested"),
                 not_saying_title=spec["not_saying_title"], not_saying=items(spec["not_saying"], "not saying"),
-                should_title=spec["should_title"], should_lede=spec.get("should_lede", ""), should=items(spec["should"], "should"))
+                should_title=spec["should_title"], should_lede=spec.get("should_lede", ""), should=items(spec["should"], "should"),
+                requests_title=spec.get("requests_title", ""), requests_lede=spec.get("requests_lede", ""), requests=items(spec.get("requests", []), "requests"))
 
 
 # ---------------------------------------------------------------- plain-language layer
@@ -1112,11 +1113,11 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         if c.get("their_side"):
             tg = "A" if all(ev[r]["grade"][:1] == "A" for r in c["their_side"]["refs"] if r in ev) else "C"  # as strong as its weakest source
             their = checked_facts(ev, used, [dict(grade=tg, text=c["their_side"]["text"], refs=c["their_side"]["refs"])], where + " their side", VIEW_BANNED)[0]
-        reply = None
-        if c.get("reply"):
+        reply = []
+        for r in (c["reply"] if isinstance(c.get("reply"), list) else [c["reply"]] if c.get("reply") else []):
             # our answer to their side is part of the argument: it rests only on official records (A) or our counts of them (C)
-            check(c["reply"]["grade"] in ("A", "C"), f"{where}: the reply to their side must rest on A or C records")
-            reply = checked_facts(ev, used, [c["reply"]], where + " reply", VIEW_BANNED)[0]
+            check(r["grade"] in ("A", "C"), f"{where}: the reply to their side must rest on A or C records")
+            reply += checked_facts(ev, used, [r], where + " reply", VIEW_BANNED)
         table = None
         gt = c.get("gift_table")
         if gt:

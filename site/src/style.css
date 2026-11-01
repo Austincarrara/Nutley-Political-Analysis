@@ -964,3 +964,8 @@ details.fold > .proof-tiles { margin-top: 12px; }
 /* the screen-reader grade label stays inside its chip, so it never escapes a sideways-scrolling table */
 .grade { position: relative; }
 .tbl-wrap { position: relative; }
+/* what you can do: the records to ask for, then the tools, open */
+#should-body { display: grid; gap: 14px; }
+#should-body .panel { margin: 0; }
+.req-panel > .small { margin: 2px 0 8px; }
+.act-h { margin: 24px 0 4px; }

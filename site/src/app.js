@@ -632,7 +632,7 @@ function viewRecusal(F) {
     h("h4", null, "“I recused myself from every vote” — the minutes show Commissioner Tucci seconding and voting Aye on three bill lists that paid 777 Nutley, LLC " + usdS(total)),
     h("p", { class: "fig-sub" }, "What was said, beside what the minutes record. Click a vote or the quotation for its record."),
     h("div", { class: "rc-grid" },
-      srcMark(h("div", { class: "rc-panel rc-said" }, h("p", { class: "rc-h" }, "What was said · " + fd(R.date)), h("blockquote", { class: "rc-q" }, /[.!?]$/.test(R.quote) ? R.quote : R.quote + "."),
+      srcMark(h("div", { class: "rc-panel rc-said" }, h("p", { class: "rc-h" }, "What was said · " + fd(R.date)), h("blockquote", { class: "rc-q" }, (/^recused/.test(R.quote) ? "I " : "") + (/[.!?]$/.test(R.quote) ? R.quote : R.quote + ".")),
         h("p", { class: "small" }, "Commissioner Tucci, answering a resident at a Board meeting. In the same answer: a brother is part of the group that bought the property.")),
         "The statement of " + fd(R.date), [R.ref, ...R.also]),
       h("div", { class: "rc-panel" }, h("p", { class: "rc-h" }, "What the minutes show · " + fd(R.votes[0].date).replace(/, \d{4}$/, "") + " to " + fd(R.votes[R.votes.length - 1].date)),
@@ -641,8 +641,7 @@ function viewRecusal(F) {
             h("span", { class: "rc-amt" }, f0(v.amount)), h("span", { class: "rc-what" }, "Bill list paying 777 Nutley, LLC · seconded ", h("span", { class: "rc-aye" }, "Aye"))),
             fd(v.date) + ": " + f0(v.amount) + " to 777 Nutley, LLC; seconded and voted Aye", [v.ref], [["Minutes of " + fd(v.date), v.url]]))),
         h("div", { class: "rc-total" }, h("span", null, "Paid to 777 Nutley, LLC on those three votes"), h("span", null, f0(total))))),
-    h("figcaption", { class: "small" }, "Where Commissioner Tucci did step aside: abstained on the purchase and bond ordinances on January 7, 2025. ", evs(R.stepped_aside),
-      " Their side: a bill list is one vote on many payments at once; the minutes record no exception for these lines."));
+    h("figcaption", { class: "small" }, "Where Commissioner Tucci did step aside: abstained on the purchase and bond ordinances on January 7, 2025. ", evs(R.stepped_aside)));
 }
 function viewGrowth(F) {
   const max = Math.max(...F.growth.map((g) => g.awarded + g.added)), L = F.law_totals;
@@ -681,7 +680,7 @@ function flowFigure(F) {
       box("twp", "fl-twp"), edge("twp>llc", "fl-e1 hot", "→"), box("llc", "fl-llc"),
       edge("mt>twp", "fl-e4 hot", "↑"), h("div", { class: "fl-mid", "aria-hidden": "true" }), edge("gt>llc", "fl-e2", "↑"),
       box("mt", "fl-mt"), edge("mt>gt", "fl-e3", "↔"), box("gt", "fl-gt")),
-    h("figcaption", { class: "small" }, F.note, " ", evs(F.note_refs)));
+    F.note ? h("figcaption", { class: "small" }, F.note, " ", evs(F.note_refs)) : null);
 }
 function tacticCard(t, i, V) {
   const n = (k) => t.parts.filter((p) => p.status === k).length;
@@ -734,7 +733,7 @@ function renderChapters() {
       h("div", { class: "ch-point" }, h("p", { class: "ch-point-h" }, "What the record shows"), h("p", null, gradeChip(c.point.grade), " ", c.point.text, " ", evs(c.point.refs))),
       c.their ? h("div", { class: "ch-answer" },
         h("p", { class: "ch-their" }, h("b", null, "Their side: "), c.their.text, " ", evs(c.their.refs)),
-        c.reply ? h("p", { class: "ch-reply" }, h("b", null, "The record: "), gradeChip(c.reply.grade), " ", c.reply.text, " ", evs(c.reply.refs)) : null) : null);
+        (c.reply || []).map((r, i) => h("p", { class: "ch-reply" }, i ? null : h("b", null, "The record: "), gradeChip(r.grade), " ", r.text, " ", evs(r.refs)))) : null);
     const sec = $("#" + c.id), host = $("#" + c.id + "-body"), more = $("#" + c.id + "-more"), nx = C.chapters[ci + 1];
     if (c.flow) host.append(flowFigure(V.flow));
     // the people behind the companies, by name, each line with its grade and records
@@ -784,7 +783,7 @@ function renderFair() {
     h("details", { class: "aid" }, h("summary", null, F.corrections_title), h("p", { class: "small" }, F.corrections_lede),
       h("ul", { class: "op-list" }, F.corrections.map((c) => h("li", null, c.text, " ", evs(c.refs))))),
     h("details", { class: "aid" }, h("summary", null, F.not_found_title),
-      h("ul", { class: "nf" }, D.cards.nothing_found.map((x) => h("li", null, x.text, " ", h("span", { class: "small muted" }, x.detail))))));
+      h("ul", { class: "nf" }, D.cards.nothing_found.map((x) => h("li", null, x.text)))));
 }
 function renderAct() {
   const A = D.plain.actions, V = D.our_view, host = $("#act-body");
@@ -792,10 +791,12 @@ function renderAct() {
   const from = (ids) => { const list = ids.split(" ").filter((id) => chs[id]); return list.length ? h("span", { class: "should-ch" }, list.length > 1 ? "Chapters " : "Chapter ",
     list.flatMap((id, i) => [i ? (i === list.length - 1 ? " and " : ", ") : "", h("a", { href: "#" + id }, String(chs[id].n))])) : null; };
   $("#h-act").textContent = "What should happen, and what you can do"; $("#act-lede").textContent = V.should_lede;
-  $("#should-body").append(h("div", { class: "panel" }, h("h3", null, V.should_title), h("ol", { class: "op-list" }, V.should.map((x) => h("li", null, x.text, " ", evs(x.refs), from(x.ch || ""))))));
-  host.append(h("details", { class: "fold" }, h("summary", null, A.title + ": " + A.steps.length + " ordinary tools every resident has"),
-    h("p", { class: "small" }, A.intro), h("ol", { class: "steps" }, A.steps.map((s) => h("li", null, h("b", null, s.k), h("p", null, s.t, " ", evs(s.refs))))),
-    h("h4", null, A.questions_title), h("p", { class: "small" }, A.questions_note), h("ul", null, A.questions.map((q) => h("li", null, q)))));
+  $("#should-body").append(h("div", { class: "panel" }, h("h3", null, V.should_title), h("ol", { class: "op-list" }, V.should.map((x) => h("li", null, x.text, " ", evs(x.refs), from(x.ch || ""))))),
+    V.requests.length ? h("div", { class: "panel req-panel" }, h("h3", null, V.requests_title), h("p", { class: "small" }, V.requests_lede),
+      h("ol", { class: "op-list" }, V.requests.map((x) => h("li", null, x.text, " ", evs(x.refs), from(x.ch || ""))))) : null);
+  host.append(h("h3", { class: "act-h" }, A.title + ": " + A.steps.length + " ordinary tools every resident has"), h("p", { class: "small" }, A.intro),
+    h("ol", { class: "steps" }, A.steps.map((s) => h("li", null, h("b", null, s.k), h("p", null, s.t, " ", evs(s.refs))))),
+    h("details", { class: "fold" }, h("summary", null, A.questions_title + " (" + A.questions.length + ")"), h("p", { class: "small" }, A.questions_note), h("ul", null, A.questions.map((q) => h("li", null, q)))));
 }
 /* plain-word hints: the first use of a hard term in each part of the page opens its meaning in the side panel */
 function termize() {
@@ -850,16 +851,15 @@ function pvCard(card, c) {
   add("Also", card.also);
   if (card.reconcile && card.reconcile.length) add("What could explain it", h("ul", null, card.reconcile.map((r) => h("li", null, r))));
   add("What would settle it", card.settle);
-  add("Ask for it", card.ask ? card.ask + " (analysis/opra-requests.md)" : "");
   root.append(h("dl", null, dl));
   root.append(h("p", { class: "small", style: "margin:0;padding:10px 16px 0;border-top:1px solid var(--hair)" }, h("b", null, "Response from the named party: "), "none yet. They have not been asked."));
-  root.append(h("div", { class: "foot", style: "border-top:0" }, grades(card.grades), card.refs.length ? h("span", { class: "small" }, evs(card.refs)) : null, h("span", { class: "small muted" }, card.detail)));
+  root.append(h("div", { class: "foot", style: "border-top:0" }, grades(card.grades), card.refs.length ? h("span", { class: "small" }, evs(card.refs)) : null));
   return root;
 }
 function plainCard(card) {
-  const rows = [["What the record shows", card.shows], ["Scale", card.scale], ["What would settle it", card.settle], ["Ask for it", card.ask ? card.ask + " (analysis/opra-requests.md)" : ""]].filter((r) => r[1]);
+  const rows = [["What the record shows", card.shows], ["Scale", card.scale], ["What would settle it", card.settle]].filter((r) => r[1]);
   return h("div", { class: "body" }, h("div", { class: "row2" }, rows.map(([k, v]) => [h("b", null, k), h("span", null, v)])),
-    h("div", { class: "foot", style: "display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center" }, grades(card.grades), card.refs.length ? h("span", { class: "small" }, evs(card.refs)) : null, h("span", { class: "small muted" }, card.detail)));
+    h("div", { class: "foot", style: "display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center" }, grades(card.grades), card.refs.length ? h("span", { class: "small" }, evs(card.refs)) : null));
 }
 let cardFilter = "all";
 function findingCard(c) {

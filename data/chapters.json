@@ -160,7 +160,7 @@
         }
       ],
       "their_side": {
-        "text": "Commissioner Tucci says: “I have no interest whatsoever in that building, okay? I have not profited from it.” Deputy Mayor Evans says Commissioner Tucci abstained on every payment to the group, and that the deal saved about $1.5 million and a year.",
+        "text": "Commissioner Tucci says: “I have no interest whatsoever in that building, okay? I have not profited from it.” Deputy Mayor Evans said in September 2025 that Commissioner Tucci abstained on every payment to the group; as Commissioner, in January 2025, Thomas Evans said the deal saved about $1.5 million and a year.",
         "refs": [
           "S009",
           "S006",
@@ -168,18 +168,28 @@
         ]
       },
       "hook": "Bought for $1.8 million, sold to the Township for $9.8 million a year later",
-      "reply": {
-        "grade": "A",
-        "text": "The minutes record Commissioner Tucci abstaining on the purchase and bond ordinances in January 2025 and on a $1,750 fee refund to the group in December 2025, but seconding and voting Aye on three bill lists that paid the group $3.18 million.",
-        "refs": [
-          "V002",
-          "V004",
-          "TL33",
-          "V007",
-          "V009",
-          "V014"
-        ]
-      }
+      "reply": [
+        {
+          "grade": "A",
+          "text": "The minutes record Commissioner Tucci abstaining on the purchase and bond ordinances in January 2025 and on a $1,750 fee refund to the group in December 2025, but seconding and voting Aye on three bill lists that paid the group $3.18 million.",
+          "refs": [
+            "V002",
+            "V004",
+            "TL33",
+            "V007",
+            "V009",
+            "V014"
+          ]
+        },
+        {
+          "grade": "C",
+          "text": "The appraisal is not among the Township's posted files, so residents cannot check the $1.5 million figure against it.",
+          "refs": [
+            "AR33",
+            "TL15"
+          ]
+        }
+      ]
     },
     {
       "id": "kingsland",
@@ -517,7 +527,7 @@
             "to": "Commissioner Tucci ($1,000); Commissioner Petracco ($500); Commissioner Scarpelli ($500)",
             "total": 2000,
             "when": "Feb 2019 to Mar 2020",
-            "intro": "Before the first retainer",
+            "intro": "Commissioner Tucci introduced the first retainer, November 2021",
             "flows": [
               "F042",
               "F043",
@@ -529,7 +539,8 @@
               "F043",
               "F044",
               "F045",
-              "O039"
+              "O039",
+              "OC07"
             ],
             "extra": true
           }
@@ -553,10 +564,10 @@
       "id": "family",
       "n": "4",
       "short": "Relatives",
-      "claim": "The State’s disclosure form asks only about a spouse or a dependent child, so it would never show this tie; it is on the record because Commissioner Tucci spoke of it at a public meeting. Nutley’s own nepotism policy reaches siblings, but only in hiring.",
+      "claim": "The State’s disclosure form asks only about a spouse or a dependent child, so it would never show this tie; it is on the record because Commissioner Tucci spoke of it at a public meeting. Nutley’s own nepotism policy reaches siblings, but only in hiring, promotion and transfer.",
       "point": {
         "grade": "A",
-        "text": "Commissioner Tucci says a brother is in the group that sold 777 to the Township. In March 2026 a bidder named Gerard Tucci, the same name as one of the group’s four owners, won a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci’s department; the notice does not say whether the two are the same person. The State’s disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all. Nutley’s own nepotism policy reaches siblings, but only in hiring and promotion.",
+        "text": "Commissioner Tucci says a brother is in the group that sold 777 to the Township. In March 2026 a bidder named Gerard Tucci, the same name as one of the group’s four owners, won a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci’s department; the notice does not say whether the two are the same person. Nutley’s own nepotism policy reaches siblings, but only in hiring, promotion and transfer.",
         "refs": [
           "FT02a",
           "TL10",
@@ -768,6 +779,31 @@
     "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
     "corrections": [
       {
+        "text": "An earlier draft said the Board authorized a redevelopment agreement for Kingsland Street on July 15, 2025. The agreement authorized that night (Resolution 189-25) covers the Roche Innovation Center plan; the Kingsland Street parcels got a redeveloper subject to an agreement still to be approved (Resolution 188-25).",
+        "refs": [
+          "OC20",
+          "OC21",
+          "DA31"
+        ]
+      },
+      {
+        "text": "An earlier draft listed warehouses among the uses the old M-O zone allowed, from an unofficial copy of the code. The zoning officer's 2021 denial, read into the record, says warehouses were not a listed use in that zone.",
+        "refs": [
+          "KP18",
+          "DA29"
+        ]
+      },
+      {
+        "text": "An earlier draft said every Greco retainer was split equally among the five departments. The 2022, 2023 and 2025 renewals say so; the 2021 award and the 2024 renewal do not.",
+        "refs": [
+          "OC07",
+          "OC10",
+          "OC13",
+          "OC14",
+          "OC22"
+        ]
+      },
+      {
         "text": "An earlier draft said one of 777's four owners bought a surplus Township vehicle for $200. The notice names only a bidder called Gerard Tucci, the same name as one of the owners, and does not say they are the same person.",
         "refs": [
           "FT02d"
@@ -787,7 +823,7 @@
         ]
       },
       {
-        "text": "The June 17, 2025 payment of $177,996.71 to the ON3 developer passed 4-0, with Commissioner Petracco absent, not 5-0 as an earlier draft said.",
+        "text": "The June 17, 2025 payment of $177,996.71 to Prism's PB Nutclif passed 4-0, with Commissioner Petracco absent, not 5-0 as an earlier draft said.",
         "refs": [
           "OC31"
         ]

@@ -52,7 +52,7 @@ Ordinance 3589 adopted the "Roche Southside Kingsland Street Redevelopment Plan"
 
 | Rule | Old M-O zone | Kingsland plan | Records |
 |---|---|---|---|
-| **Data centers** | Not among the listed uses (manufacturing, warehouses, printing, greenhouses, laboratories, offices) | **Permitted by right**, first on the list. Senior and assisted living, offices, laboratories, fabrication, self storage and utilities are also permitted. | DA29 (B: a copy of the code), DA15 |
+| **Data centers** | Not among the listed uses. A published copy of the code lists manufacturing, printing, greenhouses, laboratories and offices; the zoning officer's 2021 denial said warehouses were not a listed use in the M-O zone (KP18) | **Permitted by right**, first on the list. Senior and assisted living, offices, laboratories, fabrication, self storage and utilities are also permitted. | DA29 (B: a copy of the code), DA15 |
 | **What a "data center" includes** | n/a | Generators and electrical substations | DA16 |
 | **Substations** | n/a | Conditional use on up to 40% of the site, able to power the grid and the whole campus | DA17 |
 | **Height** | 100 feet | 75 feet | DA30, DA23 |
