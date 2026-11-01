@@ -239,7 +239,7 @@ def money_bundle():
                     dollars_with_award_item=sum(num(r["total"]) for r in with_item), without=len(big) - len(with_item),
                     dollars_without=sum(num(r["total"]) for r in big if r not in with_item))
     first = min(r["first"] for r in L if r["first"]); last = max(r["last"] for r in L if r["last"])
-    top_title = ("The largest payee since 2021 is the company that sold the Township 777 Bloomfield Avenue" if sup[0]["payee"] == "777NUTLEY"
+    top_title = ("The largest supplier paid since 2021 is the company that sold the Township 777 Bloomfield Avenue" if sup[0]["payee"] == "777NUTLEY"
                  else "The 20 largest suppliers")
     return dict(total=total, first=first, last=last, split=split, sections=sections, suppliers=top, coverage=coverage, top_title=top_title,
                 payees=len(L), suppliers_n=len(sup), individuals_n=sum(1 for r in L if r["payee_kind"] == "individual payee"))

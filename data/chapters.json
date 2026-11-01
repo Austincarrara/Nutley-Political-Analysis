@@ -37,7 +37,7 @@
       "stats": [
         {
           "n": "No. 1",
-          "label": "777 Nutley, LLC's rank among all payees on the Township's bill lists since 2021",
+          "label": "777 Nutley, LLC's rank among all suppliers paid on the Township's bill lists since 2021. Only tax, pension, benefit and debt payments are larger.",
           "grade": "C",
           "refs": [
             "TL10",
@@ -527,7 +527,7 @@
             "to": "Commissioner Tucci ($1,000); Commissioner Petracco ($500); Commissioner Scarpelli ($500)",
             "total": 2000,
             "when": "Feb 2019 to Mar 2020",
-            "intro": "Commissioner Tucci introduced the first retainer, November 2021",
+            "intro": "Commissioner Petracco seconded the first retainer (2021); Commissioner Tucci seconded the 2022, 2025 and 2026 renewals",
             "flows": [
               "F042",
               "F043",
@@ -540,7 +540,10 @@
               "F044",
               "F045",
               "O039",
-              "OC07"
+              "OC07",
+              "OC10",
+              "OC22",
+              "OC29"
             ],
             "extra": true
           }
@@ -778,6 +781,22 @@
     "corrections_title": "Corrections we have made",
     "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
     "corrections": [
+      {
+        "text": "An earlier draft ranked 777 Nutley, LLC first among all payees on the bill lists. It is first among suppliers; school and county taxes, pensions, benefits and debt payments are larger.",
+        "refs": [
+          "TL10",
+          "F014"
+        ]
+      },
+      {
+        "text": "An earlier draft said Commissioner Tucci introduced the first Greco retainer. Each Greco resolution was introduced by the sitting Mayor on behalf of the whole Board, Mayor Tucci in 2021. Commissioner Petracco seconded the 2021 award, and Commissioner Tucci seconded the 2022, 2025 and 2026 renewals.",
+        "refs": [
+          "OC07",
+          "OC10",
+          "OC22",
+          "OC29"
+        ]
+      },
       {
         "text": "An earlier draft said the Board authorized a redevelopment agreement for Kingsland Street on July 15, 2025. The agreement authorized that night (Resolution 189-25) covers the Roche Innovation Center plan; the Kingsland Street parcels got a redeveloper subject to an agreement still to be approved (Resolution 188-25).",
         "refs": [

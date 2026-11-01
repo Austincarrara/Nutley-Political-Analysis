@@ -10,12 +10,12 @@ Grades: A official record, B a party's own statement or the press, C our reading
 
 | Date | What the record shows | Grade | Row |
 |---|---|---|---|
-| Apr 6, 2021 | Inglesino, Webster, Wyciskala & Taylor retained (up to $75,000) for litigation over the campus's redevelopment. Introduced by Commissioner Tucci. | A | OC01 |
+| Apr 6, 2021 | Inglesino, Webster, Wyciskala & Taylor retained (up to $75,000) for litigation over the campus's redevelopment. Introduced by Mayor Tucci. | A | OC01 |
 | Jun 1 and Nov 4, 2021 | Sam Schwartz Consulting's traffic contract for the ON3 redevelopment is raised twice, by $45,000 and $93,420.39, on an initial amount of up to $96,700. | A | OC02, OC03 |
 | Oct 19, 2021 | The same law firm is retained (up to $50,000) to defend the Township and its Construction Official in a suit by Prism's company over the Kingsland Street parcels (Block 2000, Lots 1, 4, 5; Block 2101, Lot 1). | A | OC04 |
-| Nov 4, 2021 | On Commissioner Tucci's resolution, the Board authorizes studies and negotiations "in advance of condemnation proceedings" to take the campus parcels, including the Kingsland Street lots. The record does not show proceedings were filed. | A | OC05 |
+| Nov 4, 2021 | On a resolution Mayor Tucci introduced on behalf of the Board, the Board authorizes studies and negotiations "in advance of condemnation proceedings" to take the campus parcels, including the Kingsland Street lots. The record does not show proceedings were filed. | A | OC05 |
 | Nov 4, 2021 | Topology retained without bidding for planning on the Roche redevelopment. | A | OC06 |
-| Nov 30, 2021 | Thomas Greco Publishing, a Nutley firm, retained without bidding at $5,000 a month as a government-relations consultant "primarily related to the ongoing redevelopments of the Hoffmann-LaRoche site". Introduced by Commissioner Tucci. | A | OC07 |
+| Nov 30, 2021 | Thomas Greco Publishing, a Nutley firm, retained without bidding at $5,000 a month as a government-relations consultant "primarily related to the ongoing redevelopments of the Hoffmann-LaRoche site". Introduced by Mayor Tucci on behalf of the Board; seconded by Commissioner Petracco. Each renewal was introduced by the sitting Mayor the same way; Commissioner Tucci seconded those of 2022, 2025 and 2026. | A | OC07, OC10, OC22, OC29 |
 | Mar 15, 2022 | Sewer connection and service agreement with PB Nutclif for part of the campus. Not posted. | A | OC09 |
 | Mar 22, 2022 | The Essex County Construction Board of Appeals upholds Prism's appeal that $127,608.31 in invoices had been improperly charged to its escrow accounts with the Township. A second appeal, for $52,418.81, was already pending. | A | OC08 |
 | Oct 4, 2022 | The Greco retainer is renewed at $72,000 a year, $14,400 from each of the five commissioners' departments. | A | OC10 |

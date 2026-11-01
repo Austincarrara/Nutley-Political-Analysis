@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 685,821 bytes.
+Bundle `site/data/site-data.json`: 687,580 bytes.
 
 | What | Count |
 |---|---:|
@@ -36,10 +36,10 @@ Bundle `site/data/site-data.json`: 685,821 bytes.
 |---|---:|---:|
 | Headline and the argument, chapter by chapter | 191 | 8.9 |
 | Chapter points | 396 | 9.4 |
-| Chapter numbers and options | 858 | 8.1 |
+| Chapter numbers and options | 868 | 8.1 |
 | Our view: thesis and how to read | 92 | 6.2 |
 | Our view: tactic cards (plain line and parts) | 1239 | 8.7 |
-| Our view: judgments and who acted | 445 | 9.9 |
+| Our view: judgments and who acted | 471 | 9.9 |
 | Our view: their side, checks, limits, next steps | 685 | 8.5 |
 | Finding cards in the chapters: plain sentence | 302 | 8.0 |
 | Finding cards in the chapters: why it matters | 308 | 6.4 |

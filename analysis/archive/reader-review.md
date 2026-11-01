@@ -98,3 +98,23 @@ A second read, with every dropdown open, checked each line against its source.
 - **A records list to act on.** "The records to ask the Clerk for first" gives the top five requests, each linked to its chapter. The six resident tools are now open, not folded.
 - **No repository file paths on the page.** They are gone from the finding cards and the empty-search list, along with internal request letters ("Records request C") that meant nothing to a reader.
 - **A repeat cut.** The flow chart's note repeated the $7 million renovation figure from the paragraph above it.
+
+## Third pass (Version 31, November 1, 2026)
+
+This pass checked titles by date and checked each sponsor line against the resolution's own header.
+
+**Corrected:**
+
+- **Payee rank.** Chapter 1 ranked 777 Nutley, LLC first "among all payees". It is first among suppliers paid ($9.03 million, ahead of F. Basso Jr. Rubbish Removal at $8.24 million). School and county taxes, pensions, benefits and debt payments are larger.
+- **Who brought the Greco retainer.**
+  - Each Greco resolution was "introduced by" the sitting Mayor "on behalf of the Board of Commissioners": Mayor Tucci in 2021, Mayor Scarpelli in 2022 and 2023, and Mayor Kelly in 2024, 2025 and 2026. The page had said Commissioner Tucci introduced the first retainer.
+  - The individual acts are the seconds. Commissioner Petracco seconded the 2021 award (Res. 323-21). Commissioner Tucci seconded the 2022, 2025 and 2026 renewals (Res. 270-22, 282-25 and 284-26). Both had received gifts from Thomas Greco.
+  - The gift table, the who-acted panel, the step list, the research rows (OC07, OC10, OC13, OC14, OC22, OC29), the ON3 case file and the README now say so.
+- **Mayor Tucci, not Commissioner Tucci, in 2021 and early 2022.** The minutes and resolutions call Tucci "Mayor" until May 2022. Rows OC01, OC05, OC07 and OC09 and the case file are corrected.
+- **Card G3**, which is not shown on the page, had the same every-year-split error and a first-person "I read". Both are fixed.
+- **"Nutley Records Requests" doc.** It tied Resolution 189-25 to the Kingsland Street parcels. It now says 189-25 covers the Roche Innovation Center plan, and that the Kingsland Street agreement is still to be approved under 188-25.
+
+**Checked and left as they were:**
+
+- **Thomas Evans's titles.** The January 7, 2025 minutes list "Thomas J. Evans, Commissioner"; Evans is called Deputy Mayor from September 2025. So "Commissioner Evans" for January 2025 and "Deputy Mayor Evans" for September and December 2025 are both right.
+- **The 2024 Inglesino Taylor award.** It was adopted November 9, 2023, when Scarpelli was Mayor.
