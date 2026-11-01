@@ -24,7 +24,7 @@ Each no-bid resolution certifies that the firm made no reportable campaign gift 
 
 ### 4. Relatives on both sides, and rules that cannot see them
 
-By Commissioner Tucci's own statement, a brother is in the group that sold 777 to the Township [TL11]. In March 2026 one of that group's four owners bought a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci's department [FT02d]. The State's disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all; Nutley's nepotism policy reaches siblings, but only in hiring and promotion [RF32, RF40, RF41]. Other reported ties rest on biographies and press reports, not official records; they are shown, labeled, and not counted as findings [FT01b].
+By Commissioner Tucci's own statement, a brother is in the group that sold 777 to the Township [TL11]. In March 2026 a bidder named Gerard Tucci, the same name as one of the group's four owners, won a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci's department; the notice does not say whether the two are the same person [FT02d]. The State's disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all; Nutley's nepotism policy reaches siblings, but only in hiring and promotion [RF32, RF40, RF41]. Other reported ties rest on biographies and press reports, not official records; they are shown, labeled, and not counted as findings [FT01b].
 
 ### 5. A record kept thin
 

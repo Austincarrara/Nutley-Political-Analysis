@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 672,748 bytes.
+Bundle `site/data/site-data.json`: 678,580 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 672,748 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 446 |
+| evidence rows cited | 448 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -35,8 +35,8 @@ Bundle `site/data/site-data.json`: 672,748 bytes.
 | Block | Words | Grade |
 |---|---:|---:|
 | Headline and the argument, chapter by chapter | 167 | 9.2 |
-| Chapter points | 436 | 9.6 |
-| Chapter numbers and options | 814 | 8.1 |
+| Chapter points | 457 | 9.8 |
+| Chapter numbers and options | 853 | 8.1 |
 | Our view: thesis and how to read | 92 | 6.2 |
 | Our view: tactic cards (plain line and parts) | 1229 | 8.6 |
 | Our view: judgments and who acted | 411 | 9.4 |

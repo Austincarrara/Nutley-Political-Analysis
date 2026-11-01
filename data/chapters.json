@@ -115,22 +115,21 @@
         },
         {
           "grade": "A",
-          "text": "Gerard Tucci represented the owners at the Planning Board in August 2025, and in March 2026 bought a surplus Township vehicle for $200.",
+          "text": "Gerard Tucci represented the owners at the Planning Board hearing of August 27, 2025.",
           "refs": [
-            "FT02c",
-            "FT02d"
+            "FT02c"
           ]
         },
         {
           "grade": "B",
-          "text": "Commissioner Tucci did not say which brother is in the group. A 2021 obituary lists Gerard Tucci among the Commissioner's brothers.",
+          "text": "Commissioner Tucci did not say which brother is in the group. A 2021 obituary for the Commissioner's father lists Gerard Tucci among the children.",
           "refs": [
             "O009"
           ]
         },
         {
           "grade": "A",
-          "text": "Robert Grogan also owned 75% of Diamond Springs Real Estate Investment, LLC, the applicant behind the Township's Diamond Spring redevelopment, at the same P.O. Box 295, Florham Park, that 777 Nutley's disclosure gives.",
+          "text": "A November 2023 Planning Board filing lists Robert Grogan as a 75% owner of Diamond Springs Real Estate Investment, LLC, the applicant behind the Township's Diamond Spring redevelopment. It gives the same P.O. Box 295, Florham Park, that 777 Nutley's disclosure gives for Robert Grogan.",
           "refs": [
             "OT01",
             "OT02",
@@ -160,7 +159,16 @@
             "OT03"
           ]
         }
-      ]
+      ],
+      "their_side": {
+        "text": "Commissioner Tucci says: “I have no interest whatsoever in that building, okay? I have not profited from it.” Deputy Mayor Evans says Commissioner Tucci abstained on every payment to the group, and that the deal saved about $1.5 million and a year.",
+        "refs": [
+          "S009",
+          "S006",
+          "TL15"
+        ]
+      },
+      "hook": "Bought for $1.8 million, sold to the Township for $9.8 million a year later"
     },
     {
       "id": "kingsland",
@@ -267,7 +275,15 @@
             "DA20"
           ]
         }
-      ]
+      ],
+      "their_side": {
+        "text": "Mayor Kelly said on June 11, 2026 that no data-center application has been filed and that any would be carefully reviewed, and on July 7, 2026 that limits on power use and reporting are for the Legislature, not the Board.",
+        "refs": [
+          "RC07",
+          "DC08"
+        ]
+      },
+      "hook": "Settled in a day, then fixed in law for 30 years"
     },
     {
       "id": "ch-money",
@@ -384,65 +400,121 @@
           ]
         }
       ],
-      "named_title": "Who gave, by name",
-      "named": [
-        {
-          "grade": "C",
-          "text": "Antonelli, Kantor and Rivera gave Commissioner Petracco's committee $300 on October 19, 2023 and $1,000 on April 4, 2024. Commissioner Petracco introduced each of the firm's labor-counsel awards.",
-          "refs": [
-            "F032",
-            "F033",
-            "S051"
-          ]
-        },
-        {
-          "grade": "C",
-          "text": "Kevin J. O'Toole and Thomas P. Scrivo, named partners of O'Toole Scrivo, each gave Commissioner Tucci's committee $1,000 on June 4, 2024. Commissioner Evans introduced the firm's awards.",
-          "refs": [
-            "F035",
-            "F036",
-            "S056"
-          ]
-        },
-        {
-          "grade": "C",
-          "text": "Anthony Iacullo and Steven J. Martino, of Iacullo, Martino & Reinitz, each gave Commissioner Tucci's committee $1,000 on June 5, 2024. The firm gave Commissioner Petracco's committee $200.",
-          "refs": [
-            "F037",
-            "F038",
-            "F039"
-          ]
-        },
-        {
-          "grade": "C",
-          "text": "Dassa-Haines Architectural Group and Joseph Haines each gave Commissioner Tucci's committee $250 on March 21, 2024. Commissioner Tucci introduced the firm's 2024 award.",
-          "refs": [
-            "F040",
-            "F041",
-            "S061"
-          ]
-        },
-        {
-          "grade": "C",
-          "text": "Bruno and Ferraro, the Township Attorney's own law firm, gave Commissioner Petracco's committee $300 two days after its first outside-counsel award in October 2023.",
-          "refs": [
-            "F034",
-            "S062"
-          ]
-        },
-        {
-          "grade": "C",
-          "text": "Thomas Greco, who gives Thomas Greco Publishing as employer, gave $500 four times in 2019 and 2020: twice to Commissioner Tucci's committee, and once each to Commissioner Petracco's and Commissioner Scarpelli's. The firm has been paid $359,000 since 2022.",
-          "refs": [
-            "F042",
-            "F043",
-            "F044",
-            "F045",
-            "O039"
-          ]
-        }
-      ],
-      "named_note": "Each gift is in the State's filings; matching a donor to the Township's firm by name or stated employer is our reading (C)."
+      "named_title": "",
+      "named": [],
+      "named_note": "Each gift is in the State's filings; matching a donor to the Township's firm by name or stated employer is our reading (C).",
+      "their_side": {
+        "text": "Each resolution says the firm certified that it made no gift that would bar the contract, and State law lets towns hire professionals without bidding. Legal work is billed by the hour and can run past an estimate; each change order was adopted by resolution at a public meeting.",
+        "refs": [
+          "S043",
+          "S047",
+          "TX10"
+        ]
+      },
+      "gift_table": {
+        "title": "Who gave, by name",
+        "grade": "C",
+        "note": "Each gift is in the State's campaign filings. Matching a giver to the Township's firm, by the firm's name or the giver's stated employer, is our reading (C).",
+        "rows": [
+          {
+            "firm": "Antonelli, Kantor and Rivera",
+            "work": "labor counsel",
+            "givers": "The firm",
+            "to": "Commissioner Petracco",
+            "total": 1300,
+            "when": "Oct 2023 to Apr 2024",
+            "intro": "Commissioner Petracco introduced each award",
+            "case": "A",
+            "refs": [
+              "F032",
+              "F033",
+              "S051"
+            ]
+          },
+          {
+            "firm": "O’Toole Scrivo",
+            "work": "employment counsel",
+            "givers": "Kevin J. O’Toole and Thomas P. Scrivo, named partners",
+            "to": "Commissioner Tucci",
+            "total": 2000,
+            "when": "Jun 4, 2024",
+            "intro": "Commissioner Evans introduced the awards",
+            "case": "B",
+            "refs": [
+              "F035",
+              "F036",
+              "S056"
+            ]
+          },
+          {
+            "firm": "Iacullo, Martino & Reinitz",
+            "work": "tax-appeals counsel",
+            "givers": "Anthony Iacullo and Steven J. Martino ($1,000 each); the firm ($200)",
+            "to": "Commissioner Tucci ($2,000); Commissioner Petracco ($200)",
+            "total": 2200,
+            "when": "Apr to Jun 2024",
+            "intro": "Commissioner Evans introduced the award",
+            "case": "C",
+            "refs": [
+              "F037",
+              "F038",
+              "F039"
+            ]
+          },
+          {
+            "firm": "Dassa-Haines Architectural Group",
+            "work": "architects",
+            "givers": "Joseph Haines and the firm ($250 each)",
+            "to": "Commissioner Tucci",
+            "total": 500,
+            "when": "Mar 21, 2024",
+            "intro": "Commissioner Tucci introduced the 2024 award",
+            "case": "D",
+            "refs": [
+              "F040",
+              "F041",
+              "S061"
+            ]
+          },
+          {
+            "firm": "Bruno and Ferraro",
+            "work": "the Township Attorney’s own firm, outside counsel",
+            "givers": "The firm",
+            "to": "Commissioner Petracco",
+            "total": 300,
+            "when": "Oct 19, 2023",
+            "intro": "Two days after its first outside-counsel award",
+            "case": "E",
+            "refs": [
+              "F034",
+              "S062"
+            ]
+          },
+          {
+            "firm": "Thomas Greco Publishing",
+            "work": "no-bid “government relations” retainer, $359,000 paid since 2022",
+            "givers": "Thomas Greco, who gives the firm as employer",
+            "to": "Commissioner Tucci ($1,000); Commissioner Petracco ($500); Commissioner Scarpelli ($500)",
+            "total": 2000,
+            "when": "Feb 2019 to Mar 2020",
+            "intro": "Before the first retainer",
+            "flows": [
+              "F042",
+              "F043",
+              "F044",
+              "F045"
+            ],
+            "refs": [
+              "F042",
+              "F043",
+              "F044",
+              "F045",
+              "O039"
+            ]
+          }
+        ]
+      },
+      "hook": "Nine no-bid awards to four firms whose people gave"
     },
     {
       "id": "family",
@@ -452,7 +524,7 @@
       "claim": "Commissioner Tucci’s brother sits on the other side of a Township deal, and the State’s disclosure rules are not built to show it.",
       "point": {
         "grade": "A",
-        "text": "Commissioner Tucci says a brother is in the group that sold 777 to the Township. In March 2026 one of that group’s four owners bought a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci’s department. The State’s disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all. Nutley’s own nepotism policy reaches siblings, but only in hiring and promotion.",
+        "text": "Commissioner Tucci says a brother is in the group that sold 777 to the Township. In March 2026 a bidder named Gerard Tucci, the same name as one of the group’s four owners, won a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci’s department; the notice does not say whether the two are the same person. The State’s disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all. Nutley’s own nepotism policy reaches siblings, but only in hiring and promotion.",
         "refs": [
           "FT02a",
           "TL10",
@@ -481,16 +553,16 @@
         },
         {
           "n": "$200",
-          "label": "for a surplus Township vehicle bought by one of the selling group's four owners, March 2026",
-          "grade": "A",
+          "label": "a bid by a Gerard Tucci, the same name as one of the sellers, won a surplus Township vehicle in March 2026",
+          "grade": "C",
           "refs": [
             "FT02d",
             "TL10"
           ]
         },
         {
-          "n": "0",
-          "label": "siblings the State's disclosure form asks about: it covers only a spouse or dependent child",
+          "n": "2 kinds",
+          "label": "of relative on the State's disclosure form: a spouse and a dependent child at home. A brother is not one of them.",
           "grade": "A",
           "refs": [
             "RF32"
@@ -519,14 +591,22 @@
         },
         {
           "who": "Residents",
-          "do": "Ask for the bids on the $200 vehicle sale (Resolution 43-26).",
-          "why": "The notice does not say whether anyone else bid.",
+          "do": "Ask for the bid file on the $200 vehicle sale (Resolution 43-26), including who bid and who the winning bidder is.",
+          "why": "The notice names a Gerard Tucci as winner, the same name as one of the sellers, and does not say whether anyone else bid.",
           "grade": "A",
           "refs": [
             "FT02d"
           ]
         }
-      ]
+      ],
+      "their_side": {
+        "text": "Commissioner Tucci disclosed a brother's investment in the group at a public meeting on September 16, 2025.",
+        "refs": [
+          "FT02a",
+          "S009"
+        ]
+      },
+      "hook": "A brother on the selling side, and a form that cannot show a brother"
     },
     {
       "id": "records",
@@ -617,7 +697,14 @@
             "OV08"
           ]
         }
-      ]
+      ],
+      "their_side": {
+        "text": "Recordings are posted for almost every meeting, so votes can be heard.",
+        "refs": [
+          "AR30"
+        ]
+      },
+      "hook": "Minutes posted for 7 of 21 meetings this year"
     }
   ],
   "should_id": "act",
@@ -629,6 +716,25 @@
     "corrections_title": "Corrections we have made",
     "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
     "corrections": [
+      {
+        "text": "An earlier draft said one of 777's four owners bought a surplus Township vehicle for $200. The notice names only a bidder called Gerard Tucci, the same name as one of the owners, and does not say they are the same person.",
+        "refs": [
+          "FT02d"
+        ]
+      },
+      {
+        "text": "An earlier draft showed stormwater Ordinance 3626 only as introduced. The Township's page for the October 20, 2026 hearing lists it as adopted; no minutes are posted, so the vote itself is not on the record.",
+        "refs": [
+          "RC36"
+        ]
+      },
+      {
+        "text": "A November 2023 filing lists Robert Grogan as a 75% owner of the Diamond Spring redeveloper. An earlier draft wrote it as if that were still the case; the site was sold in December 2024.",
+        "refs": [
+          "OT02",
+          "OT05"
+        ]
+      },
       {
         "text": "The June 17, 2025 payment of $177,996.71 to the ON3 developer passed 4-0, with Commissioner Petracco absent, not 5-0 as an earlier draft said.",
         "refs": [
@@ -732,5 +838,6 @@
     }
   ],
   "options_title": "Options on the record",
-  "options_lede": "What can be done now, by whom, and the fact it rests on."
+  "options_lede": "What can be done now, by whom, and the fact it rests on.",
+  "named_fold_title": "Not confirmed"
 }

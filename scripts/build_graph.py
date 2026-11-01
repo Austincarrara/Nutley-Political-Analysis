@@ -1072,7 +1072,7 @@ def proofs_bundle(ev, used):
     return dict(title=spec["title"], lede=spec["lede"], stance=spec["stance"], not_saying=spec["not_saying"], tiles=tiles)
 
 
-def chapters_bundle(ev, used, our_view, cards, family):
+def chapters_bundle(ev, used, our_view, cards, family, cases):
     """How the page is organized: the opinion first, then one chapter per claim. Every tactic card sits in exactly one chapter,
     every card and family block named exists, each chapter's point rests on confirmed records (A) or our counts of them (C),
     and no text alleges a crime."""
@@ -1105,10 +1105,33 @@ def chapters_bundle(ev, used, our_view, cards, family):
             check(bool(f["refs"]), f"{where}: every option rests on a record")
             options.append(dict(who=o["who"], do=o["do"], why=o["why"], grade=f["grade"], refs=f["refs"]))
         check(3 <= len(options) <= 5, f"{where}: three to five options")
-        named = checked_facts(ev, used, c.get("named", []), where + " named", VIEW_BANNED)
-        out.append(dict(id=c["id"], n=c["n"], short=c["short"], title=c["title"], claim=c["claim"], point=point, tactics=c["tactics"],
+        named_all = checked_facts(ev, used, c.get("named", []), where + " named", VIEW_BANNED)
+        named = [x for x in named_all if x["grade"] == "A"]
+        named_fold = [x for x in named_all if x["grade"] != "A"]  # a party's word, a press report, or our inference: shown apart, never in the open list
+        their = None
+        if c.get("their_side"):
+            tg = "A" if all(ev[r]["grade"][:1] == "A" for r in c["their_side"]["refs"] if r in ev) else "C"  # as strong as its weakest source
+            their = checked_facts(ev, used, [dict(grade=tg, text=c["their_side"]["text"], refs=c["their_side"]["refs"])], where + " their side", VIEW_BANNED)[0]
+        table = None
+        gt = c.get("gift_table")
+        if gt:
+            by_case = {k["id"]: k for k in cases}
+            gifts = {r["flow_id"]: r for r in rows("money-flows.csv")}
+            trows = []
+            for r in gt["rows"]:
+                f = checked_facts(ev, used, [dict(grade=gt["grade"], text=r["firm"] + " " + r["givers"] + " " + r["to"], refs=r["refs"])], where + " gift row " + r["firm"], VIEW_BANNED)[0]
+                if r.get("case"):
+                    got = round(sum(g["amount"] for g in by_case[r["case"]]["gifts"]))
+                else:
+                    got = round(sum(float(gifts[i]["amount"]) for i in r["flows"]))
+                check(got == r["total"], f"{where}: {r['firm']} gifts total {got} in the filings, not {r['total']}")
+                trows.append(dict(r, refs=f["refs"]))
+            check(not VIEW_BANNED.search(gt["title"] + gt["note"]), f"{where} gift table alleges a crime")
+            table = dict(title=gt["title"], grade=gt["grade"], note=gt["note"], rows=trows)
+        check(bool(c.get("hook")) and not VIEW_BANNED.search(c["hook"]), f"{where}: hook is missing or alleges a crime")
+        out.append(dict(id=c["id"], n=c["n"], short=c["short"], hook=c["hook"], title=c["title"], claim=c["claim"], point=point, tactics=c["tactics"],
                         flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"], stats=stats, options=options,
-                        named_title=c.get("named_title", ""), named=named, named_note=c.get("named_note", "")))
+                        named_title=c.get("named_title", ""), named=named, named_fold=named_fold, named_note=c.get("named_note", ""), their=their, table=table))
     check(sorted(placed) == sorted(tactic_ids), "chapters: every tactic card must sit in exactly one chapter")
     fr = spec["fair"]
     for k in ("title", "lede", "tested_title", "not_found_title"):
@@ -1119,7 +1142,7 @@ def chapters_bundle(ev, used, our_view, cards, family):
     gloss = [dict(t=g["t"], d=g["d"], refs=resolve_refs(ev, used, g["refs"], "glossary " + g["t"])) for g in spec["glossary_add"]]
     for g in gloss:
         check(not BANNED.search(g["t"] + " " + g["d"]), f"glossary {g['t']} uses a banned word")
-    return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss,
+    return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss, named_fold_title=spec["named_fold_title"],
                 options_title=spec["options_title"], options_lede=spec["options_lede"])
 
 
@@ -1204,7 +1227,7 @@ def main():
     outline = outline_bundle(ev, used, our_view)
     residents = residents_bundle(ev, used)
     proofs = proofs_bundle(ev, used)
-    chapters = chapters_bundle(ev, used, our_view, cards, family)
+    chapters = chapters_bundle(ev, used, our_view, cards, family, cases)
     nums = dict(assessed=usd(household["assessed"]), bill_total=usd(household["total"]), bill_muni=usd(household["muni_total"]),
                 muni_share="%d%%" % round(100 * household["muni_total"] / household["total"]), pt_pct=money["split"][0]["per100"] + money["split"][1]["per100"],
                 sup_pct=money["split"][2]["per100"], nobid=facts["nobid"], items=facts["items"])
