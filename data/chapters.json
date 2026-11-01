@@ -12,7 +12,7 @@
       "claim": "A group Commissioner Tucci says includes a brother bought a building for $1.8 million; a year later the Township agreed to pay that group $9.8 million, and Commissioner Tucci voted on the bills that paid it.",
       "point": {
         "grade": "A",
-        "text": "Two new companies bought 777 Bloomfield Avenue and the corner lot for $1.8 million in December 2023. A year later the Township agreed to buy them for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding, and paid $9.03 million before it held title. Commissioner Tucci says a brother is in the buying group, and seconded and voted Aye on three bill lists that paid it $3.18 million.",
+        "text": "Two new companies, 777 Nutley, LLC and 413 Nutley, LLC, bought 777 Bloomfield Avenue and the corner lot for $1.8 million in December 2023. A year later the Township agreed to buy them for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding, and paid $9.03 million before it held title. Commissioner Tucci says a brother is in the buying group, and seconded and voted Aye on three bill lists that paid it $3.18 million.",
         "refs": [
           "TL16",
           "TL17",
@@ -22,7 +22,8 @@
           "FT02a",
           "V007",
           "V009",
-          "V014"
+          "V014",
+          "TL23"
         ]
       },
       "tactics": [
@@ -47,7 +48,7 @@
         },
         {
           "n": "$9.03M",
-          "label": "paid to the sellers before the Township held title",
+          "label": "paid to 777 Nutley, LLC before the Township held title",
           "grade": "A",
           "refs": [
             "F014"
@@ -101,17 +102,75 @@
             "TL33"
           ]
         }
+      ],
+      "named_title": "Who owns the seller, by name",
+      "named": [
+        {
+          "grade": "A",
+          "text": "777 Nutley, LLC, the seller, is owned 25% each by Robert Grogan, Gerard Tucci, Charles Gambino and John Canella.",
+          "refs": [
+            "TL10",
+            "TL23"
+          ]
+        },
+        {
+          "grade": "A",
+          "text": "Gerard Tucci represented the owners at the Planning Board in August 2025, and in March 2026 bought a surplus Township vehicle for $200.",
+          "refs": [
+            "FT02c",
+            "FT02d"
+          ]
+        },
+        {
+          "grade": "B",
+          "text": "Commissioner Tucci did not say which brother is in the group. A 2021 obituary lists Gerard Tucci among the Commissioner's brothers.",
+          "refs": [
+            "O009"
+          ]
+        },
+        {
+          "grade": "A",
+          "text": "Robert Grogan also owned 75% of Diamond Springs Real Estate Investment, LLC, the applicant behind the Township's Diamond Spring redevelopment, at the same P.O. Box 295, Florham Park, that 777 Nutley's disclosure gives.",
+          "refs": [
+            "OT01",
+            "OT02",
+            "OT04"
+          ]
+        },
+        {
+          "grade": "A",
+          "text": "The Board gave the Diamond Spring redeveloper a long-term tax exemption in September 2024. Three months later it sold the site to Soho Park Realty Urban Renewal, LLC.",
+          "refs": [
+            "OT05"
+          ]
+        },
+        {
+          "grade": "A",
+          "text": "Thomas DiBiasi was the land-use lawyer for both: the Diamond Spring site plan in 2023 and 2024, and 777's owners in 2025. Thomas DiBiasi and the firm gave small gifts to four of the five commissioners' committees from 2015 to 2025.",
+          "refs": [
+            "OT06",
+            "O010",
+            "TL14"
+          ]
+        },
+        {
+          "grade": "C",
+          "text": "The Diamond Spring filing's other 25% owner, 'John Canolla' at the same box, appears to be 777 co-owner John Canella. That is our inference; no record states it.",
+          "refs": [
+            "OT03"
+          ]
+        }
       ]
     },
     {
       "id": "kingsland",
       "n": "2",
       "short": "Kingsland Street and ON3",
-      "title": "Kingsland Street and ON3: settled with the owner, then made law in weeks",
-      "claim": "The biggest land decision in years was negotiated with the owner and passed in six weeks, on documents the public still cannot read.",
+      "title": "Kingsland Street and ON3: settled with Prism, then made law in weeks",
+      "claim": "The biggest land decision in years was negotiated with Prism Capital Partners and passed in six weeks, on documents the public still cannot read.",
       "point": {
         "grade": "A",
-        "text": "The Board adopted the settlement with the ON3 owner the evening after receiving it; the Mayor moved it with the words “I assume no one has any questions.” The plan the settlement required lets a data center be built by right on 11.5 acres next to homes, and bars changes for 30 years without the owner’s consent. The settlement and the tax-break terms are not posted. The warehouse residents fought was withdrawn only after the owner’s other approval was secured.",
+        "text": "The Board adopted the settlement with Prism Capital Partners, the ON3 owner, the evening after receiving it. Prism's principal partner is Eugene Diaz. The Mayor moved the vote with the words “I assume no one has any questions.” The plan the settlement required lets a data center be built by right on 11.5 acres next to homes. It cannot change for 30 years without the owner's consent. The settlement and the tax-break terms are not posted. The warehouse residents fought was withdrawn only after Prism's other approval was secured.",
         "refs": [
           "RC22",
           "DA01",
@@ -122,7 +181,8 @@
           "KP02",
           "RC06",
           "KP25",
-          "KP26"
+          "KP26",
+          "O016"
         ]
       },
       "tactics": [],
@@ -217,7 +277,7 @@
       "claim": "Four firms that gave, or whose partners gave, to Commissioner Petracco's or Commissioner Tucci's campaign won no-bid work certified free of reportable gifts, and the Board repealed Nutley's stricter gift rule.",
       "point": {
         "grade": "C",
-        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows: Antonelli, Kantor and Rivera to Commissioner Petracco, who introduced its contracts; O’Toole Scrivo’s partners and Dassa-Haines to Commissioner Tucci; Iacullo, Martino & Reinitz to both. In January 2024, on Commissioner Evans’s ordinance, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts then grew by change orders the Board approved later.",
+        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows: Antonelli, Kantor and Rivera to Commissioner Petracco, who introduced its contracts; Kevin J. O’Toole and Thomas P. Scrivo of O’Toole Scrivo, and Dassa-Haines and Joseph Haines, to Commissioner Tucci; Iacullo, Martino & Reinitz to Commissioner Petracco, and its lawyers Anthony Iacullo and Steven J. Martino to Commissioner Tucci. In January 2024, on Commissioner Evans’s ordinance, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts then grew by change orders the Board approved later.",
         "refs": [
           "S043",
           "S051",
@@ -323,7 +383,66 @@
             "S050"
           ]
         }
-      ]
+      ],
+      "named_title": "Who gave, by name",
+      "named": [
+        {
+          "grade": "C",
+          "text": "Antonelli, Kantor and Rivera gave Commissioner Petracco's committee $300 on October 19, 2023 and $1,000 on April 4, 2024. Commissioner Petracco introduced each of the firm's labor-counsel awards.",
+          "refs": [
+            "F032",
+            "F033",
+            "S051"
+          ]
+        },
+        {
+          "grade": "C",
+          "text": "Kevin J. O'Toole and Thomas P. Scrivo, named partners of O'Toole Scrivo, each gave Commissioner Tucci's committee $1,000 on June 4, 2024. Commissioner Evans introduced the firm's awards.",
+          "refs": [
+            "F035",
+            "F036",
+            "S056"
+          ]
+        },
+        {
+          "grade": "C",
+          "text": "Anthony Iacullo and Steven J. Martino, of Iacullo, Martino & Reinitz, each gave Commissioner Tucci's committee $1,000 on June 5, 2024. The firm gave Commissioner Petracco's committee $200.",
+          "refs": [
+            "F037",
+            "F038",
+            "F039"
+          ]
+        },
+        {
+          "grade": "C",
+          "text": "Dassa-Haines Architectural Group and Joseph Haines each gave Commissioner Tucci's committee $250 on March 21, 2024. Commissioner Tucci introduced the firm's 2024 award.",
+          "refs": [
+            "F040",
+            "F041",
+            "S061"
+          ]
+        },
+        {
+          "grade": "C",
+          "text": "Bruno and Ferraro, the Township Attorney's own law firm, gave Commissioner Petracco's committee $300 two days after its first outside-counsel award in October 2023.",
+          "refs": [
+            "F034",
+            "S062"
+          ]
+        },
+        {
+          "grade": "C",
+          "text": "Thomas Greco, who gives Thomas Greco Publishing as employer, gave $500 four times in 2019 and 2020: twice to Commissioner Tucci's committee, and once each to Commissioner Petracco's and Commissioner Scarpelli's. The firm has been paid $359,000 since 2022.",
+          "refs": [
+            "F042",
+            "F043",
+            "F044",
+            "F045",
+            "O039"
+          ]
+        }
+      ],
+      "named_note": "Each gift is in the State's filings; matching a donor to the Township's firm by name or stated employer is our reading (C)."
     },
     {
       "id": "family",

@@ -408,7 +408,7 @@ function on3Timeline(T) {
   const years = []; for (let y = +T.domain[0].slice(0, 4); y < +T.domain[1].slice(0, 4); y++) years.push(y);
   return h("figure", { class: "t-fig o3-fig" },
     h("h4", null, T.head), h("p", { class: "fig-sub" }, T.sub),
-    figKey([["k-said", "Earlier steps, 2021 to 2025"], ["k-gap", "The six weeks: votes"], ["k-twp", "Township money paid to the developer"]]),
+    figKey([["k-said", "Earlier steps, 2021 to 2025"], ["k-gap", "The six weeks: votes"], ["k-twp", "Township money paid to Prism's PB Nutclif"]]),
     h("div", { class: "ftl", role: "img", "aria-label": T.early.map((e, i) => (i + 1) + ", " + fd(e.date)).join("; ") + "; the six weeks from " + fd(T.six[0]) + " to " + fd(T.six[1]) + "." },
       h("div", { class: "ftl-in" },
         h("div", { class: "ftl-band o3-six", style: "left:" + x(T.six[0]) + ";width:calc(" + x(T.six[1]) + " - " + x(T.six[0]) + ")" }),
@@ -599,7 +599,7 @@ function viewTimeline(F) {
     T.payments.forEach((p) => { pts.push([x(day(p.date)), y(run)]); run += p.amount; pts.push([x(day(p.date)), y(run)]); });
     pts.push([W - m.r, y(run)]);
     let cum = 0; const dots = T.payments.map((p) => { cum += p.amount; const c = sv("circle", { class: "tl-paydot", cx: x(day(p.date)), cy: y(cum), r: 5 });
-      tipOn(c, () => [h("b", null, fd(p.date)), ": " + f0(p.amount) + " to the sellers. Click for the bill list."]); return srcMark(c, "Payment of " + f0(p.amount) + " on the bill list of " + fd(p.date), ["F014"], [["Bill list, " + fd(p.date), p.url]]); });
+      tipOn(c, () => [h("b", null, fd(p.date)), ": " + f0(p.amount) + " to 777 Nutley, LLC. Click for the bill list."]); return srcMark(c, "Payment of " + f0(p.amount) + " on the bill list of " + fd(p.date), ["F014"], [["Bill list, " + fd(p.date), p.url]]); });
     svg.append(sv("path", { class: "tl-paid", d: "M" + pts.map((q) => q.join(",")).join("L") }), ...dots,
       sv("text", { class: "tl-lab", x: x(day(last)) + 6, y: y(run) + 16 }, (narrow ? usdS(total).replace(" million", "M") : usd2(total)) + " paid"));
     // numbered events on a strip above
@@ -613,8 +613,8 @@ function viewTimeline(F) {
   host.__draw = draw;
   requestAnimationFrame(() => { if (host.getBoundingClientRect().width) draw(); }); addEventListener("resize", () => { if (host.isConnected && host.getBoundingClientRect().width) draw(); });
   return h("figure", { class: "t-fig" },
-    h("h4", null, "The Township paid the sellers " + usdS(total) + " in eight months; the State's file shows no deed to the Township"),
-    h("p", { class: "fig-sub" }, "The dated record of the deal, numbered, with the payments to the sellers as a running total. The shaded span starts at the purchase and runs to the end of the State's sales file. Event 1 is in 2021, before the chart begins."),
+    h("h4", null, "The Township paid 777 Nutley, LLC " + usdS(total) + " in eight months; the State's file shows no deed to the Township"),
+    h("p", { class: "fig-sub" }, "The dated record of the deal, numbered, with the payments to 777 Nutley, LLC as a running total. The shaded span starts at the purchase and runs to the end of the State's sales file. Event 1 is in 2021, before the chart begins."),
     host,
     h("ol", { class: "tl-events" }, T.events.map((e) => h("li", null, h("b", null, fd(e.date) + ". "), e.text, " ", evs(e.refs)))),
     h("details", { class: "tv" }, h("summary", null, "Show the payments as a table"),
@@ -626,7 +626,7 @@ function viewTimeline(F) {
 function viewRecusal(F) {
   const R = F.recusal, max = Math.max(...R.votes.map((v) => v.amount)), total = R.votes.reduce((t, v) => t + v.amount, 0);
   return h("figure", { class: "t-fig rc-fig" },
-    h("h4", null, "“I recused myself from every vote” — the minutes show Commissioner Tucci seconding and voting Aye on three bill lists that paid the sellers " + usdS(total)),
+    h("h4", null, "“I recused myself from every vote” — the minutes show Commissioner Tucci seconding and voting Aye on three bill lists that paid 777 Nutley, LLC " + usdS(total)),
     h("p", { class: "fig-sub" }, "What was said, beside what the minutes record. Click a vote or the quotation for its record."),
     h("div", { class: "rc-grid" },
       srcMark(h("div", { class: "rc-panel rc-said" }, h("p", { class: "rc-h" }, "What was said · " + fd(R.date)), h("blockquote", { class: "rc-q" }, /[.!?]$/.test(R.quote) ? R.quote : R.quote + "."),
@@ -636,8 +636,8 @@ function viewRecusal(F) {
         h("div", { class: "rc-votes", role: "img", "aria-label": R.votes.map((v) => fd(v.date) + ": " + f0(v.amount) + ", seconded and voted Aye").join("; ") },
           R.votes.map((v) => srcMark(h("div", { class: "rc-vote" }, h("span", { class: "rc-d" }, fd(v.date)), h("span", { class: "rc-bar" }, h("i", { style: "width:" + (100 * v.amount / max) + "%" })),
             h("span", { class: "rc-amt" }, f0(v.amount)), h("span", { class: "rc-what" }, "Bill list paying 777 Nutley, LLC · seconded ", h("span", { class: "rc-aye" }, "Aye"))),
-            fd(v.date) + ": " + f0(v.amount) + " to the sellers; seconded and voted Aye", [v.ref], [["Minutes of " + fd(v.date), v.url]]))),
-        h("div", { class: "rc-total" }, h("span", null, "Paid to the sellers on those three votes"), h("span", null, f0(total))))),
+            fd(v.date) + ": " + f0(v.amount) + " to 777 Nutley, LLC; seconded and voted Aye", [v.ref], [["Minutes of " + fd(v.date), v.url]]))),
+        h("div", { class: "rc-total" }, h("span", null, "Paid to 777 Nutley, LLC on those three votes"), h("span", null, f0(total))))),
     h("figcaption", { class: "small" }, "Where Commissioner Tucci did step aside: abstained on the purchase and bond ordinances on January 7, 2025. ", evs(R.stepped_aside),
       " Their side: a bill list is one vote on many payments at once; the minutes record no exception for these lines."));
 }
@@ -720,6 +720,11 @@ function renderChapters() {
         h("p", { class: "opt-why" }, h("span", { class: "opt-because" }, "Because "), gradeChip(o.grade), " ", o.why, " ", evs(o.refs)))))));
     const host = c.id === "records" ? $("#records-top") : $("#" + c.id + "-body");
     if (c.flow) host.append(flowFigure(V.flow));
+    // the people behind the companies, by name, each line with its grade and records
+    if (c.named && c.named.length) host.append(h("section", { class: "named", "aria-label": c.named_title },
+      h("h3", null, c.named_title),
+      h("ul", { class: "named-list" }, c.named.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
+      c.named_note ? h("p", { class: "small" }, c.named_note) : null));
     if (c.tactics.length) {
       host.append(h("h3", { class: "t-h" }, c.tactics.length > 1 ? "How it is done" : "The pattern"));
       if (!keyShown) { host.append(tacticKey(V)); keyShown = true; }
@@ -727,7 +732,7 @@ function renderChapters() {
     }
     if (c.payee && D.money.top.focus) {
       const f = D.money.top.focus;
-      host.append(h("p", { class: "ch-note" }, gradeChip("C"), " ", h("b", null, D.money.top_title + ". "), f.note, " ", evs(f.refs)));
+      host.append(h("p", { class: "ch-note" }, gradeChip("C"), " ", h("b", null, D.money.top.name + ", the seller, is the largest payee in the Township's bill lists since 2021."), " ", evs(f.refs)));
     }
     if (c.cards.length) {
       const where = c.id === "records" ? $("#records-more") : host;

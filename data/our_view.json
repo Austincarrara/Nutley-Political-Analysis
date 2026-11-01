@@ -116,7 +116,7 @@
       "parts": [
         {"status": "reading", "grade": "C", "text": "Minutes are missing for 35 of the 141 Board meetings held from January 2021 to late August 2026, and for 16 of the 25 in 2024, the year the 777 deal took shape.", "refs": ["AR01", "AR02"]},
         {"status": "reading", "grade": "C", "text": "Two neighboring towns posted minutes for every 2024 meeting they list: Belleville 17 of 17, Lyndhurst 14 of 14. Nutley posted 9 of 25.", "refs": ["AR35"]},
-        {"status": "reading", "grade": "C", "text": "They include the two meetings that introduced the 777 purchase, and two nights that approved payments to the sellers.", "refs": ["TL13", "AR02"]},
+        {"status": "reading", "grade": "C", "text": "They include the two meetings that introduced the 777 purchase, and two nights that approved payments to 777 Nutley, LLC.", "refs": ["TL13", "AR02"]},
         {"status": "reading", "grade": "C", "text": "The $8.2 million garbage contract was adopted at a session with no posted agenda or minutes.", "refs": ["AR21", "AR22"]},
         {"status": "reading", "grade": "C", "text": "The Board voted 74 times to meet in private. We found no vote releasing those minutes.", "refs": ["AR15"]},
         {"status": "reading", "grade": "C", "text": "The Township pays outside lawyers for “compliance and procedural issues involving OPRA, OPMA,” the open-records and open-meetings laws. The 2025 contract grew from $75,000 to $182,800.", "refs": ["TX15", "TX16", "TX19"]},
@@ -139,7 +139,7 @@
   "who_lede": "This is not one commissioner’s doing. Each of the five introduced, seconded or voted for actions behind these cards. Under the commission form, each commissioner introduces the items for their own department, and the Board votes on them together.",
   "who": [
     {"name": "Thomas J. Evans", "grade": "A", "text": "Moved both ordinances to buy 777. Introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O’Toole Scrivo’s 2025 contract.", "refs": ["V002", "V004", "TX15", "TX16", "TX24"]},
-    {"name": "Mauro G. Tucci", "grade": "A", "text": "Seconded and voted Aye on three bill lists that paid the group Commissioner Tucci says includes a brother. Seconded the 2024 Inglesino Taylor award, and a change order for the firm whose partners gave to Commissioner Tucci’s committee.", "refs": ["TL11", "V007", "V009", "V014", "TX22", "TX25"]},
+    {"name": "Mauro G. Tucci", "grade": "A", "text": "Seconded and voted Aye on three bill lists that paid the group Commissioner Tucci says includes a brother. Seconded the 2024 Inglesino Taylor award, and a change order for O’Toole Scrivo, whose partners gave to Commissioner Tucci’s committee.", "refs": ["TL11", "V007", "V009", "V014", "TX22", "TX25"]},
     {"name": "Joseph P. Scarpelli", "grade": "A", "text": "As Mayor, introduced the 2024 Inglesino Taylor award.", "refs": ["TX22"]},
     {"name": "John V. Kelly III", "grade": "A", "text": "Introduced the 2025 Inglesino Taylor award, and the 2025 resolution waiving the Franklin Avenue redeveloper’s development fees.", "refs": ["TX23", "TR07"]},
     {"name": "Alphonse Petracco", "grade": "A", "text": "Seconded the 2025 Inglesino Taylor award and the first change order to O’Toole Scrivo’s 2025 contract.", "refs": ["TX23", "TX24"]}

@@ -10,7 +10,7 @@
   "cards": [
     {
       "id": "P1", "kind": "paper", "case": "A",
-      "plain": "Town resolutions say a law firm made no reportable campaign gift in the past year. State filings show two gifts under the firm’s name to Commissioner Petracco, who introduced the contracts.",
+      "plain": "Town resolutions say Antonelli, Kantor and Rivera made no reportable campaign gift in the past year. State filings show two gifts under the firm’s name to Commissioner Petracco, who introduced the contracts.",
       "sowhat": "State law bars a no-bid contract over $17,500 if the firm gave a reportable gift in the year before, so the sentence matters. The signed form and the firm’s State report would show whether it is accurate.",
       "headline": "The resolutions say the labor-counsel firm made no reportable gift in the past year. ELEC lists two gifts under the firm’s name to the committee of Commissioner Petracco, who introduced them.",
       "left": {"label": "The paper says", "refs": ["S053"], "caption": "Resolution 294-24, adopted October 15, 2024", "until": "in the previous one year"},
@@ -26,7 +26,7 @@
     },
     {
       "id": "P2", "kind": "paper", "case": "B",
-      "plain": "Four contracts for an outside law firm say it made no disqualifying gift. State filings show two of its named partners each gave Commissioner Tucci’s campaign $1,000 on June 4, 2024.",
+      "plain": "Four contracts for O’Toole Scrivo say it made no disqualifying gift. State filings show Kevin J. O’Toole and Thomas P. Scrivo, two of its named partners, each gave Commissioner Tucci’s campaign $1,000 on June 4, 2024.",
       "sowhat": "Whether a partner’s gift counts as the firm’s depends on the partner’s ownership share, which the public cannot see. Two of the resolutions also cite a local rule that Nutley repealed in January 2024.",
       "headline": "Outside counsel: four awards recite no disqualifying gift. Two of the firm’s named partners each gave Commissioner Tucci’s committee $1,000 on June 4, 2024, inside the term of the first award and 182 to 217 days before the other three. Two of the resolutions still cite a local ordinance repealed in January 2024.",
       "left": {"label": "The paper says", "refs": ["S057"], "caption": "Resolution 361-24, adopted December 3, 2024", "until": "disclosure requirements"},
@@ -42,7 +42,7 @@
     },
     {
       "id": "P3", "kind": "paper", "case": "C",
-      "plain": "A tax-appeals law firm gave $200, and two of its lawyers gave $1,000 each, all during the year of the firm’s Township contract.",
+      "plain": "Iacullo, Martino & Reinitz, the tax-appeals firm, gave $200, and Anthony Iacullo and Steven J. Martino gave $1,000 each, all during the year of the firm’s Township contract.",
       "sowhat": "The State rule looks at the year before an award, so what matters is each renewal date and what the firm signed. The signed forms and the Tax Assessor’s value for the contract would settle it.",
       "headline": "Tax-appeals counsel: the firm gave $200 and two of its lawyers gave $1,000 each, all inside the contract year.",
       "left": {"label": "The paper says", "refs": ["S060"], "caption": "Resolution 323-23, adopted December 19, 2023", "until": ""},
@@ -58,7 +58,7 @@
     },
     {
       "id": "P4", "kind": "paper", "case": "D",
-      "plain": "An architect and its owner each gave $250, 231 days before a contract was awarded. The resolution names a different company as the one barred from giving.",
+      "plain": "Dassa-Haines Architectural Group and Joseph Haines each gave $250, 231 days before a contract was awarded. The resolution names a different company as the one barred from giving.",
       "sowhat": "A paperwork mix-up is not proof of a problem. It does mean a resident cannot tell from the resolution which firm was checked.",
       "headline": "Architect: the firm and its principal gave $250 each, 231 days before an award whose recital names a different company as the one barred from giving.",
       "left": {"label": "The paper says", "refs": ["S061"], "caption": "Resolution 323-24, adopted November 7, 2024", "until": ""},
@@ -148,7 +148,7 @@
     },
     {
       "id": "G3", "kind": "gap",
-      "plain": "The Township pays a Nutley firm for “government relations” without bidding: $359,000 so far, and a new $87,000 renewal. No public document says who owns the firm or what it delivers.",
+      "plain": "The Township pays Thomas Greco Publishing, a Nutley firm, for “government relations” without bidding: $359,000 so far, and a new $87,000 renewal. No public document says who owns the firm or what it delivers.",
       "sowhat": "A retainer this size for work no one can see is a fair thing to ask about. The contract and what it requires would show the work.",
       "headline": "A no-bid “government relations” retainer: $359,000 paid since 2022, an $87,000 renewal awarded October 20, 2026, and no document says who owns the firm or what it delivers.",
       "shows": "Since November 2021 the Township has retained a Nutley firm, Thomas Greco Publishing, for “government relations and support primarily related to the ongoing redevelopments” of the former Roche site, each year as a no-bid award (introduced for the whole Board in the minutes I read), with each term split equally across the five commissioners’ departments. The monthly rate rose from $5,000 to $7,000. A donor named Thomas Greco, who gives the firm as employer, gave four $500 gifts in 2019 and 2020, two to Commissioner Tucci’s committee and one each to Commissioner Petracco’s and Commissioner Scarpelli’s, 20 to 32 months before the first award, and none since.",
@@ -174,7 +174,7 @@
     },
     {
       "id": "G5", "kind": "gap",
-      "plain": "One printing company was paid by all five commissioners’ campaigns and is also paid by the Township. No Board paper names it.",
+      "plain": "Delgen Press was paid by all five commissioners’ campaigns and is also paid by the Township. No Board paper names it.",
       "sowhat": "Nothing says this is improper. It shows how the same few local suppliers can serve both campaigns and government. The Township’s purchase records would show how it was chosen.",
       "headline": "The printer all five campaigns used is also a Township supplier that no Board document names.",
       "shows": "Delgen Press was paid $69,578 by the five commissioners’ committees (Petracco $25,967, Kelly $15,582, Evans $14,030, Scarpelli $13,817, Tucci $181) and $103,452 by the Township (180 lines, 2021 to August 2026). No agenda, resolution, ordinance or set of minutes in the 981 Board documents searched names it, and neither do the Clerk’s notices. One printer serving every campaign and the Township is common in a small town; it is also the kind of overlap a quotes file would show.",
@@ -265,7 +265,7 @@
     },
     {
       "id": "R1", "kind": "overlap",
-      "plain": "The Township’s engineer works for its largest engineering firm. Its forester and purchasing agent are hired through their own companies. The school board’s lawyer is a law firm the Township also pays $1.75 million.",
+      "plain": "Municipal Engineer Dipti Raja works for Pennoni, the Township’s largest engineering firm. Forester John Linson and purchasing agent Denise D. Cafone are hired through their own companies. Inglesino Taylor, the school board’s lawyer, is also paid $1.75 million by the Township.",
       "sowhat": "Nothing here is shown to be improper. It means the same people or firms sit on both sides of some decisions. Conflict waivers and engagement letters show how that is handled.",
       "headline": "The Township’s engineer works for its largest engineering vendor; its forester and purchasing agent are bought as contracts from their own firms; the school board’s counsel is also a law firm the Township pays $1.75 million.",
       "shows": "The Municipal Engineer appears in Township and board records as an employee of Pennoni, the Township’s largest engineering vendor ($1.16 million). The staff directory lists a Township Forester and a Qualified Purchasing Agent; the Clerk’s notices show each function is bought from the person’s own firm. Inglesino Taylor ($1.75 million from the Township) is also counsel to the Board of Education, the Township’s tenant at 777 Bloomfield Avenue.",
@@ -274,7 +274,7 @@
       "ask": "Records request C",
       "grades": [["A", "Township and board records"], ["B", "Firm pages"]],
       "detail": "analysis/areas-of-concern.md item 4",
-      "refs": ["O029", "DR08", "DR09", "S023"]
+      "refs": ["O029", "DR08", "DR09", "S023", "O037", "O038"]
     }
   ],
   "nothing_found": [

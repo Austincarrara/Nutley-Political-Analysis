@@ -12,10 +12,10 @@
   --axis: #cdbfb7;
   --ring: rgba(70, 25, 30, .12);
   --blue: #2a78d6;
-  --orange: #a52a3c;
+  --orange: #8c2a38;
   --aqua: #1baf7a;
   --yellow: #eda100;
-  --link: #862633;
+  --link: #2a0d13;
   --on-blue: #ffffff;
   --on-orange: #ffffff;
   --seg-dark: #a69c95;
@@ -27,9 +27,10 @@
   --sel: rgba(134, 38, 51, .10);
   --note-bg: #f8eee6;
   --note-line: #e6cdb6;
-  --brand: #862633;
+  --brand: #7a2030;
+  --brand-ink: #2a0d13;
   --brand-soft: #f4e7e6;
-  --mast-bg: #862633;
+  --mast-bg: #3a0f18;
   --on-mast: #fff8f2;
   --shadow: 0 1px 2px rgba(60, 20, 25, .06), 0 10px 30px rgba(60, 20, 25, .12);
   --serif: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -41,10 +42,10 @@
     color-scheme: dark;
     --bg: #141011; --surface: #1e1a1b; --ink: #f3eded; --ink2: #d0c5c6; --muted: #a99c9e;
     --hair: #332b2d; --axis: #574d4f; --ring: rgba(255, 255, 255, .10);
-    --blue: #3987e5; --orange: #d65a6a; --aqua: #199e70; --yellow: #c98500; --link: #e9a0aa; --on-blue: #141011; --on-orange: #141011;
+    --blue: #3987e5; --orange: #d65a6a; --aqua: #199e70; --yellow: #c98500; --link: #f3e6e8; --on-blue: #141011; --on-orange: #141011;
     --seg-dark: #5a5153; --seg-mid: #4a4345; --seg-light: #2c2627; --on-seg-dark: #f3eded;
     --band: rgba(214, 90, 106, .12); --future: rgba(255, 255, 255, .05); --sel: rgba(214, 90, 106, .18);
-    --note-bg: #2a1d1f; --note-line: #5a3a3e; --brand: #e58a96; --brand-soft: #2c1c1f; --mast-bg: #4a1219; --on-mast: #fff8f2;
+    --note-bg: #2a1d1f; --note-line: #5a3a3e; --brand: #c45a68; --brand-ink: #f6eaec; --brand-soft: #2c1c1f; --mast-bg: #2a0b11; --on-mast: #fff8f2;
     --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 30px rgba(0, 0, 0, .6);
   }
 }
@@ -52,10 +53,10 @@
   color-scheme: dark;
   --bg: #141011; --surface: #1e1a1b; --ink: #f3eded; --ink2: #d0c5c6; --muted: #a99c9e;
   --hair: #332b2d; --axis: #574d4f; --ring: rgba(255, 255, 255, .10);
-  --blue: #3987e5; --orange: #d65a6a; --aqua: #199e70; --yellow: #c98500; --link: #e9a0aa; --on-blue: #141011; --on-orange: #141011;
+  --blue: #3987e5; --orange: #d65a6a; --aqua: #199e70; --yellow: #c98500; --link: #f3e6e8; --on-blue: #141011; --on-orange: #141011;
   --seg-dark: #5a5153; --seg-mid: #4a4345; --seg-light: #2c2627; --on-seg-dark: #f3eded;
   --band: rgba(214, 90, 106, .12); --future: rgba(255, 255, 255, .05); --sel: rgba(214, 90, 106, .18);
-  --note-bg: #2a1d1f; --note-line: #5a3a3e; --brand: #e58a96; --brand-soft: #2c1c1f; --mast-bg: #4a1219; --on-mast: #fff8f2;
+  --note-bg: #2a1d1f; --note-line: #5a3a3e; --brand: #c45a68; --brand-ink: #f6eaec; --brand-soft: #2c1c1f; --mast-bg: #2a0b11; --on-mast: #fff8f2;
   --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 30px rgba(0, 0, 0, .6);
 }
 
@@ -840,3 +841,44 @@ h2 { font-weight: 700; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .claims .cl-n { color: #141011; } }
 .about { border-top: 3px solid var(--brand); }
 .op-thesis { border-left-color: var(--brand); }
+
+
+/* ===== cleaner pass: near-black text, maroon only as an accent, fewer boxes and badges ===== */
+a { color: var(--link); text-decoration-color: color-mix(in srgb, var(--brand) 70%, transparent); text-decoration-thickness: 1px; }
+a:hover { text-decoration-color: var(--brand); }
+.cs-n, .proof-tile .pt-n, .ch-kicker, .opt-who, .opt-list li::before, .claims .cl-n { color: var(--brand-ink); }
+.op-label, nav.sec a[aria-current="true"] { background: var(--brand-ink); color: var(--bg); }
+:root[data-theme="dark"] .op-label, :root[data-theme="dark"] nav.sec a[aria-current="true"] { color: #141011; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .op-label, :root:not([data-theme="light"]) nav.sec a[aria-current="true"] { color: #141011; } }
+/* grades and sources: present, quiet */
+.grade { min-width: 17px; height: 17px; padding: 0 4px; font-size: .62rem; border-width: 1px; border-color: var(--axis); color: var(--ink2); border-radius: 3px; }
+.grade.g-A { background: transparent; color: var(--ink2); border-color: var(--ink2); }
+.ev.src { border: 0; padding: 0 1px; background: none; color: var(--muted); font-size: .74rem; text-decoration: underline dotted; text-underline-offset: 3px; vertical-align: 0; }
+.ev.src:hover, .ev.src:focus-visible { background: none; color: var(--ink); text-decoration-style: solid; }
+/* the opening */
+.banner { background: none; border: 0; border-left: 3px solid var(--brand); border-radius: 0; padding: 2px 0 2px 14px; }
+.claims a { border: 0; border-top: 1px solid var(--hair); border-radius: 0; background: none; padding: 12px 0; }
+.claims li:last-child a { border-bottom: 1px solid var(--hair); }
+.claims .cl-n { background: none; font: 700 1.35rem/1.6rem var(--serif); height: auto; text-align: left; }
+:root[data-theme="dark"] .claims .cl-n { color: var(--brand-ink); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .claims .cl-n { color: var(--brand-ink); } }
+.proof-tile { border-color: var(--hair); box-shadow: none; }
+/* chapter openers: numbers on a rule, no cards */
+.ch-stat { background: none; border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: 10px 2px 0; }
+.ch-point { background: none; padding: 2px 0 2px 16px; }
+/* the people behind the companies */
+.named { margin: 22px 0 8px; }
+.named h3 { margin: 0 0 6px; }
+.named-list { list-style: none; margin: 0; padding: 0; max-width: 82ch; }
+.named-list li { padding: 9px 0; border-top: 1px solid var(--hair); }
+.named-list li:last-child { border-bottom: 1px solid var(--hair); }
+/* options: a numbered list on a rule, no boxes */
+.options { background: none; border: 0; border-top: 2px solid var(--brand); border-radius: 0; padding: 16px 0 0; margin-top: 32px; }
+.opt-list { gap: 0; }
+.opt-list li { background: none; border: 0; border-top: 1px solid var(--hair); border-radius: 0; padding: 12px 0; grid-template-columns: 1.6rem minmax(0, 1fr); }
+.opt-list li::before { background: none; width: auto; height: auto; font: 700 1.1rem/1.4 var(--serif); text-align: left; }
+:root[data-theme="dark"] .opt-list li::before { color: var(--brand-ink); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt-list li::before { color: var(--brand-ink); } }
+/* figures and folds: lighter frames */
+.t-fig, .site-cmp, details.fold, .fam-block, .panel { border-color: var(--hair); box-shadow: none; }
+.t-fig { background: var(--surface); }

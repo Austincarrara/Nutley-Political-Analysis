@@ -164,6 +164,9 @@ def load_evidence():
     for r in rows("oversight-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="oversight-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("owner-ties.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="owner-ties.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who="Owner ties: " + r["topic"], note=r["note"], page="", what=r["fact"])
     for r in rows("kingsland-property.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="kingsland-property.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who="Kingsland Street site: " + r["topic"], note=r["note"], page="", what=r["fact"])
@@ -1102,8 +1105,10 @@ def chapters_bundle(ev, used, our_view, cards, family):
             check(bool(f["refs"]), f"{where}: every option rests on a record")
             options.append(dict(who=o["who"], do=o["do"], why=o["why"], grade=f["grade"], refs=f["refs"]))
         check(3 <= len(options) <= 5, f"{where}: three to five options")
+        named = checked_facts(ev, used, c.get("named", []), where + " named", VIEW_BANNED)
         out.append(dict(id=c["id"], n=c["n"], short=c["short"], title=c["title"], claim=c["claim"], point=point, tactics=c["tactics"],
-                        flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"], stats=stats, options=options))
+                        flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"], stats=stats, options=options,
+                        named_title=c.get("named_title", ""), named=named, named_note=c.get("named_note", "")))
     check(sorted(placed) == sorted(tactic_ids), "chapters: every tactic card must sit in exactly one chapter")
     fr = spec["fair"]
     for k in ("title", "lede", "tested_title", "not_found_title"):
