@@ -1,7 +1,7 @@
 {
   "_about": "Wording for the 'What the Township posts' section of the draft page. The grid is computed from research/minutes-posting.csv; each row cites evidence IDs (AR.. in research/area-review-facts.csv, RF.., GB-<node>). build_graph.py fails if an ID does not resolve, if a stated grade is stronger than its weakest source, or if a banned word appears. Source note: analysis/area-by-area-review.md section 3.1.",
   "title": "What the Township posts, and what it doesn't",
-  "lede": "You can only check what you can see. This counts what the Township's meeting website shows for each board, checked on October 26, 2026. It also lists other records a resident might look for, and where they are.",
+  "lede": "You can only check what you can see. This counts what the Township's meeting website shows for each board, checked in late October 2026. It also lists other records a resident might look for, and where they are.",
   "grid_title": "Minutes posted, by board and year",
   "grid_note": "Each box shows the meetings with posted minutes out of the meetings held. A meeting counts as held if its agenda or minutes are posted. Minutes usually appear after the board approves them, so the newest meetings are expected to lack them. 2026 runs to October 20. Cancelled meetings and continued sessions are not counted.",
   "grid_refs": [
@@ -11,7 +11,7 @@
   ],
   "callout": {
     "title": "The votes can be heard, but not read",
-    "text": "Recordings are posted for almost every Board meeting, so you can listen to a vote. But the written record of votes is missing for 35 meetings. They include two that approved payments for 777 Bloomfield Avenue, and the session that adopted the garbage contract. None of the four meetings from September 1 to October 20, 2026 has posted minutes either.",
+    "text": "Recordings are posted for almost every Board meeting, so you can listen to a vote. But the written record of votes is missing for 35 meetings. They include two that approved payments for 777 Bloomfield Avenue, and the session that adopted the garbage contract.",
     "grade": "C",
     "refs": [
       "AR02",

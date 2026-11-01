@@ -550,9 +550,9 @@ def family_bundle(ev, used):
             check(f["grade"] in "ABCD", f"family block {b['id']}: bad grade")
             lowest = max("ABCD".index(ev[r]["grade"]) for r in f["refs"]) if f["refs"] else 0
             check("ABCD".index(f["grade"]) >= lowest, f"family block {b['id']}: stated grade {f['grade']} is stronger than its weakest source")
-        blocks.append(dict(id=b["id"], title=b["title"], dept=b["dept"], facts=facts, not_shown=b["not_shown"], settle=b["settle"]))
-        for k in ("not_shown", "settle"):
-            check(not BANNED.search(b[k]), f"family block {b['id']} {k} uses a banned word")
+        blocks.append(dict(id=b["id"], title=b["title"], dept=b["dept"], teaser=b.get("teaser", ""), facts=facts, not_shown=b["not_shown"], settle=b["settle"]))
+        for k in ("not_shown", "settle", "teaser"):
+            check(not BANNED.search(b.get(k, "")), f"family block {b['id']} {k} uses a banned word")
     d = spec["definitions"]
     defs = dict(title=d["title"], state=dict(d["state"], refs=res(d["state"]["refs"], "definitions")), town=dict(d["town"], refs=res(d["town"]["refs"], "definitions")),
                 so_what=d["so_what"], example_title=d["example_title"], example=d["example"], example_refs=res(d["example_refs"], "definitions"))
@@ -865,14 +865,14 @@ def our_view_bundle(ev, used):
         out = []
         for i in lst:
             check(not VIEW_BANNED.search(i.get("name", "") + " " + i["text"]), f"Our view {where} alleges a crime")
-            out.append(dict(name=i.get("name", ""), text=i["text"], refs=resolve_refs(ev, used, i["refs"], "Our view " + where)))
+            out.append(dict(name=i.get("name", ""), text=i["text"], ch=i.get("ch", ""), refs=resolve_refs(ev, used, i["refs"], "Our view " + where)))
         return out
     return dict(title=spec["title"], label=spec["label"], intro=spec["intro"], thesis=spec["thesis"], tactics_title=spec["tactics_title"],
                 how_to_read=spec["how_to_read"], marks=spec["marks"], how_note=spec["how_note"], judgment_label=spec["judgment_label"], tactics=tactics, figures=figures, flow=flow,
                 who_title=spec["who_title"], who_lede=spec["who_lede"], who=who, who_all=who_all,
                 tested_title=spec["tested_title"], tested=items(spec["tested"], "tested"),
                 not_saying_title=spec["not_saying_title"], not_saying=items(spec["not_saying"], "not saying"),
-                should_title=spec["should_title"], should=items(spec["should"], "should"))
+                should_title=spec["should_title"], should_lede=spec.get("should_lede", ""), should=items(spec["should"], "should"))
 
 
 # ---------------------------------------------------------------- plain-language layer
@@ -1086,7 +1086,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
     out = []
     for c in spec["chapters"]:
         where = "chapter " + c["id"]
-        for k in ("short", "title", "claim"):
+        for k in ("short", "claim"):
             check(bool(c.get(k)) and not VIEW_BANNED.search(c[k]), f"{where} {k} is missing or alleges a crime")
         point = checked_facts(ev, used, [c["point"]], where + " point", VIEW_BANNED)[0]
         for t in c["tactics"]:
@@ -1112,6 +1112,11 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         if c.get("their_side"):
             tg = "A" if all(ev[r]["grade"][:1] == "A" for r in c["their_side"]["refs"] if r in ev) else "C"  # as strong as its weakest source
             their = checked_facts(ev, used, [dict(grade=tg, text=c["their_side"]["text"], refs=c["their_side"]["refs"])], where + " their side", VIEW_BANNED)[0]
+        reply = None
+        if c.get("reply"):
+            # our answer to their side is part of the argument: it rests only on official records (A) or our counts of them (C)
+            check(c["reply"]["grade"] in ("A", "C"), f"{where}: the reply to their side must rest on A or C records")
+            reply = checked_facts(ev, used, [c["reply"]], where + " reply", VIEW_BANNED)[0]
         table = None
         gt = c.get("gift_table")
         if gt:
@@ -1127,11 +1132,11 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
                 check(got == r["total"], f"{where}: {r['firm']} gifts total {got} in the filings, not {r['total']}")
                 trows.append(dict(r, refs=f["refs"]))
             check(not VIEW_BANNED.search(gt["title"] + gt["note"]), f"{where} gift table alleges a crime")
-            table = dict(title=gt["title"], grade=gt["grade"], note=gt["note"], rows=trows)
+            table = dict(title=gt["title"], grade=gt["grade"], note=gt["note"], extra_title=gt.get("extra_title", ""), rows=trows)
         check(bool(c.get("hook")) and not VIEW_BANNED.search(c["hook"]), f"{where}: hook is missing or alleges a crime")
-        out.append(dict(id=c["id"], n=c["n"], short=c["short"], hook=c["hook"], title=c["title"], claim=c["claim"], point=point, tactics=c["tactics"],
+        out.append(dict(id=c["id"], n=c["n"], short=c["short"], hook=c["hook"], claim=c["claim"], point=point, tactics=c["tactics"],
                         flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"], stats=stats, options=options,
-                        named_title=c.get("named_title", ""), named=named, named_fold=named_fold, named_note=c.get("named_note", ""), their=their, table=table))
+                        named_title=c.get("named_title", ""), named=named, named_fold=named_fold, named_note=c.get("named_note", ""), their=their, reply=reply, table=table, family_lede=c.get("family_lede", "")))
     check(sorted(placed) == sorted(tactic_ids), "chapters: every tactic card must sit in exactly one chapter")
     fr = spec["fair"]
     for k in ("title", "lede", "tested_title", "not_found_title"):
@@ -1143,6 +1148,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
     for g in gloss:
         check(not BANNED.search(g["t"] + " " + g["d"]), f"glossary {g['t']} uses a banned word")
     return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss, named_fold_title=spec["named_fold_title"],
+                more_title=spec.get("more_title", ""), more_lede=spec.get("more_lede", ""),
                 options_title=spec["options_title"], options_lede=spec["options_lede"])
 
 

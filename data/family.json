@@ -12,7 +12,7 @@
   },
   "blocks": [
     {
-      "id": "scarpelli", "title": "Commissioner Scarpelli", "dept": "Public Works",
+      "id": "scarpelli", "title": "Commissioner Scarpelli", "dept": "Public Works", "teaser": "A Salvatore Scarpelli holds three Township roles, one under a resolution Commissioner Scarpelli seconded. The family tie rests on biographies, not an official record.",
       "facts": [
         {"grade": "B", "text": "Commissioner Scarpelli’s official biography lists three children, one named Salvatore. The Nutley Music Boosters’ biography of Salvatore Scarpelli describes Salvatore Scarpelli as Commissioner Scarpelli’s son.", "refs": ["FT01a", "FT01b"]},
         {"grade": "A", "text": "The Township’s IT directory lists Salvatore Scarpelli as Senior Computer Service Technician. That is a Township job.", "refs": ["FT01c"]},
@@ -26,7 +26,7 @@
       "settle": "The hiring and appointment files, any review under the Township’s nepotism policy, Commissioner Scarpelli’s Financial Disclosure Statement, and the December 17, 2024 minutes with the roll call."
     },
     {
-      "id": "tucci", "title": "Commissioner Tucci", "dept": "Parks and Public Property",
+      "id": "tucci", "title": "Commissioner Tucci", "dept": "Parks and Public Property", "teaser": "A brother in the group that sold 777 to the Township, by Commissioner Tucci’s own statement at a public meeting.",
       "facts": [
         {"grade": "A", "text": "At the September 16, 2025 meeting Commissioner Tucci said: “I have a brother who is part of an investment group who actually purchased that property,” meaning 777 Bloomfield Avenue. Commissioner Tucci also spoke of having “recused myself from every vote that had anything to do with any of that building.”", "refs": ["FT02a", "FT02b"]},
         {"grade": "A", "text": "Planning Board minutes (August 27, 2025) name Gerard Tucci as the owners’ representative and as one of four named owners of four of the six condominium units. The Township agreed to buy the property for $9.8 million and paid $9.03 million to 777 Nutley, LLC in 2025.", "refs": ["FT02c", "O003"]},

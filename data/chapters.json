@@ -1,15 +1,14 @@
 {
   "_about": "How the page is organized: the opinion first, then one chapter per claim, each with its proof. Chapter points are opinion-framed but every fact in them cites records graded A or C. Checked by scripts/build_graph.py (chapters_bundle): every tactic card appears in exactly one chapter, every card and family block named here exists, and no text alleges a crime.",
   "headline": "Nutley’s Board runs the town as an insiders’ network. The Township’s own records show how.",
-  "sub": "An opinion, built on official records you can open from this page. Five chapters, one claim each, then what should happen.",
+  "sub": "An opinion, built on official records you can open from this page. Five chapters prove it, and each sets out what can be done.",
   "claims_title": "The argument, chapter by chapter",
   "chapters": [
     {
       "id": "ch-deal",
       "n": "1",
       "short": "The 777 deal",
-      "title": "777 Bloomfield Avenue: Commissioner Tucci’s brother’s group sells to the Township",
-      "claim": "A group Commissioner Tucci says includes a brother bought a building for $1.8 million; a year later the Township agreed to pay that group $9.8 million, and Commissioner Tucci voted on the bills that paid it.",
+      "claim": "The seller is a group that Commissioner Tucci says includes a brother, and Commissioner Tucci voted on bill lists that paid it.",
       "point": {
         "grade": "A",
         "text": "Two new companies, 777 Nutley, LLC and 413 Nutley, LLC, bought 777 Bloomfield Avenue and the corner lot for $1.8 million in December 2023. A year later the Township agreed to buy them for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding, and paid $9.03 million before it held title. Commissioner Tucci says a brother is in the buying group, and seconded and voted Aye on three bill lists that paid it $3.18 million.",
@@ -34,16 +33,16 @@
       "flow": true,
       "cards": [],
       "family": [],
-      "payee": true,
+      "payee": false,
       "stats": [
         {
-          "n": "$1.8M → $9.8M",
-          "label": "bought in December 2023; the Township agreed to pay $9.8 million a year later",
-          "grade": "A",
+          "n": "No. 1",
+          "label": "777 Nutley, LLC's rank among all payees on the Township's bill lists since 2021",
+          "grade": "C",
           "refs": [
-            "TL16",
-            "TL17",
-            "F001"
+            "TL10",
+            "TL11",
+            "F014"
           ]
         },
         {
@@ -168,13 +167,24 @@
           "TL15"
         ]
       },
-      "hook": "Bought for $1.8 million, sold to the Township for $9.8 million a year later"
+      "hook": "Bought for $1.8 million, sold to the Township for $9.8 million a year later",
+      "reply": {
+        "grade": "A",
+        "text": "The minutes record Commissioner Tucci abstaining on the purchase and bond ordinances in January 2025 and on a $1,750 fee refund to the group in December 2025, but seconding and voting Aye on three bill lists that paid the group $3.18 million.",
+        "refs": [
+          "V002",
+          "V004",
+          "TL33",
+          "V007",
+          "V009",
+          "V014"
+        ]
+      }
     },
     {
       "id": "kingsland",
       "n": "2",
       "short": "Kingsland Street and ON3",
-      "title": "Kingsland Street and ON3: settled with Prism, then made law in weeks",
       "claim": "The biggest land decision in years was negotiated with Prism Capital Partners and passed in six weeks, on documents the public still cannot read.",
       "point": {
         "grade": "A",
@@ -283,17 +293,26 @@
           "DC08"
         ]
       },
-      "hook": "Settled in a day, then fixed in law for 30 years"
+      "hook": "Settled in a day, then fixed in law for 30 years",
+      "reply": {
+        "grade": "A",
+        "text": "No application is needed to allow the use: the plan already permits a data center by right. Limits can still be written into the redevelopment agreement, which the Board has not approved, and in June 2026 the Planning Board asked the Board to adopt a noise ordinance.",
+        "refs": [
+          "DA15",
+          "DA20",
+          "DA31",
+          "DA41"
+        ]
+      }
     },
     {
       "id": "ch-money",
       "n": "3",
       "short": "Contracts and gifts",
-      "title": "No-bid contracts and campaign gifts, in one circle",
-      "claim": "Four firms that gave, or whose partners gave, to Commissioner Petracco's or Commissioner Tucci's campaign won no-bid work certified free of reportable gifts, and the Board repealed Nutley's stricter gift rule.",
+      "claim": "Each award was certified free of reportable gifts, while the State's filings show gifts from these firms or their partners to Commissioner Petracco's or Commissioner Tucci's committee in or near the year before. The Board also repealed Nutley's stricter gift rule.",
       "point": {
         "grade": "C",
-        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows: Antonelli, Kantor and Rivera to Commissioner Petracco, who introduced its contracts; Kevin J. O’Toole and Thomas P. Scrivo of O’Toole Scrivo, and Dassa-Haines and Joseph Haines, to Commissioner Tucci; Iacullo, Martino & Reinitz to Commissioner Petracco, and its lawyers Anthony Iacullo and Steven J. Martino to Commissioner Tucci. In January 2024, on Commissioner Evans’s ordinance, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts then grew by change orders the Board approved later.",
+        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows; the table below names each giver. In January 2024, on Commissioner Evans’s ordinance, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts also grew by change orders the Board approved later.",
         "refs": [
           "S043",
           "S051",
@@ -330,7 +349,7 @@
       "stats": [
         {
           "n": "9 awards",
-          "label": "over $17,500 to four firms with a same-name gift in the year before or during the contract",
+          "label": "over $17,500 to four firms that gave, or whose partners gave, in the year before or during the contract",
           "grade": "C",
           "refs": [
             "F032",
@@ -488,7 +507,8 @@
             "refs": [
               "F034",
               "S062"
-            ]
+            ],
+            "extra": true
           },
           {
             "firm": "Thomas Greco Publishing",
@@ -510,18 +530,30 @@
               "F044",
               "F045",
               "O039"
-            ]
+            ],
+            "extra": true
           }
-        ]
+        ],
+        "extra_title": "Two more firms the Township pays"
       },
-      "hook": "Nine no-bid awards to four firms whose people gave"
+      "hook": "Nine no-bid awards to four firms whose people gave",
+      "reply": {
+        "grade": "C",
+        "text": "The certification covers reportable gifts in the year before the award. For four firms the State's filings show gifts in or near that year, and on 8 legal contracts change orders added $589,168 to the $535,000 first approved.",
+        "refs": [
+          "S051",
+          "S052",
+          "S056",
+          "S057",
+          "TX11"
+        ]
+      }
     },
     {
       "id": "family",
       "n": "4",
       "short": "Relatives",
-      "title": "Relatives on both sides, and rules that cannot see them",
-      "claim": "Commissioner Tucci’s brother sits on the other side of a Township deal, and the State’s disclosure rules are not built to show it.",
+      "claim": "The State’s disclosure form asks only about a spouse or a dependent child, so it would never show this tie; it is on the record because Commissioner Tucci spoke of it at a public meeting. Nutley’s own nepotism policy reaches siblings, but only in hiring.",
       "point": {
         "grade": "A",
         "text": "Commissioner Tucci says a brother is in the group that sold 777 to the Township. In March 2026 a bidder named Gerard Tucci, the same name as one of the group’s four owners, won a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci’s department; the notice does not say whether the two are the same person. The State’s disclosure form asks only about a spouse or a dependent child, so it cannot show a brother at all. Nutley’s own nepotism policy reaches siblings, but only in hiring and promotion.",
@@ -606,13 +638,23 @@
           "S009"
         ]
       },
-      "hook": "A brother on the selling side, and a form that cannot show a brother"
+      "hook": "A brother on the selling side, and a form that cannot show a brother",
+      "reply": {
+        "grade": "A",
+        "text": "The statement came on September 16, 2025, in answer to a resident. The three bill-list votes that paid the group came before it, in January, April and July 2025.",
+        "refs": [
+          "V019",
+          "V007",
+          "V009",
+          "V014"
+        ]
+      },
+      "family_lede": "Two commissioners’ relatives appear in Township records. Tap a name for the records, graded line by line."
     },
     {
       "id": "records",
       "n": "5",
       "short": "A thin record",
-      "title": "A record kept thin",
       "claim": "Residents cannot check the Board, because the minutes, studies and agreements they would need are not posted.",
       "point": {
         "grade": "C",
@@ -640,11 +682,11 @@
       "family": [],
       "stats": [
         {
-          "n": "7 of 21",
-          "label": "Board meetings in 2026 with minutes posted",
+          "n": "35 of 141",
+          "label": "Board meetings from January 2021 to late August 2026 with no minutes posted",
           "grade": "C",
           "refs": [
-            "AR37"
+            "AR02"
           ]
         },
         {
@@ -704,7 +746,16 @@
           "AR30"
         ]
       },
-      "hook": "Minutes posted for 7 of 21 meetings this year"
+      "hook": "Minutes posted for 7 of 21 meetings this year",
+      "reply": {
+        "grade": "C",
+        "text": "The written record is still missing: meetings with no posted minutes include two that approved payments for 777 Bloomfield Avenue, and the session that adopted the garbage contract.",
+        "refs": [
+          "AR02",
+          "AR21",
+          "AR22"
+        ]
+      }
     }
   ],
   "should_id": "act",
@@ -839,5 +890,7 @@
   ],
   "options_title": "Options on the record",
   "options_lede": "What can be done now, by whom, and the fact it rests on.",
-  "named_fold_title": "Not confirmed"
+  "named_fold_title": "Not confirmed",
+  "more_title": "The detail behind this chapter",
+  "more_lede": "For checking our work. Each part opens on tap."
 }
