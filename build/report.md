@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 648,925 bytes.
+Bundle `site/data/site-data.json`: 660,651 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 648,925 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 434 |
+| evidence rows cited | 435 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -34,12 +34,13 @@ Bundle `site/data/site-data.json`: 648,925 bytes.
 
 | Block | Words | Grade |
 |---|---:|---:|
-| Headline and the argument, chapter by chapter | 169 | 9.0 |
+| Headline and the argument, chapter by chapter | 166 | 9.0 |
 | Chapter points | 397 | 10.8 |
+| Chapter numbers and options | 813 | 8.1 |
 | Our view: thesis and how to read | 92 | 6.2 |
 | Our view: tactic cards (plain line and parts) | 1228 | 8.6 |
 | Our view: judgments and who acted | 411 | 9.3 |
-| Our view: their side, checks, limits, next steps | 611 | 8.0 |
+| Our view: their side, checks, limits, next steps | 644 | 8.2 |
 | Finding cards in the chapters: plain sentence | 285 | 7.3 |
 | Finding cards in the chapters: why it matters | 308 | 6.4 |
 | Family: framing and statements shown | 606 | 9.3 |

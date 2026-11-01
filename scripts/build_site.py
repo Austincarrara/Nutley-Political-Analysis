@@ -45,7 +45,8 @@ def main():
     if a.artifact:
         title = re.search(r"<title>(.*?)</title>", tpl).group(1)
         body = re.search(r"<body>(.*)</body>", tpl, re.S).group(1)
-        frag = f'<title>{title}</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<style>\n/*STYLE*/\n</style>\n' + body.strip() + "\n"
+        fonts = re.search(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com[^>]*>', tpl)
+        frag = f'<title>{title}</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n' + (fonts.group(0) + "\n" if fonts else "") + '<style>\n/*STYLE*/\n</style>\n' + body.strip() + "\n"
         frag = frag.replace("<script>/*D3*/</script>", f'<script src="{D3_CDN}"></script>')
         frag = fill(frag, parts)
         assert not re.search(r"<(html|head|body)\b|<!doctype", frag, re.I), "an artifact fragment carries no document tags"

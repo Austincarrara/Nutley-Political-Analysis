@@ -1093,8 +1093,17 @@ def chapters_bundle(ev, used, our_view, cards, family):
             check(x in card_ids, f"{where}: unknown finding card {x}")
         for b in c["family"]:
             check(b in block_ids, f"{where}: unknown family block {b}")
+        # the chapter's headline numbers rest on official records or our counts of them; each option names who can act and the fact it rests on
+        stats = [dict(n=x["n"], label=x["label"], **checked_facts(ev, used, [dict(grade=x["grade"], text=x["n"] + " " + x["label"], refs=x["refs"])], where + " stat", VIEW_BANNED)[0]) for x in c.get("stats", [])]
+        check(len(stats) == 3, f"{where}: three headline numbers")
+        options = []
+        for o in c.get("options", []):
+            f = checked_facts(ev, used, [dict(grade=o["grade"], text=o["do"] + " " + o["why"], refs=o["refs"])], where + " option", VIEW_BANNED)[0]
+            check(bool(f["refs"]), f"{where}: every option rests on a record")
+            options.append(dict(who=o["who"], do=o["do"], why=o["why"], grade=f["grade"], refs=f["refs"]))
+        check(3 <= len(options) <= 5, f"{where}: three to five options")
         out.append(dict(id=c["id"], n=c["n"], short=c["short"], title=c["title"], claim=c["claim"], point=point, tactics=c["tactics"],
-                        flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"]))
+                        flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"], stats=stats, options=options))
     check(sorted(placed) == sorted(tactic_ids), "chapters: every tactic card must sit in exactly one chapter")
     fr = spec["fair"]
     for k in ("title", "lede", "tested_title", "not_found_title"):
@@ -1105,7 +1114,8 @@ def chapters_bundle(ev, used, our_view, cards, family):
     gloss = [dict(t=g["t"], d=g["d"], refs=resolve_refs(ev, used, g["refs"], "glossary " + g["t"])) for g in spec["glossary_add"]]
     for g in gloss:
         check(not BANNED.search(g["t"] + " " + g["d"]), f"glossary {g['t']} uses a banned word")
-    return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss)
+    return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss,
+                options_title=spec["options_title"], options_lede=spec["options_lede"])
 
 
 def outline_bundle(ev, used, our_view):
@@ -1199,7 +1209,8 @@ def main():
                 [("outside check " + o["who"], o) for o in records["outside"]] + [("flow link", e) for e in our_view["flow"]["edges"]] +
                 [("who acted " + w["name"], w) for w in our_view["who"]] +
                 [("card " + t["id"], p) for t in our_view["tactics"] for p in t["parts"] if p.get("grade")] +
-                [("chapter point " + c["id"], c["point"]) for c in chapters["chapters"]])
+                [("chapter point " + c["id"], c["point"]) for c in chapters["chapters"]] +
+                [("chapter number " + c["id"] + " " + x["n"], x) for c in chapters["chapters"] for x in c["stats"]])
     for where, f in headline:
         check(f["grade"] in "AC", f"{where}: a headline point graded {f['grade']}; only confirmed records (A) or our counts of them (C) may be headlines")
         check(all(ev[r]["grade"][:1] in "AC" for r in f["refs"]), f"{where}: rests on a record graded B or D; move it out of the headlines or find the official record")

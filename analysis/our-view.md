@@ -167,7 +167,8 @@ The page shows each tactic as a card: a published standard, quoted, and then the
    (Records requests A, B and L-10.)
 2. **Independent review.** Refer the 777 transaction and the no-bid professional awards to the Office of the State Comptroller and the Attorney General's Office of Public Integrity and Accountability. File a signed complaint with the Local Finance Board, which anyone may do. [RF37]
 3. **New local rules:**
-   - Restore a local rule on gifts and contracts.
+   - Ask the Legislature to let towns set stricter gift rules again. The State preempted local pay-to-play rules in 2023 (Local Finance Notice 2023-14), so the Board cannot simply restore Nutley's. [S048]
+   - Award professional contracts through the fair and open process State law already provides.
    - Adopt a plain local rule that no official votes on any payment to a relative's firm, siblings and in-laws included, bill lists included.
    - Post minutes within 45 days.
    - Publish what every no-bid contract must deliver.

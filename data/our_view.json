@@ -147,7 +147,8 @@
   "who_all": {"grade": "A", "text": "On September 16, 2025, all five voted Aye on the first change order to the open-records counsel contract.", "refs": ["TX18"]},
   "tested_title": "Tested and not found",
   "tested": [
-    {"name": "Contracts set just under the limit", "text": "We checked whether no-bid awards cluster just under $17,500, where the State’s gift rule starts. They do not: of 108 no-bid awards since 2021 with a stated amount, one falls between $15,000 and $17,500. The most common amounts are round figures, $15,000 and $25,000.", "refs": ["TX14", "TX05"]}
+    {"name": "Contracts set just under the limit", "text": "We checked whether no-bid awards cluster just under $17,500, where the State’s gift rule starts. They do not: of 108 no-bid awards since 2021 with a stated amount, one falls between $15,000 and $17,500. The most common amounts are round figures, $15,000 and $25,000.", "refs": ["TX14", "TX05"]},
+    {"name": "Gifts from the ON3 developer", "text": "No contribution from Prism Capital Partners, its PB entities or its named principal appears in the State’s filings for the five commissioners’ committees.", "refs": ["RC13"]}
   ],
   "not_saying_title": "What we are not saying",
   "not_saying": [
@@ -159,7 +160,7 @@
   "should": [
     {"text": "Publish the 777 agreement, appraisal, lease and deeds, the vote tally sheets, and every missing set of minutes.", "refs": []},
     {"text": "Refer the 777 deal and the no-bid professional contracts to the State Comptroller and to the Attorney General’s Office of Public Integrity and Accountability. File a signed complaint with the Local Finance Board, which anyone may do.", "refs": ["RF37"]},
-    {"text": "Restore a local limit on gifts from contractors, adopt a plain local rule that no official votes on any payment to a relative’s firm, and post minutes within 45 days.", "refs": []},
+    {"text": "Ask the Legislature to let towns set stricter gift limits again (the State preempted local rules in 2023); adopt a plain local rule that no official votes on any payment to a relative's firm; and post minutes within 45 days.", "refs": ["S048"]},
     {"text": "When a commissioner has a family stake, the record should show it: leave the room, abstain on that payee in every bill list, and have it written down.", "refs": []}
   ],
   "judgment_label": "Our judgment"

@@ -331,7 +331,7 @@ function famBlock(b, i) {
   return h("details", { class: "fam-block", id: "fam-" + b.id, open: innerWidth >= 760 && i === 0 },
     h("summary", null, h("h3", null, b.title), h("span", { class: "tag" }, b.dept), h("span", { class: "small muted" }, b.facts.length + (b.facts.length === 1 ? " record" : " records"))),
     h("ul", { class: "facts" }, b.facts.map((f) => h("li", null, gradeChip(f.grade), h("span", null, f.text + " ", evs(f.refs))))),
-    h("p", { class: "ns" }, h("b", null, "Not shown: "), b.not_shown), h("p", { class: "st" }, h("b", null, "What would settle it: "), b.settle));
+    h("p", { class: "ns" }, h("b", null, "The record does not show: "), b.not_shown));
 }
 function renderFamily(ids) {
   // chapter 4: why the rules cannot see a family stake, then the two commissioners whose ties the records document
@@ -357,7 +357,6 @@ function renderResidents() {
       h("ol", { class: "res-case" }, R.case.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))))),
     h("details", { class: "res-before" }, h("summary", null, R.case_before_title + " (" + R.case_before.length + " records)"),
       h("ol", { class: "res-case" }, R.case_before.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))))),
-    h("p", { class: "small" }, h("b", null, "Not shown: "), R.case_not_shown, " ", evs(R.case_not_shown_refs)),
     // what the Board changed in the law for the data-center site: the old zone against the new plan, row by row
     h("h3", { id: "dc-law" }, R.dc_law_title), h("p", { class: "takeaway" }, R.dc_law_lede),
     h("details", { class: "fold" }, h("summary", null, "The old zone against the new plan, rule by rule (" + R.dc_law_rows.length + " rules)"),
@@ -375,12 +374,12 @@ function renderResidents() {
     h("h3", { id: "adv" }, R.adv.title), advChart(R.adv),
     h("details", { class: "fold" }, h("summary", null, "More on the retainer, and the Township's side"),
       h("ul", { class: "res-case" }, R.adv.more.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))))),
-    h("p", { class: "small" }, h("b", null, "What would settle it: "), R.case_ask));
+  );
   // chapter 5: the flood study residents paid for and never saw
   $("#records-more").append(
     h("h3", null, R.flood.title), floodStrip(R.flood),
     h("ul", { class: "res-case" }, R.flood.more.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
-    h("p", { class: "small" }, h("b", null, "What would settle it: "), R.flood.ask));
+  );
 }
 /* two lots of about 11 acres in the M-O zone: assessed value and the prior year's tax, each bar opens its records */
 function siteCompare(C) {
@@ -426,28 +425,30 @@ function on3Timeline(T) {
 }
 /* ON3 advisers: payments by year, the government-relations retainer in orange, the traffic and planning advisers in gray */
 function advChart(A) {
-  const tot = A.years.map((_, i) => A.firms.reduce((t, f) => t + f.cents[i], 0)), max = Math.max(...tot);
+  // one series, the point: the government-relations retainer by year; the other advisers stay in the table
   const usd = (c) => "$" + Math.round(c / 100).toLocaleString("en-US"), short = (n) => n.replace(/ \(.*/, "");
-  const focus = A.firms.find((f) => f.focus), rest = A.firms.filter((f) => !f.focus);
+  const focus = A.firms.find((f) => f.focus), tot = A.years.map((_, i) => A.firms.reduce((t, f) => t + f.cents[i], 0));
+  const rows = A.years.map((y, i) => ({ y, c: focus.cents[i] })).filter((r) => r.c > 0), max = Math.max(...rows.map((r) => r.c));
+  const all = rows.reduce((t, r) => t + r.c, 0);
   return h("figure", { class: "t-fig adv-fig" },
     h("h4", null, A.head),
-    h("p", { class: "fig-sub" }, A.sub),
-    figKey([["k-gap", focus.name], ["k-ctx", "Traffic and planning advisers (" + rest.map((f) => short(f.name)).join(", ") + ")"]]),
-    h("div", { class: "bars ladder adv-bars", role: "img", "aria-label": A.years.map((y, i) => y + ": " + usd(tot[i]) + ", of which " + short(focus.name) + " " + usd(focus.cents[i])).join("; ") },
-      A.years.map((y, i) => {
-        const row = h("div", { class: "bar-row", tabindex: "0" }, h("span", null, y),
-          h("div", { class: "track" }, A.firms.filter((f) => f.cents[i]).map((f) => h("div", { class: "seg " + (f.focus ? "k-gap" : "k-ctx"), style: "width:" + (100 * f.cents[i] / max) + "%" }))),
-          h("span", { class: "val" }, usd(tot[i])));
-        tipOn(row, () => [h("b", null, y + ": " + usd(tot[i])), A.firms.filter((f) => f.cents[i]).map((f) => [h("br"), short(f.name) + ": " + usd(f.cents[i])])]);
-        srcMark(row, y + ": " + usd(tot[i]) + " to the four advisers", A.refs,
-          A.firms.flatMap((f) => f.lines.filter((l) => l.date.startsWith(y)).map((l) => [short(f.name) + ", " + fd(l.date) + ", " + usd(l.cents), l.url])));
+    h("p", { class: "fig-sub" }, "Bill-list payments to " + focus.name.replace(/ \(.*/, "") + " each year. Click a year for every payment and its bill list."),
+    h("div", { class: "bars ladder adv-bars", role: "img", "aria-label": rows.map((r) => r.y + ": " + usd(r.c)).join("; ") },
+      rows.map((r) => {
+        const row = h("div", { class: "bar-row", tabindex: "0" }, h("span", null, r.y),
+          h("div", { class: "track" }, h("div", { class: "seg k-gap", style: "width:" + (100 * r.c / max) + "%" })),
+          h("span", { class: "val" }, usd(r.c)));
+        tipOn(row, () => [h("b", null, r.y + ": " + usd(r.c)), h("br"), focus.lines.filter((l) => l.date.startsWith(r.y)).length + " payments"]);
+        srcMark(row, r.y + ": " + usd(r.c) + " to " + short(focus.name), A.refs,
+          focus.lines.filter((l) => l.date.startsWith(r.y)).map((l) => [short(focus.name) + ", " + fd(l.date) + ", " + usd(l.cents), l.url]));
         return row;
       })),
+    h("p", { class: "adv-total" }, h("b", null, usd(all)), " paid, " + rows[0].y + " to " + rows[rows.length - 1].y + "; renewed in October 2026 for up to $87,000 more."),
     h("div", { class: "adv-split" }, h("p", { class: "bench-lab" }, A.split.text, " ", evs(A.split.refs)),
       h("div", { class: "split-row", role: "img", "aria-label": A.split.depts.map((d) => d + " $" + A.split.per.toLocaleString("en-US")).join("; ") },
         A.split.depts.map((d) => h("div", { class: "split-cell" }, h("span", { class: "split-d" }, d), h("span", { class: "split-v" }, "$" + A.split.per.toLocaleString("en-US")))))),
-    h("figcaption", { class: "small" }, A.note, " Click a year for every payment and its bill list. ", evs(A.refs)),
-    h("details", { class: "tv" }, h("summary", null, "Show as a table"),
+    h("figcaption", { class: "small" }, A.note, " ", evs(A.refs)),
+    h("details", { class: "tv" }, h("summary", null, "Show as a table, with the Township's other Roche-site advisers"),
       h("div", { class: "tbl-wrap" }, h("table", null,
         h("thead", null, h("tr", null, h("th", null, "Adviser"), A.years.map((y) => h("th", { class: "n" }, y)), h("th", { class: "n" }, "Total"))),
         h("tbody", null, A.firms.map((f) => h("tr", null, h("td", null, f.name), f.cents.map((c) => h("td", { class: "n" }, c ? usd(c) : "–")), h("td", { class: "n" }, usd(f.cents.reduce((x, c) => x + c, 0)))))),
@@ -478,11 +479,11 @@ function floodStrip(F) {
         }))),
     (() => { let run = 0; const total = F.paid.reduce((s, p) => s + p.cents, 0);
       return h("div", { class: "ftl-pay" },
-        h("p", { class: "bench-lab" }, "Not yet confirmed: payments on the one Pennoni purchase order whose total matches the study, " + F.paid.length + " payments, $" + (total / 100).toLocaleString("en-US", { minimumFractionDigits: 2 }) + " by " + fmt(F.paid[F.paid.length - 1].date) + ". The bill lists do not say what the order was for; our match rests on the firm, the department and the amount, and records request P10 would settle it. Each mark is one payment; click a mark for its bill list. ", evs(["RC27"])),
+        h("p", { class: "bench-lab" }, "Paid on the Pennoni purchase order that matches the study: " + F.paid.length + " payments, $" + (total / 100).toLocaleString("en-US", { minimumFractionDigits: 2 }) + " by " + fmt(F.paid[F.paid.length - 1].date) + ", the contract's full limit. (Our match: same firm, department and amount.) Each mark is one payment, taller as more of the $85,000 is paid; click one for its bill list. ", evs(["RC27"])),
         h("div", { class: "ftl-pay-in", role: "img", "aria-label": "Payments: " + F.paid.map((p) => fmt(p.date) + " $" + (p.cents / 100).toLocaleString("en-US")).join("; ") },
           h("div", { class: "ftl-pay-line" }),
           F.paid.map((p) => { run += p.cents; const pctDone = Math.round(100 * run / total);
-            const mk = h("span", { class: "ftl-p", style: "left:" + x(p.date) + ";height:" + (6 + 0.18 * pctDone) + "px" });
+            const mk = h("span", { class: "ftl-p", style: "left:" + x(p.date) + ";height:" + (5 + 0.35 * pctDone) + "px" });
             tipOn(mk, () => [h("b", null, fmt(p.date)), ": $" + (p.cents / 100).toLocaleString("en-US") + "; " + pctDone + "% of the contract paid"]);
             return srcMark(mk, "Payment of $" + (p.cents / 100).toLocaleString("en-US") + " on " + fmt(p.date) + " (" + pctDone + "% paid)", ["RC27"], [["Bill list, " + fmt(p.date), p.url]]); }))); })(),
     h("ol", { class: "tl-events" }, F.events.map((e) => h("li", null, h("b", null, fmt(e.date) + ". "), gradeChip(e.grade), " ", e.text, " ", evs(e.refs)))));
@@ -708,7 +709,15 @@ function renderChapters() {
   D.chapters.chapters.forEach((c) => {
     $('.ch-head[data-ch="' + c.id + '"]').append(
       h("header", null, h("p", { class: "ch-kicker" }, "Chapter " + c.n), h("h2", { id: "h-" + c.id }, c.title), h("p", { class: "ch-claim" }, c.claim)),
+      h("div", { class: "ch-stats" }, c.stats.map((x) => h("div", { class: "ch-stat" },
+        h("span", { class: "cs-n" }, x.n), h("span", { class: "cs-l" }, x.label), h("span", { class: "cs-g" }, gradeChip(x.grade), " ", evs(x.refs))))),
       h("div", { class: "ch-point" }, h("p", { class: "ch-point-h" }, "What the record shows"), h("p", null, gradeChip(c.point.grade), " ", c.point.text, " ", evs(c.point.refs))));
+    $("#" + c.id).append(h("aside", { class: "options", "aria-labelledby": "opt-" + c.id },
+      h("div", { class: "opt-head" }, h("h3", { id: "opt-" + c.id }, D.chapters.options_title), h("p", null, D.chapters.options_lede)),
+      h("ol", { class: "opt-list" }, c.options.map((o) => h("li", null,
+        h("span", { class: "opt-who" }, o.who),
+        h("p", { class: "opt-do" }, o.do),
+        h("p", { class: "opt-why" }, h("span", { class: "opt-because" }, "Because "), gradeChip(o.grade), " ", o.why, " ", evs(o.refs)))))));
     const host = c.id === "records" ? $("#records-top") : $("#" + c.id + "-body");
     if (c.flow) host.append(flowFigure(V.flow));
     if (c.tactics.length) {

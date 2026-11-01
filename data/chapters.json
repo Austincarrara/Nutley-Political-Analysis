@@ -33,7 +33,75 @@
       "flow": true,
       "cards": [],
       "family": [],
-      "payee": true
+      "payee": true,
+      "stats": [
+        {
+          "n": "$1.8M → $9.8M",
+          "label": "bought in December 2023; the Township agreed to pay $9.8 million a year later",
+          "grade": "A",
+          "refs": [
+            "TL16",
+            "TL17",
+            "F001"
+          ]
+        },
+        {
+          "n": "$9.03M",
+          "label": "paid to the sellers before the Township held title",
+          "grade": "A",
+          "refs": [
+            "F014"
+          ]
+        },
+        {
+          "n": "3 Aye votes",
+          "label": "by Commissioner Tucci, on bill lists that paid the group $3.18 million",
+          "grade": "A",
+          "refs": [
+            "V007",
+            "V009",
+            "V014"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "who": "Residents",
+          "do": "Ask the Clerk for the purchase agreement, the appraisal and the sign-off on each of the eleven payments. They are public records.",
+          "why": "$9.03 million was paid before the Township held title.",
+          "grade": "A",
+          "refs": [
+            "F014"
+          ]
+        },
+        {
+          "who": "Anyone",
+          "do": "File a signed complaint with the Local Finance Board, which enforces the State's Local Government Ethics Law.",
+          "why": "New Jersey's Supreme Court lists a vote that benefits a family member among the conflicts that require an official to step aside.",
+          "grade": "A",
+          "refs": [
+            "RF58"
+          ]
+        },
+        {
+          "who": "Anyone",
+          "do": "Refer the purchase to the State Comptroller.",
+          "why": "The Comptroller has found an official's role in a private land deal improper before, in Chesterfield Township in 2013.",
+          "grade": "A",
+          "refs": [
+            "TX07"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Adopt a rule that a member with a family stake abstains on that payee's line in every bill list, with the abstention written in the minutes.",
+          "why": "It can be done: the minutes record Commissioner Tucci abstaining on a $1,750 refund to the same company in December 2025.",
+          "grade": "A",
+          "refs": [
+            "TL33"
+          ]
+        }
+      ]
     },
     {
       "id": "kingsland",
@@ -60,14 +128,93 @@
       "tactics": [],
       "flow": false,
       "cards": [],
-      "family": []
+      "family": [],
+      "stats": [
+        {
+          "n": "1 day",
+          "label": "from the settlement reaching all five commissioners to their 5-0 vote",
+          "grade": "A",
+          "refs": [
+            "RC22"
+          ]
+        },
+        {
+          "n": "30 years",
+          "label": "before the data-center plan can change without the owner's consent",
+          "grade": "A",
+          "refs": [
+            "DA19"
+          ]
+        },
+        {
+          "n": "0 of 2",
+          "label": "key documents posted: neither the settlement nor the tax-break terms",
+          "grade": "C",
+          "refs": [
+            "DA01",
+            "RC06"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "who": "The Board",
+          "do": "Write limits on noise, backup generators and water use into the redevelopment agreement before signing it.",
+          "why": "No agreement has been approved, and none can be skipped: only a redeveloper with a signed agreement may file a site plan.",
+          "grade": "A",
+          "refs": [
+            "DA20",
+            "DA31"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Hold a public hearing before any tax break or benefit agreement for the site, and run the State's PILOT forecast tool first.",
+          "why": "The State's August 2026 guidance strongly encourages hearings, and warns that too rich a tax break shifts costs to other taxpayers.",
+          "grade": "A",
+          "refs": [
+            "DC05",
+            "DC06"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Adopt the noise ordinance the Planning Board recommended, and certify a noise officer to enforce it.",
+          "why": "The Planning Board recommended the State's model ordinance in June 2026; it was deferred for lack of a certified officer.",
+          "grade": "A",
+          "refs": [
+            "DA41",
+            "DA42"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Bar data centers in every other zone of Nutley.",
+          "why": "East Rutherford and Mansfield Township did so in June 2026. The Kingsland plan itself is fixed for 30 years without the owner's consent.",
+          "grade": "A",
+          "refs": [
+            "KP38",
+            "KP39",
+            "DA19"
+          ]
+        },
+        {
+          "who": "Residents",
+          "do": "Speak at the redevelopment-agreement vote and at the Planning Board's site-plan hearing.",
+          "why": "Both are required public steps before anything is built.",
+          "grade": "A",
+          "refs": [
+            "DA20"
+          ]
+        }
+      ]
     },
     {
       "id": "ch-money",
       "n": "3",
       "short": "Contracts and gifts",
       "title": "No-bid contracts and campaign gifts, in one circle",
-      "claim": "Four firms that gave, or whose partners gave, to Commissioner Petracco’s or Commissioner Tucci’s campaign won no-bid work whose resolutions say they gave nothing that counts, and the Board repealed Nutley’s stricter gift rule.",
+      "claim": "Four firms that gave, or whose partners gave, to Commissioner Petracco's or Commissioner Tucci's campaign won no-bid work certified free of reportable gifts, and the Board repealed Nutley's stricter gift rule.",
       "point": {
         "grade": "C",
         "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows: Antonelli, Kantor and Rivera to Commissioner Petracco, who introduced its contracts; O’Toole Scrivo’s partners and Dassa-Haines to Commissioner Tucci; Iacullo, Martino & Reinitz to both. In January 2024, on Commissioner Evans’s ordinance, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts then grew by change orders the Board approved later.",
@@ -103,7 +250,80 @@
         "G5",
         "R1"
       ],
-      "family": []
+      "family": [],
+      "stats": [
+        {
+          "n": "9 awards",
+          "label": "over $17,500 to four firms with a same-name gift in the year before or during the contract",
+          "grade": "C",
+          "refs": [
+            "F032",
+            "F035",
+            "F036",
+            "F037",
+            "F040"
+          ]
+        },
+        {
+          "n": "2.1×",
+          "label": "what 8 no-bid legal contracts finally cost, against what the Board first approved ($535,000)",
+          "grade": "C",
+          "refs": [
+            "TX11"
+          ]
+        },
+        {
+          "n": "Repealed",
+          "label": "Nutley's stricter local gift rule, January 2024, on Commissioner Evans's ordinance",
+          "grade": "A",
+          "refs": [
+            "S050"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "who": "The Board",
+          "do": "Award professional contracts through the fair and open process State law provides: public notice, written criteria, a public score.",
+          "why": "The Board has chosen the route outside that process for outside counsel, as in January 2025.",
+          "grade": "A",
+          "refs": [
+            "KP22",
+            "S043"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Post each firm's contribution disclosure with its award resolution.",
+          "why": "For four firms, the resolutions certify no reportable gift while the State's filings show gifts in or near the window.",
+          "grade": "C",
+          "refs": [
+            "S051",
+            "S052",
+            "S056",
+            "S057"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "State a public reason for every change order at the meeting that approves it.",
+          "why": "On 8 legal contracts, change orders added $589,168 to the $535,000 first approved.",
+          "grade": "C",
+          "refs": [
+            "TX11"
+          ]
+        },
+        {
+          "who": "Residents",
+          "do": "Ask Nutley's legislators to let towns set stricter gift limits again.",
+          "why": "The State's 2023 law preempted local rules like the one Nutley repealed in January 2024.",
+          "grade": "A",
+          "refs": [
+            "S048",
+            "S050"
+          ]
+        }
+      ]
     },
     {
       "id": "family",
@@ -130,6 +350,63 @@
       "family": [
         "tucci",
         "scarpelli"
+      ],
+      "stats": [
+        {
+          "n": "1 brother",
+          "label": "in the group that sold 777 to the Township, by Commissioner Tucci's own statement",
+          "grade": "A",
+          "refs": [
+            "FT02a"
+          ]
+        },
+        {
+          "n": "$200",
+          "label": "for a surplus Township vehicle bought by one of the selling group's four owners, March 2026",
+          "grade": "A",
+          "refs": [
+            "FT02d",
+            "TL10"
+          ]
+        },
+        {
+          "n": "0",
+          "label": "siblings the State's disclosure form asks about: it covers only a spouse or dependent child",
+          "grade": "A",
+          "refs": [
+            "RF32"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "who": "The Board",
+          "do": "Post the Township's nepotism policy, and extend it to purchases and sales as well as hiring.",
+          "why": "The policy reaches siblings, but covers only hiring, promotion and transfer.",
+          "grade": "A",
+          "refs": [
+            "RF40",
+            "RF41"
+          ]
+        },
+        {
+          "who": "Each commissioner",
+          "do": "Disclose a relative's interest in any Township deal in writing, before the vote.",
+          "why": "The State form will never show it: it asks only about a spouse or a dependent child at home.",
+          "grade": "A",
+          "refs": [
+            "RF32"
+          ]
+        },
+        {
+          "who": "Residents",
+          "do": "Ask for the bids on the $200 vehicle sale (Resolution 43-26).",
+          "why": "The notice does not say whether anyone else bid.",
+          "grade": "A",
+          "refs": [
+            "FT02d"
+          ]
+        }
       ]
     },
     {
@@ -161,7 +438,67 @@
         "G4",
         "P6"
       ],
-      "family": []
+      "family": [],
+      "stats": [
+        {
+          "n": "7 of 21",
+          "label": "Board meetings in 2026 with minutes posted",
+          "grade": "C",
+          "refs": [
+            "AR37"
+          ]
+        },
+        {
+          "n": "0",
+          "label": "sets of minutes posted for the seven meetings since July 7, 2026",
+          "grade": "C",
+          "refs": [
+            "AR37"
+          ]
+        },
+        {
+          "n": "$85,000",
+          "label": "paid in full for a flood study no resident has seen",
+          "grade": "C",
+          "refs": [
+            "RC27",
+            "RC18"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "who": "The Board",
+          "do": "Post minutes within 45 days of every meeting.",
+          "why": "Belleville and Lyndhurst post minutes for nearly every meeting; Nutley's own Planning Board posts its minutes.",
+          "grade": "C",
+          "refs": [
+            "AR35",
+            "AR37"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Post the flood study, draft or final, and the ON3 settlement and tax-break terms.",
+          "why": "The study was paid in full; the settlement and the tax-break terms bind the Township and are not posted.",
+          "grade": "C",
+          "refs": [
+            "RC27",
+            "DA01",
+            "RC06"
+          ]
+        },
+        {
+          "who": "Residents",
+          "do": "Use the records law, and appeal a denial.",
+          "why": "Residents have won before: in 2022 a judge ordered police files released, and the Township settled for $22,500.",
+          "grade": "A",
+          "refs": [
+            "OV07",
+            "OV08"
+          ]
+        }
+      ]
     }
   ],
   "should_id": "act",
@@ -274,5 +611,7 @@
       "d": "The official written record of a meeting: who moved and seconded each item, how each member voted, and what the public said.",
       "refs": []
     }
-  ]
+  ],
+  "options_title": "Options on the record",
+  "options_lede": "What can be done now, by whom, and the fact it rests on."
 }

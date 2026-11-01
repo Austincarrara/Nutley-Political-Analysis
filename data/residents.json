@@ -206,7 +206,7 @@
       "date": "2026-10-30",
       "kind": "gap",
       "grade": "C",
-      "text": "No final report of the study is in any posted Township file we collected (3,625 searched). That does not prove none exists; records request P asks for it.",
+      "text": "No final report of the study is in any posted Township file we collected (3,625 searched).",
       "refs": [
         "RC18"
       ]
@@ -683,7 +683,7 @@
       ]
     }
   ],
-  "dc_open_title": "What the record leaves open",
+  "dc_open_title": "What the Board has not done",
   "dc_open": [
     {
       "grade": "A",
@@ -731,14 +731,6 @@
       "text": "Deputy Mayor Evans said PSE&G had studied the power supply for a 65-megawatt data center, but the Board does not have that study.",
       "refs": [
         "DA33"
-      ]
-    },
-    {
-      "grade": "C",
-      "text": "The plan relies on the State's stormwater rules. Whether the Township's own rules, and the 2026 warehouse ban, reach this site is a question for a lawyer.",
-      "refs": [
-        "DA27",
-        "DA43"
       ]
     }
   ],

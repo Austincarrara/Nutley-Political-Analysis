@@ -60,6 +60,7 @@ def blocks(d):
     out = {
         "Headline and the argument, chapter by chapter": [ch["headline"], ch["sub"]] + [c["claim"] for c in ch["chapters"]],
         "Chapter points": [c["point"]["text"] for c in ch["chapters"]],
+        "Chapter numbers and options": [x["n"] + " " + x["label"] for c in ch["chapters"] for x in c["stats"]] + [o["do"] + " " + o["why"] for c in ch["chapters"] for o in c["options"]],
         "Our view: thesis and how to read": [d["our_view"]["thesis"], d["our_view"]["how_to_read"], d["our_view"]["how_note"]],
         "Our view: tactic cards (plain line and parts)": [t["plain"] for t in d["our_view"]["tactics"]] + [p_["text"] for t in d["our_view"]["tactics"] for p_ in t["parts"]],
         "Our view: judgments and who acted": [t["judgment"] for t in d["our_view"]["tactics"]] + [d["our_view"]["who_lede"]] + [w["text"] for w in d["our_view"]["who"]] + [d["our_view"]["who_all"]["text"]],

@@ -38,7 +38,7 @@ Each one introduced, seconded or voted for the actions behind these chapters. On
 
 - Publish the 777 agreement, appraisal, lease and deeds, the ON3 settlement and tax-break terms, the flood study, the vote tally sheets, and every missing set of minutes.
 - Refer the 777 deal and the no-bid professional contracts to the State Comptroller and to the Attorney General's Office of Public Integrity and Accountability.
-- Restore a local limit on gifts from contractors; adopt a plain rule that no official votes on any payment to a relative's firm; post minutes within 45 days.
+- Ask the Legislature to let towns set stricter gift limits again (the State preempted local rules in 2023, Local Finance Notice 2023-14); adopt a plain rule that no official votes on any payment to a relative's firm; post minutes within 45 days.
 
 ## What we are not saying
 
