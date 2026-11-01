@@ -2,6 +2,41 @@
 
 Prepared October 23, 2026 and updated October 26 and 27, 2026. These are ready-to-adapt requests to the Township's Municipal Clerk, 1 Kennedy Drive, Nutley, NJ 07110, under the Open Public Records Act (N.J.S.A. 47:1A-1 et seq.). OPRA asks for identifiable records, not explanations, so each item names a document. Use the Township's OPRA form or a written request; ask for electronic copies. As I understand the law, the custodian must respond within seven business days, and a denial can be challenged before the Government Records Council or in Superior Court (check the Council's current guidance for deadlines). Requests are neutral on purpose: they ask for records and make no accusation.
 
+## Send in this order (November 1, 2026)
+
+Ranked by how much each request would settle in the page's five chapters, then by how fast it is likely to come back. Send one topic per request; the letters and numbers point to the full wording below.
+
+**Send first: the records that decide the central claims**
+
+1. **The 777 vote tally sheets and recusal advice** (B.2, A.8, I.3). The Clerk's roll-call tally sheets for every meeting that approved a payment to 777 Nutley, LLC, and any written recusal or ethics advice on Commissioner Tucci and the building. This decides whether "recused myself from every vote" holds against the three recorded Aye votes (chapter 1).
+2. **The 777 purchase file** (A.1, A.2, A.3, A.5). The executed purchase agreement, the appraisal, the requisition and certification behind each of the eleven payments, and the closing documents. This shows what $9.03 million paid for before the Township held title, and who signed off on it.
+3. **The ON3 settlement and tax-break terms** (P.3 and S.1, P.4 and R.4). The global settlement with Prism and the "Proposed PILOT Terms" with the executed financial agreement. These are the two unposted documents chapter 2 rests on.
+4. **The missing 2026 minutes** (B.1). Minutes and tally sheets for the 14 Board meetings of 2026 with none posted, above all July 21 to October 20, when the data center and stormwater came up. Ask also for the 2024 run, the year the 777 deal took shape (chapter 5).
+5. **The five commissioners' Financial Disclosure Statements, 2021 to 2025** (I.2). They are public by statute and quick to get. They show each commissioner's business interests.
+
+**Send next: the contracts-and-gifts circle (chapter 3)**
+
+6. **The gift certifications for the nine awards** (G.1 to G.5). For the Antonelli, Kantor and Rivera; O'Toole Scrivo; Iacullo, Martino & Reinitz; and Dassa-Haines awards, ask for the signed disclosure certifications, the contribution disclosure forms and any check of the State's filings. They show whether each certification matches the filings.
+7. **The change-order files** (O.1, O.2). Invoices and justifications for Inglesino Taylor's 2025 contract ($75,000 to $182,800) and O'Toole Scrivo's ($50,000 to $148,516).
+8. **The government-relations retainer** (P.9). Thomas Greco Publishing's proposals, invoices and work product since 2021 ($359,000 paid).
+9. **The flood study** (P.1, P.10). The draft or final report, and what Pennoni delivered under purchase order 22-00266 ($85,000 paid).
+
+**Then: Kingsland Street and the data center (chapter 2)**
+
+10. **Power, experts and contacts** (S.4, S.5, R.2, R.3). The PSE&G power study Deputy Mayor Evans described, the engagement letters of any data-center experts, and correspondence or confidentiality agreements with Prism or any data-center developer.
+11. **The redevelopment agreement** (S.6, P.8). Any draft, and correspondence with the redeveloper. It must be voted on before any site plan.
+12. **The November 5, 2026 meeting** (R.1). The recording, minutes and any slides from the Assemblyman's data-center presentation.
+13. **The State cleanup file** (T.2). From NJDEP, not the Township: the file for the Roche site, including Roche's former wastewater-treatment lot.
+14. **Traffic and stormwater** (S.7, S.9). The Stonefield traffic report the plan relies on, and any opinion on whether the Township's stormwater rules reach the site.
+
+**Then: relatives (chapter 4)**
+
+15. **Nepotism policy and hiring records** (I.1, I.4, I.5, A.9). The Employee Handbook's nepotism policy and any determinations under it; the December 17, 2024 roll call on Resolution 372-24; how the Senior Computer Service Technician job was filled; and the bid tabulation for the $200 surplus-vehicle sale.
+
+**Last: background that strengthens the record but does not change a chapter**
+
+16. The 2016 campus deed (T.1, from the Essex County Register; a copy fee, not OPRA); the warehouse court record (T.4); the list of closed sessions (B.6); the records-request log (B.7, Q.4); the audit corrective-action plans (Q.2); the campaign-vendor purchase files (H). Section N (garbage contract, overtime, union contracts and the rest) is useful for a fuller picture but does not bear on the argument.
+
 ## A. The 777–789 Bloomfield Avenue / 413 Kingsland Street purchase
 
 1. The executed Installment Purchase Agreement with 777 Nutley, LLC and 413 Nutley, LLC (Resolution 01-25; Ordinance 3575), all amendments, and the plans, specifications and payment-benchmark schedule attached to it.
@@ -129,7 +164,7 @@ Added October 24, 2026. The State disclosure form counts only a spouse or depend
 
 1. The Township Employee Handbook in force since January 2020, including its Nepotism and Conflicts of Interest Policy, and every amendment (Resolution of August 6, 2024 recites that the Handbook contains this policy and defines "immediate relative"). Any written determination, waiver, certification or recusal made under the policy since January 1, 2021, with the names of employees redacted if the custodian requires it.
 2. The Financial Disclosure Statements filed with the Municipal Clerk for 2021 to 2025 by the five commissioners, the Township Attorney, the Planning Board and Zoning Board members and attorneys, and the Library trustees (N.J.S.A. 40A:9-22.6 makes them public records), and any Municipal Ethics Board records if one exists.
-3. Any written conflict-of-interest, recusal or ethics advice given to a commissioner about a matter involving a relative, since January 1, 2021. (Commissioner Tucci said on September 16, 2025 that he recused himself from votes on the 777 Bloomfield Avenue building.)
+3. Any written conflict-of-interest, recusal or ethics advice given to a commissioner about a matter involving a relative, since January 1, 2021. (On September 16, 2025 Commissioner Tucci spoke of having “recused myself from every vote” on the 777 Bloomfield Avenue building.)
 4. The roll-call tally sheets and approved minutes for the Board meeting of December 17, 2024 (Resolution 372-24, the Emergency Management Council appointments), showing how each commissioner voted.
 5. For the Senior Computer Service Technician position and the Assistant Water Operator designation: the job posting, the appointing resolution or personnel action and its date, and the title of the official who made the decision.
 6. The Zoning Board of Adjustment attorney appointment records for the years in which Commissioner Evans's late wife served as counsel.
