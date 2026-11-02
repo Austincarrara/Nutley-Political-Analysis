@@ -34,7 +34,7 @@
       "stats": [
         {
           "n": "No. 1",
-          "label": "777 Nutley, LLC was paid more than any other company the Township has paid since 2021. Only payments passed on to the schools and county, pensions, health benefits, debt and the sewer authority were larger.",
+          "label": "777 Nutley, LLC is the largest company the Township has paid since 2021: $9.03 million in eight months, more than the garbage hauler’s $8.24 million over almost six years. Only pass-through payments, such as school and county taxes, pensions and debt, were larger.",
           "grade": "C",
           "refs": [
             "AR38",
@@ -72,6 +72,18 @@
           "grade": "A",
           "refs": [
             "F014"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Pay nothing more on the 777 deal until the deed to the Township is recorded and the closing papers are posted.",
+          "why": "The Township paid $9.03 million of the $9.8 million price by September 2025, and the State’s sale records through June 2026 show no deed to the Township.",
+          "grade": "C",
+          "refs": [
+            "F014",
+            "TL36",
+            "TL32",
+            "TL34"
           ]
         },
         {
@@ -309,6 +321,27 @@
           "refs": [
             "DC05",
             "DC06"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Post any settlement or redevelopment agreement at least two weeks before the vote on it.",
+          "why": "The ON3 settlement reached the commissioners on or about June 2, 2025, was approved the next evening, and is still not posted.",
+          "grade": "A",
+          "refs": [
+            "RC22",
+            "RC03"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Post O’Toole Scrivo’s bills for the ON3 work, so residents can see what each of the four raises paid for.",
+          "why": "The firm’s no-bid ON3 contract went from $50,000 to $148,516, and two of its named partners gave to Commissioner Tucci’s committee seven months before the award.",
+          "grade": "C",
+          "refs": [
+            "TX12",
+            "F035",
+            "F036"
           ]
         },
         {
@@ -860,13 +893,13 @@
       "options": [
         {
           "who": "The Board",
-          "do": "Post minutes within 45 days of every meeting.",
-          "why": "State law asks for records to be posted online “to the extent feasible”. Belleville and Lyndhurst post minutes for nearly every meeting, and Nutley’s own Planning Board posts its minutes.",
+          "do": "Adopt a rule to post minutes within 45 days of every meeting.",
+          "why": "A State appeals court held that minutes released 58 and 94 business days after a meeting were not “promptly available”. Belleville and Lyndhurst post minutes for nearly every meeting, and Nutley’s own Planning Board posts its minutes.",
           "grade": "C",
           "refs": [
+            "AR39",
             "AR35",
-            "AR37",
-            "RF62"
+            "AR37"
           ]
         },
         {
@@ -880,6 +913,16 @@
             "RC06",
             "RC27",
             "RC18"
+          ]
+        },
+        {
+          "who": "The Board",
+          "do": "Review the minutes of its 74 private sessions and release each one whose reason has passed, with a vote recorded in the minutes.",
+          "why": "State law requires each closed-session resolution to say when the discussion can be made public. We found no vote releasing any of those minutes.",
+          "grade": "C",
+          "refs": [
+            "AR41",
+            "AR15"
           ]
         },
         {

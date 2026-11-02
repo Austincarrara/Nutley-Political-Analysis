@@ -328,3 +328,13 @@ The question for every part of the page: does it help a resident see how the Boa
 - All 335 source buttons open their records.
 - The pronoun scan is clean, and every text block reads at or below grade 11.
 - The quotes in the repaired tables verify against their cached sources.
+
+## Ninth pass: stronger points, and options where they were missing (Version 38, November 2, 2026)
+
+- **Chapter 1's "No. 1" number now gives the comparison.** 777 Nutley, LLC was paid $9.03 million in eight months, more than the garbage hauler's $8.24 million over almost six years (AR38).
+- **New options, each resting on a record:**
+  - Chapter 1: pay nothing more on the 777 deal until the deed is recorded and the closing papers are posted. $9.03 million of $9.8 million is paid, and there is no deed in the State's file through June 2026.
+  - Chapter 2: post any settlement or redevelopment agreement two weeks before the vote. The ON3 settlement was approved the evening after it arrived, and it is still not posted.
+  - Chapter 2: post O'Toole Scrivo's ON3 bills, so residents can see what each of the four raises paid for.
+  - Chapter 5: review the 74 private-session minutes and release those whose reason has passed. N.J.S.A. 10:4-13, added as AR41 and checked word for word, requires each closed-session resolution to say when the discussion can be made public.
+- **The 45-day minutes option is now a Board rule, not a deadline.** It now cites the Appellate Division's holding that 58 and 94 business days were not "promptly available" (AR39). It no longer implies a court-set deadline, which that court vacated.

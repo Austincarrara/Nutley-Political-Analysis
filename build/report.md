@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 426,167 bytes.
+Bundle `site/data/site-data.json`: 428,214 bytes.
 
 | What | Count |
 |---|---:|
@@ -39,7 +39,7 @@ Bundle `site/data/site-data.json`: 426,167 bytes.
 | Plain words: the short version | 318 | 7.7 |
 | Plain words: each chapter | 405 | 7.9 |
 | Chapter points | 442 | 9.5 |
-| Chapter numbers and options | 958 | 8.7 |
+| Chapter numbers and options | 1157 | 8.8 |
 | Our view: thesis and how to read | 92 | 6.2 |
 | Our view: tactic cards (plain line and parts) | 1279 | 8.9 |
 | Our view: judgments and who acted | 544 | 10.4 |
