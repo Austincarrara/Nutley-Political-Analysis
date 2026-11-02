@@ -19,7 +19,7 @@
       "also": "Resolution 305-23 recites the same sentence 47 days after the first gift, and a gift also falls inside the term of 350-22. Resolution 294-24 dates the firm’s proposal “December 1, 2024”, six weeks after the vote.",
       "reconcile": ["a different legal entity, or a personal gift booked under the firm’s name", "a refund (none shows in ELEC)", "a certification signed before the gift (not possible for 294-24, because the look-back runs from the award date)", "a certification that does not match the filing"],
       "settle": "The signed certification and its date, the Township’s determination of value, and the firm’s ELEC Business Entity report (Form BE).",
-      "ask": "Records requests G and H",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Resolution text"], ["A", "ELEC filings"], ["C", "Same entity (name match)"]],
       "detail": "analysis/campaign-finance.md section 4A",
       "refs": ["S051", "S052", "S053", "S054", "S055", "S065", "F032", "F033"]
@@ -27,15 +27,15 @@
     {
       "id": "P2", "kind": "paper", "case": "B",
       "plain": "Four contracts for O’Toole Scrivo say it made no disqualifying gift. State filings show Kevin J. O’Toole and Thomas P. Scrivo, two of its named partners, each gave Commissioner Tucci’s campaign $1,000 on June 4, 2024.",
-      "sowhat": "Whether a partner’s gift counts as the firm’s depends on the partner’s ownership share, which the public cannot see. Two of the resolutions also cite a local rule that Nutley repealed in January 2024.",
+      "sowhat": "Whether a partner’s gift counts as the firm’s depends on the partner’s ownership share, which no posted record shows. Two of the resolutions also cite a local rule that Nutley repealed in January 2024.",
       "headline": "Outside counsel: four awards recite no disqualifying gift. Two of the firm’s named partners each gave Commissioner Tucci’s committee $1,000 on June 4, 2024, inside the term of the first award and 182 to 217 days before the other three. Two of the resolutions still cite a local ordinance repealed in January 2024.",
       "left": {"label": "The paper says", "refs": ["S057"], "caption": "Resolution 361-24, adopted December 3, 2024", "until": "disclosure requirements"},
       "right": {"label": "The record shows", "gifts": true, "caption": "ELEC filings, Commissioner Tucci’s committee"},
       "scale": "Gifts since 2021 total {gifts_total}. Ceilings: $25,000, $25,000, $42,000 and $50,000. The Township has paid the firm {paid_total} since February 2024.",
       "also": "Ordinance 3539 repealed the Township’s own pay-to-play ordinance on January 16, 2024 (introduced by Commissioner Evans), yet Resolutions 361-24 and 9-25 still recite it.",
-      "reconcile": ["the partners’ ownership shares, which decide whether their gifts count as the firm’s, are not in the Township’s records", "a refund (none shows in ELEC)", "a certification that does not match the filing"],
-      "settle": "Each partner’s ownership share, the signed certifications and their dates, and the firm’s Form BE.",
-      "ask": "Records requests G and H",
+      "reconcile": ["the partners’ ownership shares, which decide whether their gifts count as the firm’s, are not in any posted record", "a refund (none shows in ELEC)", "a certification that does not match the filing"],
+      "settle": "Each partner’s ownership share, the signed certifications and their dates, the list of political contributions the firm had to give the Township before the award (N.J.S.A. 19:44A-20.26), and the firm’s Form BE.",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Resolution text"], ["A", "ELEC filings"], ["C", "Partners’ shares and identity"]],
       "detail": "analysis/campaign-finance.md section 4B",
       "refs": ["S056", "S057", "S058", "S059", "S050", "S064", "F035", "F036"]
@@ -51,7 +51,7 @@
       "also": "",
       "reconcile": ["a different legal entity", "the two lawyers hold no ownership share, so their gifts do not count as the firm’s", "a certification that does not match the filing"],
       "settle": "The signed certification and its date, the Tax Assessor’s determination of value, and the firm’s Form BE.",
-      "ask": "Records requests G and H",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Resolution text"], ["A", "ELEC filings"], ["C", "Same entity (employer match)"]],
       "detail": "analysis/campaign-finance.md section 4C",
       "refs": ["S060", "F037", "F038", "F039"]
@@ -67,7 +67,7 @@
       "also": "The recital names Viridian Environmental Consultants, another vendor, as the party the contract will prohibit from contributing: a template carried over. Later awards to the firm are more than a year after the gifts.",
       "reconcile": ["a different legal entity", "a certification that does not match the filing"],
       "settle": "The signed certification and its date, and the firm’s Form BE.",
-      "ask": "Records requests G and H",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Resolution text"], ["A", "ELEC filings"], ["C", "Same entity (name match)"]],
       "detail": "analysis/campaign-finance.md section 4D",
       "refs": ["S061", "F040", "F041"]
@@ -83,7 +83,7 @@
       "also": "Deputy Mayor Evans said the same night that Commissioner Tucci “has abstained from voting on that item” on every payment. The minutes show Commissioner Tucci abstaining on the ordinances, the resolutions and the payment line on four other bill lists. The State’s sale records show the building and the corner lot sold in December 2023 for $1.8 million; the Township’s appraisal valued them at about $2.8 million a year later.",
       "reconcile": ["the bill list is one vote on many lines, and Commissioner Tucci may have abstained on the payment line only (the minutes record no exception)", "the minutes may not record an abstention that was spoken"],
       "settle": "The Clerk’s tally sheets for those bill lists, any ethics advice Commissioner Tucci received, and the purchase agreement.",
-      "ask": "Records requests A and B",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Minutes"], ["A", "Statement in public"]],
       "detail": "analysis/case-777-bloomfield.md",
       "refs": ["V019", "V007", "V009", "V014", "S006", "S007", "TL16", "TL17", "TL12"]
@@ -99,7 +99,7 @@
       "also": "Resolution 182-21 (Millennium Strategies) has the same process mismatch. Resolution 117-26 (Hawkins, Delafield & Wood) is the work-and-amount mismatch.",
       "reconcile": ["a clerical error in the notice", "the notice describes a different contract than the resolution"],
       "settle": "The contract file shows which process was actually used.",
-      "ask": "Records request B",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Resolution text"], ["A", "Clerk’s notice"]],
       "detail": "analysis/areas-of-concern.md item 12",
       "refs": ["S033", "S034", "S035", "S036", "S041", "S042"]
@@ -115,7 +115,7 @@
       "also": "The 2025 retiree line prints the “employee and spouse” rate for 63 retirees as $3,588.00, which looks like a dropped digit for $35,888.00.",
       "reconcile": ["the two tables count different things (the budget does not say)", "a typing error in one of them"],
       "settle": "The Chief Financial Officer’s worksheets for the two tables.",
-      "ask": "Records request E",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Budget tables"], ["C", "Reading of the typing error"]],
       "detail": "analysis/areas-of-concern.md item 12",
       "refs": ["F026", "F027", "F029", "F031"]
@@ -128,7 +128,7 @@
       "shows": "Together they received $3.87 million from January 2021 to October 2026. None appears in any agenda, resolution, ordinance or set of minutes we could search, and the Clerk’s notices do not name them. Many are probably purchases through cooperative or State contracts, which the Board approves in general terms without naming vendors; the bill lists cannot say which.",
       "scale": "$3.87 million across 14 suppliers. The largest are Advanced Enterprises Recycling ($674,000) and Mobile Techtronics ($523,000).",
       "settle": "The Clerk can name the contract or purchase authority behind each payee.",
-      "ask": "Records request C",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "The gap"], ["C", "The reason is not known"]],
       "detail": "analysis/areas-of-concern.md item 9; research/vendor-mentions.csv",
       "refs": ["S028", "S029"]
@@ -141,7 +141,7 @@
       "shows": "Of 18 salary ordinances in the posted files, 13 were adopted at least six months after their effective date and 5 within a month. Ordinances 3530 and 3532 (November 9, 2023) fixed salaries “effective January 1, 2021 through December 31, 2025”, 34 months after the start. The 2026 ordinance (3620, adopted August 18, 2026) sets ranges: Township Attorney $55,000 to $150,000; Chief Financial Officer $125,000 to $185,000. A resident cannot learn from an ordinance what anyone is paid, or when a raise was authorized.",
       "scale": "13 of 18 ordinances adopted six or more months after their effective date.",
       "settle": "Payroll records, and the Division of Local Government Services’ guidance on retroactive salary ordinances (not researched).",
-      "ask": "Records request E",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Ordinances"]],
       "detail": "analysis/areas-of-concern.md item 5; research/salary-ordinances.csv",
       "refs": ["SO3530", "SO3532", "SO3620"]
@@ -154,7 +154,7 @@
       "shows": "Since November 2021 the Township has retained a Nutley firm, Thomas Greco Publishing, for “government relations and support primarily related to the ongoing redevelopments” of the former Roche site, each year as a no-bid award, each introduced by the sitting Mayor on behalf of the whole Board. Commissioner Petracco seconded the 2021 award and Commissioner Tucci the 2022, 2025 and 2026 renewals. The 2022, 2023 and 2025 terms were split equally across the five commissioners’ departments. The monthly rate rose from $5,000 to $7,250. A donor named Thomas Greco, who gives the firm as employer, gave four $500 gifts in 2019 and 2020, two to Commissioner Tucci’s committee and one each to Commissioner Petracco’s and Commissioner Scarpelli’s, 20 to 32 months before the first award, and none since.",
       "scale": "$359,000 paid since 2022; renewal up to $87,000 for 2026–27.",
       "settle": "The contract, its deliverables and the firm’s ownership.",
-      "ask": "Records request C",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Resolutions, bill lists, ELEC"], ["C", "Ownership unknown"]],
       "detail": "analysis/areas-of-concern.md item 4",
       "refs": ["S038", "S039", "O039", "F042", "F043", "F044", "F045"]
@@ -167,7 +167,7 @@
       "shows": "The 2024 audit’s Comments and Recommendations say so in plain words. The opinion on the funds is unmodified, the auditors reviewed disbursements and found nothing clear-cut, and the Township’s response commits to a quarterly abatement reconciliation.",
       "scale": "Two findings in the 2024 audit.",
       "settle": "The executed agreement, and the quarterly reconciliation the Township promised.",
-      "ask": "Records request D",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Audit"]],
       "detail": "analysis/areas-of-concern.md item 3",
       "refs": ["S016", "S017", "S018"]
@@ -180,7 +180,7 @@
       "shows": "Delgen Press was paid $69,578 by the five commissioners’ committees (Petracco $25,967, Kelly $15,582, Evans $14,030, Scarpelli $13,817, Tucci $181) and $103,452 by the Township (180 lines, 2021 to August 2026). No agenda, resolution, ordinance or set of minutes in the 981 Board documents searched names it, and neither do the Clerk’s notices. One printer serving every campaign and the Township is common in a small town; it is also the kind of overlap a quotes file would show.",
       "scale": "$69,578 from the committees; $103,452 from the Township.",
       "settle": "The Township’s purchase records and the firm’s ownership (State business registry).",
-      "ask": "Records requests C and H",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Amounts"], ["C", "Owner not established"]],
       "detail": "analysis/campaign-finance.md section 5; research/elec-expense-payees.csv",
       "refs": []
@@ -245,7 +245,7 @@
       "shows": "The bill lists show about 80 individuals a year receiving two refunds, each June and December, charged to Parks & Public Property: about $270,000 a year, $1.55 million from 2021 to October 2026 (my totals). The authority is Township Code § 127-32. One payee has the same name as Commissioner Tucci, who directs that department ($6,550.80 in June and again in December 2021), and Commissioner Tucci, then Mayor, described the benefit in public (S015). Whether a sitting commissioner counts as an “active employee” under the Code is a legal question for the Township Attorney.",
       "scale": "About $270,000 a year.",
       "settle": "The Township Attorney’s opinion on eligibility.",
-      "ask": "Records request E",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Code and bill lists"], ["C", "Totals"]],
       "detail": "analysis/areas-of-concern.md item 6",
       "refs": ["S014", "S015"]
@@ -271,7 +271,7 @@
       "shows": "The Municipal Engineer appears in Township and board records as an employee of Pennoni, the Township’s largest engineering vendor ($1.16 million). The staff directory lists a Township Forester and a Qualified Purchasing Agent; the Clerk’s notices show each function is bought from the person’s own firm. Inglesino Taylor ($1.75 million from the Township) is also counsel to the Board of Education, the Township’s tenant at 777 Bloomfield Avenue.",
       "scale": "Pennoni $1.16 million; Inglesino $1.75 million; Shade Tree Department LLC $139,182.",
       "settle": "Conflict waivers or engagement letters where one firm serves both public bodies.",
-      "ask": "Records request C",
+      "ask": "The records requests under What should happen, on this page",
       "grades": [["A", "Township and board records"], ["B", "Firm pages"]],
       "detail": "analysis/areas-of-concern.md item 4",
       "refs": ["O029", "DR08", "DR09", "S023", "O037", "O038"]

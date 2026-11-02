@@ -40,26 +40,26 @@
     {
       "id": "evans", "title": "Deputy Mayor Evans", "dept": "Revenue and Finance",
       "facts": [
-        {"grade": "A", "text": "Commissioner Evans’s official biography says his late wife, Yolanda Perrotta Evans, was an attorney who served as counsel to the Zoning Board of Adjustment.", "refs": ["FT04a"]}
+        {"grade": "A", "text": "Commissioner Evans’s official biography says Commissioner Evans’s late wife, Yolanda Perrotta Evans, was an attorney who served as counsel to the Zoning Board of Adjustment.", "refs": ["FT04a"]}
       ],
-      "not_shown": "The biography gives no dates and does not say who appointed her. I found no relative of Commissioner Evans in a current Township role, vendor or deal.",
+      "not_shown": "The biography gives no dates and does not say who appointed her. We found no relative of Commissioner Evans in a current Township role, vendor or deal.",
       "settle": "The Board of Adjustment’s attorney appointments for the years she served."
     },
     {
       "id": "petracco", "title": "Commissioner Petracco", "dept": "Public Safety",
       "facts": [
-        {"grade": "A", "text": "Commissioner Petracco’s official biography says he is married with three sons and that he built the store now called Petracco and Sons.", "refs": ["FT05a", "FT05b"]},
-        {"grade": "A", "text": "His campaign committee paid “Petracco & Sons Deli” $4,739 in four payments from 2024 to 2026 (fundraising food, a senior luncheon, catering donations). The State filings do not say who owns the business now.", "refs": ["FT05c"]}
+        {"grade": "A", "text": "Commissioner Petracco’s official biography says Commissioner Petracco is married with three sons and built the store now called Petracco and Sons.", "refs": ["FT05a", "FT05b"]},
+        {"grade": "A", "text": "Commissioner Petracco’s campaign committee paid “Petracco & Sons Deli” $4,739 in four payments from 2024 to 2026 (fundraising food, a senior luncheon, catering donations). The State filings do not say who owns the business now.", "refs": ["FT05c"]}
       ],
       "not_shown": "The Township’s bill lists show no payment to a business with that name.",
-      "settle": "His Financial Disclosure Statement (business interests over 10%) and the State business registry."
+      "settle": "Commissioner Petracco’s Financial Disclosure Statement (business interests over 10%) and the State business registry."
     },
     {
       "id": "kelly", "title": "Mayor Kelly", "dept": "Public Affairs and Health",
       "facts": [
-        {"grade": "A", "text": "The Mayor appoints the Library trustees. He appointed Commissioner Scarpelli’s son to the Library Board for 2025 to 2029.", "refs": ["FT01k", "FT01g"]}
+        {"grade": "A", "text": "The Mayor appoints the Library trustees. The Mayor appointed a Salvatore Scarpelli to the Library Board for 2025 to 2029.", "refs": ["FT01k", "FT01g"]}
       ],
-      "not_shown": "I found no family tie between the Mayor and a Township role, vendor or deal. That is not proof there is none, because the State form asks only about a spouse or dependent child.",
+      "not_shown": "We found no family tie between the Mayor and a Township role, vendor or deal. That is not proof there is none, because the State form asks only about a spouse or dependent child.",
       "settle": "The Mayor’s Financial Disclosure Statement."
     }
   ],

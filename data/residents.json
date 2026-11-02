@@ -311,10 +311,19 @@
   "adv_more": [
     {
       "grade": "B",
-      "text": "What the firm is: trade press describes Thomas Greco Publishing, Inc. as a publisher of automotive trade-association magazines, with Thomas Greco as its president. No record collected shows it publishing local news about the Township, or what it delivered for the retainer.",
       "refs": [
-        "OC26"
-      ]
+        "OC26",
+        "OC35"
+      ],
+      "text": "What the firm is: trade press describes Thomas Greco Publishing, Inc. as a publisher of automotive trade-association magazines, with Thomas Greco as its president. The firm’s own 2026 release says its student interns “cover Township of Nutley events” and help with Township social media."
+    },
+    {
+      "grade": "A",
+      "refs": [
+        "OC34",
+        "OC14"
+      ],
+      "text": "What the record shows about the work: since 2024 the resolutions call the retainer “local public relations and proactive media support”, and since July 2022 a Thomas Greco has hosted the Township’s monthly “Inside Nutley” podcast, which features the Mayor and the commissioners. No posted record says whether the retainer pays for the podcast."
     },
     {
       "grade": "C",

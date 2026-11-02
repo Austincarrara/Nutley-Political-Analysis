@@ -387,12 +387,12 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 .facts li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: start; }
 .facts li .grade { margin-top: 3px; }
 .facts li .gwrap { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; max-width: 6.5rem; }
-.facts li .gwrap /* the data-center law table: the new plan column leads */
+.facts li .gwrap .gtag { margin: 0; }
+/* the data-center law table: the new plan column leads */
 .dc-law { min-width: 640px; }
 .dc-law th[scope="row"] { text-align: left; font-weight: 600; white-space: nowrap; }
 .dc-law td:nth-child(3) { color: var(--ink); }
 .dc-law td, .dc-law th { vertical-align: top; }
-.gtag { margin: 0; }
 .fam-block .ns, .fam-block .st { margin: 4px 0 0; font-size: .9rem; color: var(--ink2); }
 .fam-others { margin-top: 22px; max-width: 78ch; }
 .fam-chart { margin-top: 22px; }
@@ -553,7 +553,6 @@ main > section.opinion { border-top: 3px solid var(--ink); }
 .ladder .ann-row { margin: -4px 0 4px; }
 .ladder .ann { margin: 0; padding: 3px 8px; border-left: 3px solid var(--orange); font-size: .85rem; font-weight: 600; color: var(--ink); }
 .grow-row .val .add { display: block; font-size: .75rem; }
-}
 @media (max-width: 520px) { .ladder .ann-row > span { display: none; } }
 /* connections map: guided cases */
 .ev.lk { border-style: dashed; }
@@ -840,8 +839,6 @@ details#names > .lede { margin-top: 12px; }
   .gift-table th, .gift-table td { border: 0; padding: 2px 0; }
   .gift-table td[data-l]::before { content: attr(data-l); display: block; font: 600 .68rem/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
   .gift-table .n { text-align: left; }
-}
-@media (max-width: 640px) {
 }
 
 /* chapter list with each chapter's three numbers */
@@ -1203,42 +1200,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "title": "Words used on this page",
    "terms": [
     {
-     "t": "Board of Commissioners",
-     "d": "The five elected officials who run Nutley together. Each also directs one department. This is the commission form of government.",
-     "refs": [
-      "RF15"
-     ]
-    },
-    {
-     "t": "Mayor",
-     "d": "One of the five commissioners, chosen by the Board. The Mayor appoints some board members, such as the Library trustees.",
-     "refs": [
-      "FT01k"
-     ]
-    },
-    {
-     "t": "Ordinance and resolution",
-     "d": "An ordinance is a local law. A resolution is a formal decision, such as awarding a contract. The Board votes on both at public meetings.",
-     "refs": []
-    },
-    {
-     "t": "Bill list",
-     "d": "The list of payments the Board approves at its meetings.",
-     "refs": []
-    },
-    {
-     "t": "PILOT",
-     "d": "“Payment in lieu of taxes.” A yearly payment from a property instead of ordinary property tax.",
-     "refs": [
-      "RF27"
-     ]
-    },
-    {
-     "t": "No-bid award",
-     "d": "A contract given without public bidding. State law allows it for professional services such as law, engineering and architecture.",
-     "refs": []
-    },
-    {
      "t": "Bid limit",
      "d": "The dollar amount above which a town must advertise and take bids. It is $17,500, or up to $53,000 for a town with a Qualified Purchasing Agent (since July 1, 2025).",
      "refs": [
@@ -1247,19 +1208,21 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      ]
     },
     {
-     "t": "Pay-to-play rule",
-     "d": "A State law that bars a business from a no-bid public contract over $17,500 if it gave a reportable gift to an official’s campaign in the year before. Since 2023 a gift to a party committee no longer counts.",
+     "t": "Bill list",
+     "d": "The list of payments the Board approves at its meetings.",
+     "refs": []
+    },
+    {
+     "t": "Board of Commissioners",
+     "d": "The five elected officials who run Nutley together. Each also directs one department. This is the commission form of government.",
      "refs": [
-      "S043",
-      "S047"
+      "RF15"
      ]
     },
     {
-     "t": "Reportable gift",
-     "d": "A campaign gift above the line at which it must be itemized. The line is $200 since 2023.",
-     "refs": [
-      "S043"
-     ]
+     "t": "Campaign committee",
+     "d": "The account a candidate uses to raise and spend campaign money.",
+     "refs": []
     },
     {
      "t": "Certification",
@@ -1272,23 +1235,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "refs": [
       "RF56"
      ]
-    },
-    {
-     "t": "Campaign committee",
-     "d": "The account a candidate uses to raise and spend campaign money.",
-     "refs": []
-    },
-    {
-     "t": "OPRA",
-     "d": "The Open Public Records Act. It lets anyone ask for government records. In Nutley the Municipal Clerk handles requests.",
-     "refs": [
-      "RF54"
-     ]
-    },
-    {
-     "t": "Recuse and abstain",
-     "d": "To step aside from a vote. An abstention is recorded in the minutes.",
-     "refs": []
     },
     {
      "t": "Financial Disclosure Statement",
@@ -1306,6 +1252,62 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "refs": [
       "RF32",
       "RF41"
+     ]
+    },
+    {
+     "t": "Mayor",
+     "d": "One of the five commissioners, chosen by the Board. The Mayor appoints some board members, such as the Library trustees.",
+     "refs": [
+      "FT01k"
+     ]
+    },
+    {
+     "t": "No-bid award",
+     "d": "A contract given without public bidding. State law allows it for professional services such as law, engineering and architecture.",
+     "refs": []
+    },
+    {
+     "t": "OPRA",
+     "d": "The Open Public Records Act. It lets anyone ask for government records. In Nutley the Municipal Clerk handles requests.",
+     "refs": [
+      "RF54"
+     ]
+    },
+    {
+     "t": "Ordinance and resolution",
+     "d": "An ordinance is a local law. A resolution is a formal decision, such as awarding a contract. The Board votes on both at public meetings.",
+     "refs": []
+    },
+    {
+     "t": "Pass-through",
+     "d": "Our word for money the Township pays on to someone else: school and county taxes, health benefits, pensions and debt. The bill lists do not use the term.",
+     "refs": []
+    },
+    {
+     "t": "Pay-to-play rule",
+     "d": "A State law that bars a business from a no-bid public contract over $17,500 if it gave a reportable gift to an official’s campaign in the year before. Since 2023 a gift to a party committee no longer counts.",
+     "refs": [
+      "S043",
+      "S047"
+     ]
+    },
+    {
+     "t": "PILOT",
+     "d": "“Payment in lieu of taxes.” A yearly payment from a property instead of ordinary property tax.",
+     "refs": [
+      "RF27"
+     ]
+    },
+    {
+     "t": "Recuse and abstain",
+     "d": "To step aside from a vote. An abstention is recorded in the minutes.",
+     "refs": []
+    },
+    {
+     "t": "Reportable gift",
+     "d": "A campaign gift above the line at which it must be itemized. The line is $200 since 2023.",
+     "refs": [
+      "S043"
      ]
     }
    ]
@@ -1492,7 +1494,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "dept": "Public Safety",
      "process": "non-fair-and-open",
      "over": true,
-     "title": "Award of non -fair and open contract for labor counsel / Antonelli, Kantor and Rivera / Term: January 1, 2025 through December 31, 2025 / Total: not to exceed $75,000",
+     "title": "Award of non-fair and open contract for labor counsel / Antonelli, Kantor and Rivera / Term: January 1, 2025 through December 31, 2025 / Total: not to exceed $75,000",
      "doc": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/773.pdf",
      "agenda": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31339.pdf",
      "gifts_before": [
@@ -1708,7 +1710,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "process": "non-fair-and-open",
      "over": true,
      "title": "Award of Non-Fair and Open Professional Services Contract / Law Firm of O’Toole Scrivo / Outside Counsel to provide consultation services regarding best employment practices / Hourly rate of $295.00 not to exceed $25,000.00 total / Term: November 20, 2023 through November 19, 2024",
-     "doc": "",
+     "doc": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/619.pdf",
      "agenda": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/28116.pdf",
      "gifts_before": [],
      "gifts_inside": [
@@ -1979,14 +1981,14 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "id": "R-112-22",
      "res": "112-22",
      "vote": "2022-04-05",
-     "start": "",
-     "end": "",
-     "amount": 4.0,
+     "start": "2022-02-23",
+     "end": "2023-02-22",
+     "amount": 42000.0,
      "sponsor": "Evans",
      "dept": "Revenue & Finance",
      "process": "non-fair-and-open",
-     "over": false,
-     "title": "Award of professional services contract to Steven J. Martino, Esq., of the Law Firm of Iacullo, Martino, Machtemes & Reinitz / Legal Counsel concerning Municipal Tax Appeals/ Amount not to exceed $4 2,000.00 / February 23 , 2022 through February 22, 2023",
+     "over": true,
+     "title": "Award of professional services contract to Steven J. Martino, Esq., of the Law Firm of Iacullo, Martino, Machtemes & Reinitz / Legal Counsel concerning Municipal Tax Appeals/ Amount not to exceed $42,000.00 / February 23, 2022 through February 22, 2023",
      "doc": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/372.pdf",
      "agenda": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/21747.pdf",
      "gifts_before": [],
@@ -1997,14 +1999,14 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "id": "R-294-22",
      "res": "294-22",
      "vote": "2022-11-01",
-     "start": "",
-     "end": "",
-     "amount": 4200.0,
+     "start": "2023-02-23",
+     "end": "2024-02-22",
+     "amount": 42000.0,
      "sponsor": "Evans",
      "dept": "Revenue & Finance",
      "process": "non-fair-and-open",
-     "over": false,
-     "title": "Award of professional services contract to Steven J. Martino, Esq., of the Law Firm of Iacullo, Martino, Machtem es & Reinitz/ Legal Counsel concerning Municipal Tax Appeals/ Amou nt not to exceed $42,00 0.00 / February 23, 2023 through February 22, 2024",
+     "over": true,
+     "title": "Award of professional services contract to Steven J. Martino, Esq., of the Law Firm of Iacullo, Martino, Machtemes & Reinitz/ Legal Counsel concerning Municipal Tax Appeals/ Amount not to exceed $42,000.00 / February 23, 2023 through February 22, 2024",
      "doc": "",
      "agenda": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/24183.pdf",
      "gifts_before": [],
@@ -2119,8 +2121,8 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "id": "R-5-21",
      "res": "5-21",
      "vote": "2021-01-05",
-     "start": "",
-     "end": "",
+     "start": "2021-01-01",
+     "end": "2021-12-31",
      "amount": 6200.0,
      "sponsor": "Petracco",
      "dept": "Public Safety",
@@ -2137,14 +2139,14 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "id": "R-323-24",
      "res": "323-24",
      "vote": "2024-11-07",
-     "start": "",
-     "end": "",
+     "start": "2024-11-07",
+     "end": "2025-11-07",
      "amount": 38000.0,
      "sponsor": "Tucci",
      "dept": "Parks & Public Property",
      "process": "non-fair-and-open",
      "over": true,
-     "title": "Award of a non -fair and open contract to Dassa -Haines Architectural Group, LLC / Architectural Services for Renovations to Nutley Municipal Chambers and Nutley Emergency Building",
+     "title": "Award of a non-fair and open contract to Dassa-Haines Architectural Group, LLC / Architectural Services for Renovations to Nutley Municipal Chambers and Nutley Emergency Building",
      "doc": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/834.pdf",
      "agenda": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31534.pdf",
      "gifts_before": [
@@ -2165,7 +2167,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "dept": "Parks & Public Property",
      "process": "non-fair-and-open",
      "over": true,
-     "title": "Award a Professional Services Contract to Dassa -Haines Architectural Group, LLC / Renovations to Nutley Fire Department Headquarters / Not to exceed $25,000.00 / Term: October 7, 2025 through October 6, 2026",
+     "title": "Award a Professional Services Contract to Dassa-Haines Architectural Group, LLC / Renovations to Nutley Fire Department Headquarters / Not to exceed $25,000.00 / Term: October 7, 2025 through October 6, 2026",
      "doc": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1289.pdf",
      "agenda": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35227.pdf",
      "gifts_before": [],
@@ -2183,7 +2185,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "dept": "Parks & Public Property",
      "process": "non-fair-and-open",
      "over": false,
-     "title": "Authorize the award of a Professional Services contract to Dassa - Haines Architectural Group / Architectural services with respect to renovations to Renovations to the Nutley Fire Department’s Station 2, 119 Chestnut Street / Total: $10,900.00",
+     "title": "Authorize the award of a Professional Services contract to Dassa-Haines Architectural Group / Architectural services with respect to renovations to Renovations to the Nutley Fire Department’s Station 2, 119 Chestnut Street / Total: $10,900.00",
      "doc": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1529.pdf",
      "agenda": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf",
      "gifts_before": [],
@@ -2201,7 +2203,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "dept": "Parks & Public Property",
      "process": "non-fair-and-open",
      "over": false,
-     "title": "Professional Services Contract Award to Dassa -Haines Architectural Group, LLC /Architectural services for renovations to Nutley Health Department / May 5, 2026 – May 4, 2027 / Not to exceed $6,750.00",
+     "title": "Professional Services Contract Award to Dassa-Haines Architectural Group, LLC /Architectural services for renovations to Nutley Health Department / May 5, 2026 – May 4, 2027 / Not to exceed $6,750.00",
      "doc": "https://www.nutleynj.org/meetingfiles/98482/resolution/2dbc63b579f445fdb7ea3c2af43cbdc5.pdf",
      "agenda": "https://www.nutleynj.org/meetingfiles/98482/agendas/cc0c5d514eea4fdfa7edb20e2fff16ef.pdf",
      "gifts_before": [],
@@ -2219,7 +2221,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "dept": "Parks & Public Property",
      "process": "non-fair-and-open",
      "over": true,
-     "title": "Award of non -fair and open contract to Dass a-Haines Architectural Group LLC. / Renovations to the Nutley Fire Station located at 119 Chestnut St./ May 19, 2026 through May 18, 2027 / Not to exceed $27,700.00",
+     "title": "Award of non-fair and open contract to Dassa-Haines Architectural Group LLC. / Renovations to the Nutley Fire Station located at 119 Chestnut St./ May 19, 2026 through May 18, 2027 / Not to exceed $27,700.00",
      "doc": "https://www.nutleynj.org/meetingfiles/98483/resolution/9316ed9114e74d5ea431fb8809bd418b.pdf",
      "agenda": "https://www.nutleynj.org/meetingfiles/98483/agendas/7813f55bf54c4250a437505b5e8dd343.pdf",
      "gifts_before": [],
@@ -2237,7 +2239,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "dept": "Parks & Public Property",
      "process": "professional services (process unstated)",
      "over": false,
-     "title": "Extension of professional services contract awarded to Dassa -Haines Architectural Group by Resolution",
+     "title": "Extension of professional services contract awarded to Dassa-Haines Architectural Group by Resolution",
      "doc": "https://www.nutleynj.org/meetingfiles/98483/resolution/9316ed9114e74d5ea431fb8809bd418b.pdf",
      "agenda": "https://www.nutleynj.org/meetingfiles/98483/agendas/7813f55bf54c4250a437505b5e8dd343.pdf",
      "gifts_before": [],
@@ -2248,8 +2250,8 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "id": "R-245-26",
      "res": "245-26",
      "vote": "2026-09-15",
-     "start": "",
-     "end": "",
+     "start": "2026-09-15",
+     "end": "2027-09-14",
      "amount": 28750.0,
      "sponsor": "Tucci",
      "dept": "Parks & Public Property",
@@ -2335,8 +2337,8 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "id": "R-259-23",
      "res": "259-23",
      "vote": "2023-10-17",
-     "start": "",
-     "end": "",
+     "start": "2023-10-15",
+     "end": "2024-10-14",
      "amount": 15000.0,
      "sponsor": "Scarpelli",
      "dept": "Public Works",
@@ -2346,15 +2348,17 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "doc": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/600.pdf",
      "agenda": "",
      "gifts_before": [],
-     "gifts_inside": [],
+     "gifts_inside": [
+      "2052056"
+     ],
      "recital": ""
     },
     {
      "id": "R-300-24",
      "res": "300-24",
      "vote": "2024-10-15",
-     "start": "",
-     "end": "",
+     "start": "2024-10-15",
+     "end": "2025-10-14",
      "amount": 15000.0,
      "sponsor": "Kelly",
      "dept": "Public Affairs & Health",
@@ -2458,7 +2462,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "a certification that does not match the filing"
     ],
     "settle": "The signed certification and its date, the Township’s determination of value, and the firm’s ELEC Business Entity report (Form BE).",
-    "ask": "Records requests G and H",
+    "ask": "The records requests under What should happen, on this page",
     "grades": [
      [
       "A",
@@ -2473,7 +2477,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "Same entity (name match)"
      ]
     ],
-    "detail": "analysis/campaign-finance.md section 4A",
+    "detail": "our notes section 4A",
     "refs": [
      "S051",
      "S052",
@@ -2517,17 +2521,17 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "kind": "paper",
     "case": "B",
     "plain": "Four contracts for O’Toole Scrivo say it made no disqualifying gift. State filings show Kevin J. O’Toole and Thomas P. Scrivo, two of its named partners, each gave Commissioner Tucci’s campaign $1,000 on June 4, 2024.",
-    "sowhat": "Whether a partner’s gift counts as the firm’s depends on the partner’s ownership share, which the public cannot see. Two of the resolutions also cite a local rule that Nutley repealed in January 2024.",
+    "sowhat": "Whether a partner’s gift counts as the firm’s depends on the partner’s ownership share, which no posted record shows. Two of the resolutions also cite a local rule that Nutley repealed in January 2024.",
     "headline": "Outside counsel: four awards recite no disqualifying gift. Two of the firm’s named partners each gave Commissioner Tucci’s committee $1,000 on June 4, 2024, inside the term of the first award and 182 to 217 days before the other three. Two of the resolutions still cite a local ordinance repealed in January 2024.",
     "scale": "Gifts since 2021 total $2,000. Ceilings: $25,000, $25,000, $42,000 and $50,000. The Township has paid the firm $261,804 since February 2024.",
     "also": "Ordinance 3539 repealed the Township’s own pay-to-play ordinance on January 16, 2024 (introduced by Commissioner Evans), yet Resolutions 361-24 and 9-25 still recite it.",
     "reconcile": [
-     "the partners’ ownership shares, which decide whether their gifts count as the firm’s, are not in the Township’s records",
+     "the partners’ ownership shares, which decide whether their gifts count as the firm’s, are not in any posted record",
      "a refund (none shows in ELEC)",
      "a certification that does not match the filing"
     ],
-    "settle": "Each partner’s ownership share, the signed certifications and their dates, and the firm’s Form BE.",
-    "ask": "Records requests G and H",
+    "settle": "Each partner’s ownership share, the signed certifications and their dates, the list of political contributions the firm had to give the Township before the award (N.J.S.A. 19:44A-20.26), and the firm’s Form BE.",
+    "ask": "The records requests under What should happen, on this page",
     "grades": [
      [
       "A",
@@ -2542,7 +2546,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "Partners’ shares and identity"
      ]
     ],
-    "detail": "analysis/campaign-finance.md section 4B",
+    "detail": "our notes section 4B",
     "refs": [
      "S056",
      "S057",
@@ -2596,7 +2600,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "a certification that does not match the filing"
     ],
     "settle": "The signed certification and its date, the Tax Assessor’s determination of value, and the firm’s Form BE.",
-    "ask": "Records requests G and H",
+    "ask": "The records requests under What should happen, on this page",
     "grades": [
      [
       "A",
@@ -2611,7 +2615,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "Same entity (employer match)"
      ]
     ],
-    "detail": "analysis/campaign-finance.md section 4C",
+    "detail": "our notes section 4C",
     "refs": [
      "S060",
      "F037",
@@ -2661,7 +2665,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "a certification that does not match the filing"
     ],
     "settle": "The signed certification and its date, and the firm’s Form BE.",
-    "ask": "Records requests G and H",
+    "ask": "The records requests under What should happen, on this page",
     "grades": [
      [
       "A",
@@ -2676,7 +2680,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "Same entity (name match)"
      ]
     ],
-    "detail": "analysis/campaign-finance.md section 4D",
+    "detail": "our notes section 4D",
     "refs": [
      "S061",
      "F040",
@@ -2719,14 +2723,14 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "shows": "The 2024 audit’s Comments and Recommendations say so in plain words. The opinion on the funds is unmodified, the auditors reviewed disbursements and found nothing clear-cut, and the Township’s response commits to a quarterly abatement reconciliation.",
     "scale": "Two findings in the 2024 audit.",
     "settle": "The executed agreement, and the quarterly reconciliation the Township promised.",
-    "ask": "Records request D",
+    "ask": "The records requests under What should happen, on this page",
     "grades": [
      [
       "A",
       "Audit"
      ]
     ],
-    "detail": "analysis/areas-of-concern.md item 3",
+    "detail": "our notes item 3",
     "refs": [
      "S016",
      "S017",
@@ -2749,7 +2753,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "Statute, State guidance, ordinances"
      ]
     ],
-    "detail": "analysis/campaign-finance.md section 1",
+    "detail": "our notes section 1",
     "refs": [
      "S043",
      "S046",
@@ -2763,23 +2767,23 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "nothing_found": [
    {
     "text": "No gift from Inglesino, Pennoni, Nisivoccia, Millennium, DMR, FAR, Ricci, Viridian, the Banker Group, Scarinci Hollenbeck, Hawkins Delafield or Phoenix Advisors, or from people who give them as employer, appears in any Nutley committee’s itemized receipts. We searched names and employers; a spelling variant could be missed.",
-    "detail": "analysis/campaign-finance.md section 3"
+    "detail": "our notes section 3"
    },
    {
     "text": "ELEC’s list of complaints and decisions has no entry for any Nutley candidate or committee.",
-    "detail": "analysis/campaign-finance.md section 1"
+    "detail": "our notes section 1"
    },
    {
     "text": "None of the Township’s 150 largest payees, the 777 sellers, Prism (the ON3 owner) or the commissioners’ documented relatives appears on the State’s debarment list (February 2024, the newest public edition), and a search of published enforcement records found no conviction, indictment or penalty against them.",
-    "detail": "analysis/associates-record-check.md"
+    "detail": "our notes"
    },
    {
     "text": "Award amounts do not crowd up to the $17,500 line, and we found no clear same-year splitting of awards to stay under it. The commonest figure is $15,000, mostly annual law-firm renewals.",
-    "detail": "analysis/tactics.md, tests 2 and 4"
+    "detail": "our notes, tests 2 and 4"
    },
    {
     "text": "No business address is shared by two different vendors among the 91 addresses in the Clerk’s notices.",
-    "detail": "analysis/areas-of-concern.md item 10"
+    "detail": "our notes item 10"
    }
   ]
  },
@@ -2802,13 +2806,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "RF40"
     ]
    },
-   "so_what": "So the State disclosure form will not show a commissioner’s adult son, brother or parent. The Township’s policy reaches them, but the policy sits in an Employee Handbook that is not among the files collected. A resident cannot see from the filings whether a family tie was reviewed.",
-   "example_title": "How the question has been answered in public",
-   "example": "In April 2022 a resident asked the then-Mayor whether appointing a Township vendor to the Zoning Board was nepotism. He answered that the man was a vendor through public bid and “not related to anyone in my department.” Asked if the man was related to anyone, he said: “No, sir. Not to my knowledge.”",
-   "example_refs": [
-    "CT01a",
-    "CT01b"
-   ]
+   "so_what": "So the State disclosure form will not show a commissioner’s adult son, brother or parent. The Township’s policy reaches them, but the policy sits in an Employee Handbook that is not among the files collected. A resident cannot see from the filings whether a family tie was reviewed."
   },
   "blocks": [
    {
@@ -2926,66 +2924,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     ],
     "not_shown": "Whether anyone else bid on the Can-Am vehicle. Which votes Commissioner Tucci skipped, beyond Commissioner Tucci’s own statement.",
     "settle": "The bid file for Resolution 43-26, the Clerk’s tally sheets for the three bill lists, any ethics advice Commissioner Tucci received, and Commissioner Tucci’s Financial Disclosure Statement."
-   },
-   {
-    "id": "evans",
-    "title": "Deputy Mayor Evans",
-    "dept": "Revenue and Finance",
-    "teaser": "",
-    "facts": [
-     {
-      "grade": "A",
-      "text": "Commissioner Evans’s official biography says his late wife, Yolanda Perrotta Evans, was an attorney who served as counsel to the Zoning Board of Adjustment.",
-      "refs": [
-       "FT04a"
-      ]
-     }
-    ],
-    "not_shown": "The biography gives no dates and does not say who appointed her. I found no relative of Commissioner Evans in a current Township role, vendor or deal.",
-    "settle": "The Board of Adjustment’s attorney appointments for the years she served."
-   },
-   {
-    "id": "petracco",
-    "title": "Commissioner Petracco",
-    "dept": "Public Safety",
-    "teaser": "",
-    "facts": [
-     {
-      "grade": "A",
-      "text": "Commissioner Petracco’s official biography says he is married with three sons and that he built the store now called Petracco and Sons.",
-      "refs": [
-       "FT05a",
-       "FT05b"
-      ]
-     },
-     {
-      "grade": "A",
-      "text": "His campaign committee paid “Petracco & Sons Deli” $4,739 in four payments from 2024 to 2026 (fundraising food, a senior luncheon, catering donations). The State filings do not say who owns the business now.",
-      "refs": [
-       "FT05c"
-      ]
-     }
-    ],
-    "not_shown": "The Township’s bill lists show no payment to a business with that name.",
-    "settle": "His Financial Disclosure Statement (business interests over 10%) and the State business registry."
-   },
-   {
-    "id": "kelly",
-    "title": "Mayor Kelly",
-    "dept": "Public Affairs and Health",
-    "teaser": "",
-    "facts": [
-     {
-      "grade": "A",
-      "text": "The Mayor appoints the Library trustees. He appointed Commissioner Scarpelli’s son to the Library Board for 2025 to 2029.",
-      "refs": [
-       "FT01k",
-       "FT01g"
-      ]
-     }
-    ],
-    "not_shown": "I found no family tie between the Mayor and a Township role, vendor or deal. That is not proof there is none, because the State form asks only about a spouse or dependent child.",
-    "settle": "The Mayor’s Financial Disclosure Statement."
    }
   ]
  },
@@ -3956,8 +3894,8 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "377-25; 53-26",
      "orig_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2025/2025 Change Orders Awarded Reso 377 378-25.pdf",
-      "https://www.nutleynj.org/media/Public Notices/2026/Contracts and Change Orders Awarded/Contracts Awarded and Extended - 3-3-26.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Change%20Orders%20Awarded%20Reso%20377%20378-25.pdf",
+      "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf"
      ]
     },
     {
@@ -3970,7 +3908,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "41-25",
      "orig_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/614.pdf",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2025/2025 Inglesino Change Order No. 2 Special Development Reso 41-25.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Inglesino%20Change%20Order%20No.%202%20Special%20Development%20Reso%2041-25.pdf"
      ]
     },
     {
@@ -3983,9 +3921,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "246-25; 378-25; 52-26",
      "orig_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/773.pdf",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2025/2025 Inglesino Taylor Change Order No. 1 Compliance Procedural  Legal Issues Reso 246-25.pdf",
-      "https://www.nutleynj.org/media/Public Notices/2025/2025 Change Orders Awarded Reso 377 378-25.pdf",
-      "https://www.nutleynj.org/media/Public Notices/2026/Contracts and Change Orders Awarded/Contracts Awarded and Extended - 3-3-26.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Inglesino%20Taylor%20Change%20Order%20No.%201%20Compliance%20Procedural%20%20Legal%20Issues%20Reso%20246-25.pdf",
+      "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Change%20Orders%20Awarded%20Reso%20377%20378-25.pdf",
+      "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf"
      ]
     },
     {
@@ -3998,10 +3936,10 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "193-25; 222-25; 5-26; 140-26",
      "orig_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/872.pdf",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2025/2025 OToole Scrivo Change Order No. 1 On3 Redevelopment Reso 193-25.pdf",
-      "https://www.nutleynj.org/media/Public Notices/2025/2025 OToole Scrivo Change Order No. 2 On3 Redevelopment Reso 222-25.pdf",
-      "https://www.nutleynj.org/media/Public Notices/2026/Contracts and Change Orders Awarded/Change Order Awarded - 1-6-26.pdf",
-      "https://www.nutleynj.org/media/Public Notices/2026/Contracts and Change Orders Awarded/contracts-and-change-orders-awarded---6-4-26.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20OToole%20Scrivo%20Change%20Order%20No.%201%20On3%20Redevelopment%20Reso%20193-25.pdf",
+      "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20OToole%20Scrivo%20Change%20Order%20No.%202%20On3%20Redevelopment%20Reso%20222-25.pdf",
+      "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Change%20Order%20Awarded%20-%201-6-26.pdf",
+      "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/contracts-and-change-orders-awarded---6-4-26.pdf"
      ]
     },
     {
@@ -4014,7 +3952,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "352-22",
      "orig_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/331.pdf",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2022/2022 Change Order No 2  Inglesino Special Development Reso 352-22.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2022/2022%20Change%20Order%20No%202%20%20Inglesino%20Special%20Development%20Reso%20352-22.pdf"
      ]
     },
     {
@@ -4027,7 +3965,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "351-22",
      "orig_url": "",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2022/2022 Change Order No 1  Inglesino Special Development Reso 351-22.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2022/2022%20Change%20Order%20No%201%20%20Inglesino%20Special%20Development%20Reso%20351-22.pdf"
      ]
     },
     {
@@ -4040,8 +3978,8 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "184-22; 359-22",
      "orig_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/287.pdf",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2022/2022 Change Order No 2  Millennium Stratefies Resolution No. 184-22.pdf",
-      "https://www.nutleynj.org/media/Public Notices/2022/2022 Change Order No 3  Millennium Stratefies Resolution No. 359-22.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2022/2022%20Change%20Order%20No%202%20%20Millennium%20Stratefies%20Resolution%20No.%20184-22.pdf",
+      "https://www.nutleynj.org/media/Public%20Notices/2022/2022%20Change%20Order%20No%203%20%20Millennium%20Stratefies%20Resolution%20No.%20359-22.pdf"
      ]
     },
     {
@@ -4054,7 +3992,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "214-24",
      "orig_url": "",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2024/2024 OToole Scrivo Change Order No. 1 Legal Services Reso 214-24.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2024/2024%20OToole%20Scrivo%20Change%20Order%20No.%201%20Legal%20Services%20Reso%20214-24.pdf"
      ]
     },
     {
@@ -4067,7 +4005,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "35-25",
      "orig_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/614.pdf",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2025/2025 Inglesino Change Order No.1 Affordable Houseing Matters    Reso 35-25.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Inglesino%20Change%20Order%20No.1%20Affordable%20Houseing%20Matters%20%20%20%20Reso%2035-25.pdf"
      ]
     },
     {
@@ -4080,7 +4018,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "orders": "64-24",
      "orig_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/565.pdf",
      "notices": [
-      "https://www.nutleynj.org/media/Public Notices/2024/2024 Change Order No 1 Viridian NJDEP  Reso 64-24.pdf"
+      "https://www.nutleynj.org/media/Public%20Notices/2024/2024%20Change%20Order%20No%201%20Viridian%20NJDEP%20%20Reso%2064-24.pdf"
      ]
     }
    ],
@@ -4560,6 +4498,18 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "refs": [
      "DA01",
      "RC06"
+    ]
+   },
+   {
+    "name": "",
+    "text": "The lists of political contributions that O’Toole Scrivo, Antonelli, Kantor and Rivera, Iacullo, Martino & Reinitz and Dassa-Haines had to hand the Township before each no-bid award over $17,500, with their signed certifications.",
+    "ch": "ch-money",
+    "refs": [
+     "S067",
+     "S051",
+     "S056",
+     "S060",
+     "S061"
     ]
    },
    {
@@ -6205,9 +6155,18 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "more": [
     {
      "grade": "B",
-     "text": "What the firm is: trade press describes Thomas Greco Publishing, Inc. as a publisher of automotive trade-association magazines, with Thomas Greco as its president. No record collected shows it publishing local news about the Township, or what it delivered for the retainer.",
+     "text": "What the firm is: trade press describes Thomas Greco Publishing, Inc. as a publisher of automotive trade-association magazines, with Thomas Greco as its president. The firm’s own 2026 release says its student interns “cover Township of Nutley events” and help with Township social media.",
      "refs": [
-      "OC26"
+      "OC26",
+      "OC35"
+     ]
+    },
+    {
+     "grade": "A",
+     "text": "What the record shows about the work: since 2024 the resolutions call the retainer “local public relations and proactive media support”, and since July 2022 a Thomas Greco has hosted the Township’s monthly “Inside Nutley” podcast, which features the Mayor and the commissioners. No posted record says whether the retainer pays for the podcast.",
+     "refs": [
+      "OC34",
+      "OC14"
      ]
     },
     {
@@ -6467,7 +6426,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "t-build",
      "t-recuse"
     ],
-    "judgment": "A recusal that does not show in the votes is not a recusal. Commissioner Tucci knew how to record one, and did so on four bill lists; on three others, which paid the group $3.18 million, the minutes record none.",
+    "judgment": "A recusal that does not show in the votes is not a recusal. Commissioner Tucci knew how to record one, and did so on four bill lists; on three others, which paid the group $3.18 million, the minutes record none. And no public record shows who knew of the Township’s interest in the building, or when; investigators can find out.",
     "figures": [
      "recusal",
      "ladder"
@@ -6634,12 +6593,14 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "named_note": "",
     "their": {
      "grade": "A",
-     "text": "Commissioner Tucci says: “I recused myself from every vote that had anything to do with any of that building,” and “I have not profited from it.” Deputy Mayor Evans said in September 2025 that Commissioner Tucci abstained on every payment to the group; as Commissioner, in January 2025, Thomas Evans said the deal would save about $1.5 million and a year of time.",
+     "text": "Commissioner Tucci says: “I recused myself from every vote that had anything to do with any of that building,” and “I have not profited from it.” Deputy Mayor Evans said in September 2025 that Commissioner Tucci abstained on every payment to the group; as Commissioner, in January 2025, Thomas Evans said the deal would save about $1.5 million and a year of time. The Township says the building now gives the school board a permanent office and 10 new Pre-K classrooms, without a $70- to $80-million school referendum.",
      "refs": [
       "V019",
       "S009",
       "S006",
-      "TL15"
+      "TL15",
+      "S071",
+      "S072"
      ]
     },
     "reply": [
@@ -6707,7 +6668,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "id": "kingsland",
     "n": "2",
     "short": "Kingsland Street and ON3",
-    "hook": "Settled in a day, then fixed in law for 30 years",
+    "hook": "Approved the day after it arrived, then fixed in law for 30 years",
     "point": {
      "grade": "A",
      "text": "The Board adopted the settlement with Prism Capital Partners, the ON3 owner, the evening after receiving it. Prism's principal partner is Eugene Diaz. The Mayor moved the vote with the words “I assume no one has any questions.” The plan the settlement required lets a data center be built by right, meaning no special approval of the use is needed, on 11.5 acres next to homes. It cannot change for 30 years without the owner's consent. The settlement and the tax-break terms are not posted. Prism dropped the warehouse plan residents had fought only after it won approval for its other project on the campus.",
@@ -6734,9 +6695,10 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "lines": [
       {
        "grade": "A",
-       "text": "The Township’s special counsel for the ON3 development, who presented the settlement on June 3, 2025, is from O’Toole Scrivo.",
+       "text": "The Township’s special counsel for the ON3 development, Josh Zielinski of O’Toole Scrivo, presented the settlement on June 3, 2025. Two weeks later the same lawyer told residents that a data center on Kingsland Street would be “a definite plus and benefit and bonus to the citizens and community of Nutley.”",
        "refs": [
-        "RC24"
+        "RC24",
+        "S069"
        ]
       },
       {
@@ -6757,16 +6719,24 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       },
       {
        "grade": "C",
-       "text": "Thomas Greco Publishing, a Nutley firm, has been paid $359,000 since 2022, without bidding, for “government relations” on the Roche site. Thomas Greco gave $2,000 in 2019 and 2020 to the campaigns of Commissioners Tucci, Petracco and Scarpelli.",
+       "text": "Thomas Greco Publishing, a Nutley firm, has been paid $359,000 since 2022 without bidding: first for “government relations” on the Roche site, and since 2024 for “local public relations and proactive media support”. Thomas Greco gave $2,000 in 2019 and 2020 to the campaigns of Commissioners Tucci, Petracco and Scarpelli.",
        "refs": [
         "OC07",
-        "OC10",
+        "OC14",
         "OC22",
         "OC29",
         "F042",
         "F043",
         "F044",
         "F045"
+       ]
+      },
+      {
+       "grade": "C",
+       "text": "Since 2022 a Thomas Greco has hosted the Township’s monthly “Inside Nutley” podcast, which features the Mayor and the commissioners. So the Township pays Thomas Greco’s firm for public relations, while the podcast puts the officials who received Thomas Greco’s gifts in front of residents. No posted record says whether the retainer pays for the podcast.",
+       "refs": [
+        "OC34",
+        "OC35"
        ]
       }
      ]
@@ -6863,16 +6833,26 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "named_note": "",
     "their": {
      "grade": "A",
-     "text": "Mayor Kelly said on June 11, 2026 that no data-center application has been filed and that any would be carefully reviewed, and on July 7, 2026 that limits on power use and reporting are for the State Legislature to set, not the Board.",
+     "text": "The Board says the settlement came after “several months of negotiations”, once court rulings went against Nutley, including one that let Prism go ahead with a trucking terminal on Kingsland Avenue, and that it wanted to stop the lawsuits and the legal fees. Mayor Kelly said in June 2026 that no data-center application has been filed, and in July 2026 that limits on power use and reporting are for the State Legislature to set.",
      "refs": [
+      "S068",
       "RC07",
       "DC08"
      ]
     },
     "reply": [
      {
+      "grade": "C",
+      "text": "The final agreement reached the commissioners on or about June 2, 2025 and was approved the next evening, with no questions asked. It is still not posted. Two weeks after the vote, Prism’s principal thanked the commissioners for working “way past midnight on many, many nights to resolve an awful lot of major issues”, none of it in a posted document.",
+      "refs": [
+       "RC22",
+       "RC03",
+       "S070"
+      ]
+     },
+     {
       "grade": "A",
-      "text": "No application is needed to allow the use: the plan already permits a data center by right. Limits can still be written into the redevelopment agreement, which the Board has not approved, and in June 2026 the Planning Board asked the Board to adopt a noise ordinance.",
+      "text": "No application is needed to allow the use: the plan already permits a data center by right. Limits can still be written into the redevelopment agreement, which the Board has not approved.",
       "refs": [
        "DA15",
        "DA20",
@@ -6955,9 +6935,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "stats": [
      {
       "n": "9 contracts",
-      "label": "contracts over $17,500, given without bidding, to four firms that gave, or whose partners gave, in the year before or during the contract",
+      "label": "over $17,500, given without bidding, to four firms that gave, or whose partners gave, in the year before or during the contract",
       "grade": "C",
-      "text": "9 contracts contracts over $17,500, given without bidding, to four firms that gave, or whose partners gave, in the year before or during the contract",
+      "text": "9 contracts over $17,500, given without bidding, to four firms that gave, or whose partners gave, in the year before or during the contract",
       "refs": [
        "F032",
        "F035",
@@ -6998,10 +6978,11 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      },
      {
       "who": "The Board",
-      "do": "Post each firm’s signed campaign-gift statement right next to the vote that hires it.",
-      "why": "For four firms, the Board’s papers say the firm made no gift that would bar the contract, while State campaign records show gifts around the same time.",
+      "do": "Post, next to each vote that hires a firm without bidding, the list of political contributions the firm had to hand the Township beforehand.",
+      "why": "State law already requires that list at least 10 days before any no-bid contract over $17,500. For four firms, the Board’s papers say no barring gift was made, while State campaign records show gifts around the same time.",
       "grade": "C",
       "refs": [
+       "S067",
        "S051",
        "S052",
        "S056",
@@ -7242,11 +7223,12 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      },
      {
       "n": "$200",
-      "label": "the winning bid, by a buyer named Gerard Tucci (the same name as one of the sellers), for a used Township vehicle sold in March 2026",
+      "label": "the winning bid, by a buyer named Gerard Tucci (the same name as one of the sellers), for a used Township vehicle in March 2026. Both steps of the sale were in Commissioner Tucci’s own agenda section.",
       "grade": "C",
-      "text": "$200 the winning bid, by a buyer named Gerard Tucci (the same name as one of the sellers), for a used Township vehicle sold in March 2026",
+      "text": "$200 the winning bid, by a buyer named Gerard Tucci (the same name as one of the sellers), for a used Township vehicle in March 2026. Both steps of the sale were in Commissioner Tucci’s own agenda section.",
       "refs": [
        "FT02d",
+       "FT02e",
        "TL10"
       ]
      },
@@ -7283,10 +7265,12 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      {
       "who": "Residents",
       "do": "Ask for the bid file on the $200 vehicle sale (Resolution 43-26): who bid, and who the winning bidder is.",
-      "why": "The notice names a Gerard Tucci as the winner, the same name as one of the 777 sellers, and does not say whether anyone else bid.",
-      "grade": "A",
+      "why": "The notice names a Gerard Tucci as the winner, the same name as one of the 777 sellers. Both the call for bids and the award sat in Commissioner Tucci’s own section of the agenda, and the minutes of the March 3, 2026 meeting are not posted, so no one can see how the vote went.",
+      "grade": "C",
       "refs": [
-       "FT02d"
+       "FT02d",
+       "FT02e",
+       "AR37"
       ]
      }
     ],
@@ -7315,7 +7299,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      }
     ],
     "table": null,
-    "family_lede": "Two commissioners’ relatives appear in Township records. Tap a name for the records, graded line by line.",
+    "family_lede": "Two commissioners’ relatives appear in Township records. We checked all five: for Deputy Mayor Evans, Commissioner Petracco and Mayor Kelly, we found no relative in a current Township job, contract or deal. Tap a name for the records, graded line by line.",
     "plain": {
      "grade": "A",
      "text": "When a relative of an official does business with the town, the public should be able to see it. But the yearly State form officials fill out asks only about a husband or wife and children living at home. A brother or sister never shows up. Nutley’s own rule counts any relative, but only when the town hires or promotes its workers.",
@@ -7502,6 +7486,30 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "corrections_title": "Corrections we have made",
    "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
    "corrections": [
+    {
+     "text": "Chapter 2’s headline said “Settled in a day”. The Board’s own September 2026 FAQ says the settlement followed “several months of negotiations”. What the record shows is narrower: the final agreement was approved the evening after it reached the commissioners. The headline now says so.",
+     "refs": [
+      "S068",
+      "RC22"
+     ]
+    },
+    {
+     "text": "Two tax-appeal contracts with Iacullo, Martino & Reinitz (Resolutions 112-22 and 294-22) showed ceilings of $4 and $4,200 in the firm timeline, because of spaces in the scanned amounts. Each was $42,000, over the $17,500 line. Neither falls near the firm’s 2024 gifts, so the count of nine contracts does not change. Seven other awards were also missing their terms, and one its resolution link; all are now filled in from the resolutions.",
+     "refs": []
+    },
+    {
+     "text": "We had written that nothing linked Thomas Greco Publishing to the Township’s “Inside Nutley” podcast. The Township’s own posts name a Thomas Greco as the podcast’s host, and the firm’s 2026 release says its interns cover Township events. Chapter 2 and the retainer’s fold now say so, and they also say that no posted record shows whether the retainer pays for the podcast.",
+     "refs": [
+      "OC34",
+      "OC35"
+     ]
+    },
+    {
+     "text": "A finding card said the law partners’ ownership shares were “not in the Township’s records”. State law requires each firm hired without bidding for more than $17,500 to hand the Township a list of its political contributions first, so the Clerk’s contract files should hold it. The card now says the shares are in no posted record, and the list is among the records to request.",
+     "refs": [
+      "S067"
+     ]
+    },
     {
      "text": "Chapter 3 said that eight legal contracts cost about twice what the Board first approved, right after naming the four firms whose people gave. Six of the eight went to Inglesino Taylor, and we found no gift from that firm or its people. The page now names both law firms behind the eight contracts.",
      "refs": [
@@ -8203,7 +8211,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "date": "June 3, 2025",
     "ch": "kingsland",
     "grade": "A",
-    "text": "The Board approves the settlement with Prism the day after receiving it. The Township’s lawyer who presented it is from O’Toole Scrivo.",
+    "text": "The Board approves the settlement with Prism the day after receiving it. The Township’s lawyer who presented it, Josh Zielinski, is from O’Toole Scrivo.",
     "refs": [
      "RC22",
      "RC24"
@@ -8283,7 +8291,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "records posting",
-   "note": "Counted from research/minutes-posting.csv (portal lists fetched Oct 26, 2026). Recordings are posted for 24 of the 25. Minutes are usually posted after the Board approves them, so the newest meetings are expected to lack them.",
+   "note": "Counted from the minutes posting table (portal lists fetched Oct 26, 2026). Recordings are posted for 24 of the 25. Minutes are usually posted after the Board approves them, so the newest meetings are expected to lack them.",
    "page": "",
    "what": "On the Township's meeting portal, minutes are posted for 9 of the 25 Board of Commissioners meetings held in 2024."
   },
@@ -8295,7 +8303,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "records posting",
-   "note": "research/minutes-posting.csv. Across January 2021 to August 26, 2026, 35 of 141 meetings held have no minutes posted. Meetings without posted minutes include March 18 and September 2, 2025, when payments for 777 Bloomfield Avenue were approved, and December 17, 2024.",
+   "note": "the minutes posting table. Across January 2021 to August 26, 2026, 35 of 141 meetings held have no minutes posted. Meetings without posted minutes include March 18 and September 2, 2025, when payments for 777 Bloomfield Avenue were approved, and December 17, 2024.",
    "page": "",
    "what": "Minutes are posted for 21 of 25 Commissioners meetings in 2025 and 7 of 21 in 2026 to date; 10 of the 17 meetings held from January 1 to August 26, 2026 have none."
   },
@@ -8307,7 +8315,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "records posting",
-   "note": "research/minutes-posting.csv. The same portal and the same Clerk's office serve all three boards.",
+   "note": "the minutes posting table. The same portal and the same Clerk's office serve all three boards.",
    "page": "",
    "what": "The Planning Board posted minutes for 137 of its 138 meetings from 2019 to 2026; the Zoning Board for 6 of 12 in 2024 and 8 of 12 in 2025; the Rent Leveling Board for none of its 10 meetings from 2021 to 2023."
   },
@@ -8343,7 +8351,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "closed sessions",
-   "note": "Count is mine, from research/actions.csv titles. The quote is Resolution 24-21 (January 19, 2021). No resolution releasing closed-session minutes was found in the catalog.",
+   "note": "Our count, from the actions table titles. The quote is Resolution 24-21 (January 19, 2021). No resolution releasing closed-session minutes was found in the catalog.",
    "page": "",
    "what": "The Board passed 74 resolutions from 2021 to 2026 to go into closed session, most often for litigation, personnel and contract negotiations."
   },
@@ -8355,7 +8363,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "garbage",
-   "note": "Resolution 261-24 is dated September 20, 2024 and says the bids were received and opened on July 24, 2024. The portal lists the September 20 session with a video but no agenda or minutes (research/minutes-posting.csv).",
+   "note": "Resolution 261-24 is dated September 20, 2024 and says the bids were received and opened on July 24, 2024. The portal lists the September 20 session with a video but no agenda or minutes (the minutes posting table).",
    "page": "",
    "what": "The garbage contract was adopted at a continued session on September 20, 2024. Bids had been opened on July 24, 2024."
   },
@@ -8367,7 +8375,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "records posting",
-   "note": "Our count from research/minutes-posting.csv (status 'continued session'). They are not counted among the 141 meetings held, so the minutes count is conservative. September 3, 2025 continued the meeting at which the last 777 payment was approved.",
+   "note": "Our count from the minutes posting table (status 'continued session'). They are not counted among the 141 meetings held, so the minutes count is conservative. September 3, 2025 continued the meeting at which the last 777 payment was approved.",
    "page": "",
    "what": "Four continued sessions of the Commissioners (September 20, 2024; September 3, 2025; March 5 and April 20, 2026) have no agenda or minutes posted; two of them have no recording either."
   },
@@ -8379,7 +8387,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "records posting",
-   "note": "Our count from research/minutes-posting.csv (portal checked Oct 26, 2026).",
+   "note": "Our count from the minutes posting table (portal checked Oct 26, 2026).",
    "page": "",
    "what": "Agendas are posted for all 145 Commissioners' meetings held from January 5, 2021 to October 20, 2026."
   },
@@ -8391,7 +8399,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "records posting",
-   "note": "Our count from the portal list of Oct 26, 2026 (research/minutes-posting.csv, recording_posted).",
+   "note": "Our count from the portal list of Oct 26, 2026 (the minutes posting table, recording_posted).",
    "page": "",
    "what": "Video or audio recordings are posted for 141 of those 145 meetings."
   },
@@ -8403,9 +8411,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "records posting",
-   "note": "See analysis/case-777-bloomfield.md and analysis/one-nutley.md. Requests A-2, A-6 and L-10 ask for them.",
+   "note": "See our notes and our notes. Requests A-2, A-6 and L-10 ask for them.",
    "page": "",
-   "what": "No lease for 777 Bloomfield Avenue, no appraisal of it, and no One Nutley agreement was found among the posted files."
+   "what": "No lease for 777 Bloomfield Avenue, no appraisal of it, and no One Nutley agreement was found among the posted files.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "AR35": {
    "id": "AR35",
@@ -8415,7 +8427,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "records posting",
-   "note": "Our count of each town's own meeting listing (Belleville https://www.bellevillenj.org/api/data/GetMeetings; Lyndhurst https://www.lyndhurstnj.org/api/data/GetMeetings), October 30, 2026; every listed minutes file was opened (166 PDFs). Each town is counted by the meetings it lists; Nutley's list includes continued and special sessions the others may not list. Meeting by meeting: research/minutes-benchmark.csv.",
+   "note": "Our count of each town's own meeting listing (Belleville https://www.bellevillenj.org/api/data/GetMeetings; Lyndhurst https://www.lyndhurstnj.org/api/data/GetMeetings), October 30, 2026; every listed minutes file was opened (166 PDFs). Each town is counted by the meetings it lists; Nutley's list includes continued and special sessions the others may not list. Meeting by meeting: the minutes benchmark table.",
    "page": "",
    "what": "Two neighboring towns post minutes for nearly every governing-body meeting they list. In 2024: Belleville's Town Council 17 of 17 and Lyndhurst's Board of Commissioners 14 of 14, against Nutley's 9 of 25. From 2021 to 2025: Belleville 97 of 100, Lyndhurst 69 of 70, Nutley 99 of 124."
   },
@@ -8427,7 +8439,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "records posting",
-   "note": "Our live check of all 21 event pages on October 31, 2026: a minutes file is linked for January 6, January 20, February 3, February 18, March 17, June 16 and July 7, and for no other 2026 meeting. Cancelled meetings and continued sessions are not counted. Matches research/minutes-posting.csv (checked 2026-10-26).",
+   "note": "Our live check of all 21 event pages on October 31, 2026: a minutes file is linked for January 6, January 20, February 3, February 18, March 17, June 16 and July 7, and for no other 2026 meeting. Cancelled meetings and continued sessions are not counted. Matches the minutes posting table (checked 2026-10-26).",
    "page": "",
    "what": "On the Township's meeting portal, minutes are posted for 7 of the 21 Board of Commissioners meetings held in 2026 (through October 20). The last posted minutes are for July 7, 2026; none of the seven meetings since has minutes posted."
   },
@@ -8439,9 +8451,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "payments",
-   "note": "Our sum of research/payments.csv, classified in research/vendor-ledger.csv (payee_kind). The $9,031,750 includes the $1,750 fee refund of December 2025.",
+   "note": "Our sum of the payments table, classified in the vendor ledger table (payee_kind). The $9,031,750 includes the $1,750 fee refund of December 2025.",
    "page": "",
-   "what": "In the bill lists from January 5, 2021 to October 6, 2026, 777 Nutley, LLC received $9,031,750, the most of any supplier or service provider. Next is F. Basso Jr. Rubbish Removal, $8,239,975. Only pass-through payees received more: school and county taxes, health benefits, pensions, debt service and the sewerage authority."
+   "what": "In the bill lists from January 5, 2021 to October 6, 2026, 777 Nutley, LLC received $9,031,750, the most of any supplier or service provider. Next is F. Basso Jr. Rubbish Removal, $8,239,975. Only pass-through payees received more: school and county taxes, health benefits, pensions, debt service and the sewerage authority.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "AR39": {
    "id": "AR39",
@@ -8451,7 +8467,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "records posting: the law",
-   "note": "The opinion also says 'a judicially imposed permanent deadline' for releasing minutes 'usurps one of the Board's managerial prerogatives'. Copy of the court's opinion as hosted by a law-firm blog; docket A-5481-14T3.",
+   "note": "The opinion also says 'a judicially imposed permanent deadline' for releasing minutes 'usurps one of the Board's managerial prerogatives'. Copy of the court's opinion as hosted by a law-firm blog; docket A-5481-14T3. The State Supreme Court reviewed the case and decided it on June 21, 2018 (233 N.J. 566). We could not obtain its full text to quote it, so the page cites only the Appellate Division; a lawyer should confirm how the Supreme Court treated this point.",
    "page": "",
    "what": "In Kean Federation of Teachers v. Morell (Appellate Division, approved for publication February 8, 2017), the court agreed that minutes released 58 and 94 business days after two meetings were not 'promptly available' under N.J.S.A. 10:4-14, but vacated the trial court's fixed 45-day deadline as inconsistent with the statute's case-by-case standard."
   },
@@ -8478,30 +8494,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "note": "State text of the Open Public Meetings Act, section 10:4-13.",
    "page": "",
    "what": "Before meeting in private, a public body must adopt a resolution stating as precisely as possible when and under what circumstances the closed-session discussion can be made public (N.J.S.A. 10:4-13)."
-  },
-  "CT01a": {
-   "id": "CT01a",
-   "table": "family-ties.csv",
-   "quote": "He's not related to anyone in my department",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11017.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "then-Mayor Mauro G. Tucci",
-   "note": "A resident asked; the Mayor answered. The vendor's name is in the minutes (research/new-ties.csv T0107).",
-   "page": "",
-   "what": "Asked in public on April 5, 2022 whether appointing a Township vendor to the Zoning Board was nepotism, the then-Mayor said the man was a vendor through public bid and 'not related to anyone in my department'."
-  },
-  "CT01b": {
-   "id": "CT01b",
-   "table": "family-ties.csv",
-   "quote": "No, sir. Not to my knowledge.",
-   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11017.pdf",
-   "grade": "A",
-   "date": "",
-   "who": "then-Mayor Mauro G. Tucci",
-   "note": "",
-   "page": "",
-   "what": "Asked whether the vendor was related to anyone, the then-Mayor answered that he was not, to his knowledge."
   },
   "DA01": {
    "id": "DA01",
@@ -8800,10 +8792,14 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "2025-01-21 to 2025-09-02",
    "who": "Township of Nutley (Revenue & Finance) to 777 Nutley, LLC",
-   "note": "Sum of F003-F013 from research/payments.csv; no later payment under this name except the $1,750 refund. $770,000 of the $9,800,000 price does not appear under this payee name in bill lists through 2026-10-06.",
+   "note": "Sum of F003-F013 from the payments table; no later payment under this name except the $1,750 refund. $770,000 of the $9,800,000 price does not appear under this payee name in bill lists through 2026-10-06.",
    "page": "",
    "what": "total of the eleven payments above",
-   "amount": "9030000.00"
+   "amount": "9030000.00",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "F032": {
    "id": "F032",
@@ -8877,7 +8873,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "url": "https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2160885",
    "grade": "A (record); C (person's link to the firm, by the donor's stated employer)",
    "date": "2024-06-05",
-   "who": "Anthony Iaccullo (gives Iacullo, Martino & Reinitz as employer) to Mauro G. Tucci, candidate committee (Director of Parks and Public Property)",
+   "who": "Anthony Iacullo (gives Iacullo, Martino & Reinitz as employer) to Mauro G. Tucci, candidate committee (Director of Parks and Public Property)",
    "note": "Inside the 2024 term of Res. 323-23 (Jan 1 to Dec 31, 2024, municipal tax appeals counsel, not to exceed $42,000; S060).",
    "page": "",
    "what": "campaign contribution reported to NJ ELEC (individual)",
@@ -9079,7 +9075,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "Appointing authority and term: research/staff-roster.csv S0010 and FT01k.",
+   "note": "Appointing authority and term: the staff roster table S0010 and FT01k.",
    "page": "",
    "what": "The Library's own page lists Salvatore Scarpelli as a trustee (member at large); the Township roster gives the term as 2025 to 2029 and the Mayor appoints trustees."
   },
@@ -9115,9 +9111,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "Commissioner Joseph P. Scarpelli (Public Works) · a payee named Salvatore Scarpelli",
-   "note": "Same name only (research/vendor-ledger.csv, research/payments.csv). The bill lists do not say what the payments were for; amounts of this size are typical of reimbursements. Not shown to be the same person.",
+   "note": "Same name only (the vendor ledger table, the payments table). The bill lists do not say what the payments were for; amounts of this size are typical of reimbursements. Not shown to be the same person.",
    "page": "",
-   "what": "The bill lists show 14 reimbursement-sized payments, $42.40 to $963.49 and $2,184.27 in all, to a payee named Salvatore Scarpelli (April 2021 to July 2026), charged to Public Works, the Water Utility, Parks and Public Property and Public Safety."
+   "what": "The bill lists show 14 reimbursement-sized payments, $42.40 to $963.49 and $2,184.27 in all, to a payee named Salvatore Scarpelli (April 2021 to July 2026), charged to Public Works, the Water Utility, Parks and Public Property and Public Safety.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "FT01k": {
    "id": "FT01k",
@@ -9139,7 +9139,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Gerard Tucci",
-   "note": "Case file: analysis/case-777-bloomfield.md. Card P5.",
+   "note": "Case file: our notes. Card P5.",
    "page": "",
    "what": "At the Sept 16, 2025 Board meeting the Commissioner said a brother is part of the investment group that bought the 777 Bloomfield Ave property."
   },
@@ -9179,6 +9179,18 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "page": "",
    "what": "Resolution 43-26 (March 2026) awarded a surplus 2020 Can-Am vehicle to Gerard Tucci on a $200 bid."
   },
+  "FT02e": {
+   "id": "FT02e",
+   "table": "family-ties.csv",
+   "quote": "No. 43-26 / Award of Surplus Equipment Bid to Gerard Tucci",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Commissioner Mauro G. Tucci (Parks and Public Property)",
+   "note": "February 3, 2026 agenda (https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36740.pdf): \"Commissioner Mauro G. Tucci: ... No. 26-26 / Advertise for sealed bids for Surplus Equipment / 2020 CAN-AM Defender\". The March 3 minutes are not posted (AR37), so the vote on Resolution 43-26 cannot be read.",
+   "page": "",
+   "what": "Both steps of the $200 vehicle sale were in Commissioner Tucci's own section of the agenda: the call for sealed bids (Resolution 26-26, February 3, 2026) and the award to Gerard Tucci (Resolution 43-26, March 3, 2026). No minutes are posted for March 3, 2026."
+  },
   "FT03a": {
    "id": "FT03a",
    "table": "family-ties.csv",
@@ -9203,18 +9215,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "page": "",
    "what": "The Commissioner's official bio says his late wife was an attorney who served as counsel to the Zoning Board of Adjustment."
   },
-  "FT05a": {
-   "id": "FT05a",
-   "table": "family-ties.csv",
-   "quote": "Al is married to Fran with three sons; Alphonse (Sonny), Vincent, and Salvatore.",
-   "url": "https://www.nutleynj.org/commissioner-alphonse-petracco",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Alphonse Petracco (Public Safety) · three sons",
-   "note": "",
-   "page": "",
-   "what": "The Commissioner's bio says he is married with three sons."
-  },
   "FT05b": {
    "id": "FT05b",
    "table": "family-ties.csv",
@@ -9227,22 +9227,10 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "page": "",
    "what": "The bio says he built the store now known as Petracco and Sons."
   },
-  "FT05c": {
-   "id": "FT05c",
-   "table": "family-ties.csv",
-   "quote": "",
-   "url": "",
-   "grade": "A",
-   "date": "",
-   "who": "Commissioner Alphonse Petracco (Public Safety) · Petracco & Sons Deli",
-   "note": "Four payments, 2024 to 2026, ELEC filings: research/elec-expenses-nutley.csv X00186, X00205, X00262, X00276. The filings do not say whether the Commissioner owns the business, and no filing rule is claimed to be broken.",
-   "page": "",
-   "what": "His campaign committee paid 'PETRACCO & SONS DELI' $4,739."
-  },
   "GW-EVANS": {
    "id": "GW-EVANS",
    "table": "government-web.json",
-   "quote": "that Thomas J. Evans be appointed as Director of Revenue and Finance. . . . I",
+   "quote": "that Thomas J. Evans be appointed as Director of Revenue and Finance.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
    "grade": "A",
    "date": "2024-05-21",
@@ -9254,7 +9242,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "GW-KELLY": {
    "id": "GW-KELLY",
    "table": "government-web.json",
-   "quote": "that John V. Kelly, III be appointed as Mayor of the Township of Nutley. . . . I",
+   "quote": "that John V. Kelly, III be appointed as Mayor of the Township of Nutley.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
    "grade": "A",
    "date": "2024-05-21",
@@ -9266,7 +9254,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "GW-PETRACCO": {
    "id": "GW-PETRACCO",
    "table": "government-web.json",
-   "quote": "that Alphonse Petracco be appointed as Director of Public Safety. . . . I",
+   "quote": "that Alphonse Petracco be appointed as Director of Public Safety.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
    "grade": "A",
    "date": "2024-05-21",
@@ -9278,7 +9266,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "GW-SCARPELLI": {
    "id": "GW-SCARPELLI",
    "table": "government-web.json",
-   "quote": "that Joseph P. Scarpelli be appointed as Director of Public Works. . . . I",
+   "quote": "that Joseph P. Scarpelli be appointed as Director of Public Works.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
    "grade": "A",
    "date": "2024-05-21",
@@ -9290,7 +9278,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "GW-TUCCI": {
    "id": "GW-TUCCI",
    "table": "government-web.json",
-   "quote": "that Mauro G. Tucci be appointed as Director of Parks and Public Property. . . . I",
+   "quote": "that Mauro G. Tucci be appointed as Director of Parks and Public Property.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf",
    "grade": "A",
    "date": "2024-05-21",
@@ -9447,7 +9435,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "id": "O039",
    "table": "vendor-owners.csv",
    "quote": "Thomas Greco Publishing, LLC, 244 Chestnut Street ... Consulting services in matters related to government relations and support primarily related to the ongoing redevelopments of the Hoffman-LaRoche site",
-   "url": "https://www.nutleynj.org/media/Public Notices/2025/2025 Contracts Awarded Reso 277-25 279-25 280-25 282-25 283-25.pdf",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Contracts%20Awarded%20Reso%20277-25%20279-25%20280-25%20282-25%20283-25.pdf",
    "grade": "A",
    "date": "",
    "who": "(no individual named in the notices; the firm's name includes 'Thomas Greco')",
@@ -9643,9 +9631,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "paid to advisers",
-   "note": "Our sums of research/payments.csv by payee. Advisers with other Township work (Inglesino Taylor, O'Toole Scrivo, DMR Architects, FAR Planning, Gaccione & Pomaco) are left out because the bill lists do not split their payments by project.",
+   "note": "Our sums of the payments table by payee. Advisers with other Township work (Inglesino Taylor, O'Toole Scrivo, DMR Architects, FAR Planning, Gaccione & Pomaco) are left out because the bill lists do not split their payments by project.",
    "page": "",
-   "what": "The bill lists show $553,055.39 paid since 2021 to four advisers whose only Township work in the record is the Roche/ON3 site: Thomas Greco Publishing $359,000.00 (2022 to 2026), Sam Schwartz Consulting $134,465.39 (2021), Topology $33,300.00 (2021 to 2022) and Klein Traffic Consulting $26,290.00 (2023 to 2026)."
+   "what": "The bill lists show $553,055.39 paid since 2021 to four advisers whose only Township work in the record is the Roche/ON3 site: Thomas Greco Publishing $359,000.00 (2022 to 2026), Sam Schwartz Consulting $134,465.39 (2021), Topology $33,300.00 (2021 to 2022) and Klein Traffic Consulting $26,290.00 (2023 to 2026).",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "OC26": {
    "id": "OC26",
@@ -9655,7 +9647,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "B",
    "date": "",
    "who": "government relations: the firm",
-   "note": "CollisionWeek, July 15, 2016. The same item quotes 'TGP, Inc. President Thomas Greco'. The campaign donor of the same name gives the firm as employer and, in one filing, 'business owner' as occupation; matching the donor to the president is our reading (C). A podcast named Inside Nutley has a host of the same name; nothing collected shows it is the same person, so it is not linked.",
+   "note": "CollisionWeek, July 15, 2016. The same item quotes 'TGP, Inc. President Thomas Greco'. The campaign donor of the same name gives the firm as employer and, in one filing, 'business owner' as occupation; matching the donor to the president is our reading (C). The Township's own posts name a Thomas Greco as host of its 'Inside Nutley' podcast (OC34), and the firm's 2026 release says its interns cover Township events (OC35); that the host is the firm's president is our reading (C).",
    "page": "",
    "what": "Trade press in 2016 described Thomas Greco Publishing, Inc. as the publisher of five automotive trade-association magazines and named its president as Thomas Greco. No record collected shows the firm publishing local news about the Township."
   },
@@ -9731,6 +9723,30 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "page": "",
    "what": "On July 15, 2025 the redeveloper designation (188-25), the redevelopment agreement (189-25) and the re-authorized settlement (190-25) were read on behalf of the entire Board and each passed 5-0, the Mayor voting remotely. Ordinance 3590 had passed 5-0 on July 1."
   },
+  "OC34": {
+   "id": "OC34",
+   "table": "case-on3-timeline.csv",
+   "quote": "Hosted by lifelong resident Thomas Greco, the monthly podcast provides a look at current town issues, how the town is moving forward and answers questions from Nutley residents.",
+   "url": "https://www.nutleynj.org/news/post/15368/",
+   "grade": "A",
+   "date": "",
+   "who": "Greco: the Township podcast",
+   "note": "Also the Township post of June 17, 2022 (https://www.nutleynj.org/news/post/15225/): \"all five Commissioners want to utilize this concept\". That the host is the Thomas Greco who heads Thomas Greco Publishing is our reading from the name, the town and the firm's own release (OC35).",
+   "page": "",
+   "what": "Since July 2022 the Township's monthly \"Inside Nutley\" podcast, announced by the Township and featuring the Mayor and the commissioners, has been hosted by Thomas Greco. Residents send questions to the Township's public-relations address."
+  },
+  "OC35": {
+   "id": "OC35",
+   "table": "case-on3-timeline.csv",
+   "quote": "the program hires a group of student interns each year to cover Township of Nutley events, assist with social media content, and provide occasional editorial department support",
+   "url": "https://patch.com/new-jersey/belleville/media-company-opens-internships-nutley-high-school-students",
+   "grade": "B",
+   "date": "",
+   "who": "Greco: what the firm says it does",
+   "note": "A firm's own release posted by a community member (B): it says what the firm does for the Township, but it is not an official record.",
+   "page": "",
+   "what": "A 2026 release from Thomas Greco Publishing, posted on Patch, says its paid student interns \"cover Township of Nutley events\" and help with social media, and quotes Thomas Greco, the firm's president, on how \"public relations and social media help tell the story of Nutley\"."
+  },
   "ON01": {
    "id": "ON01",
    "table": "one-nutley-facts.csv",
@@ -9746,7 +9762,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "ON04": {
    "id": "ON04",
    "table": "one-nutley-facts.csv",
-   "quote": "To Commission Tucci and Commissioner Evans, who served on that ad-hoc committee, for all of their hard work and collaboration and the One Nutley initiative.",
+   "quote": "To Commission [sic] Tucci and Commissioner Evans, who served on that ad-hoc committee, for all of their hard work and collaboration and the One Nutley initiative.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf",
    "grade": "A",
    "date": "",
@@ -9955,9 +9971,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "the Prism deals and campaign money",
-   "note": "Our search of research/elec-contributions-nutley.csv and elec-name-matches.csv for Prism, Nutclif, PB ON3 and the principal's name (Oct 30, 2026). Shown for balance.",
+   "note": "Our search of the elec contributions nutley table and elec-name-matches.csv for Prism, Nutclif, PB ON3 and the principal's name (Oct 30, 2026). Shown for balance.",
    "page": "",
-   "what": "No contribution from Prism Capital Partners, its PB entities or its named principal appears in the State's filings for the five commissioners' committees."
+   "what": "No contribution from Prism Capital Partners, its PB entities or its named principal appears in the State's filings for the five commissioners' committees.",
+   "check": [
+    "the State's campaign-finance search (ELEC)",
+    "https://www.njelecefilesearch.com/"
+   ]
   },
   "RC14": {
    "id": "RC14",
@@ -10015,9 +10035,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "flooding: the study",
-   "note": "Our search for the study's own wording ('hydraulic and hydrologic', 'hydrolog', 'drainage report', 'flood study', 'storm system'): only the 2022 award and the Board's statements appear. Absence from the files is not proof the report does not exist; records request P (analysis/opra-requests.md) asks for it.",
+   "note": "Our search for the study's own wording ('hydraulic and hydrologic', 'hydrolog', 'drainage report', 'flood study', 'storm system'): only the 2022 award and the Board's statements appear. Absence from the files is not proof the report does not exist; records request P (our notes) asks for it.",
    "page": "",
-   "what": "No final report of the flood study appears in any posted Township file collected (3,625 documents searched, October 30, 2026)."
+   "what": "No final report of the flood study appears in any posted Township file collected (3,625 documents searched, October 30, 2026).",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "RC19": {
    "id": "RC19",
@@ -10027,9 +10051,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "flooding: residents",
-   "note": "Our count from research/public-comment-topics.csv and the minutes of April 5 and September 20, 2022 and March 21 and September 5, 2023. The resident is not named.",
+   "note": "Our count from the public comment topics table and the minutes of April 5 and September 20, 2022 and March 21 and September 5, 2023. The resident is not named.",
    "page": "",
-   "what": "Residents raised flooding at 21 posted Board meetings since 2021, 20 different speakers in all. One resident asked for progress after Ida four times, from April 2022 to September 2023."
+   "what": "Residents raised flooding at 21 posted Board meetings since 2021, 20 different speakers in all. One resident asked for progress after Ida four times, from April 2022 to September 2023.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "RC20": {
    "id": "RC20",
@@ -10039,7 +10067,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "flooding: the work done",
-   "note": "Res. 339-24, introduced by Commissioner Tucci. The payment total is our sum of research/payments.csv.",
+   "note": "Res. 339-24, introduced by Commissioner Tucci. The payment total is our sum of the payments table.",
    "page": "",
    "what": "In November 2024 the Board awarded Joseph M. Sanzari, Inc. up to $580,000, through a Bergen County cooperative, for flood mitigation of a Memorial Park pond damaged by Hurricane Ida; the bill lists show $560,000 paid in 2025."
   },
@@ -10095,7 +10123,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "id": "RC25",
    "table": "resident-concerns.csv",
    "quote": "hydraulic and hydrologic study to identify and address a township-wide assessment in prominent areas with drainage concerns and flooding",
-   "url": "https://www.nutleynj.org/media/Public Notices/2022/2022 Award Contract Professional Services  Pennoni Associates Hydraulic  Hydrologic Study 28-22.pdf",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2022/2022%20Award%20Contract%20Professional%20Services%20%20Pennoni%20Associates%20Hydraulic%20%20Hydrologic%20Study%2028-22.pdf",
    "grade": "A",
    "date": "",
    "who": "flooding: the study",
@@ -10111,7 +10139,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "flooding: the payments",
-   "note": "Our match of research/payments.csv: no other 2022 Pennoni order exceeds $35,000, and the bill lists do not describe the work, so the match rests on payee, department, year and amount. Bill lists of 2022-09-06, 10-18, 12-20; 2023-03-07, 07-06, 07-18, 12-05; 2024-06-06, 07-02, 09-03; 2025-07-15.",
+   "note": "Our match of the payments table: no other 2022 Pennoni order exceeds $35,000, and the bill lists do not describe the work, so the match rests on payee, department, year and amount. Bill lists of 2022-09-06, 10-18, 12-20; 2023-03-07, 07-06, 07-18, 12-05; 2024-06-06, 07-02, 09-03; 2025-07-15.",
    "page": "",
    "what": "One Pennoni Associates purchase order for Public Works opened in 2022 (22-00266) was paid $85,000.00 in 11 payments from September 6, 2022 to July 15, 2025, exactly the study contract's limit. $59,500 had been paid by July 18, 2023, before the September 2023 answer that the report was still a draft; all but $915 by September 2024."
   },
@@ -10525,13 +10553,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "2025",
    "who": "Nisivoccia LLP (2024 audit, Comments and Recommendations)",
-   "note": "The Township's records do not accumulate payments by category to test bid thresholds; the auditors reviewed disbursements and 'None were noted' for clear-cut violations. research/vendor-ledger.csv is an outside accumulation.",
+   "note": "The Township's records do not accumulate payments by category to test bid thresholds; the auditors reviewed disbursements and 'None were noted' for clear-cut violations. the vendor ledger table is an outside accumulation.",
    "page": "162"
   },
   "S018": {
    "id": "S018",
    "table": "key-statements.csv",
-   "quote": "the use of the financial technology system used by the Township had improved over prior years, however it was still not being used to its full capacity, which on occasion delated certain reconciliations.",
+   "quote": "the use of the financial technology system used by the Township had improved over prior years, however it was still not being used to its full capacity, which on occasion delated [sic] certain reconciliations.",
    "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2024%20Audit.pdf",
    "grade": "A",
    "date": "2025",
@@ -10609,7 +10637,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "id": "S049",
    "table": "key-statements.csv",
    "quote": "COMMISSIONER THOMAS J. EVANS/ ORDINANCE NO. 3403 AN ORDINANCE ESTABLISHING THAT A BUSINESS ENTITY WHICH MAKES POLITICAL CONTRIBUTIONS TO MUNICIPAL CANDIDATES AND MUNICIPAL AND COUNTY POLITICAL PARTIES IN EXCESS OF CERTAIN THRESHOLDS SHALL BE LIMITED IN ITS ABILITY TO RECEIVE PUBLIC CONTRACTS FROM THE TOWNSHIP OF NUTLEY",
-   "url": "https://www.nutleynj.org/media/Meetings and Agendas/Board of Commissioners/2018/Agendas/BOC Agenda - 11-7-18 Draft.pdf",
+   "url": "https://www.nutleynj.org/media/Meetings%20and%20Agendas/Board%20of%20Commissioners/2018/Agendas/BOC%20Agenda%20-%2011-7-18%20Draft.pdf",
    "grade": "A",
    "date": "2018-11-07",
    "who": "Board of Commissioners agenda, introduction of Ord. 3403 (Commissioner Thomas J. Evans)",
@@ -10696,7 +10724,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "S057": {
    "id": "S057",
    "table": "key-statements.csv",
-   "quote": "the Law Firm of O’Toole Scrivo, has completed and submitted a Business Entity Disclosure Certification which certifies that they have not made any reportable disqualifying contributions toa political or candidate committee in the Township of Nutley in the previous one year that would violate N.J.S.A. 19:44A-20.5, or the Township's Local Unit Pay-To-Play Ordinance or NJ Election Law Enforcement Commission disclosure requirements",
+   "quote": "the Law Firm of O’Toole Scrivo, has completed and submitted a Business Entity Disclosure Certification which certifies that they have not made any reportable disqualifying contributions to a political or candidate committee in the Township of Nutley in the previous one year that would violate N.J.S.A. 19:44A-20.5, or the Township's Local Unit Pay-To-Play Ordinance or NJ Election Law Enforcement Commission disclosure requirements",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/854.pdf",
    "grade": "A",
    "date": "2024-12-03",
@@ -10792,6 +10820,72 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "note": "The State's own form measures the look-back from the award date, not from the date the vendor signs. A certification signed in one December and reused the next year would not cover gifts made in between.",
    "page": "Part I"
   },
+  "S067": {
+   "id": "S067",
+   "table": "key-statements.csv",
+   "quote": "Not later than 10 days prior to entering into any contract having an anticipated value in excess of $17,500, except for a contract that is required by law to be publicly advertised for bids, a State agency, county, municipality, independent authority, board of education, or fire district shall require any business entity bidding thereon or negotiating therefor, to submit along with its bid or price quote, a list of political contributions",
+   "url": "https://www.nj.gov/dca/divisions/dlgs/resources/poli_docs/consolidated_laws.pdf",
+   "grade": "A",
+   "date": "2005-10-17",
+   "who": "New Jersey Legislature",
+   "note": "Each firm hired without bidding for more than $17,500 had to give the Township a list of its political contributions first. Those lists are in the contract files, not posted; they can be compared with the State filings.",
+   "page": ""
+  },
+  "S068": {
+   "id": "S068",
+   "table": "key-statements.csv",
+   "quote": "several rulings in those lawsuits were against Nutley. One of those rulings allowed Prism to proceed with its application to construct a trucking terminal on Kingsland Avenue. We did not want a trucking terminal on Kingsland Avenue, and we also wanted to stop the litigation and the payment of legal fees. Following several months of negotiations, we reached a comprehensive settlement agreement with Prism",
+   "url": "https://www.nutleynj.org/news/post/23273/",
+   "grade": "A",
+   "date": "2026-09-25",
+   "who": "Board of Commissioners",
+   "note": "The Board's own explanation of the ON3 settlement: their side for chapter 2.",
+   "page": ""
+  },
+  "S069": {
+   "id": "S069",
+   "table": "key-statements.csv",
+   "quote": "With respect to the Kingsland site, the redevelopment plan contemplates a data center being placed there",
+   "url": "https://www.nutleynj.org/news/post/21307/",
+   "grade": "A",
+   "date": "2025-06-17",
+   "who": "Josh Zielinski, Township redevelopment counsel (O'Toole Scrivo)",
+   "note": "The Township's ON3 counsel, from the firm whose named partners gave to Commissioner Tucci's committee, presented the data-center plan to residents as a benefit. The release continues: \"So it is a definite plus and benefit and bonus to the citizens and community of Nutley.\"",
+   "page": ""
+  },
+  "S070": {
+   "id": "S070",
+   "table": "key-statements.csv",
+   "quote": "My thanks and gratitude are to your Commissioners, who over the last two weeks, worked way past midnight on many, many nights to resolve an awful lot of major issues, questions and concerns.",
+   "url": "https://www.nutleynj.org/news/post/21307/",
+   "grade": "A",
+   "date": "2025-06-17",
+   "who": "Eugene R. Diaz, Prism Capital Partners",
+   "note": "Said June 17, 2025, two weeks after the June 3 settlement vote: the terms were still being worked out with the owner after the vote, out of public view.",
+   "page": ""
+  },
+  "S071": {
+   "id": "S071",
+   "table": "key-statements.csv",
+   "quote": "The project transformed a 20,000-square-foot commercial building, located at 777 Bloomfield Ave., into a modern, three-story school facility designed to meet two critical community needs: establishing a permanent home for the Board of Education and expanding access to early childhood education.",
+   "url": "https://www.nutleynj.org/news/post/23422/",
+   "grade": "A",
+   "date": "2026-10-01",
+   "who": "Township of Nutley",
+   "note": "The Township's case for 777: their side for chapter 1. The same release says the work took less than nine months and created 10 classrooms.",
+   "page": ""
+  },
+  "S072": {
+   "id": "S072",
+   "table": "key-statements.csv",
+   "quote": "utilizing the established One Nutley Committee to make strategic capital investments in Nutley's schools without asking residents to shoulder a proposed $70- to $80-million referendum",
+   "url": "https://www.nutleynj.org/news/post/23287/",
+   "grade": "A",
+   "date": "2026-09-28",
+   "who": "Township of Nutley",
+   "note": "The Township's case for One Nutley and 777: their side for chapter 1.",
+   "page": ""
+  },
   "TL01": {
    "id": "TL01",
    "table": "case-777-timeline.csv",
@@ -10838,7 +10932,11 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "who": "what was not published",
    "note": "Searched the cached 2023-2024 meeting files. Minutes are posted for 9 of the 25 Board meetings in 2024 (area-review-facts AR01). No record shows that other buildings were advertised for, appraised or compared.",
    "page": "",
-   "what": "No posted Township record from before December 2024 mentions buying 777 Bloomfield Avenue, and the minutes of the meetings that introduced the purchase ordinances (December 3 and 17, 2024) are not posted."
+   "what": "No posted Township record from before December 2024 mentions buying 777 Bloomfield Avenue, and the minutes of the meetings that introduced the purchase ordinances (December 3 and 17, 2024) are not posted.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "TL14": {
    "id": "TL14",
@@ -10848,7 +10946,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "the group's land-use lawyer",
-   "note": "From research/elec-contributions-nutley.csv (ELEC itemized filings; six gifts, $825 in all). Small gifts by a local land-use lawyer to several officials are common; this is context, not a sign of influence by itself.",
+   "note": "From the elec contributions nutley table (ELEC itemized filings; six gifts, $825 in all). Small gifts by a local land-use lawyer to several officials are common; this is context, not a sign of influence by itself.",
    "page": "",
    "what": "The group's counsel before the Planning Board, Thomas DiBiasi, gave $100 to Commissioner Petracco's committee on September 28, 2025, a month after the Planning Board approved the group's subdivision; he and his firm gave small gifts to four of the five commissioners' committees from 2015 to 2025."
   },
@@ -10872,7 +10970,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "December 2023 purchase",
-   "note": "SR1A sales file Sales2024.txt (deeds recorded July 2023 to June 2024), Nutley district 0716: price 1,700,000; fee 35,045.00; code 30. Tax lists 2024 and 2025 (MOD-IV): deed 20230/76853 on units C0001, C0002, C0003, C0203. Extract: research/state-property-records.csv, made by scripts/state_property_records.py. The public State files do not name buyers or sellers.",
+   "note": "SR1A sales file Sales2024.txt (deeds recorded July 2023 to June 2024), Nutley district 0716: price 1,700,000; fee 35,045.00; code 30. Tax lists 2024 and 2025 (MOD-IV): deed 20230/76853 on units C0001, C0002, C0003, C0203. Extract: the state property records table, made by our checking script. The public State files do not name buyers or sellers.",
    "page": "",
    "what": "The State's sales file records the 777 Bloomfield Avenue deed, dated December 18, 2023 and recorded December 27, 2023 at Book 20230, Page 76853, at $1,700,000, with a realty transfer fee of $35,045. The next tax lists show this deed on all four 777 condominium units (C0001, C0002, C0003 and C0203)."
   },
@@ -10884,7 +10982,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "December 2023 purchase",
-   "note": "SR1A Sales2024.txt: price 100,000; fee 400.00; code 30. Extract: research/state-property-records.csv, made by scripts/state_property_records.py. The public State files do not name buyers or sellers.",
+   "note": "SR1A Sales2024.txt: price 100,000; fee 400.00; code 30. Extract: the state property records table, made by our checking script. The public State files do not name buyers or sellers.",
    "page": "",
    "what": "The same file records the corner-lot deed (413 Kingsland Street, Block 2304, Lot 17), of the same date and recording, at Book 20230, Page 76854, at $100,000, with a transfer fee of $400."
   },
@@ -10896,7 +10994,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "who sold",
-   "note": "MOD-IV 2023 and 2024 (Essex file, district 0716). The file does not carry owner names. Extract: research/state-property-records.csv, made by scripts/state_property_records.py. The public State files do not name buyers or sellers.",
+   "note": "MOD-IV 2023 and 2024 (Essex file, district 0716). The file does not carry owner names. Extract: the state property records table, made by our checking script. The public State files do not name buyers or sellers.",
    "page": "",
    "what": "The 2023 tax list, made before the sale, gives the owner's mailing address for all four 777 units and the corner lot as 1 DNA Way, Mail Stop 24, South San Francisco, California. In the 2024 list, after the sale, the address is a post office box in Florham Park, New Jersey."
   },
@@ -10920,7 +11018,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "the Township's tax books",
-   "note": "MOD-IV tax lists 2023 to 2026 (net assessed value). In 2026 the four units appear as one lot, 18.01. Assessments can be changed by appeal or by the assessor; the files do not say why these fell. Extract: research/state-property-records.csv, made by scripts/state_property_records.py. The public State files do not name buyers or sellers.",
+   "note": "MOD-IV tax lists 2023 to 2026 (net assessed value). In 2026 the four units appear as one lot, 18.01. Assessments can be changed by appeal or by the assessor; the files do not say why these fell. Extract: the state property records table, made by our checking script. The public State files do not name buyers or sellers.",
    "page": "",
    "what": "The Township's tax lists assessed 777 (its four units together) and the corner lot at $3,072,300 and $466,300 in 2023, $1,937,200 and $466,300 in 2024, and $1,559,000 and $466,300 in 2025. After the renovation, the 2026 list puts 777 at $6,510,300."
   },
@@ -10982,7 +11080,11 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "who": "the Township's tax books",
    "note": "Our arithmetic from TL25 to TL30: (777 + corner lot) / ratio. 2024: about $2,480,000. The $1.8 million recorded on the deeds was about half the 2023 figure. Assessments of a building under renovation, or of exempt property, can lag; this is the Township's own valuation, not an appraisal.",
    "page": "",
-   "what": "Divided by the ratio, the Township's tax books valued 777 and the corner lot at about $3,540,000 in 2023, before the sale, and about $2,270,000 in 2025, when the purchase was agreed. After the renovation they value it at about $8,550,000, which is $1,250,000 less than the $9.8 million price."
+   "what": "Divided by the ratio, the Township's tax books valued 777 and the corner lot at about $3,540,000 in 2023, before the sale, and about $2,270,000 in 2025, when the purchase was agreed. After the renovation they value it at about $8,550,000, which is $1,250,000 less than the $9.8 million price.",
+   "check": [
+    "the State's 2023 tax list (a zip file)",
+    "https://www.nj.gov/treasury/taxation/pdf/lpt/modiv-2023.zip"
+   ]
   },
   "TL32": {
    "id": "TL32",
@@ -10992,7 +11094,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "after the purchase",
-   "note": "SR1A YTDSR1A2026.txt (deeds recorded July 2025 to June 2026). N.J.A.C. 18:12-1.1(a)25: 'Transfers in which the full consideration is less than or equal to $ 100.00'. Extract: research/state-property-records.csv, made by scripts/state_property_records.py. The public State files do not name buyers or sellers.",
+   "note": "SR1A YTDSR1A2026.txt (deeds recorded July 2025 to June 2026). N.J.A.C. 18:12-1.1(a)25: 'Transfers in which the full consideration is less than or equal to $ 100.00'. Extract: the state property records table, made by our checking script. The public State files do not name buyers or sellers.",
    "page": "",
    "what": "The State's sales file lists two deeds dated October 1, 2025 and recorded January 6, 2026, at Book 20260, Pages 768 and 769, each for $1: one for 789 Bloomfield Avenue (new Lot 18.02) and one for 777 Bloomfield Avenue (new Lot 18.01). Both carry code 25, a transfer for $100 or less."
   },
@@ -11018,7 +11120,11 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "who": "after the purchase",
    "note": "Our reading of TL32 and TL33: same date, consecutive pages, one deed for each of the two owners, a joint land-use application, and new lot numbers 18.01 and 18.02 in the 2026 tax list. The deeds themselves would settle it.",
    "page": "",
-   "what": "The two $1 deeds of October 2025 most likely split the old condominium into two ordinary lots, one for each owner. They do not look like the Township's purchase."
+   "what": "The two $1 deeds of October 2025 most likely split the old condominium into two ordinary lots, one for each owner. They do not look like the Township's purchase.",
+   "check": [
+    "the State's sale records for July 2025 to June 2026 (a zip file)",
+    "https://www.nj.gov/treasury/taxation/lpt/statdata/YTDSR1A2026.zip"
+   ]
   },
   "TL36": {
    "id": "TL36",
@@ -11030,7 +11136,11 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "who": "after the purchase",
    "note": "Our reading of TL32 to TL35 with key-statements S007 (September 16, 2025: 'we're about to. We're waiting for the clearance') and money-flows F014 ($9.03 million paid by September 2, 2025). A deed recorded late in June 2026 might not yet be in the file. The Township's deed and closing papers would settle it.",
    "page": "",
-   "what": "We found no deed conveying 777 or the corner lot to the Township in the State's sales file, which runs to June 30, 2026. No public record we can reach shows when, or whether, the Township took title."
+   "what": "We found no deed conveying 777 or the corner lot to the Township in the State's sales file, which runs to June 30, 2026. No public record we can reach shows when, or whether, the Township took title.",
+   "check": [
+    "the State's sale records for July 2025 to June 2026 (a zip file)",
+    "https://www.nj.gov/treasury/taxation/lpt/statdata/YTDSR1A2026.zip"
+   ]
   },
   "TL37": {
    "id": "TL37",
@@ -11064,7 +11174,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "who bought in 2023",
-   "note": "research/elec-contributions-nutley.csv (gifts to the five sitting commissioners' committees, 2013 to 2026). Shown for balance: no gift ties the 777 deal's owners to the Board's votes.",
+   "note": "the elec contributions nutley table (gifts to the five sitting commissioners' committees, 2013 to 2026). Shown for balance: no gift ties the 777 deal's owners to the Board's votes.",
    "page": "",
    "what": "In the State's campaign filings, Gerard Tucci gave five small gifts, $535 in all, to his brother's committee from 2013 to 2016, and none to the other four commissioners. The LLC's other three owners gave nothing to any of the five."
   },
@@ -11160,9 +11270,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "test: change orders",
-   "note": "Our count of the change-order notices in research/award-notices.csv (the Clerk's posted contract notices, 2021 to 2026), by awardee; scripts/tactics_tests.py. Change orders before 2021, and any never posted, are not counted. The agendas list five more change orders for the same firm, $300,000 in all (Resolutions 297-21, 95-22, 266-22, 180-24 and 36-25), with no notice among those the Township posts online; older notices may simply not have been put online.",
+   "note": "Our count of the change-order notices in the award notices table (the Clerk's posted contract notices, 2021 to 2026), by awardee; our checking script. Change orders before 2021, and any never posted, are not counted. The agendas list five more change orders for the same firm, $300,000 in all (Resolutions 297-21, 95-22, 266-22, 180-24 and 36-25), with no notice among those the Township posts online; older notices may simply not have been put online.",
    "page": "",
-   "what": "Since 2021 the Clerk has posted 37 contract change orders worth $1,127,071 in all. Ten, worth $525,652 (47%), went to one law firm, Inglesino Taylor (formerly Inglesino, Webster, Wyciskala & Taylor), the Township's special development counsel. Five more, worth $123,516, went to O'Toole Scrivo."
+   "what": "Since 2021 the Clerk has posted 37 contract change orders worth $1,127,071 in all. Ten, worth $525,652 (47%), went to one law firm, Inglesino Taylor (formerly Inglesino, Webster, Wyciskala & Taylor), the Township's special development counsel. Five more, worth $123,516, went to O'Toole Scrivo.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "TX11": {
    "id": "TX11",
@@ -11172,9 +11286,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "test: change orders",
-   "note": "research/change-order-growth.csv: original amount from the award resolution, change orders from the posted notices. One notice cites 'Resolution Number 346-2, adopted ... December 7, 2021'; it is read as Resolution 346-21, the award to the same firm that day for the same work (scripts/tactics_tests.py). Legal work billed by the hour often runs past an estimate; the guide's point is that each increase gets less scrutiny than an award.",
+   "note": "the change order growth table: original amount from the award resolution, change orders from the posted notices. One notice cites 'Resolution Number 346-2, adopted ... December 7, 2021'; it is read as Resolution 346-21, the award to the same firm that day for the same work (our checking script). Legal work billed by the hour often runs past an estimate; the guide's point is that each increase gets less scrutiny than an award.",
    "page": "",
-   "what": "On the 8 no-bid contracts of those two firms whose award is in the Board's resolutions, the awards came to $535,000 and the change orders added $589,168. The final cost was 2.1 times the awarded amount."
+   "what": "On the 8 no-bid contracts of those two firms whose award is in the Board's resolutions, the awards came to $535,000 and the change orders added $589,168. The final cost was 2.1 times the awarded amount.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "TX12": {
    "id": "TX12",
@@ -11184,9 +11302,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "test: change orders",
-   "note": "research/change-order-growth.csv (change orders 193-25; 222-25; 5-26; 140-26); the gifts are ELEC filings of June 4, 2024 (finding P2; money-flows F035, F036).",
+   "note": "the change order growth table (change orders 193-25; 222-25; 5-26; 140-26); the gifts are ELEC filings of June 4, 2024 (finding P2; money-flows F035, F036).",
    "page": "",
-   "what": "O'Toole Scrivo's January 2025 no-bid contract (Resolution 9-25) was awarded at $50,000 and raised 4 times, to $148,516. Seven months before the award, two of the firm's named partners had each given $1,000 to Commissioner Tucci's committee."
+   "what": "O'Toole Scrivo's January 2025 no-bid contract (Resolution 9-25) was awarded at $50,000 and raised 4 times, to $148,516. Seven months before the award, two of the firm's named partners had each given $1,000 to Commissioner Tucci's committee.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "TX13": {
    "id": "TX13",
@@ -11196,9 +11318,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "test: change orders",
-   "note": "research/change-order-growth.csv. $17,500 is the level above which the State's pay-to-play rules apply to a contract awarded without a fair and open process. Whether those rules attach when a change order crosses the level is a legal question.",
+   "note": "the change order growth table. $17,500 is the level above which the State's pay-to-play rules apply to a contract awarded without a fair and open process. Whether those rules attach when a change order crosses the level is a legal question.",
    "page": "",
-   "what": "Two no-bid contracts were awarded at or under $17,500 and then raised above it by change order: Inglesino Taylor, $15,000 to $30,000 (Resolution 264-23), and Viridian Environmental, $12,700 to $25,400 (Resolution 156-23)."
+   "what": "Two no-bid contracts were awarded at or under $17,500 and then raised above it by change order: Inglesino Taylor, $15,000 to $30,000 (Resolution 264-23), and Viridian Environmental, $12,700 to $25,400 (Resolution 156-23).",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "TX14": {
    "id": "TX14",
@@ -11208,9 +11334,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "test: just under the limit",
-   "note": "research/award-amount-bands.csv and research/no-bid-awards-near-limit.csv (same new-award items and the same no-bid grouping as the page's 'no-bid share'). Shown so readers can see a test that came back empty.",
+   "note": "the award amount bands table and the no bid awards near limit table (same new-award items and the same no-bid grouping as the page's 'no-bid share'). Shown so readers can see a test that came back empty.",
    "page": "",
-   "what": "We tested whether no-bid awards bunch just under $17,500. They do not: of 108 no-bid awards with a stated amount since 2021, 1 falls between $15,000 and $17,500. The most common amounts are round figures, $15,000 (10 awards) and $25,000 (9)."
+   "what": "We tested whether no-bid awards bunch just under $17,500. They do not: of 108 no-bid awards with a stated amount since 2021, 1 falls between $15,000 and $17,500. The most common amounts are round figures, $15,000 (10 awards) and $25,000 (9).",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "TX15": {
    "id": "TX15",
@@ -11227,7 +11357,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "TX16": {
    "id": "TX16",
    "table": "tactics-facts.csv",
-   "quote": "Changer Order No. 2 / Inglesino Taylor, L LC / OPRA-OPMA matters, compliance, procedural and general legal issues / Total: $65,000.00",
+   "quote": "Changer [sic] Order No. 2 / Inglesino Taylor, LLC / OPRA-OPMA matters, compliance, procedural and general legal issues / Total: $65,000.00",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36268.pdf",
    "grade": "A",
    "date": "",
@@ -11268,9 +11398,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "test: open-records counsel",
-   "note": "research/change-order-growth.csv, row 291-24 (change orders 246-25; 378-25; 52-26). Towns do hire counsel for records requests and open-meetings questions; the size and growth are what the card points to.",
+   "note": "the change order growth table, row 291-24 (change orders 246-25; 378-25; 52-26). Towns do hire counsel for records requests and open-meetings questions; the size and growth are what the card points to.",
    "page": "",
-   "what": "With a third change order in March 2026, the 2025 open-records and open-meetings counsel contract came to $182,800, 2.4 times the $75,000 award."
+   "what": "With a third change order in March 2026, the 2025 open-records and open-meetings counsel contract came to $182,800, 2.4 times the $75,000 award.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "TX20": {
    "id": "TX20",
@@ -11282,7 +11416,11 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "who": "test: change orders",
    "note": "The Clerk's change-order notices name the original contracts: Resolutions 41-25 ($110,000, to the 2024 special development contract, 281-23) and 35-25 ($15,000, to the 2024 affordable housing contract, 264-23); 52-26 ($17,799.58, to the 2025 compliance contract, 291-24) and 53-26 ($7,375.05, to the 2025 special development contract, 376-24). Each original ran from January 1 to December 31 of its year (award resolutions). The same February night the agenda also lists a $53,000 'Change Order No. 1' for the firm's compliance work (Resolution 36-25), whose original contract no posted notice names. Whether work was done before the added money was approved is a question for the Township's auditor.",
    "page": "",
-   "what": "Some increases came after the contract year was over. On February 4, 2025 the Board added $125,000 to two of the firm's 2024 contracts, and on March 3, 2026 another $25,175 to two of its 2025 contracts."
+   "what": "Some increases came after the contract year was over. On February 4, 2025 the Board added $125,000 to two of the firm's 2024 contracts, and on March 3, 2026 another $25,175 to two of its 2025 contracts.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "TX21": {
    "id": "TX21",
@@ -11292,9 +11430,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "C",
    "date": "",
    "who": "test: change orders",
-   "note": "Our sum of the payment lines to INGLESINO,WEBSTER,WYCISKALA and INGLESINO TAYLOR in research/payments.csv (bill lists 2021-01-05 to 2026-10-06). By year: 2021 $240,853; 2022 $455,882; 2023 $170,930; 2024 $231,404; 2025 $508,629; 2026 $146,876.",
+   "note": "Our sum of the payment lines to INGLESINO,WEBSTER,WYCISKALA and INGLESINO TAYLOR in the payments table (bill lists 2021-01-05 to 2026-10-06). By year: 2021 $240,853; 2022 $455,882; 2023 $170,930; 2024 $231,404; 2025 $508,629; 2026 $146,876.",
    "page": "",
-   "what": "The bill lists show the Township paid the Inglesino firm $1,754,574 from 2021 to 2026, the most in 2025: $508,629."
+   "what": "The bill lists show the Township paid the Inglesino firm $1,754,574 from 2021 to 2026, the most in 2025: $508,629.",
+   "check": [
+    "the Township's meeting files: agendas, minutes, resolutions and bill lists",
+    "https://www.nutleynj.org/agendas/691/"
+   ]
   },
   "TX24": {
    "id": "TX24",
@@ -11304,7 +11446,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "grade": "A",
    "date": "",
    "who": "who acted",
-   "note": "Resolution 193-25, August 5, 2025. Evans introduced all four change orders to that contract (agendas; research/change-order-growth.csv).",
+   "note": "Resolution 193-25, August 5, 2025. Evans introduced all four change orders to that contract (agendas; the change order growth table).",
    "page": "",
    "what": "The first change order to O’Toole Scrivo’s 2025 contract ($45,000) was introduced by Commissioner Evans and seconded by Commissioner Petracco."
   },
@@ -11401,7 +11543,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "V009": {
    "id": "V009",
    "table": "vote-log.csv",
-   "quote": "Bill list for April 1st, ... COMMISSIONER EVANS: Move the bills. 12 COMMISSIONER TUCCI: Second.",
+   "quote": "Bill list for April 1st, ... COMMISSIONER EVANS: Move the bills. COMMISSIONER TUCCI: Second.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15377.pdf",
    "grade": "A",
    "date": "2025-04-01",
@@ -11414,7 +11556,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "V010": {
    "id": "V010",
    "table": "vote-log.csv",
-   "quote": "COMMISSIONER TUCCI: Aye, with the exception 24 of Item Number 25-00890. I abstain on that one.",
+   "quote": "COMMISSIONER TUCCI: Aye, with the exception of Item Number 25-00890. I abstain on that one.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15459.pdf",
    "grade": "A",
    "date": "2025-05-06",
@@ -11440,7 +11582,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "V012": {
    "id": "V012",
    "table": "vote-log.csv",
-   "quote": "COMMISSIONER EVANS: Move the bills. 25 COMMISSIONER TUCCI: Second. ... of Item Number 25-00890, which I abstain on.",
+   "quote": "COMMISSIONER EVANS: Move the bills. COMMISSIONER TUCCI: Second. ... of Item Number 25-00890, which I abstain on.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15524.pdf",
    "grade": "A",
    "date": "2025-06-03",
@@ -11466,7 +11608,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "V014": {
    "id": "V014",
    "table": "vote-log.csv",
-   "quote": "COMMISSIONER EVANS: Move the bills. 3 COMMISSIONER TUCCI: Second.",
+   "quote": "COMMISSIONER EVANS: Move the bills. COMMISSIONER TUCCI: Second.",
    "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15854.pdf",
    "grade": "A",
    "date": "2025-07-01",
@@ -11571,7 +11713,11 @@ const GT = { A: "A: official record", B: "B: a party’s own statement or the pr
 // B and D carry a visible label, so nothing unconfirmed can pass for a confirmed point
 const GTAG = { D: "not confirmed" };
 const GWORD = { A: "Record", B: "Not an official record", C: "Our count", D: "Lead only" };
-const gradeChip = (g) => { const c = h("span", { class: "grade g-" + g, title: GT[g] || g }, h("span", { "aria-hidden": "true" }, GWORD[g] || g), h("span", { class: "sr" }, (GWORD[g] || g) + ". ")); return GTAG[g] ? h("span", { class: "gwrap" }, c, h("span", { class: "gtag" }, GTAG[g])) : c; };
+// a few records carry two grades, e.g. "A (record); C (person's link to the firm, by the donor's stated employer)": one badge per grade, the reason in the tooltip
+const gradeChip = (g) => { const parts = String(g || "").match(/\b[ABCD](?= \()/g);
+  if (parts && parts.length > 1) return h("span", { class: "gpair", title: g }, parts.map((x, i) => [i ? " " : null, gradeChip(x)]));
+  if (parts && parts.length === 1) g = parts[0];
+  const c = h("span", { class: "grade g-" + g, title: GT[g] || g }, h("span", { "aria-hidden": "true" }, GWORD[g] || g), h("span", { class: "sr" }, (GWORD[g] || g) + ". ")); return GTAG[g] ? h("span", { class: "gwrap" }, c, h("span", { class: "gtag" }, GTAG[g])) : c; };
 const grades = (list) => h("span", { class: "grades" }, list.map(([g, what]) => h("span", { class: "g" }, gradeChip(g), what)));
 const evBtn = (id) => h("button", { class: "ev", type: "button", "data-ev": id, "aria-label": "Open the record " + id }, id);
 const dayDiff = (a, b) => Math.round((day(a) - day(b)) / 86400000);
@@ -11626,8 +11772,9 @@ function evidenceNodes(e) {
   if (e.quote) k.push(h("blockquote", { class: "q" }, "“" + e.quote + "”"));
   if (e.vote) k.push(h("p", null, h("b", null, "Recorded: "), e.vote));
   if (e.url) k.push(h("p", null, extLink(e.url, "Open the source document")));
+  else if (e.check) k.push(h("p", null, "This is our count or search across many documents. To check it yourself, start with ", extLink(e.check[1], e.check[0]), "."));
   if (e.note) k.push(h("div", { class: "mynote" }, h("b", null, "Our note"), e.note));
-  k.push(h("p", { class: "small muted" }, "Row " + e.id + " in research/" + e.table));
+  k.push(h("p", { class: "small muted" }, "Our reference: " + e.id + ", in our " + String(e.table || "").replace(/\.csv$/, "").replace(/-/g, " ") + " table"));
   return k;
 }
 function openEvidence(id) {
@@ -11682,8 +11829,8 @@ function openAward(c, a) {
   const giftsById = Object.fromEntries(c.gifts.map((g) => [g.id, g]));
   const gl = (ids) => ids.length ? h("div", { class: "rows", style: "display:grid;gap:6px" }, ids.map((i) => { const g = giftsById[i]; return h("button", { class: "btn", type: "button", on: { click: () => openGift(g, c) } }, fd(g.date) + " · " + f0(g.amount) + " · " + g.donor); })) : "none in the data";
   const k = [kv([["Adopted", fd(a.vote)], ["Introduced by", "Commissioner " + a.sponsor + " (" + a.dept + ")"],
-    ["Ceiling", a.amount == null ? "not stated in the item I read" : f0(a.amount) + (a.over ? ", over the $17,500 line" : ", at or under the $17,500 line")],
-    ["Term", a.start ? fd(a.start) + " to " + fd(a.end) : "not stated in the item I read"], ["Process, as labelled", a.process],
+    ["Ceiling", a.amount == null ? "not stated in the record" : f0(a.amount) + (a.over ? ", over the $17,500 line" : ", at or under the $17,500 line")],
+    ["Term", a.start ? fd(a.start) + " to " + fd(a.end) : "not stated in the record"], ["Process, as labelled", a.process],
     ["Gifts in the 12 months before the vote", gl(a.gifts_before)], ["Gifts inside the term", a.start ? gl(a.gifts_inside) : "term not known"]])];
   if (a.title) k.push(h("p", { class: "small" }, h("b", null, "Agenda title: "), a.title));
   if (a.recital && D.evidence[a.recital]) { const e = D.evidence[a.recital]; k.push(h("div", null, h("p", { class: "small" }, h("b", null, "What the resolution says about gifts "), evBtn(a.recital)), h("blockquote", { class: "q" }, "“" + e.quote + "”"))); }
@@ -11691,8 +11838,10 @@ function openAward(c, a) {
   if (links.length) k.push(h("p", null, links.map((l, i) => [i ? "  ·  " : "", l])));
   showDrawer("Resolution " + a.res, k);
 }
+const NO_D3 = () => h("p", { class: "small" }, "This chart could not load (it needs an internet connection). The table below it has every number.");
 function drawTimeline(host, c) {
   host.replaceChildren();
+  if (typeof d3 === "undefined") { host.append(NO_D3()); return; }
   const W = Math.max(300, Math.floor(host.getBoundingClientRect().width || 340)), narrow = W < 520;
   const m = { l: narrow ? 64 : 108, r: 12, t: 8, b: 26 };
   const d0 = day(c.domain[0]), d1 = day(c.domain[1]), cutoff = day(D.meta.through);
@@ -11816,7 +11965,7 @@ function renderCases() {
       h("header", null, h("h3", null, c.title), h("div", { class: "meta" }, c.role + ". " + c.sponsors + "."), facts),
       tl, tlLegend(c),
       c.earlier_note ? h("p", { class: "note" }, c.earlier_note) : null,
-      h("p", { class: "note" }, "Tap a dot or a row for the record behind it."),
+      h("p", { class: "note" }, "Tap a dot or a row for the record behind it. The tables under the chart list every gift, award and payment, for anyone who cannot use the chart."),
       h("details", { class: "tv" }, h("summary", null, "Show the timeline as tables"), h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Date", "Amount", "To", "Donor, as filed", "Record"].map((t, i) => h("th", { class: i === 1 ? "n" : "" }, t)))), h("tbody", null, gt))),
         h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Resolution", "Adopted", "By", "Ceiling", "Term", "Gifts, 12 months before", "Gifts in term"].map((t, i) => h("th", { class: i > 4 || i === 3 ? "n" : "" }, t)))), h("tbody", null, at)))));
     if (card) art.append(plainLine(card), pvCard(card, c));
@@ -11937,12 +12086,16 @@ function advChart(A) {
     h("p", { class: "fig-sub" }, "Bill-list payments to " + focus.name.replace(/ \(.*/, "") + " each year. Click a year for every payment and its bill list."),
     h("div", { class: "bars ladder adv-bars", role: "img", "aria-label": rows.map((r) => r.y + ": " + usd(r.c)).join("; ") },
       rows.map((r) => {
+        // each bill list pays the retainer in five equal department lines: one link per bill list, with its total and the split
+        const byList = new Map();
+        focus.lines.filter((l) => l.date.startsWith(r.y)).forEach((l) => { const k = l.date + " " + l.url, e = byList.get(k) || { date: l.date, url: l.url, cents: 0, n: 0 }; e.cents += l.cents; e.n += 1; byList.set(k, e); });
+        const lists = [...byList.values()].sort((x, y) => x.date.localeCompare(y.date));
         const row = h("div", { class: "bar-row", tabindex: "0" }, h("span", null, r.y),
           h("div", { class: "track" }, h("div", { class: "seg k-gap", style: "width:" + (100 * r.c / max) + "%" })),
           h("span", { class: "val" }, usd(r.c)));
-        tipOn(row, () => [h("b", null, r.y + ": " + usd(r.c)), h("br"), focus.lines.filter((l) => l.date.startsWith(r.y)).length + " payments"]);
+        tipOn(row, () => [h("b", null, r.y + ": " + usd(r.c)), h("br"), lists.length + " bill lists"]);
         srcMark(row, r.y + ": " + usd(r.c) + " to " + short(focus.name), A.refs,
-          focus.lines.filter((l) => l.date.startsWith(r.y)).map((l) => [short(focus.name) + ", " + fd(l.date) + ", " + usd(l.cents), l.url]));
+          lists.map((e) => [short(focus.name) + ", " + fd(e.date) + ", " + usd(e.cents) + (e.n > 1 ? " (" + e.n + " lines of " + usd(e.cents / e.n) + ", one per department)" : ""), e.url]));
         return row;
       })),
     h("p", { class: "adv-total" }, h("b", null, usd(all)), " paid, " + rows[0].y + " to " + rows[rows.length - 1].y + "; renewed in October 2026 for up to $87,000 more."),
@@ -12069,6 +12222,7 @@ function viewTimeline(F) {
   const total = T.payments.reduce((s, p) => s + p.amount, 0), last = T.payments[T.payments.length - 1].date;
   const draw = () => {
     host.replaceChildren();
+    if (typeof d3 === "undefined") { host.append(NO_D3()); return; }
     const W = Math.max(300, Math.floor(host.getBoundingClientRect().width || 640)), narrow = W < 560, H = narrow ? 250 : 260;
     const m = { l: narrow ? 46 : 62, r: 14, t: 52, b: 26 };
     const x = d3.scaleTime().domain(T.domain.map(day)).range([m.l, W - m.r]);
@@ -12289,7 +12443,7 @@ function termize() {
   const defs = Object.fromEntries(D.plain.glossary.terms.concat(D.chapters.glossary_add).map((t) => [t.t, t]));
   const TERMS = [["PILOT", /\bPILOTs?\b|\btax (?:break|exemption)s?\b/i], ["Bill list", /\bbill lists?\b/i], ["No-bid award", /\bno-bid\b/i], ["Change order", /\bchange orders?\b/i],
     ["Recuse and abstain", /\b(?:recused|recusal|recuse|abstained|abstaining|abstain|abstention|abstentions)\b/i], ["Permitted by right", /\bby right\b/i],
-    ["Redevelopment area and redevelopment plan", /\bredevelopment (?:plan|agreement|area)\b/i], ["Escrow", /\bescrow\b/i], ["Withdrawn with prejudice", /\bwith prejudice\b/i],
+    ["Redevelopment area and redevelopment plan", /\bredevelopment (?:plan|agreement|area)\b/i], ["Escrow", /\bescrow\b/i],
     ["OPRA", /\bOPRA\b|\brecords law\b/], ["Conditional use", /\bconditional use\b/i], ["Equalized (tax-book) value", /\btax books?\b/i], ["Pay-to-play rule", /\bpay-to-play\b/i],
     ["Minutes", /\bminutes\b/i], ["Settlement agreement", /\bsettlement\b/i], ["Ordinance and resolution", /\b(?:ordinances?|resolutions?)\b/i], ["LLC", /\bLLC\b/],
     ["ON3 and the Roche campus", /\bON3\b|\bRoche\b/], ["Prism and its PB companies", /\bPB Nutclif\b|\bPrism\b/], ["Move, second and Aye", /\bseconded\b|\bseconding\b|\bAye\b/],
@@ -12299,7 +12453,7 @@ function termize() {
     ["Closed session", /\bclosed session\b|\bmeet in private\b/i], ["Paper street", /\bpaper street\b|\bvacated\b/i], ["Deputy Mayor", /\bDeputy Mayor\b/], ["Bond", /\bbonds?\b/i],
     ["Fair and open process", /\bfair and open\b/i], ["M-O zone", /\bM-O\b/], ["Certification", /\bcertif(?:ied|ication|ications)\b/i], ["ELEC", /\bELEC\b/],
     ["Government relations retainer", /\bretainer\b/i], ["Financial Disclosure Statement", /\bFinancial Disclosure Statements?\b/], ["Immediate family and immediate relative", /\bimmediate family\b/i],
-    ["Pass-through", /\bpass-through\b/i], ["Bid limit", /\bbid limit\b/i], ["Tax levy", /\btax levy\b/i]].filter(([t]) => defs[t]);
+    ["Pass-through", /\bpass-through\b/i], ["Bid limit", /\bbid limit\b/i]].filter(([t]) => defs[t]);
   const SKIP = "button, a, summary, .ev, .gwrap, .grade, svg, .term, blockquote, .rc-q, h1, h2, h3, h4, h5, .ch-kicker, .short-h, .plain-h, .ch-point-h, .opt-who, .opt-because";
   const btnFor = (t, word) => h("button", { class: "term", type: "button", "aria-label": "What does “" + word + "” mean?",
     on: { click: (e) => { e.preventDefault(); showDrawer(defs[t].t, [h("p", null, defs[t].d), defs[t].refs.length ? h("p", { class: "small" }, "Source: ", evs(defs[t].refs)) : null].filter(Boolean)); } } }, word);
@@ -12438,6 +12592,8 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); }
 
 try {
+  // the page language, for screen readers and the Listen button (the artifact host supplies the document root)
+  if (!document.documentElement.lang) document.documentElement.lang = "en";
   renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); renderWords(); renderPeople(); renderShort(); termize(); setupTextSize(); setupTheme(); setupNav();
   renderCharts();
   openFromHash();

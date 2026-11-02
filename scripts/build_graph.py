@@ -315,7 +315,7 @@ def case_bundle(ev):
                 ref = c["recital_refs"].get(r["number"], "")
                 awards.append(dict(id="R-" + r["number"], res=r["number"], vote=r["meeting_date"], start=start.isoformat() if start else "", end=end.isoformat() if end else "",
                                    amount=amt, sponsor=r["sponsor"], dept=r["department"], process=r["process_as_labelled"], over=(amt or 0) > thr,
-                                   title=act.get("title", ""), doc=act.get("document_url", "") or r["document_url"], agenda=act.get("agenda_url", "") or r["agenda_url"],
+                                   title=shown_title(act.get("title", "")), doc=act.get("document_url", "") or r["document_url"], agenda=act.get("agenda_url", "") or r["agenda_url"],
                                    gifts_before=[g["id"] for g in before], gifts_inside=[g["id"] for g in inside], recital=ref))
         awards.sort(key=lambda a: a["vote"])
         # payments by month; must add up to the ledger
@@ -708,7 +708,57 @@ QUOTED = re.compile(r"“[^”]*”|\"[^\"]*\"|(?<=[\s:(])'[^']*?'(?=[\s.,;)]|$)
 WE = [(re.compile(r"\bMy (arithmetic|count|reading|total|sum|inference|classification|grouping|note)\b"), r"Our \1"),
       (re.compile(r"\bmy (arithmetic|count|reading|total|sum|inference|classification|grouping)\b"), r"our \1"),
       (re.compile(r"(^|[.!?]\s+)I (found|reached|hold|could|searched|read|checked|counted|matched|used|did|have|see)\b"), r"\1We \2"),
-      (re.compile(r"\bI (found|reached|hold|could|searched|read|checked|counted|matched|used|did|have|see)\b"), r"we \1")]
+      (re.compile(r"\bI (found|reached|hold|could|searched|read|checked|counted|matched|used|did|have|see)\b"), r"we \1"),
+      (re.compile(r"\b(Count|count|Total|total|Reading|reading|Sum|sum) is mine\b"), lambda m: ("Our " if m.group(1)[0].isupper() else "our ") + m.group(1).lower()),
+      (re.compile(r"\bis mine\b"), "is ours")]
+
+
+# what a reader sees of a quotation. The stored quote stays exactly as the cached text reads, so it can be checked word for word;
+# on the page, scanning marks are removed and the source's own typos are flagged, never silently fixed.
+QUOTE_SIC = {"delated certain": "delated [sic] certain", "Changer Order": "Changer [sic] Order", "To Commission Tucci": "To Commission [sic] Tucci"}
+QUOTE_SCAN = [(re.compile(r"\s*\.\s?\.\s?\.\s?\.\s*I\s*$"), "."),   # a roll-call column read into the end of a sentence
+              (re.compile(r"\btoa political\b"), "to a political"), (re.compile(r"\bL LC\b"), "LLC")]
+TRANSCRIPT_LINE = re.compile(r"(?<=[A-Za-z.,?!:]) \d{1,2} (?=[A-Za-z])")  # a court reporter's margin line number
+
+
+TITLE_SCAN = [(re.compile(r"\$(\d{1,3}) (\d),(\d{3}\.\d\d)"), r"$\1\2,\3"), (re.compile(r"\$(\d{1,3}),(\d{2}) (\d)\.(\d\d)"), r"$\1,\2\3.\4"),
+              (re.compile(r"\bAmou nt\b"), "Amount"), (re.compile(r"\bMachtem es\b"), "Machtemes"), (re.compile(r"\bDass a-Haines"), "Dassa-Haines"),
+              (re.compile(r"(\w) ?- ?(Haines|fair)\b"), r"\1-\2"), (re.compile(r"(\d) ,"), r"\1,")]
+
+
+# a count or a search across many documents has no single source file; the reader gets the place to repeat it
+PORTAL = ["the Township's meeting files: agendas, minutes, resolutions and bill lists", "https://www.nutleynj.org/agendas/691/"]
+ELEC = ["the State's campaign-finance search (ELEC)", "https://www.njelecefilesearch.com/"]
+SALES = ["the State's sale records for July 2025 to June 2026 (a zip file)", "https://www.nj.gov/treasury/taxation/lpt/statdata/YTDSR1A2026.zip"]
+TAXLIST = ["the State's 2023 tax list (a zip file)", "https://www.nj.gov/treasury/taxation/pdf/lpt/modiv-2023.zip"]
+CHECK_AT = {**{i: PORTAL for i in ("AR33", "AR38", "F014", "FT01j", "OC25", "RC18", "RC19", "TL13", "TX10", "TX11", "TX12", "TX13", "TX14", "TX19", "TX20", "TX21")},
+            "RC13": ELEC, "FT05c": ELEC, "TL31": TAXLIST, "TL34": SALES, "TL36": SALES}
+
+
+def shown_paths(t):
+    """A reader of the page cannot open our working files, so their paths read as plain names: 'our payments table', 'our notes'."""
+    t = re.sub(r"\bresearch/([\w-]+)\.csv\b", lambda m: "the " + m.group(1).replace("-", " ") + " table", t)
+    t = re.sub(r"\banalysis/[\w/-]+\.md\b", "our notes", t)
+    t = re.sub(r"\bscripts/[\w-]+\.py\b", "our checking script", t)
+    return t
+
+
+def shown_title(t):
+    """An award title as the agenda prints it, without the spaces that text extraction puts inside words and amounts."""
+    for pat, rep in TITLE_SCAN:
+        t = pat.sub(rep, t)
+    return t
+
+
+def shown_quote(e):
+    q = e["quote"]
+    for pat, rep in QUOTE_SCAN:
+        q = pat.sub(rep, q)
+    if e.get("table") == "vote-log.csv":  # only the vote transcripts: elsewhere a small number can be real ("50 feet")
+        q = TRANSCRIPT_LINE.sub(" ", q)
+    for a, b in QUOTE_SIC.items():
+        q = q.replace(a, b)
+    return q
 
 
 def we_voice(t):
@@ -1305,15 +1355,23 @@ def main():
     for e in evidence.values():
         if e.get("note"):
             e["note"] = we_voice(e["note"])
+        if e.get("quote"):
+            e["quote"] = shown_quote(e)
+        if e.get("note"):
+            e["note"] = shown_paths(e["note"])
+        if not e.get("url") and e["id"] in CHECK_AT:
+            e["check"] = CHECK_AT[e["id"]]
     # the page leads with the opinion and keeps only what proves it: the tax-bill, department, One Nutley, campaign-totals and
     # six-number panels are still built and checked above (their notes stay in analysis/), but they are not sent to the page
     # the page carries only what it shows. The step lists, the site history, the outside checks, the list of other records, the
     # family-file chart and the finding cards no chapter uses are still built and checked above, but they are not sent to the page
     page_residents = {k: residents[k] for k in ("title", "lede", "on3_tl", "flood", "adv", "dc_law_title", "dc_law_lede", "dc_law_rows")}
     page_records = {k: records[k] for k in ("title", "lede", "grid_title", "grid_takeaway", "grid_note", "grid_refs", "years", "grid", "bench")}
-    page_family = {k: family[k] for k in ("lede", "definitions", "blocks")}
+    shown_blocks = {b for c in chapters["chapters"] for b in c["family"]}
+    page_family = dict(lede=family["lede"], definitions={k: v for k, v in family["definitions"].items() if not k.startswith("example")},
+                       blocks=[b for b in family["blocks"] if b["id"] in shown_blocks])
     shown = {x for c in chapters["chapters"] for x in c["cards"]} | {c["card"] for c in cases if c.get("card")}
-    page_cards = dict(cards, cards=[c for c in cards["cards"] if c["id"] in shown])
+    page_cards = json.loads(shown_paths(json.dumps(dict(cards, cards=[c for c in cards["cards"] if c["id"] in shown]), ensure_ascii=False)))
     bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-31"), plain=plain,
                   money=dict(top_title=money["top_title"], top=money["suppliers"][0]), cases=cases, cards=page_cards, family=page_family, records=page_records, our_view=our_view,
                   residents=page_residents, proofs=proofs, chapters=chapters)
@@ -1330,6 +1388,16 @@ def main():
     app_js = open(path("site", "src", "app.js"), encoding="utf-8").read()
     named |= {i for i in re.findall(r'"([A-Za-z0-9-]+)"', app_js) if i in evidence}
     bundle["evidence"] = {i: evidence[i] for i in sorted(named)}
+    # links with raw spaces break when copied into an email or a post: encode them
+    def enc(x):
+        if isinstance(x, dict):
+            return {k: enc(v) for k, v in x.items()}
+        if isinstance(x, list):
+            return [enc(v) for v in x]
+        if isinstance(x, str) and re.match(r"https?://\S", x) and " " in x and "\n" not in x and len(x) < 400:
+            return x.replace(" ", "%20")
+        return x
+    bundle = enc(bundle)
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     size = os.path.getsize(a.out)

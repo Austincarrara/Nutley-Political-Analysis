@@ -71,7 +71,7 @@ def blocks(d):
             + [x["text"] for x in d["our_view"]["tested"] + d["our_view"]["not_saying"] + d["our_view"]["should"]],
         "Finding cards in the chapters: plain sentence": [c["plain"] for c in d["cards"]["cards"] if c["id"] in cards and c.get("plain")],
         "Finding cards in the chapters: why it matters": [c["sowhat"] for c in d["cards"]["cards"] if c["id"] in cards and c.get("sowhat")],
-        "Family: framing and statements shown": [f["lede"], f["definitions"]["so_what"], f["definitions"]["example"]] + [x["text"] for b in f["blocks"] if b["id"] in shown for x in b["facts"]],
+        "Family: framing and statements shown": [f["lede"], f["definitions"]["so_what"], f["definitions"].get("example", "")] + [x["text"] for b in f["blocks"] if b["id"] in shown for x in b["facts"]],
         "Glossary definitions": [t["d"] for t in p["glossary"]["terms"]] + [t["d"] for t in ch["glossary_add"]],
         "What you can do": [s_["t"] for s_ in p["actions"]["steps"]] + p["actions"]["questions"],
         "Timeline guide": p["timeline_guide"]["steps"],

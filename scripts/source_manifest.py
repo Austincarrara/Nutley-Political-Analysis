@@ -7,7 +7,7 @@ and writes one row per link: the URL, the URL it resolved to, the SHA-256 of the
 and the date the cached copy was saved. A document a link no longer serves, or serves changed, will not match its fingerprint.
 Links not in the cache are listed with an empty fingerprint, so the gap is visible rather than hidden.
 """
-import argparse, csv, datetime as dt, hashlib, json, os, re
+import argparse, csv, datetime as dt, hashlib, json, os, re, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -27,7 +27,7 @@ def main():
                 idx[u] = dict(e, folder=name)
     rows, found = [], 0
     for u in urls:
-        e = idx.get(u)
+        e = idx.get(u) or idx.get(urllib.parse.unquote(u))  # the page encodes spaces; the cache keys keep them
         b = os.path.join(a.work, e["folder"], e["key"] + ".bin") if e else ""
         if e and os.path.exists(b):
             raw = open(b, "rb").read()

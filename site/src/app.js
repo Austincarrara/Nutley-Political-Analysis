@@ -35,7 +35,11 @@ const GT = { A: "A: official record", B: "B: a party’s own statement or the pr
 // B and D carry a visible label, so nothing unconfirmed can pass for a confirmed point
 const GTAG = { D: "not confirmed" };
 const GWORD = { A: "Record", B: "Not an official record", C: "Our count", D: "Lead only" };
-const gradeChip = (g) => { const c = h("span", { class: "grade g-" + g, title: GT[g] || g }, h("span", { "aria-hidden": "true" }, GWORD[g] || g), h("span", { class: "sr" }, (GWORD[g] || g) + ". ")); return GTAG[g] ? h("span", { class: "gwrap" }, c, h("span", { class: "gtag" }, GTAG[g])) : c; };
+// a few records carry two grades, e.g. "A (record); C (person's link to the firm, by the donor's stated employer)": one badge per grade, the reason in the tooltip
+const gradeChip = (g) => { const parts = String(g || "").match(/\b[ABCD](?= \()/g);
+  if (parts && parts.length > 1) return h("span", { class: "gpair", title: g }, parts.map((x, i) => [i ? " " : null, gradeChip(x)]));
+  if (parts && parts.length === 1) g = parts[0];
+  const c = h("span", { class: "grade g-" + g, title: GT[g] || g }, h("span", { "aria-hidden": "true" }, GWORD[g] || g), h("span", { class: "sr" }, (GWORD[g] || g) + ". ")); return GTAG[g] ? h("span", { class: "gwrap" }, c, h("span", { class: "gtag" }, GTAG[g])) : c; };
 const grades = (list) => h("span", { class: "grades" }, list.map(([g, what]) => h("span", { class: "g" }, gradeChip(g), what)));
 const evBtn = (id) => h("button", { class: "ev", type: "button", "data-ev": id, "aria-label": "Open the record " + id }, id);
 const dayDiff = (a, b) => Math.round((day(a) - day(b)) / 86400000);
@@ -90,8 +94,9 @@ function evidenceNodes(e) {
   if (e.quote) k.push(h("blockquote", { class: "q" }, "“" + e.quote + "”"));
   if (e.vote) k.push(h("p", null, h("b", null, "Recorded: "), e.vote));
   if (e.url) k.push(h("p", null, extLink(e.url, "Open the source document")));
+  else if (e.check) k.push(h("p", null, "This is our count or search across many documents. To check it yourself, start with ", extLink(e.check[1], e.check[0]), "."));
   if (e.note) k.push(h("div", { class: "mynote" }, h("b", null, "Our note"), e.note));
-  k.push(h("p", { class: "small muted" }, "Row " + e.id + " in research/" + e.table));
+  k.push(h("p", { class: "small muted" }, "Our reference: " + e.id + ", in our " + String(e.table || "").replace(/\.csv$/, "").replace(/-/g, " ") + " table"));
   return k;
 }
 function openEvidence(id) {
@@ -146,8 +151,8 @@ function openAward(c, a) {
   const giftsById = Object.fromEntries(c.gifts.map((g) => [g.id, g]));
   const gl = (ids) => ids.length ? h("div", { class: "rows", style: "display:grid;gap:6px" }, ids.map((i) => { const g = giftsById[i]; return h("button", { class: "btn", type: "button", on: { click: () => openGift(g, c) } }, fd(g.date) + " · " + f0(g.amount) + " · " + g.donor); })) : "none in the data";
   const k = [kv([["Adopted", fd(a.vote)], ["Introduced by", "Commissioner " + a.sponsor + " (" + a.dept + ")"],
-    ["Ceiling", a.amount == null ? "not stated in the item I read" : f0(a.amount) + (a.over ? ", over the $17,500 line" : ", at or under the $17,500 line")],
-    ["Term", a.start ? fd(a.start) + " to " + fd(a.end) : "not stated in the item I read"], ["Process, as labelled", a.process],
+    ["Ceiling", a.amount == null ? "not stated in the record" : f0(a.amount) + (a.over ? ", over the $17,500 line" : ", at or under the $17,500 line")],
+    ["Term", a.start ? fd(a.start) + " to " + fd(a.end) : "not stated in the record"], ["Process, as labelled", a.process],
     ["Gifts in the 12 months before the vote", gl(a.gifts_before)], ["Gifts inside the term", a.start ? gl(a.gifts_inside) : "term not known"]])];
   if (a.title) k.push(h("p", { class: "small" }, h("b", null, "Agenda title: "), a.title));
   if (a.recital && D.evidence[a.recital]) { const e = D.evidence[a.recital]; k.push(h("div", null, h("p", { class: "small" }, h("b", null, "What the resolution says about gifts "), evBtn(a.recital)), h("blockquote", { class: "q" }, "“" + e.quote + "”"))); }
@@ -155,8 +160,10 @@ function openAward(c, a) {
   if (links.length) k.push(h("p", null, links.map((l, i) => [i ? "  ·  " : "", l])));
   showDrawer("Resolution " + a.res, k);
 }
+const NO_D3 = () => h("p", { class: "small" }, "This chart could not load (it needs an internet connection). The table below it has every number.");
 function drawTimeline(host, c) {
   host.replaceChildren();
+  if (typeof d3 === "undefined") { host.append(NO_D3()); return; }
   const W = Math.max(300, Math.floor(host.getBoundingClientRect().width || 340)), narrow = W < 520;
   const m = { l: narrow ? 64 : 108, r: 12, t: 8, b: 26 };
   const d0 = day(c.domain[0]), d1 = day(c.domain[1]), cutoff = day(D.meta.through);
@@ -280,7 +287,7 @@ function renderCases() {
       h("header", null, h("h3", null, c.title), h("div", { class: "meta" }, c.role + ". " + c.sponsors + "."), facts),
       tl, tlLegend(c),
       c.earlier_note ? h("p", { class: "note" }, c.earlier_note) : null,
-      h("p", { class: "note" }, "Tap a dot or a row for the record behind it."),
+      h("p", { class: "note" }, "Tap a dot or a row for the record behind it. The tables under the chart list every gift, award and payment, for anyone who cannot use the chart."),
       h("details", { class: "tv" }, h("summary", null, "Show the timeline as tables"), h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Date", "Amount", "To", "Donor, as filed", "Record"].map((t, i) => h("th", { class: i === 1 ? "n" : "" }, t)))), h("tbody", null, gt))),
         h("div", { class: "tbl-wrap" }, h("table", null, h("thead", null, h("tr", null, ["Resolution", "Adopted", "By", "Ceiling", "Term", "Gifts, 12 months before", "Gifts in term"].map((t, i) => h("th", { class: i > 4 || i === 3 ? "n" : "" }, t)))), h("tbody", null, at)))));
     if (card) art.append(plainLine(card), pvCard(card, c));
@@ -401,12 +408,16 @@ function advChart(A) {
     h("p", { class: "fig-sub" }, "Bill-list payments to " + focus.name.replace(/ \(.*/, "") + " each year. Click a year for every payment and its bill list."),
     h("div", { class: "bars ladder adv-bars", role: "img", "aria-label": rows.map((r) => r.y + ": " + usd(r.c)).join("; ") },
       rows.map((r) => {
+        // each bill list pays the retainer in five equal department lines: one link per bill list, with its total and the split
+        const byList = new Map();
+        focus.lines.filter((l) => l.date.startsWith(r.y)).forEach((l) => { const k = l.date + " " + l.url, e = byList.get(k) || { date: l.date, url: l.url, cents: 0, n: 0 }; e.cents += l.cents; e.n += 1; byList.set(k, e); });
+        const lists = [...byList.values()].sort((x, y) => x.date.localeCompare(y.date));
         const row = h("div", { class: "bar-row", tabindex: "0" }, h("span", null, r.y),
           h("div", { class: "track" }, h("div", { class: "seg k-gap", style: "width:" + (100 * r.c / max) + "%" })),
           h("span", { class: "val" }, usd(r.c)));
-        tipOn(row, () => [h("b", null, r.y + ": " + usd(r.c)), h("br"), focus.lines.filter((l) => l.date.startsWith(r.y)).length + " payments"]);
+        tipOn(row, () => [h("b", null, r.y + ": " + usd(r.c)), h("br"), lists.length + " bill lists"]);
         srcMark(row, r.y + ": " + usd(r.c) + " to " + short(focus.name), A.refs,
-          focus.lines.filter((l) => l.date.startsWith(r.y)).map((l) => [short(focus.name) + ", " + fd(l.date) + ", " + usd(l.cents), l.url]));
+          lists.map((e) => [short(focus.name) + ", " + fd(e.date) + ", " + usd(e.cents) + (e.n > 1 ? " (" + e.n + " lines of " + usd(e.cents / e.n) + ", one per department)" : ""), e.url]));
         return row;
       })),
     h("p", { class: "adv-total" }, h("b", null, usd(all)), " paid, " + rows[0].y + " to " + rows[rows.length - 1].y + "; renewed in October 2026 for up to $87,000 more."),
@@ -533,6 +544,7 @@ function viewTimeline(F) {
   const total = T.payments.reduce((s, p) => s + p.amount, 0), last = T.payments[T.payments.length - 1].date;
   const draw = () => {
     host.replaceChildren();
+    if (typeof d3 === "undefined") { host.append(NO_D3()); return; }
     const W = Math.max(300, Math.floor(host.getBoundingClientRect().width || 640)), narrow = W < 560, H = narrow ? 250 : 260;
     const m = { l: narrow ? 46 : 62, r: 14, t: 52, b: 26 };
     const x = d3.scaleTime().domain(T.domain.map(day)).range([m.l, W - m.r]);
@@ -753,7 +765,7 @@ function termize() {
   const defs = Object.fromEntries(D.plain.glossary.terms.concat(D.chapters.glossary_add).map((t) => [t.t, t]));
   const TERMS = [["PILOT", /\bPILOTs?\b|\btax (?:break|exemption)s?\b/i], ["Bill list", /\bbill lists?\b/i], ["No-bid award", /\bno-bid\b/i], ["Change order", /\bchange orders?\b/i],
     ["Recuse and abstain", /\b(?:recused|recusal|recuse|abstained|abstaining|abstain|abstention|abstentions)\b/i], ["Permitted by right", /\bby right\b/i],
-    ["Redevelopment area and redevelopment plan", /\bredevelopment (?:plan|agreement|area)\b/i], ["Escrow", /\bescrow\b/i], ["Withdrawn with prejudice", /\bwith prejudice\b/i],
+    ["Redevelopment area and redevelopment plan", /\bredevelopment (?:plan|agreement|area)\b/i], ["Escrow", /\bescrow\b/i],
     ["OPRA", /\bOPRA\b|\brecords law\b/], ["Conditional use", /\bconditional use\b/i], ["Equalized (tax-book) value", /\btax books?\b/i], ["Pay-to-play rule", /\bpay-to-play\b/i],
     ["Minutes", /\bminutes\b/i], ["Settlement agreement", /\bsettlement\b/i], ["Ordinance and resolution", /\b(?:ordinances?|resolutions?)\b/i], ["LLC", /\bLLC\b/],
     ["ON3 and the Roche campus", /\bON3\b|\bRoche\b/], ["Prism and its PB companies", /\bPB Nutclif\b|\bPrism\b/], ["Move, second and Aye", /\bseconded\b|\bseconding\b|\bAye\b/],
@@ -763,7 +775,7 @@ function termize() {
     ["Closed session", /\bclosed session\b|\bmeet in private\b/i], ["Paper street", /\bpaper street\b|\bvacated\b/i], ["Deputy Mayor", /\bDeputy Mayor\b/], ["Bond", /\bbonds?\b/i],
     ["Fair and open process", /\bfair and open\b/i], ["M-O zone", /\bM-O\b/], ["Certification", /\bcertif(?:ied|ication|ications)\b/i], ["ELEC", /\bELEC\b/],
     ["Government relations retainer", /\bretainer\b/i], ["Financial Disclosure Statement", /\bFinancial Disclosure Statements?\b/], ["Immediate family and immediate relative", /\bimmediate family\b/i],
-    ["Pass-through", /\bpass-through\b/i], ["Bid limit", /\bbid limit\b/i], ["Tax levy", /\btax levy\b/i]].filter(([t]) => defs[t]);
+    ["Pass-through", /\bpass-through\b/i], ["Bid limit", /\bbid limit\b/i]].filter(([t]) => defs[t]);
   const SKIP = "button, a, summary, .ev, .gwrap, .grade, svg, .term, blockquote, .rc-q, h1, h2, h3, h4, h5, .ch-kicker, .short-h, .plain-h, .ch-point-h, .opt-who, .opt-because";
   const btnFor = (t, word) => h("button", { class: "term", type: "button", "aria-label": "What does “" + word + "” mean?",
     on: { click: (e) => { e.preventDefault(); showDrawer(defs[t].t, [h("p", null, defs[t].d), defs[t].refs.length ? h("p", { class: "small" }, "Source: ", evs(defs[t].refs)) : null].filter(Boolean)); } } }, word);
@@ -902,6 +914,8 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); }
 
 try {
+  // the page language, for screen readers and the Listen button (the artifact host supplies the document root)
+  if (!document.documentElement.lang) document.documentElement.lang = "en";
   renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); renderWords(); renderPeople(); renderShort(); termize(); setupTextSize(); setupTheme(); setupNav();
   renderCharts();
   openFromHash();

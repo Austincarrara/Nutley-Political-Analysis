@@ -184,9 +184,11 @@
           "V019",
           "S009",
           "S006",
-          "TL15"
+          "TL15",
+          "S071",
+          "S072"
         ],
-        "text": "Commissioner Tucci says: “I recused myself from every vote that had anything to do with any of that building,” and “I have not profited from it.” Deputy Mayor Evans said in September 2025 that Commissioner Tucci abstained on every payment to the group; as Commissioner, in January 2025, Thomas Evans said the deal would save about $1.5 million and a year of time."
+        "text": "Commissioner Tucci says: “I recused myself from every vote that had anything to do with any of that building,” and “I have not profited from it.” Deputy Mayor Evans said in September 2025 that Commissioner Tucci abstained on every payment to the group; as Commissioner, in January 2025, Thomas Evans said the deal would save about $1.5 million and a year of time. The Township says the building now gives the school board a permanent office and 10 new Pre-K classrooms, without a $70- to $80-million school referendum."
       },
       "hook": "Bought for $1.8 million, sold to the Township for $9.8 million a year later",
       "reply": [
@@ -251,7 +253,7 @@
         "recusal",
         "ladder"
       ],
-      "judgment": "A recusal that does not show in the votes is not a recusal. Commissioner Tucci knew how to record one, and did so on four bill lists; on three others, which paid the group $3.18 million, the minutes record none."
+      "judgment": "A recusal that does not show in the votes is not a recusal. Commissioner Tucci knew how to record one, and did so on four bill lists; on three others, which paid the group $3.18 million, the minutes record none. And no public record shows who knew of the Township’s interest in the building, or when; investigators can find out."
     },
     {
       "id": "kingsland",
@@ -357,23 +359,35 @@
         }
       ],
       "their_side": {
-        "text": "Mayor Kelly said on June 11, 2026 that no data-center application has been filed and that any would be carefully reviewed, and on July 7, 2026 that limits on power use and reporting are for the State Legislature to set, not the Board.",
         "refs": [
+          "S068",
           "RC07",
           "DC08"
-        ]
+        ],
+        "text": "The Board says the settlement came after “several months of negotiations”, once court rulings went against Nutley, including one that let Prism go ahead with a trucking terminal on Kingsland Avenue, and that it wanted to stop the lawsuits and the legal fees. Mayor Kelly said in June 2026 that no data-center application has been filed, and in July 2026 that limits on power use and reporting are for the State Legislature to set."
       },
-      "hook": "Settled in a day, then fixed in law for 30 years",
-      "reply": {
-        "grade": "A",
-        "text": "No application is needed to allow the use: the plan already permits a data center by right. Limits can still be written into the redevelopment agreement, which the Board has not approved, and in June 2026 the Planning Board asked the Board to adopt a noise ordinance.",
-        "refs": [
-          "DA15",
-          "DA20",
-          "DA31",
-          "DA41"
-        ]
-      },
+      "hook": "Approved the day after it arrived, then fixed in law for 30 years",
+      "reply": [
+        {
+          "grade": "C",
+          "refs": [
+            "RC22",
+            "RC03",
+            "S070"
+          ],
+          "text": "The final agreement reached the commissioners on or about June 2, 2025 and was approved the next evening, with no questions asked. It is still not posted. Two weeks after the vote, Prism’s principal thanked the commissioners for working “way past midnight on many, many nights to resolve an awful lot of major issues”, none of it in a posted document."
+        },
+        {
+          "grade": "A",
+          "refs": [
+            "DA15",
+            "DA20",
+            "DA31",
+            "DA41"
+          ],
+          "text": "No application is needed to allow the use: the plan already permits a data center by right. Limits can still be written into the redevelopment agreement, which the Board has not approved."
+        }
+      ],
       "plain": {
         "grade": "C",
         "text": "The owner of the old Roche property and the Township had been fighting in court for years. In June 2025 the Board approved a settlement the day after it reached them. The Township’s lawyer who presented it came from O’Toole Scrivo, a firm whose two named partners gave to Commissioner Tucci’s campaign. A month later the Board changed the zoning so a data center can be built on Kingsland Street, next to homes. That zoning cannot change for 30 years without the owner’s OK. The settlement and the tax-break terms have not been posted.",
@@ -409,40 +423,49 @@
         "lines": [
           {
             "grade": "A",
-            "text": "The Township’s special counsel for the ON3 development, who presented the settlement on June 3, 2025, is from O’Toole Scrivo.",
             "refs": [
-              "RC24"
-            ]
+              "RC24",
+              "S069"
+            ],
+            "text": "The Township’s special counsel for the ON3 development, Josh Zielinski of O’Toole Scrivo, presented the settlement on June 3, 2025. Two weeks later the same lawyer told residents that a data center on Kingsland Street would be “a definite plus and benefit and bonus to the citizens and community of Nutley.”"
           },
           {
             "grade": "C",
-            "text": "O’Toole Scrivo’s no-bid contract for the ON3 area (Resolution 9-25, January 7, 2025) started at $50,000. Four raises brought it to $148,516.",
             "refs": [
               "TX12"
-            ]
+            ],
+            "text": "O’Toole Scrivo’s no-bid contract for the ON3 area (Resolution 9-25, January 7, 2025) started at $50,000. Four raises brought it to $148,516."
           },
           {
             "grade": "C",
-            "text": "Seven months before that contract, the firm’s two named partners, Kevin J. O’Toole and Thomas P. Scrivo, each gave $1,000 to Commissioner Tucci’s campaign committee.",
             "refs": [
               "F035",
               "F036",
               "S056"
-            ]
+            ],
+            "text": "Seven months before that contract, the firm’s two named partners, Kevin J. O’Toole and Thomas P. Scrivo, each gave $1,000 to Commissioner Tucci’s campaign committee."
           },
           {
             "grade": "C",
-            "text": "Thomas Greco Publishing, a Nutley firm, has been paid $359,000 since 2022, without bidding, for “government relations” on the Roche site. Thomas Greco gave $2,000 in 2019 and 2020 to the campaigns of Commissioners Tucci, Petracco and Scarpelli.",
             "refs": [
               "OC07",
-              "OC10",
+              "OC14",
               "OC22",
               "OC29",
               "F042",
               "F043",
               "F044",
               "F045"
-            ]
+            ],
+            "text": "Thomas Greco Publishing, a Nutley firm, has been paid $359,000 since 2022 without bidding: first for “government relations” on the Roche site, and since 2024 for “local public relations and proactive media support”. Thomas Greco gave $2,000 in 2019 and 2020 to the campaigns of Commissioners Tucci, Petracco and Scarpelli."
+          },
+          {
+            "grade": "C",
+            "refs": [
+              "OC34",
+              "OC35"
+            ],
+            "text": "Since 2022 a Thomas Greco has hosted the Township’s monthly “Inside Nutley” podcast, which features the Mayor and the commissioners. So the Township pays Thomas Greco’s firm for public relations, while the podcast puts the officials who received Thomas Greco’s gifts in front of residents. No posted record says whether the retainer pays for the podcast."
           }
         ]
       }
@@ -484,7 +507,7 @@
       "stats": [
         {
           "n": "9 contracts",
-          "label": "contracts over $17,500, given without bidding, to four firms that gave, or whose partners gave, in the year before or during the contract",
+          "label": "over $17,500, given without bidding, to four firms that gave, or whose partners gave, in the year before or during the contract",
           "grade": "C",
           "refs": [
             "F032",
@@ -524,10 +547,11 @@
         },
         {
           "who": "The Board",
-          "do": "Post each firm’s signed campaign-gift statement right next to the vote that hires it.",
-          "why": "For four firms, the Board’s papers say the firm made no gift that would bar the contract, while State campaign records show gifts around the same time.",
+          "do": "Post, next to each vote that hires a firm without bidding, the list of political contributions the firm had to hand the Township beforehand.",
+          "why": "State law already requires that list at least 10 days before any no-bid contract over $17,500. For four firms, the Board’s papers say no barring gift was made, while State campaign records show gifts around the same time.",
           "grade": "C",
           "refs": [
+            "S067",
             "S051",
             "S052",
             "S056",
@@ -758,10 +782,11 @@
         },
         {
           "n": "$200",
-          "label": "the winning bid, by a buyer named Gerard Tucci (the same name as one of the sellers), for a used Township vehicle sold in March 2026",
+          "label": "the winning bid, by a buyer named Gerard Tucci (the same name as one of the sellers), for a used Township vehicle in March 2026. Both steps of the sale were in Commissioner Tucci’s own agenda section.",
           "grade": "C",
           "refs": [
             "FT02d",
+            "FT02e",
             "TL10"
           ]
         },
@@ -797,10 +822,12 @@
         {
           "who": "Residents",
           "do": "Ask for the bid file on the $200 vehicle sale (Resolution 43-26): who bid, and who the winning bidder is.",
-          "why": "The notice names a Gerard Tucci as the winner, the same name as one of the 777 sellers, and does not say whether anyone else bid.",
-          "grade": "A",
+          "why": "The notice names a Gerard Tucci as the winner, the same name as one of the 777 sellers. Both the call for bids and the award sat in Commissioner Tucci’s own section of the agenda, and the minutes of the March 3, 2026 meeting are not posted, so no one can see how the vote went.",
+          "grade": "C",
           "refs": [
-            "FT02d"
+            "FT02d",
+            "FT02e",
+            "AR37"
           ]
         }
       ],
@@ -822,7 +849,7 @@
           "V014"
         ]
       },
-      "family_lede": "Two commissioners’ relatives appear in Township records. Tap a name for the records, graded line by line.",
+      "family_lede": "Two commissioners’ relatives appear in Township records. We checked all five: for Deputy Mayor Evans, Commissioner Petracco and Mayor Kelly, we found no relative in a current Township job, contract or deal. Tap a name for the records, graded line by line.",
       "plain": {
         "grade": "A",
         "text": "When a relative of an official does business with the town, the public should be able to see it. But the yearly State form officials fill out asks only about a husband or wife and children living at home. A brother or sister never shows up. Nutley’s own rule counts any relative, but only when the town hires or promotes its workers.",
@@ -998,6 +1025,30 @@
     "corrections_title": "Corrections we have made",
     "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
     "corrections": [
+      {
+        "text": "Chapter 2’s headline said “Settled in a day”. The Board’s own September 2026 FAQ says the settlement followed “several months of negotiations”. What the record shows is narrower: the final agreement was approved the evening after it reached the commissioners. The headline now says so.",
+        "refs": [
+          "S068",
+          "RC22"
+        ]
+      },
+      {
+        "text": "Two tax-appeal contracts with Iacullo, Martino & Reinitz (Resolutions 112-22 and 294-22) showed ceilings of $4 and $4,200 in the firm timeline, because of spaces in the scanned amounts. Each was $42,000, over the $17,500 line. Neither falls near the firm’s 2024 gifts, so the count of nine contracts does not change. Seven other awards were also missing their terms, and one its resolution link; all are now filled in from the resolutions.",
+        "refs": []
+      },
+      {
+        "text": "We had written that nothing linked Thomas Greco Publishing to the Township’s “Inside Nutley” podcast. The Township’s own posts name a Thomas Greco as the podcast’s host, and the firm’s 2026 release says its interns cover Township events. Chapter 2 and the retainer’s fold now say so, and they also say that no posted record shows whether the retainer pays for the podcast.",
+        "refs": [
+          "OC34",
+          "OC35"
+        ]
+      },
+      {
+        "text": "A finding card said the law partners’ ownership shares were “not in the Township’s records”. State law requires each firm hired without bidding for more than $17,500 to hand the Township a list of its political contributions first, so the Clerk’s contract files should hold it. The card now says the shares are in no posted record, and the list is among the records to request.",
+        "refs": [
+          "S067"
+        ]
+      },
       {
         "text": "Chapter 3 said that eight legal contracts cost about twice what the Board first approved, right after naming the four firms whose people gave. Six of the eight went to Inglesino Taylor, and we found no gift from that firm or its people. The page now names both law firms behind the eight contracts.",
         "refs": [
@@ -1703,7 +1754,7 @@
       "date": "June 3, 2025",
       "ch": "kingsland",
       "grade": "A",
-      "text": "The Board approves the settlement with Prism the day after receiving it. The Township’s lawyer who presented it is from O’Toole Scrivo.",
+      "text": "The Board approves the settlement with Prism the day after receiving it. The Township’s lawyer who presented it, Josh Zielinski, is from O’Toole Scrivo.",
       "refs": [
         "RC22",
         "RC24"

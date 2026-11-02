@@ -10,7 +10,7 @@ into site/src/index.template.html.
               D3 loaded from cdnjs at the same pinned version (the file there is byte-identical to the vendored one).
 Pass --artifact "" to skip it.
 """
-import argparse, os, re
+import argparse, base64, hashlib, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D3_CDN = "https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"
@@ -47,7 +47,9 @@ def main():
         body = re.search(r"<body>(.*)</body>", tpl, re.S).group(1)
         fonts = re.search(r'<link rel="stylesheet" href="https://fonts\.googleapis\.com[^>]*>', tpl)
         frag = f'<title>{title}</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n' + (fonts.group(0) + "\n" if fonts else "") + '<style>\n/*STYLE*/\n</style>\n' + body.strip() + "\n"
-        frag = frag.replace("<script>/*D3*/</script>", f'<script src="{D3_CDN}"></script>')
+        # pin the CDN copy to the bytes we vendor: the browser refuses a changed file (subresource integrity)
+        sri = "sha512-" + base64.b64encode(hashlib.sha512(open(os.path.join(ROOT, "site", "vendor", "d3.v7.9.0.min.js"), "rb").read()).digest()).decode()
+        frag = frag.replace("<script>/*D3*/</script>", f'<script src="{D3_CDN}" integrity="{sri}" crossorigin="anonymous"></script>')
         frag = fill(frag, parts)
         assert not re.search(r"<(html|head|body)\b|<!doctype", frag, re.I), "an artifact fragment carries no document tags"
         assert frag.index(D3_CDN) < frag.index("window.__ready"), "D3 must load before the page script"

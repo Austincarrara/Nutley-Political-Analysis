@@ -372,3 +372,73 @@ The question for every part of the page: does it help a resident see how the Boa
 - All eight views load cleanly, with no sideways scroll at any text size.
 - All 339 source buttons open their records, and all 12 chart click-targets open.
 - The pronoun scan is clean, and every text block reads at or below grade 11.
+
+## Eleventh pass: a second outside review, checked line by line (Version 40, November 2, 2026)
+
+A second AI-assisted review ("Nutley Civic Map — Review: Areas to Improve With Sources") was checked against our cached records, and new sources were fetched where it cited them. What held was applied. What could not be verified was left out.
+
+**Held, and fixed:**
+
+- **Two Iacullo contracts were misread.** Resolutions 112-22 and 294-22 showed ceilings of $4 and $4,200, because the scanned amounts had spaces in them. Each is $42,000 (Resolution 112-22's text and the November 1, 2022 agenda). The count of nine contracts is unchanged.
+- **Award records were incomplete.** Seven awards were missing their terms, now filled in from the resolutions, and Resolution 296-23 was missing its link.
+  - With its term filled in, the 2023 Bruno and Ferraro award now has the firm's $300 gift inside its contract year. The award is $15,000, under the $17,500 line.
+- **Records with two grades rendered badly.** F032 to F045 ("A (record); C (link to the firm)") showed a sentence inside a badge. They now show two badges.
+- **The Greco chart repeated its links.** Each bill list appeared five times, once per department line. Each now appears once, with its total.
+- **CSS bugs.**
+  - A comment had broken the zoning table's selector, so the table never got its minimum width.
+  - A stray closing brace and an empty media block were left over from the previous pass.
+- **Page setup.**
+  - The page language is now set to English, for screen readers and the Listen button.
+  - The D3 chart library is pinned with an integrity hash; the CDN file is byte-for-byte our vendored copy.
+  - If D3 cannot load, the page still works, and each chart shows a note pointing to its table.
+- **Wording slips.**
+  - The repeated word in "9 contracts contracts" is gone.
+  - "Pass-through" is defined again; chapter 1 uses it.
+  - Matchers for two words the page no longer defines are removed.
+  - "I" and "mine" in record notes now read "we" and "our".
+  - The three unshown family records are no longer sent to the page.
+- **Scanning marks in quotations.**
+  - The reporter's line numbers in the vote transcripts are gone, as is a roll-call column read onto the reorganization quotes.
+  - "toa" and "L LC" are mended.
+  - The sources' own typos ("delated", "Changer Order", "To Commission Tucci") are kept and marked [sic].
+  - The stored quotes still match the cached text word for word; only the page's display changes.
+  - "Iaccullo" in our own text is corrected.
+- **Links and file names.**
+  - The 20 links with spaces are encoded.
+  - The 21 records that are counts now say where to repeat the count.
+  - The record panel no longer names working files a reader cannot open.
+
+**New records, fetched and quoted word for word:**
+
+- **S068, the Board's data-center FAQ (September 25, 2026).** It is now the Board's side in chapter 2: "several months of negotiations", court rulings against Nutley, a trucking terminal, legal fees. Chapter 2's headline "Settled in a day" overstated the record. It now reads "Approved the day after it arrived". This is logged in Corrections.
+- **S069 and S070, the Township's release of June 18, 2025.**
+  - Josh Zielinski, the O'Toole Scrivo lawyer who presented the settlement, called a Kingsland Street data center "a definite plus and benefit and bonus". His firm is confirmed by the June 3, 2025 minutes: "My name's Josh Zielinski. I'm from the law firm of O'Toole Scrivo."
+  - Prism's principal thanked the commissioners for working "way past midnight on many, many nights" in the two weeks after the vote.
+- **S071 and S072, the Township's posts of September 28 and October 1, 2026.** The Township's case for 777 is now in chapter 1's "their side": the school board's offices, 10 Pre-K classrooms, and no $70- to $80-million referendum.
+- **OC34 and OC35, the Greco podcast and the firm's release.**
+  - The Township's posts name a Thomas Greco as host of its "Inside Nutley" podcast, which features the commissioners.
+  - The firm's release says its interns cover Township events.
+  - Our earlier note that nothing linked them is corrected. The page also says no posted record shows whether the retainer pays for the podcast.
+- **S067, N.J.S.A. 19:44A-20.26.** Before any no-bid contract over $17,500, a firm must give the Township a list of its political contributions.
+  - The list is now among the records to ask for.
+  - Chapter 3's option now asks the Board to post it.
+  - Card P2 no longer says the partners' shares are "not in the Township's records"; they are in no posted record.
+- **FT02e, the $200 vehicle sale.** Both steps sat in Commissioner Tucci's own agenda section: the call for bids (Resolution 26-26, February 3, 2026) and the award to Gerard Tucci (Resolution 43-26, March 3, 2026). The March 3 minutes are not posted.
+
+**Not adopted:**
+
+- **The 2018 Supreme Court decision in Kean (233 N.J. 566).** Its existence and date are confirmed, but its full text could not be reached (Justia 403, the courts' site blocks automated access, Leagle shows only the caption). The quotes the review attributes to it are not used. AR39's note flags it for the lawyer.
+- **The school district's forensic audit.** The source is a newsletter (B), and the school district is not the Board of Commissioners.
+- **eCode360 for the old zone's rules.** The site blocks automated reading. DA29 stays labeled "Not an official record" until someone checks it by hand.
+- **The legal readings.** These are the change-order rules, the 30-year lock under the redevelopment law, and the online-auction rule. They remain questions for a lawyer.
+- **"Move the head tags."** The artifact host supplies the document's head by design. The page language is now set from the script instead.
+- **A per-claim "response" field.** It waits for the right-of-reply letters.
+
+**Checks:**
+
+- The build reports no problems, and every new quote verifies against its cached source.
+- All eight views load cleanly, with no sideways scroll at any text size.
+- All 346 source buttons and all 12 chart targets open.
+- With D3 blocked, the page still loads.
+- The pronoun scan is clean, and every block reads at or below grade 11.
+- 249 of the 278 cited links are now fingerprinted.

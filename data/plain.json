@@ -78,42 +78,6 @@
     "title": "Words used on this page",
     "terms": [
       {
-        "t": "Board of Commissioners",
-        "d": "The five elected officials who run Nutley together. Each also directs one department. This is the commission form of government.",
-        "refs": [
-          "RF15"
-        ]
-      },
-      {
-        "t": "Mayor",
-        "d": "One of the five commissioners, chosen by the Board. The Mayor appoints some board members, such as the Library trustees.",
-        "refs": [
-          "FT01k"
-        ]
-      },
-      {
-        "t": "Ordinance and resolution",
-        "d": "An ordinance is a local law. A resolution is a formal decision, such as awarding a contract. The Board votes on both at public meetings.",
-        "refs": []
-      },
-      {
-        "t": "Bill list",
-        "d": "The list of payments the Board approves at its meetings.",
-        "refs": []
-      },
-      {
-        "t": "PILOT",
-        "d": "“Payment in lieu of taxes.” A yearly payment from a property instead of ordinary property tax.",
-        "refs": [
-          "RF27"
-        ]
-      },
-      {
-        "t": "No-bid award",
-        "d": "A contract given without public bidding. State law allows it for professional services such as law, engineering and architecture.",
-        "refs": []
-      },
-      {
         "t": "Bid limit",
         "d": "The dollar amount above which a town must advertise and take bids. It is $17,500, or up to $53,000 for a town with a Qualified Purchasing Agent (since July 1, 2025).",
         "refs": [
@@ -122,19 +86,21 @@
         ]
       },
       {
-        "t": "Pay-to-play rule",
-        "d": "A State law that bars a business from a no-bid public contract over $17,500 if it gave a reportable gift to an official’s campaign in the year before. Since 2023 a gift to a party committee no longer counts.",
+        "t": "Bill list",
+        "d": "The list of payments the Board approves at its meetings.",
+        "refs": []
+      },
+      {
+        "t": "Board of Commissioners",
+        "d": "The five elected officials who run Nutley together. Each also directs one department. This is the commission form of government.",
         "refs": [
-          "S043",
-          "S047"
+          "RF15"
         ]
       },
       {
-        "t": "Reportable gift",
-        "d": "A campaign gift above the line at which it must be itemized. The line is $200 since 2023.",
-        "refs": [
-          "S043"
-        ]
+        "t": "Campaign committee",
+        "d": "The account a candidate uses to raise and spend campaign money.",
+        "refs": []
       },
       {
         "t": "Certification",
@@ -147,23 +113,6 @@
         "refs": [
           "RF56"
         ]
-      },
-      {
-        "t": "Campaign committee",
-        "d": "The account a candidate uses to raise and spend campaign money.",
-        "refs": []
-      },
-      {
-        "t": "OPRA",
-        "d": "The Open Public Records Act. It lets anyone ask for government records. In Nutley the Municipal Clerk handles requests.",
-        "refs": [
-          "RF54"
-        ]
-      },
-      {
-        "t": "Recuse and abstain",
-        "d": "To step aside from a vote. An abstention is recorded in the minutes.",
-        "refs": []
       },
       {
         "t": "Financial Disclosure Statement",
@@ -181,6 +130,62 @@
         "refs": [
           "RF32",
           "RF41"
+        ]
+      },
+      {
+        "t": "Mayor",
+        "d": "One of the five commissioners, chosen by the Board. The Mayor appoints some board members, such as the Library trustees.",
+        "refs": [
+          "FT01k"
+        ]
+      },
+      {
+        "t": "No-bid award",
+        "d": "A contract given without public bidding. State law allows it for professional services such as law, engineering and architecture.",
+        "refs": []
+      },
+      {
+        "t": "OPRA",
+        "d": "The Open Public Records Act. It lets anyone ask for government records. In Nutley the Municipal Clerk handles requests.",
+        "refs": [
+          "RF54"
+        ]
+      },
+      {
+        "t": "Ordinance and resolution",
+        "d": "An ordinance is a local law. A resolution is a formal decision, such as awarding a contract. The Board votes on both at public meetings.",
+        "refs": []
+      },
+      {
+        "t": "Pass-through",
+        "d": "Our word for money the Township pays on to someone else: school and county taxes, health benefits, pensions and debt. The bill lists do not use the term.",
+        "refs": []
+      },
+      {
+        "t": "Pay-to-play rule",
+        "d": "A State law that bars a business from a no-bid public contract over $17,500 if it gave a reportable gift to an official’s campaign in the year before. Since 2023 a gift to a party committee no longer counts.",
+        "refs": [
+          "S043",
+          "S047"
+        ]
+      },
+      {
+        "t": "PILOT",
+        "d": "“Payment in lieu of taxes.” A yearly payment from a property instead of ordinary property tax.",
+        "refs": [
+          "RF27"
+        ]
+      },
+      {
+        "t": "Recuse and abstain",
+        "d": "To step aside from a vote. An abstention is recorded in the minutes.",
+        "refs": []
+      },
+      {
+        "t": "Reportable gift",
+        "d": "A campaign gift above the line at which it must be itemized. The line is $200 since 2023.",
+        "refs": [
+          "S043"
         ]
       }
     ]
