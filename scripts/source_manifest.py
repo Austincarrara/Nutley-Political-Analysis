@@ -18,7 +18,7 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "research", "source-manifest.csv"))
     a = ap.parse_args()
     data = open(os.path.join(ROOT, "site", "data", "site-data.json"), encoding="utf-8").read()
-    urls = sorted(set(u.rstrip(".,);") for u in re.findall(r'https?://[^\s"<>]+', data)))
+    urls = sorted(set(u.rstrip(".,);:'") for u in re.findall(r'https?://[^\s"<>]+', data)))
     idx = {}
     for name in ("xcache", "mcache", "cache"):  # later caches win: the cited-sources cache is the one the quotes were checked against
         p = os.path.join(a.work, name, "index.json")

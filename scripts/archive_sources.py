@@ -1,6 +1,8 @@
 """Save a public copy of each document the page cites to the Internet Archive (Wayback Machine), so the evidence outlives any change
 to the Township's website. Sends each link to a public service: run it only with the project owner's approval.
 
+Only documents that pass scripts/recheck_sources.py (the live copy still matches what we read) are sent.
+
 usage: python3 -I scripts/archive_sources.py            # dry run: list what would be sent, send nothing
        python3 -I scripts/archive_sources.py --send     # check for an existing copy, save the rest, write research/source-archive.csv
 
@@ -45,8 +47,13 @@ def main():
     ap.add_argument("--pause", type=float, default=8.0, help="seconds between saves, to stay within the Archive's limits")
     a = ap.parse_args()
     urls = [r["url"] for r in csv.DictReader(open(MANIFEST, encoding="utf-8"))]
-    keep = [u for u in urls if not reason(u)]
-    left = [(u, reason(u)) for u in urls if reason(u)]
+    # only what was verified: the live copy re-checked against what we read (scripts/recheck_sources.py)
+    recheck = os.path.join(ROOT, "research", "source-recheck.csv")
+    ok = {r["url"]: r["status"] for r in csv.DictReader(open(recheck, encoding="utf-8"))} if os.path.exists(recheck) else {}
+    def why(u):
+        return reason(u) or ("" if ok.get(u) in ("same file", "quotes still present", "text unchanged") else "not verified: " + (ok.get(u) or "never fingerprinted"))
+    keep = [u for u in urls if not why(u)]
+    left = [(u, why(u)) for u in urls if why(u)]
     print(f"{len(urls)} cited links; {len(keep)} to archive; {len(left)} left out:")
     for u, why in left:
         print(f"  - {why}: {u}")
