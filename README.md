@@ -37,6 +37,8 @@ Board members often say a decision belongs to someone else. The page sets their 
 - Mayor Kelly on limits for a data center: "that's something we can't dictate as a board" [DC08]. The Board's own plan, on the Mayor's motion, allows a data center by right, and limits can still go into the redevelopment agreement only the Board can approve [DA14, DA15, DA20, DA31].
 - The Board's September 2026 FAQ puts the data-center talk on Prism's sign and points residents to the Planning Board [S074, S075]. The Board's plan lists data centers first, the Township announced the zone "so that the property can be transformed into a data center", and the Planning Board reviews only the site plan [DA15, S073, DA34].
 - Commissioner Tucci: "I recused myself from every vote" on the building; Deputy Mayor Evans: Commissioner Tucci abstained on every payment [V019, S006]. The minutes record three yes votes that paid the group $3.18 million [V007, V009, V014].
+- Commissioner Evans, October 2024, to a resident: "because of relationship, they must recuse themselves from this matter" [S077]. Asked in May 2025 about a "triple bid" on the 777 renovation: "public contract law, which we're not required to do because it's a capital purchase" [S078].
+- The Board's own planner, July 7, 2026, asked who decides: "That was a board of commissioners' responsibility" [S079, S080].
 - The FAQ says the Board "remains committed to transparency" [S076]; minutes are posted for 7 of 21 meetings this year [AR37].
 
 We show what was said beside the record and do not call anyone a liar; whether a statement was knowingly false is not something the record can show.

@@ -500,3 +500,31 @@ A second AI-assisted review ("Nutley Civic Map — Review: Areas to Improve With
 - All 374 source buttons and all 12 chart targets open.
 - The pronoun scan is clean, and every block reads at or below grade 11.
 - Every quotation in the new section matches its record.
+
+## Thirteenth pass: more useful quotes (Version 42, November 2, 2026)
+
+Searched the cached minutes for statements that show the pattern, and checked each word for word against its source.
+
+**Four new records, now in "What they say, and what the record shows" (the section grows from 10 rows to 13):**
+
+- **S077, Commissioner Evans, October 15, 2024.** To a resident who knew three commissioners well and had asked them to act on a matter: "You are putting them in a position where, on this matter, because of relationship, they must recuse themselves from this matter."
+  - It shows the standard the Board states in public.
+  - It was about friendships with a resident, not a brother. The page says so, and leaves whether a brother's stake required recusal to a lawyer or the Local Finance Board.
+- **S078, Commissioner Evans, May 6, 2025.** Asked by a resident whether there was a "triple bid" on the 777 renovation, Commissioner Evans said bidding was something "we're not required to do because it's a capital purchase."
+  - Not being required to bid is not a reason the work could not be bid.
+  - No bid, estimate or second price is posted (AR33).
+- **S079 and S080, the Board's planner, July 7, 2026.** Asked who decides on a data center, the Board's planning expert, Fran Reiner of FAR Planning, said:
+  - "That redevelopment plan does allow the use of a data center."
+  - Allowing it "was a board of commissioners' responsibility in terms of the ordinance side of it."
+
+  This was the same meeting where Mayor Kelly said limits were not something the Board could dictate (DC08). The Board's own planner contradicts the deflection.
+
+**Searched and not used:**
+
+- Exchanges between officials and a resident who is suing the Township. A pending lawsuit is not our case, and the resident is a private person.
+- A resident's own speculation about the settlement. It is not an official's statement.
+- An official telling a resident in 2022 that he "can't answer for Mayor Tucci". It is an ordinary answer, not evasion.
+
+**Also noted for the lawyer:** the Planning Board's members and counsel disclose and step aside from conflicts openly in their minutes (for example, May 21, 2025), which is a local example that recusal can be done in plain view. It is not added to the page, because the contrast needs a closer look at each case.
+
+**Checks:** all quotes verify against the cached minutes. All eight views load cleanly, with no sideways scroll at any text size. All 380 source buttons and 12 chart targets open. The pronoun scan is clean (two pronouns found and removed).
