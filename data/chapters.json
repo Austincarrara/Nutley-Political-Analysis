@@ -28,7 +28,6 @@
         "t-build",
         "t-recuse"
       ],
-      "flow": true,
       "cards": [],
       "family": [],
       "payee": false,
@@ -167,12 +166,13 @@
         }
       ],
       "their_side": {
-        "text": "Commissioner Tucci says: “I have no interest whatsoever in that building, okay? I have not profited from it.” Deputy Mayor Evans said in September 2025 that Commissioner Tucci abstained on every payment to the group; as Commissioner, in January 2025, Thomas Evans said the deal saved about $1.5 million and a year.",
         "refs": [
+          "V019",
           "S009",
           "S006",
           "TL15"
-        ]
+        ],
+        "text": "Commissioner Tucci says: “I recused myself from every vote that had anything to do with any of that building,” and “I have not profited from it.” Deputy Mayor Evans said in September 2025 that Commissioner Tucci abstained on every payment to the group; as Commissioner, in January 2025, Thomas Evans said the deal saved about $1.5 million and a year."
       },
       "hook": "Bought for $1.8 million, sold to the Township for $9.8 million a year later",
       "reply": [
@@ -206,14 +206,14 @@
       ],
       "plain": {
         "grade": "A",
-        "text": "A group of four investors, which Commissioner Tucci says includes a brother, bought a building for $1.8 million. About a year later the Township agreed to pay the group $9.8 million to buy it and have the group fix it up, without asking anyone else for a price on the work. The town paid $9.03 million before it owned the building. Commissioner Tucci stayed out of some of the payment votes, but voted yes on three.",
         "refs": [
+          "TL01",
           "TL16",
           "TL17",
           "FT02a",
           "F001",
           "S003",
-          "F014",
+          "V019",
           "V010",
           "V012",
           "V013",
@@ -221,16 +221,23 @@
           "V007",
           "V009",
           "V014"
-        ]
+        ],
+        "text": "In April 2021, on a resolution by Commissioner Tucci, then Mayor, the Board ordered a study of the area that includes 777 Bloomfield Avenue. In December 2023 a group of four investors, which Commissioner Tucci says includes a brother, bought the building for $1.8 million. About a year later the Township agreed to pay the group $9.8 million to buy it and fix it up. No one else was asked for a price on the work. Commissioner Tucci told a public meeting, “I recused myself from every vote” on the building, meaning Commissioner Tucci took no part. The minutes show Commissioner Tucci stepping aside on four of the bills that paid the group, but voting yes on three others."
       },
       "matters": {
         "grade": "C",
-        "text": "This was $9.8 million of public money, and the appraisal behind the price is not among the Township’s posted files.",
         "refs": [
-          "F001",
+          "F014",
+          "FT02a",
           "AR33"
-        ]
-      }
+        ],
+        "text": "The Township paid $9.03 million to a group that includes a brother of Commissioner Tucci, and the appraisal behind the price is not among the posted files."
+      },
+      "figures": [
+        "recusal",
+        "ladder"
+      ],
+      "judgment": "A recusal that does not show in the votes is not a recusal. Commissioner Tucci knew how to record one, and did so on four bill lists; on three others, which paid the group $3.18 million, the minutes record none."
     },
     {
       "id": "kingsland",
@@ -275,12 +282,11 @@
           ]
         },
         {
-          "n": "0 of 2",
-          "label": "key documents posted: neither the settlement nor the tax-break terms",
+          "n": "$148,516",
+          "label": "what the no-bid contract of the Township’s ON3 lawyers, O’Toole Scrivo, grew to after four raises. It started at $50,000.",
           "grade": "C",
           "refs": [
-            "DA01",
-            "RC06"
+            "TX12"
           ]
         }
       ],
@@ -303,27 +309,6 @@
           "refs": [
             "DC05",
             "DC06"
-          ]
-        },
-        {
-          "who": "The Board",
-          "do": "Adopt the noise ordinance the Planning Board recommended, and have a certified noise officer on staff to enforce it.",
-          "why": "The Planning Board recommended the State's model ordinance in June 2026; it was deferred for lack of a certified officer.",
-          "grade": "A",
-          "refs": [
-            "DA41",
-            "DA42"
-          ]
-        },
-        {
-          "who": "The Board",
-          "do": "Bar data centers in every other zone of Nutley.",
-          "why": "East Rutherford and Mansfield Township did so in June 2026. The Kingsland plan itself is fixed for 30 years without the owner's consent.",
-          "grade": "A",
-          "refs": [
-            "KP38",
-            "KP39",
-            "DA19"
           ]
         },
         {
@@ -356,7 +341,7 @@
       },
       "plain": {
         "grade": "C",
-        "text": "The owner of the old Roche property and the Township had been fighting in court for years. In June 2025 the Board approved a settlement the day after it reached them. A month later the Board changed the zoning so a data center can be built on Kingsland Street, next to homes. That zoning cannot change for 30 years without the owner’s OK. The settlement and the tax-break terms have not been posted.",
+        "text": "The owner of the old Roche property and the Township had been fighting in court for years. In June 2025 the Board approved a settlement the day after it reached them. The Township’s lawyer who presented it came from O’Toole Scrivo, a firm whose two named partners gave to Commissioner Tucci’s campaign. A month later the Board changed the zoning so a data center can be built on Kingsland Street, next to homes. That zoning cannot change for 30 years without the owner’s OK. The settlement and the tax-break terms have not been posted.",
         "refs": [
           "OC04",
           "OC11",
@@ -366,7 +351,10 @@
           "KP02",
           "DA19",
           "DA01",
-          "RC06"
+          "RC06",
+          "RC24",
+          "F035",
+          "F036"
         ]
       },
       "matters": {
@@ -377,6 +365,50 @@
           "DA20",
           "DA31",
           "KP02"
+        ]
+      },
+      "judgment": "A deal that fixes the rules for 30 years deserved more than one evening and no questions. Until the settlement and the tax-break terms are posted, residents cannot judge what the town gave up.",
+      "deal": {
+        "title": "Who worked the deal for the Township",
+        "note": "We found no gift from Prism, its companies or Eugene Diaz in the five commissioners’ campaign filings.",
+        "lines": [
+          {
+            "grade": "A",
+            "text": "The Township’s special counsel for the ON3 development, who presented the settlement on June 3, 2025, is from O’Toole Scrivo.",
+            "refs": [
+              "RC24"
+            ]
+          },
+          {
+            "grade": "C",
+            "text": "O’Toole Scrivo’s no-bid contract for the ON3 area (Resolution 9-25, January 7, 2025) started at $50,000. Four raises brought it to $148,516.",
+            "refs": [
+              "TX12"
+            ]
+          },
+          {
+            "grade": "C",
+            "text": "Seven months before that contract, the firm’s two named partners, Kevin J. O’Toole and Thomas P. Scrivo, each gave $1,000 to Commissioner Tucci’s campaign committee.",
+            "refs": [
+              "F035",
+              "F036",
+              "S056"
+            ]
+          },
+          {
+            "grade": "C",
+            "text": "Thomas Greco Publishing, a Nutley firm, has been paid $359,000 since 2022, without bidding, for “government relations” on the Roche site. Thomas Greco gave $2,000 in 2019 and 2020 to the campaigns of Commissioners Tucci, Petracco and Scarpelli.",
+            "refs": [
+              "OC07",
+              "OC10",
+              "OC22",
+              "OC29",
+              "F042",
+              "F043",
+              "F044",
+              "F045"
+            ]
+          }
         ]
       }
     },
@@ -411,13 +443,7 @@
       ],
       "flow": false,
       "cards": [
-        "P1",
-        "P2",
-        "P3",
-        "P4",
-        "L2",
-        "G5",
-        "R1"
+        "L2"
       ],
       "family": [],
       "stats": [
@@ -435,7 +461,7 @@
         },
         {
           "n": "2.1 times",
-          "label": "what 8 no-bid legal contracts finally cost, compared with what the Board first approved ($535,000), after later increases called change orders",
+          "label": "what 8 no-bid legal contracts with Inglesino Taylor and O’Toole Scrivo finally cost, after later increases called change orders, compared with the $535,000 first approved",
           "grade": "C",
           "refs": [
             "TX11"
@@ -631,9 +657,7 @@
       },
       "plain": {
         "grade": "C",
-        "text": "The Board may hire lawyers, architects and other professionals without asking for bids. Each firm signs a promise that it made no campaign gift that would bar the contract. But State campaign records show gifts from four of these firms, or their partners, to Commissioner Petracco’s or Commissioner Tucci’s campaigns around the time they were hired. Eight legal contracts ended up costing about twice what the Board first approved.",
         "refs": [
-          "S043",
           "S051",
           "S056",
           "S060",
@@ -642,16 +666,25 @@
           "F035",
           "F037",
           "F040",
-          "TX11"
-        ]
+          "S050"
+        ],
+        "text": "The Board may hire lawyers, architects and other professionals without asking for bids. Each firm signs a promise that it made no campaign gift that would bar the contract. But State campaign records show gifts from four of these firms, or their partners, to Commissioner Petracco’s or Commissioner Tucci’s campaigns around the time they were hired. In January 2024 the Board also repealed Nutley’s stricter local gift rule."
       },
       "matters": {
         "grade": "C",
-        "text": "Those legal contracts ended up costing about twice what the Board first approved, and none of them was put out for bids.",
         "refs": [
-          "TX11"
-        ]
-      }
+          "S051",
+          "S056",
+          "S060",
+          "S061",
+          "F032",
+          "F035",
+          "F037",
+          "F040"
+        ],
+        "text": "The signed promise is what the Board relies on. For these four firms, State campaign records show gifts around the time each was hired."
+      },
+      "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid, and the Board gave up the stricter local rule that helped."
     },
     {
       "id": "family",
@@ -770,7 +803,8 @@
         "refs": [
           "RF32"
         ]
-      }
+      },
+      "judgment": "Commissioner Tucci’s brother on the selling side of a $9.8 million Township purchase is the one family tie an official record confirms. It may be innocent, but it is exactly what the Township’s own nepotism policy exists to keep in view."
     },
     {
       "id": "records",
@@ -794,10 +828,7 @@
       ],
       "flow": false,
       "cards": [
-        "G1",
-        "G2",
-        "G4",
-        "P6"
+        "G4"
       ],
       "family": [],
       "stats": [
@@ -818,12 +849,11 @@
           ]
         },
         {
-          "n": "$85,000",
-          "label": "paid in full for a flood study whose final report is not in the Township's posted files",
+          "n": "74",
+          "label": "times since 2021 the Board voted to meet in private, as the law allows for lawsuits, personnel and contracts. We found no vote to release those minutes.",
           "grade": "C",
           "refs": [
-            "RC27",
-            "RC18"
+            "AR15"
           ]
         }
       ],
@@ -841,13 +871,15 @@
         },
         {
           "who": "The Board",
-          "do": "Post the flood study, draft or final, and the ON3 settlement and tax-break terms.",
-          "why": "The study was paid in full; the settlement and the tax-break terms bind the Township and are not posted.",
+          "do": "Post the 777 appraisal and purchase agreement, the ON3 settlement and tax-break terms, and the flood study.",
+          "why": "None is among the posted files, though the settlement and the tax-break terms bind the Township and the flood study was paid in full.",
           "grade": "C",
           "refs": [
-            "RC27",
+            "AR33",
             "DA01",
-            "RC06"
+            "RC06",
+            "RC27",
+            "RC18"
           ]
         },
         {
@@ -862,10 +894,11 @@
         }
       ],
       "their_side": {
-        "text": "Recordings are posted for almost every meeting, so votes can be heard.",
         "refs": [
+          "AR29",
           "AR30"
-        ]
+        ],
+        "text": "Agendas are posted for all 145 Board meetings since January 2021, and recordings for 141 of them, so votes can be heard."
       },
       "hook": "Minutes posted for 7 of 21 meetings this year",
       "reply": [
@@ -889,14 +922,15 @@
       ],
       "plain": {
         "grade": "C",
-        "text": "Minutes are the written record of a meeting: what was decided and how each member voted. State law says they must be kept and made available promptly. The Board has posted them for only 7 of its 21 meetings this year. Other papers residents would need, like the flood study and the Kingsland Street deal, are not among the town’s posted files.",
         "refs": [
           "AR40",
           "AR37",
-          "RC18",
+          "AR33",
+          "RC03",
           "DA01",
           "RC06"
-        ]
+        ],
+        "text": "Minutes are the written record of a meeting: what was decided and how each member voted. State law says they must be kept and made available promptly. The Board has posted them for only 7 of its 21 meetings this year. Other papers residents would need, like the 777 appraisal and the Kingsland Street settlement, are not among the town’s posted files."
       },
       "matters": {
         "grade": "C",
@@ -905,7 +939,8 @@
           "AR40",
           "AR02"
         ]
-      }
+      },
+      "judgment": "Nutley posted minutes for about a third of its 2024 meetings, yet its 2025 contract for legal advice on open records, open meetings and other compliance matters grew to $182,800. Those priorities are backwards."
     }
   ],
   "should_id": "act",
@@ -917,6 +952,18 @@
     "corrections_title": "Corrections we have made",
     "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
     "corrections": [
+      {
+        "text": "Chapter 3 said that eight legal contracts cost about twice what the Board first approved, right after naming the four firms whose people gave. Six of the eight went to Inglesino Taylor, and we found no gift from that firm or its people. The page now names both law firms behind the eight contracts.",
+        "refs": [
+          "TX11"
+        ]
+      },
+      {
+        "text": "A table error had garbled the label on Commissioner Evans’s statement about the appraisal (about $2.2 million for the building and about $600,000 for the corner lot). The statement is shown as an official record again.",
+        "refs": [
+          "S002"
+        ]
+      },
       {
         "text": "Earlier drafts said the minutes record Commissioner Tucci abstaining on one payment to the 777 group. They record abstentions on the group’s line in four 2025 bill lists, yes votes with no exception in three, absences at two, and no minutes for two. The page now gives the whole record.",
         "refs": [
@@ -936,7 +983,7 @@
         ]
       },
       {
-        "text": "In the network map, the link naming Gerard Tucci as Commissioner Tucci’s brother was graded as an official record. Commissioner Tucci did not name the brother; the identification rests on an obituary and our inference, so the link is now graded B. The link from the $200 vehicle sale to the 777 co-owner is now graded C, since the notice names only a bidder called Gerard Tucci.",
+        "text": "In the network map on earlier versions of this page, the link naming Gerard Tucci as Commissioner Tucci’s brother was graded as an official record. Commissioner Tucci did not name the brother; the identification rests on an obituary and our inference, so the link is now graded B. The link from the $200 vehicle sale to the 777 co-owner is now graded C, since the notice names only a bidder called Gerard Tucci.",
         "refs": [
           "FT02a",
           "O009",
@@ -1086,13 +1133,6 @@
       "d": "A signed deal that ends a lawsuit. Nutley’s 2025 settlement with the ON3 owner required the Kingsland Street plan; its text is not posted.",
       "refs": [
         "DA01"
-      ]
-    },
-    {
-      "t": "Withdrawn with prejudice",
-      "d": "Withdrawn so that the same application cannot be filed again.",
-      "refs": [
-        "KP26"
       ]
     },
     {
@@ -1424,12 +1464,13 @@
     {
       "ch": "ch-deal",
       "grade": "A",
-      "text": "A group of investors that Commissioner Tucci says includes a brother bought a building at 777 Bloomfield Avenue for $1.8 million. About a year later the Township agreed to pay the group $9.8 million to buy it and fix it up. Commissioner Tucci voted yes on three of the bills that paid them.",
+      "text": "A group of investors that Commissioner Tucci says includes a brother bought a building at 777 Bloomfield Avenue for $1.8 million. About a year later the Township agreed to pay the group $9.8 million to buy it and fix it up. Commissioner Tucci told a public meeting, “I recused myself from every vote” on the building. The minutes show Commissioner Tucci voting yes on three of the bills that paid the group.",
       "refs": [
         "TL16",
         "TL17",
         "F001",
         "FT02a",
+        "V019",
         "V007",
         "V009",
         "V014"
@@ -1437,20 +1478,24 @@
     },
     {
       "ch": "kingsland",
-      "grade": "A",
-      "text": "The Board approved a deal with the owner of the old Roche land the day after receiving it. Then it changed the zoning so a data center can be built next to homes on Kingsland Street. That zoning cannot be changed for 30 years without the owner’s OK.",
+      "grade": "C",
+      "text": "The Board approved a deal with the owner of the old Roche land the day after receiving it. Then it changed the zoning so a data center can be built next to homes on Kingsland Street, and that zoning cannot be changed for 30 years without the owner’s OK. The Township’s lawyer on the deal came from a firm whose partners gave to Commissioner Tucci’s campaign. That firm’s no-bid contract for the work nearly tripled.",
       "refs": [
         "RC22",
         "DA01",
         "DA15",
         "KP02",
-        "DA19"
+        "DA19",
+        "RC24",
+        "TX12",
+        "F035",
+        "F036"
       ]
     },
     {
       "ch": "ch-money",
       "grade": "C",
-      "text": "Four firms that gave money, or whose partners gave money, to the campaigns of Commissioner Petracco or Commissioner Tucci were hired without bidding.",
+      "text": "Four firms that gave money, or whose partners gave money, to the campaigns of Commissioner Petracco or Commissioner Tucci were hired without bidding. In the Board’s papers, each firm promises it made no gift that would bar the contract.",
       "refs": [
         "F032",
         "F035",
@@ -1466,20 +1511,27 @@
     {
       "ch": "family",
       "grade": "A",
-      "text": "The yearly form officials file with the State asks only about a husband or wife and children living at home. So a brother’s business with the town never shows up on it.",
+      "text": "The yearly form officials file with the State asks only about a husband or wife and children living at home, so a brother’s business with the town never shows up on it. Commissioner Tucci told a public meeting of a brother in the 777 group in September 2025, answering a resident. The three yes votes came before that.",
       "refs": [
         "RF32",
-        "FT02a"
+        "FT02a",
+        "V019",
+        "V007",
+        "V009",
+        "V014"
       ]
     },
     {
       "ch": "records",
       "grade": "C",
-      "text": "The Board has posted the written minutes of only 7 of its 21 meetings this year. The final report of an $85,000 flood study is not among the town’s posted files.",
+      "text": "The Board has posted the written minutes of only 7 of its 21 meetings this year. Two nights that paid the 777 group have no minutes at all. The 777 appraisal and the Kingsland Street settlement are not among the town’s posted files.",
       "refs": [
         "AR37",
-        "RC27",
-        "RC18"
+        "AR02",
+        "AR33",
+        "RC03",
+        "DA01",
+        "RC06"
       ]
     }
   ],
@@ -1524,24 +1576,6 @@
       "refs": [
         "OC07",
         "OC29"
-      ]
-    },
-    {
-      "date": "January 18, 2022",
-      "ch": "records",
-      "grade": "A",
-      "text": "The Board hires Pennoni Associates without bidding for an $85,000 flood study.",
-      "refs": [
-        "RC14"
-      ]
-    },
-    {
-      "date": "September 20, 2022",
-      "ch": "records",
-      "grade": "A",
-      "text": "Mayor Scarpelli says the final flood report should come within about a month.",
-      "refs": [
-        "RC16"
       ]
     },
     {
@@ -1595,6 +1629,15 @@
       ]
     },
     {
+      "date": "January 7, 2025",
+      "ch": "kingsland",
+      "grade": "C",
+      "text": "The same night, the Board hires O’Toole Scrivo without bidding as its lawyers for the ON3 area, for $50,000. Four raises later bring the contract to $148,516.",
+      "refs": [
+        "TX12"
+      ]
+    },
+    {
       "date": "January to September 2025",
       "ch": "ch-deal",
       "grade": "A",
@@ -1614,9 +1657,10 @@
       "date": "June 3, 2025",
       "ch": "kingsland",
       "grade": "A",
-      "text": "The Board approves the settlement with Prism the day after receiving it.",
+      "text": "The Board approves the settlement with Prism the day after receiving it. The Township’s lawyer who presented it is from O’Toole Scrivo.",
       "refs": [
-        "RC22"
+        "RC22",
+        "RC24"
       ]
     },
     {

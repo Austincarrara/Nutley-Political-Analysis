@@ -546,7 +546,7 @@
     ]
   },
   "adv_split": {
-    "text": "How the 2025-26 retainer was charged: $16,800 from each of the five commissioners’ departments, $84,000 in all.",
+    "text": "All five commissioners’ departments pay for it: the 2025-26 retainer was charged $16,800 to each, $84,000 in all.",
     "per": 16800,
     "depts": [
       "Public Affairs",
@@ -595,16 +595,6 @@
       ]
     },
     {
-      "what": "Building coverage and paving",
-      "before": "50% coverage; no limit on paved area",
-      "after": "40% coverage; up to 75% paved or built over",
-      "grade": "A",
-      "refs": [
-        "DA30",
-        "DA23"
-      ]
-    },
-    {
       "what": "Setback next to homes",
       "before": "50 feet",
       "after": "The greater of 50 feet or the building's height (the posted draft said the lesser, until a resident caught it)",
@@ -613,15 +603,6 @@
         "DA30",
         "DA23",
         "DA07"
-      ]
-    },
-    {
-      "what": "Parking for a data center",
-      "before": "—",
-      "after": "One space per 10,000 square feet",
-      "grade": "A",
-      "refs": [
-        "DA24"
       ]
     },
     {

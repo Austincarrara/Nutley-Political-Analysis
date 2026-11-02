@@ -75,7 +75,10 @@ def blocks(d):
         "Glossary definitions": [t["d"] for t in p["glossary"]["terms"]] + [t["d"] for t in ch["glossary_add"]],
         "What you can do": [s_["t"] for s_ in p["actions"]["steps"]] + p["actions"]["questions"],
         "Timeline guide": p["timeline_guide"]["steps"],
-        "What the Township posts": [d["records"]["lede"], d["records"]["grid_note"], d["records"]["callout"]["text"], d["records"]["ask"]] + [r["text"] for r in d["records"]["rows"]],
+        "Chapters: their side, the record and our judgment": [c["their"]["text"] for c in ch["chapters"] if c.get("their")] + [r["text"] for c in ch["chapters"] for r in c.get("reply", [])]
+            + [c["judgment"] for c in ch["chapters"] if c.get("judgment")],
+        "Chapter 2: who worked the deal": [x["text"] for c in ch["chapters"] if c.get("deal") for x in c["deal"]["lines"]] + [c["deal"]["note"] for c in ch["chapters"] if c.get("deal")],
+        "What the Township posts": [d["records"]["lede"], d["records"]["grid_note"], d["records"]["grid_takeaway"]],
     }
     return out
 

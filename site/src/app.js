@@ -302,9 +302,9 @@ function srcBtn(refs) {
     one ? "source" : refs.length + " sources");
 }
 const evs = (refs) => { const r = (refs || []).filter((x) => D.evidence[x]); return r.length ? [srcBtn(r), " "] : []; };
-/* the opening: the stance in one line and the five proofs as tiles, each linking to where its proof is shown */
+/* the opening: the stance, what we are not saying, the five commissioners and the dates */
 function renderCase() {
-  // our view: the opinion and its limits first, then three dropdowns: who the commissioners are, everything in date order, the five proofs
+  // our view: the opinion and its limits first, then two dropdowns: who the commissioners are, and everything in date order
   const P = D.proofs, V = D.our_view, C = D.chapters, host = $("#case-body"), chs = Object.fromEntries(C.chapters.map((c) => [c.id, c]));
   const chLink = (id) => chs[id] ? h("a", { class: "short-go", href: "#" + id }, "Chapter " + chs[id].n + " →") : null;
   $("#h-case").textContent = P.title; $("#case-lede").textContent = P.lede;
@@ -317,14 +317,7 @@ function renderCase() {
       h("p", { class: "t-who-all" }, gradeChip(V.who_all.grade), " ", V.who_all.text, " ", evs(V.who_all.refs))),
     C.dates && C.dates.length ? h("details", { class: "fold dates-fold", id: "dates" }, h("summary", null, C.dates_title),
       h("ol", { class: "dates" }, C.dates.map((x) => h("li", null, h("span", { class: "d-when" }, x.date),
-        h("span", { class: "d-what" }, gradeChip(x.grade), " ", x.text, " ", evs(x.refs), chLink(x.ch)))))) : null,
-    h("details", { class: "fold" }, h("summary", null, "The five proofs anyone can check with one document each"),
-      h("div", { class: "proof-tiles" }, P.tiles.map((t, i) => h("article", { class: "proof-tile" },
-        h("span", { class: "pt-k" }, (i + 1) + " · " + t.k),
-        h("span", { class: "pt-n" }, t.n),
-        h("p", { class: "pt-t" }, gradeChip(t.grade), " ", t.text),
-        h("span", { class: "pt-refs" }, evs(t.refs)),
-        h("a", { class: "pt-go", href: "#" + t.href, on: { click: () => setTimeout(openFromHash, 0) } }, "See the record →"))))));
+        h("span", { class: "d-what" }, gradeChip(x.grade), " ", x.text, " ", evs(x.refs), chLink(x.ch)))))) : null);
 }
 function renderGuide() {
   const g = D.plain.timeline_guide;
@@ -355,14 +348,10 @@ function renderFamily(ids, lede) {
 /* ---------- what the Township posts ---------- */
 /* ---------- what residents raise (public comment) and one issue followed through the record ---------- */
 function renderResidents() {
-  // chapter 2: the ON3 timeline open; the steps, the law, what the Board has not done and the site itself in the detail band
+  // chapter 2: the ON3 timeline open; what the Board changed in the law in the detail band
   const R = D.residents, items = (list) => h("ul", { class: "res-case" }, list.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))));
   $("#kingsland-body").append(on3Timeline(R.on3_tl));
   $("#kingsland-more").append(
-    h("details", { class: "fold" }, h("summary", null, "The six weeks step by step, with the records (" + R.case.length + " steps)"),
-      h("ol", { class: "res-case" }, R.case.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))))),
-    h("details", { class: "fold res-before" }, h("summary", null, R.case_before_title + " (" + R.case_before.length + " records)"),
-      h("ol", { class: "res-case" }, R.case_before.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs))))),
     // what the Board changed in the law for the data-center site: the old zone against the new plan, row by row
     h("details", { class: "fold", id: "dc-law" }, h("summary", null, R.dc_law_title + ": the old zone against the new plan (" + R.dc_law_rows.length + " rules)"),
       h("p", { class: "takeaway" }, R.dc_law_lede),
@@ -370,40 +359,13 @@ function renderResidents() {
         h("caption", { class: "sr" }, R.dc_law_title),
         h("thead", null, h("tr", null, h("th", { scope: "col" }, "What"), h("th", { scope: "col" }, "Old M-O zone"), h("th", { scope: "col" }, "Kingsland plan (Ord. 3589)"), h("th", { scope: "col" }, "Records"))),
         h("tbody", null, R.dc_law_rows.map((r) => h("tr", null, h("th", { scope: "row" }, r.what), h("td", null, r.before), h("td", null, r.after), h("td", { class: "nw" }, gradeChip(r.grade), " ", evs(r.refs))))))),
-      h("p", { class: "hint" }, "Swipe the table sideways on a phone.")),
-    h("details", { class: "fold" }, h("summary", null, R.dc_open_title + " (" + R.dc_open.length + ")"), items(R.dc_open)),
-    // the land under the plan: what it was, what it pays, and what other towns did
-    h("details", { class: "fold", id: "kingsland-site" }, h("summary", null, R.site.title + ": four lots, what they pay, and their history"),
-      h("p", { class: "takeaway" }, R.site.lede, " ", evs(R.site.lede_refs)),
-      siteCompare(R.site.cmp),
-      h("h4", null, "The old wastewater plant, the warehouse fight, other towns’ bans"), items(R.site.facts)));
+      h("p", { class: "hint" }, "Swipe the table sideways on a phone.")));
   // chapter 3: the longest no-bid retainer, beside the gift table that shows its owner's gifts
   $("#ch-money-body").append(h("h3", { id: "adv" }, R.adv.title), advChart(R.adv),
     h("details", { class: "fold" }, h("summary", null, "More on the retainer, and the Township's side"), items(R.adv.more)));
   // chapter 5: the flood study residents paid for and never saw
-  $("#records-flood").append(h("h3", null, R.flood.title), floodStrip(R.flood),
-    h("details", { class: "fold" }, h("summary", null, "What residents asked, and what the Mayor said in 2026 (" + R.flood.more.length + ")"), items(R.flood.more)));
-}
-/* two lots of about 11 acres in the M-O zone: assessed value and the prior year's tax, each bar opens its records */
-function siteCompare(C) {
-  const usd = (v) => "$" + Math.round(v).toLocaleString("en-US");
-  const measures = [["Assessed value, 2026", "value"], ["Prior year's tax, on the 2026 list", "tax"]];
-  const group = ([label, k]) => {
-    const max = Math.max(...C.rows.map((r) => r[k]));
-    return h("div", { class: "sc-group" }, h("h5", null, label),
-      h("div", { class: "bars sc-bars" }, C.rows.map((r) => srcMark(h("div", { class: "bar-row sc-" + r.key },
-        h("span", null, r.label + " · " + r.acres + " acres"),
-        h("div", { class: "track" }, h("div", { class: "fill", style: "width:" + (100 * r[k] / max).toFixed(1) + "%" })),
-        h("span", { class: "val" }, usd(r[k]))), r.label + ": " + label + ", " + usd(r[k]), r.refs))));
-  };
-  return h("figure", { class: "site-cmp" },
-    h("figcaption", null, h("b", null, C.title), h("span", { class: "small" }, C.sub)),
-    ...measures.map(group),
-    h("p", { class: "small" }, C.note, " ", evs(C.note_refs)),
-    h("details", { class: "tv" }, h("summary", null, "Show as a table"),
-      h("div", { class: "tbl-wrap" }, h("table", null,
-        h("thead", null, h("tr", null, h("th", { scope: "col" }, "Lot"), h("th", { scope: "col", class: "n" }, "Acres"), h("th", { scope: "col", class: "n" }, "Assessed, 2026"), h("th", { scope: "col", class: "n" }, "Prior year's tax"), h("th", { scope: "col" }, "Records"))),
-        h("tbody", null, C.rows.map((r) => h("tr", null, h("td", null, r.label), h("td", { class: "n" }, String(r.acres)), h("td", { class: "n" }, usd(r.value)), h("td", { class: "n" }, usd(r.tax)), h("td", null, evs(r.refs)))))))));
+  $("#records-more").append(h("details", { class: "fold", id: "flood-fold" }, h("summary", null, R.flood.title),
+    floodStrip(R.flood), h("h4", null, "What residents asked, and what the Mayor said in 2026"), items(R.flood.more)));
 }
 /* ON3 in time: earlier steps on a line (numbered), the six weeks drawn large; every step opens its records */
 function on3Timeline(T) {
@@ -448,9 +410,8 @@ function advChart(A) {
         return row;
       })),
     h("p", { class: "adv-total" }, h("b", null, usd(all)), " paid, " + rows[0].y + " to " + rows[rows.length - 1].y + "; renewed in October 2026 for up to $87,000 more."),
-    h("div", { class: "adv-split" }, h("p", { class: "bench-lab" }, A.split.text, " ", evs(A.split.refs)),
-      h("div", { class: "split-row", role: "img", "aria-label": A.split.depts.map((d) => d + " $" + A.split.per.toLocaleString("en-US")).join("; ") },
-        A.split.depts.map((d) => h("div", { class: "split-cell" }, h("span", { class: "split-d" }, d), h("span", { class: "split-v" }, "$" + A.split.per.toLocaleString("en-US")))))),
+    // five equal shares say nothing a sentence cannot: the split is one line, with its records
+    h("div", { class: "adv-split" }, h("p", { class: "bench-lab" }, A.split.text, " ", evs(A.split.refs))),
     h("figcaption", { class: "small" }, A.note, " ", evs(A.refs)),
     h("details", { class: "tv" }, h("summary", null, "Show as a table, with the Township's other Roche-site advisers"),
       h("div", { class: "tbl-wrap" }, h("table", null,
@@ -533,20 +494,6 @@ function renderRecords() {
     h("p", { class: "hint" }, "Newest year first. Swipe the table sideways for earlier years."),
     h("div", { class: "mg-key small" }, h("span", null, h("span", { class: "sw on" }), "minutes posted"), h("span", null, h("span", { class: "sw off" }), "no minutes posted")),
     h("p", { class: "small", style: "margin-top:8px;max-width:78ch" }, R.grid_note, " ", evs(R.grid_refs))));
-  // outside checks: what a court, a county board, the State and the auditor found; each card opens its documents and records
-  more.append(
-    h("details", { class: "fold", id: "outside" }, h("summary", null, R.outside_title + ": four outside checks, with the documents"), h("p", { class: "takeaway" }, R.outside_lede), h("ol", { class: "out-list" }, R.outside.map((o) => h("li", { class: "out-card" },
-      h("p", { class: "out-who" }, h("b", null, o.who), h("span", { class: "small muted" }, " · " + o.when)),
-      h("blockquote", { class: "q out-q" }, "“" + o.said + "”"),
-      h("p", { class: "small" }, gradeChip(o.grade), " ", o.text),
-      h("button", { class: "btn out-btn", type: "button", on: { click: () => openSources(o.who + ", " + o.when, o.refs, o.links) } }, "Read the documents (" + o.refs.length + " records)")))),
-    h("p", { class: "small", style: "max-width:78ch" }, gradeChip(R.outside_cleared.grade), " ", R.outside_cleared.text, " ", evs(R.outside_cleared.refs))));
-  more.append(h("details", { class: "fold" }, h("summary", null, R.rows_title),
-    h("ul", { class: "rec-list" }, R.rows.map((r) => h("li", null,
-      h("span", { class: "st-chip st-" + r.status }, R.labels[r.status]),
-      h("div", { class: "rec-main" }, h("b", null, r.record), h("span", { class: "small muted" }, " · " + r.where),
-        h("p", null, gradeChip(r.grade), " ", r.text, " ", evs(r.refs)))))),
-    h("p", { class: "small", style: "margin-top:12px" }, R.ask, " ", evs(R.ask_refs))));
 }
 /* ---------- our view: the one opinion section, kept apart from the evidence ---------- */
 const MARK = { shown: "✓", reading: "≈", missing: "?" };
@@ -671,20 +618,6 @@ function viewGrowth(F) {
         h("tbody", null, F.growth.map((g) => h("tr", null, h("td", null, shortFirm(g.firm)), h("td", { class: "nw" }, "Res. " + g.resolution), h("td", { class: "n" }, f0(g.awarded)), h("td", { class: "n" }, f0(g.added)),
           h("td", { class: "n" }, f0(g.awarded + g.added)), h("td", null, g.orders))))))));
 }
-function flowFigure(F) {
-  const box = (k, cls) => h("div", { class: "fl-box " + cls }, F.nodes[k]);
-  const E = Object.fromEntries(F.edges.map((e) => [e.src + ">" + e.dst, e]));
-  const edge = (key, cls, arrow) => { const e = E[key]; return h("div", { class: "fl-edge " + cls },
-    h("span", { class: "fl-arrow", "aria-hidden": "true" }, arrow), h("span", { class: "fl-text" },
-      key === "mt>twp" ? h("span", { class: "only-narrow" }, "Back to the Township, at the top: ") : null, gradeChip(e.grade), " ", e.text, " ", evs(e.refs))); };
-  return h("figure", { class: "flow" },
-    h("h3", null, F.title), h("p", { class: "fig-sub" }, F.lede),
-    h("div", { class: "fl-grid" },
-      box("twp", "fl-twp"), edge("twp>llc", "fl-e1 hot", "→"), box("llc", "fl-llc"),
-      edge("mt>twp", "fl-e4 hot", "↑"), h("div", { class: "fl-mid", "aria-hidden": "true" }), edge("gt>llc", "fl-e2", "↑"),
-      box("mt", "fl-mt"), edge("mt>gt", "fl-e3", "↔"), box("gt", "fl-gt")),
-    F.note ? h("figcaption", { class: "small" }, F.note, " ", evs(F.note_refs)) : null);
-}
 function tacticCard(t, i, V) {
   const n = (k) => t.parts.filter((p) => p.status === k).length;
   const det = h("details", { class: "fam-block op-tactic", id: t.id },
@@ -741,9 +674,16 @@ function renderChapters() {
         h("span", { class: "cs-n" }, x.n), h("span", { class: "cs-l" }, x.label), h("span", { class: "cs-g" }, gradeChip(x.grade), " ", evs(x.refs))))),
       c.their ? h("div", { class: "ch-answer" },
         h("p", { class: "ch-their" }, h("b", null, "Their side: "), c.their.text, " ", evs(c.their.refs)),
-        (c.reply || []).map((r, i) => h("p", { class: "ch-reply" }, i ? null : h("b", null, "The record: "), gradeChip(r.grade), " ", r.text, " ", evs(r.refs)))) : null);
+        (c.reply || []).map((r, i) => h("p", { class: "ch-reply" }, i ? null : h("b", null, "The record: "), gradeChip(r.grade), " ", r.text, " ", evs(r.refs))),
+        c.judgment ? h("p", { class: "ch-judge" }, h("b", null, V.judgment_label + ": "), c.judgment) : null) : null);
     const sec = $("#" + c.id), host = $("#" + c.id + "-body"), more = $("#" + c.id + "-more"), nx = C.chapters[ci + 1];
-    if (c.flow) host.append(flowFigure(V.flow));
+    // the exhibits that prove the chapter, open on the page: what was said beside the votes, and every value put on the property
+    (c.figures || []).forEach((f) => host.append(({ ladder: viewLadder, recusal: viewRecusal, growth: viewGrowth })[f](V.figures)));
+    // who worked a deal for the Township, by name, each line graded, with what we looked for and did not find
+    if (c.deal) host.append(h("section", { class: "named deal", "aria-label": c.deal.title },
+      h("h3", null, c.deal.title),
+      h("ul", { class: "named-list" }, c.deal.lines.map((f) => h("li", null, gradeChip(f.grade), " ", f.text, " ", evs(f.refs)))),
+      c.deal.note ? h("p", { class: "small" }, c.deal.note) : null));
     // the people behind the companies, by name, each line with its grade and records
     if (c.named && c.named.length) host.append(h("section", { class: "named", "aria-label": c.named_title },
       h("h3", null, c.named_title),
@@ -927,155 +867,6 @@ function openFromHash() {
   if (el.tagName === "DETAILS" || el.closest("details")) setTimeout(() => el.scrollIntoView({ block: "start" }), 0);
 }
 
-/* ---------- explorer ---------- */
-const TIER = { "1": "Township government", "2": "Boards, committees and the school board", "3a": "State, county and regional bodies", "3b": "Firms, owners and deals" };
-const SHAPE = (type) => (type === "person" || type === "role" ? "circle" : (type === "company" || type === "organization" || type === "agency" || type === "government") ? "square" : "diamond");
-const xs = { view: innerWidth < 760 ? "list" : "graph", layers: new Set([1, 2, 3, 4, 5, 6]), grades: new Set(["A", "B", "C"]), q: "", sel: null, case: "c777" };
-/* the map is heavy and not part of the argument: it draws the first time a reader opens it */
-function setupExplorer() {
-  const N = D.network, fold = $("#explore-fold");
-  $("#explore-lede").textContent = N.nodes.length + " offices, boards, people and firms, and the " + N.links.length + " links between them that a document records.";
-  fold.addEventListener("toggle", () => { if (fold.open) renderExplorer(); });
-}
-function renderExplorer() {
-  const N = D.network, G = N.guide, host = $("#explorer"), byId = Object.fromEntries(N.nodes.map((n) => [n.id, n]));
-  $("#explore-lede").textContent = N.nodes.length + " offices, boards, people and firms, and the " + N.links.length + " links between them that a document records. A solid line is documented (A or B); a dashed line is our inference (C). A few people are left out for privacy. Start with a case, or open the whole web.";
-  host.replaceChildren();
-  // guided cases: each shows one part of the web, what it shows, and what to note when checking it
-  const C = G.cases.find((c) => c.id === xs.case) || null, inCase = C ? new Set(C.nodes) : null;
-  const pick = (id) => { xs.case = id; xs.sel = null; renderExplorer(); };
-  host.append(h("div", { class: "xp-cases", role: "group", "aria-label": G.title },
-    h("span", { class: "xp-cases-h" }, G.title + ":"),
-    G.cases.map((c) => h("button", { class: "btn chipf", type: "button", "aria-pressed": String(xs.case === c.id), on: { click: () => pick(c.id) } }, c.title)),
-    h("button", { class: "btn chipf", type: "button", "aria-pressed": String(!C), on: { click: () => pick(null) } }, "The whole web")));
-  const bar = h("div", { class: "xp-bar" });
-  bar.append(h("button", { class: "btn", type: "button", "aria-pressed": String(xs.view === "graph"), on: { click: () => { xs.view = "graph"; renderExplorer(); } } }, "Graph"),
-    h("button", { class: "btn", type: "button", "aria-pressed": String(xs.view === "list"), on: { click: () => { xs.view = "list"; renderExplorer(); } } }, "List"),
-    h("input", { type: "search", placeholder: "Search a name", "aria-label": "Search a name", value: xs.q, on: { input: (e) => { xs.q = e.target.value; clearTimeout(renderExplorer.t); renderExplorer.t = setTimeout(() => { renderExplorer(); const i = $("#explorer input[type=search]"); if (i) { i.focus(); i.setSelectionRange(xs.q.length, xs.q.length); } }, 250); } } }));
-  host.append(bar);
-  const chips = h("div", { class: "xp-bar", role: "group", "aria-label": "Show these kinds of links" });
-  const SHORT = { 1: "Governance", 2: "Money", 3: "Property", 4: "Regional", 5: "Family ties", 6: "Pay-to-play" };
-  Object.entries(N.layers).forEach(([k, t]) => chips.append(h("button", { class: "btn chipf", type: "button", title: t, "aria-pressed": String(xs.layers.has(+k)), on: { click: () => { xs.layers.has(+k) ? xs.layers.delete(+k) : xs.layers.add(+k); renderExplorer(); } } }, SHORT[k] || t)));
-  ["A", "B", "C"].forEach((g) => chips.append(h("button", { class: "btn chipf", type: "button", "aria-pressed": String(xs.grades.has(g)), on: { click: () => { xs.grades.has(g) ? xs.grades.delete(g) : xs.grades.add(g); renderExplorer(); } } }, "Grade " + g)));
-  host.append(chips);
-  const vis = N.links.filter((l) => xs.grades.has(l.grade) && l.layers.some((x) => xs.layers.has(x)) && (!inCase || (inCase.has(l.s) && inCase.has(l.t))));
-  if (C) {
-    const linkById = Object.fromEntries(N.links.map((l) => [l.id, l]));
-    // map links open on the map; the records behind a line share one source button, as elsewhere on the page
-    const refs = (lst) => [lst.filter((r) => linkById[r]).map((r) => [h("button", { class: "ev lk", type: "button", title: "Open link " + r, on: { click: () => openLink(linkById[r], vis, byId) } }, "show link"), " "]),
-      evs(lst.filter((r) => !linkById[r]))];
-    host.insertBefore(h("div", { class: "xp-case", "aria-live": "polite" }, h("h3", null, C.title), h("p", null, C.summary),
-      h("h4", null, "What to note when checking this part of the web"),
-      h("ol", null, C.notes.map((n) => h("li", null, n.text, " ", refs(n.refs)))),
-      h("p", { class: "small" }, h("b", null, "What would settle it: "), C.settle.text, " ", refs(C.settle.refs))), bar);
-  }
-  const q = xs.q.trim().toLowerCase();
-  const match = (n) => !q || (n.name + " " + n.short + " " + n.role).toLowerCase().includes(q);
-  const deg = {}; vis.forEach((l) => { deg[l.s] = (deg[l.s] || 0) + 1; deg[l.t] = (deg[l.t] || 0) + 1; });
-  const nodes = N.nodes.filter((n) => deg[n.id]);
-  if (xs.view === "list") renderList(host, nodes, vis, byId, match);
-  else renderGraph(host, nodes, vis, byId, match, deg);
-  host.append(h("div", { class: "xp-legend" }, h("span", null, h("i", { class: "sw", style: "background:var(--blue)" }), TIER["1"]), h("span", null, h("i", { class: "sw", style: "background:var(--aqua)" }), TIER["2"]),
-    h("span", null, h("i", { class: "sw", style: "background:var(--seg-dark)" }), TIER["3a"]), h("span", null, h("i", { class: "sw", style: "background:var(--surface);border:2px solid var(--ink)" }), TIER["3b"]),
-    h("span", null, "Circle: person · Square: firm or agency · Diamond: office, board, place")));
-}
-function nodeDetail(n, vis, byId) {
-  const mine = vis.filter((l) => l.s === n.id || l.t === n.id);
-  const k = [h("p", { class: "small" }, n.role), h("p", null, n.desc),
-    h("p", { class: "small" }, h("b", null, mine.length + (mine.length === 1 ? " documented link" : " documented links"))),
-    h("div", { style: "display:grid;gap:6px" }, mine.map((l) => { const o = byId[l.s === n.id ? l.t : l.s]; return h("button", { class: "btn", type: "button", style: "justify-content:flex-start;text-align:left;border-radius:10px;min-height:44px", on: { click: () => openLink(l, vis, byId) } },
-      gradeChip(l.grade), (l.s === n.id ? " " : " ← ") + l.type.replace(/_/g, " ") + (l.s === n.id ? " → " : " ") + o.short); }))];
-  showDrawer(n.name, k);
-}
-function openLink(l, vis, byId) {
-  const a = byId[l.s], b = byId[l.t];
-  const k = [h("div", { class: "grades" }, gradeChip(l.grade), h("span", null, GT[l.grade])), h("p", null, h("b", null, a.name), " " + l.type.replace(/_/g, " ") + " ", h("b", null, b.name)),
-    kv([["What it says", l.label], ["Detail", l.detail], ["Amount", l.amount], ["Date", l.date], ["Authority", l.authority], ["Kind of link", l.layers.map((x) => D.network.layers[x]).join("; ")]])];
-  if (l.quote) k.push(h("blockquote", { class: "q" }, "“" + l.quote + "”"));
-  if (l.url) k.push(h("p", null, extLink(l.url, "Open the source document")));
-  if (l.note) k.push(h("div", { class: "mynote" }, h("b", null, "My note"), l.note));
-  k.push(h("p", { class: "small muted" }, "Link " + l.id + " in data/relationships.csv"));
-  showDrawer("Link " + l.id, k);
-}
-function renderList(host, nodes, vis, byId, match) {
-  const list = h("div", { class: "xp-list" });
-  Object.entries(TIER).forEach(([t, title]) => {
-    const ns = nodes.filter((n) => n.tier === t && match(n));
-    if (!ns.length) return;
-    list.append(h("div", { style: "padding:10px 14px;background:var(--bg);font-weight:600;font-size:.875rem;color:var(--ink2)" }, title + " (" + ns.length + ")"));
-    ns.forEach((n) => {
-      const mine = vis.filter((l) => l.s === n.id || l.t === n.id);
-      list.append(h("details", null, h("summary", null, h("span", null, h("b", null, n.name)), h("span", { class: "small" }, mine.length + (mine.length === 1 ? " link" : " links"))),
-        h("div", { class: "links" }, h("div", { class: "small" }, n.role), mine.map((l) => { const o = byId[l.s === n.id ? l.t : l.s]; return h("button", { type: "button", on: { click: () => openLink(l, vis, byId) } }, gradeChip(l.grade), (l.s === n.id ? " " : " ← ") + l.type.replace(/_/g, " ") + (l.s === n.id ? " → " : " ") + o.name); }))));
-    });
-  });
-  host.append(list);
-}
-function renderGraph(host, nodes, vis, byId, match, deg) {
-  const frame = h("div", { class: "xp-frame" });
-  host.append(frame);
-  const W = Math.max(320, Math.floor(frame.getBoundingClientRect().width || host.getBoundingClientRect().width || 640)), H = nodes.length <= 20 ? (W < 560 ? 600 : 520) : (W < 560 ? 760 : 680);
-  const order = ["KELLY", "EVANS", "PETRACCO", "SCARPELLI", "TUCCI"], dep = { KELLY: "PAH", EVANS: "RF", PETRACCO: "PS", SCARPELLI: "PW", TUCCI: "PPP" };
-  const nd = nodes.map((n) => Object.assign({}, n));
-  const idx = Object.fromEntries(nd.map((n) => [n.id, n]));
-  order.forEach((id, i) => { const n = idx[id]; if (n) { n.fx = W * (0.1 + 0.2 * i); n.fy = 56; } const d = idx[dep[id]]; if (d) { d.fx = W * (0.1 + 0.2 * i); d.fy = 200; } });
-  if (idx.BOC) { idx.BOC.fx = W / 2; idx.BOC.fy = 128; }
-  const links = vis.filter((l) => idx[l.s] && idx[l.t]).map((l) => Object.assign({}, l, { source: l.s, target: l.t }));
-  const tY = { "1": 340, "2": 450, "3a": 590, "3b": 560 }, tX = (n) => (n.tier === "3a" ? W * 0.84 : n.tier === "3b" ? W * 0.34 : W * 0.5);
-  nd.forEach((n, i) => { if (n.fx == null) { n.x = tX(n) + ((i * 37) % 160) - 80; n.y = (tY[n.tier] || 450) + ((i * 53) % 80) - 40; } });
-  const rOf = (n) => (n.id === "BOC" ? 14 : order.includes(n.id) ? 11 : n.tier === "1" ? 8 : 7);
-  const sim = d3.forceSimulation(nd).force("link", d3.forceLink(links).id((d) => d.id).distance(78).strength(0.45)).force("charge", d3.forceManyBody().strength(-300))
-    .force("collide", d3.forceCollide((n) => rOf(n) + 16)).force("y", d3.forceY((n) => tY[n.tier] || 450).strength(0.06)).force("x", d3.forceX(tX).strength(0.03)).stop();
-  for (let i = 0; i < 500; i++) sim.tick();
-  nd.forEach((n) => { n.x = Math.max(28, Math.min(W - 28, n.x)); n.y = Math.max(24, Math.min(H - 30, n.y)); });
-  // labels: place each where it collides with no other label and no node; the rest show on hover or selection
-  const rects = nd.map((n) => ({ n, x: n.x - rOf(n) - 3, y: n.y - rOf(n) - 3, w: 2 * rOf(n) + 6, h: 2 * rOf(n) + 6 })), placed = [];
-  const hit = (a, b) => a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
-  nd.slice().sort((a, b) => (a.tier === "1" ? 0 : 1) - (b.tier === "1" ? 0 : 1) || (deg[b.id] || 0) - (deg[a.id] || 0)).forEach((n) => {
-    const r = rOf(n), w = n.short.length * 5.8 + 6, t = 13;
-    const cands = [{ dx: -w / 2, dy: r + 3, a: "middle", tx: 0, ty: r + 13 }, { dx: -w / 2, dy: -r - 3 - t, a: "middle", tx: 0, ty: -r - 6 }, { dx: r + 4, dy: -t / 2, a: "start", tx: r + 5, ty: 4 }, { dx: -r - 4 - w, dy: -t / 2, a: "end", tx: -r - 5, ty: 4 }];
-    n.lab = null;
-    for (const c of cands) {
-      const q = { x: n.x + c.dx, y: n.y + c.dy, w, h: t };
-      if (q.x < 2 || q.x + q.w > W - 2 || q.y < 2 || q.y + q.h > H - 2) continue;
-      if (placed.some((p) => hit(p, q)) || rects.some((p) => p.n !== n && hit(p, q))) continue;
-      placed.push(q); n.lab = c; break;
-    }
-  });
-  const svg = sv("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, role: "group", "aria-label": "Network of documented ties. A list of the same links is under the List button." });
-  const g = sv("g");
-  svg.append(g);
-  const lg = sv("g"), ng = sv("g"); g.append(lg, ng);
-  const lEls = links.map((l) => { const e = sv("line", { class: "xp-link" + (l.grade === "C" ? " c" : ""), x1: l.source.x, y1: l.source.y, x2: l.target.x, y2: l.target.y }); lg.append(e); return [l, e]; });
-  const nEls = new Map();
-  const select = (id) => {
-    xs.sel = id;
-    const nb = new Set([id]); links.forEach((l) => { if (l.source.id === id || l.target.id === id) { nb.add(l.source.id); nb.add(l.target.id); } });
-    nEls.forEach((el, nid) => { el.g.classList.toggle("dim", !!id && !nb.has(nid)); el.lab.style.display = (!id ? el.always : nb.has(nid)) ? "" : "none"; });
-    lEls.forEach(([l, e]) => { const on = id && (l.source.id === id || l.target.id === id); e.classList.toggle("on", !!on); e.classList.toggle("dim", !!id && !on); });
-  };
-  nd.forEach((n) => {
-    const r = rOf(n), shape = SHAPE(n.type), dimMatch = !!xs.q && !match(n);
-    const sh = shape === "circle" ? sv("circle", { class: "shape", r }) : shape === "square" ? sv("rect", { class: "shape", x: -r, y: -r, width: 2 * r, height: 2 * r, rx: 2 }) : sv("path", { class: "shape", d: "M0," + (-r - 2) + " L" + (r + 2) + ",0 L0," + (r + 2) + " L" + (-r - 2) + ",0 z" });
-    const c = n.lab || { a: "middle", tx: 0, ty: r + 13 }, always = !!n.lab;
-    const lab = sv("text", { class: "xp-lab", x: c.tx, y: c.ty, "text-anchor": c.a, style: always ? "" : "display:none" }, n.short);
-    const el = sv("g", { class: "xp-node t" + n.tier + (dimMatch ? " dim" : ""), transform: "translate(" + n.x + "," + n.y + ")", tabindex: "0", role: "button", "aria-label": n.name + ", " + (deg[n.id] || 0) + ((deg[n.id] || 0) === 1 ? " link" : " links") + ". Open details." }, sh, lab);
-    nEls.set(n.id, { g: el, lab, always });
-    const open = () => { select(n.id); nodeDetail(byId[n.id], vis, byId); };
-    el.addEventListener("click", (e) => { e.stopPropagation(); open(); });
-    el.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
-    el.addEventListener("pointerenter", () => { if (!xs.sel) lab.style.display = ""; });
-    el.addEventListener("pointerleave", () => { if (!xs.sel && !always) lab.style.display = "none"; });
-    ng.append(el);
-  });
-  lEls.forEach(([l, e]) => { e.style.cursor = "pointer"; e.setAttribute("stroke-width", 1.4); e.addEventListener("click", (ev) => { ev.stopPropagation(); openLink(l, vis, byId); }); tipOn(e, () => [h("b", null, l.type.replace(/_/g, " ")), " (" + l.grade + ")", h("br"), l.label]); });
-  svg.addEventListener("click", () => select(null));
-  const zoom = d3.zoom().scaleExtent([0.6, 4]).on("zoom", (ev) => g.setAttribute("transform", ev.transform.toString()));
-  d3.select(svg).call(zoom).on("dblclick.zoom", null);
-  frame.append(svg);
-  if (xs.sel && nEls.has(xs.sel)) select(xs.sel);
-}
-
 /* ---------- theme, nav, resize ---------- */
 function setupTextSize() {
   const btn = $("#textsize"), sizes = ["normal", "large", "larger"];
@@ -1107,10 +898,10 @@ function setupNav() {
 /* the stacked bars label their largest segment only when it fits, so they redraw with the timelines on resize */
 function renderCharts() { hosts.forEach(([host, c]) => drawTimeline(host, c)); }
 let lastW = innerWidth;
-function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph" && $("#explore-fold").open) renderExplorer(); }
+function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); }
 
 try {
-  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); setupExplorer(); renderWords(); renderPeople(); renderShort(); termize(); setupTextSize(); setupTheme(); setupNav();
+  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); renderWords(); renderPeople(); renderShort(); termize(); setupTextSize(); setupTheme(); setupNav();
   renderCharts();
   openFromHash();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });

@@ -262,3 +262,69 @@ We read every statement as someone who has never followed town government, and m
 - Readability: the headline block reads at grade 3.7; the plain-words layers at 6.8 to 7.1.
 - On a phone, the page is 33,235 px, down from 34,532 px, despite the additions.
 - All eight views load cleanly at every text size. All 412 source buttons work, and the pronoun scan is clean.
+
+## Eighth pass: what proves the case, and what does not (Version 37, November 2, 2026)
+
+The question for every part of the page: does it help a resident see how the Board serves insiders? Parts that do stay, and the strongest move up. Repeats, neutral background and side topics leave the page. They stay in the repository (`data/`, `research/`, `analysis/`) for anyone checking our work.
+
+**Moved up, because it proves the case:**
+
+- **Chapter 1's two strongest charts** had been inside closed tactic cards at the bottom of the chapter. They now sit open in the chapter:
+  - "I recused myself from every vote" beside the three Aye votes that paid the group $3.18 million;
+  - every value the record puts on the property, against the $9.8 million price.
+- **Chapter 1's plain words** now give the order of events: the 2021 study on Mayor Tucci's resolution, the 2023 purchase by the group that includes a brother, the $9.8 million deal, and the recusal statement against the minutes (four abstentions, three yes votes). The short version quotes the recusal statement too.
+- **Chapter 2 now says who worked the deal for the Township.** This was the insider link the chapter lacked. A new box, "Who worked the deal for the Township", gives the record:
+  - the special counsel who presented the one-day settlement is from O'Toole Scrivo (RC24);
+  - that firm's no-bid ON3 contract went from $50,000 to $148,516 in four raises (TX12);
+  - seven months before the award, its two named partners each gave $1,000 to Commissioner Tucci's committee (F035, F036);
+  - Thomas Greco Publishing has been paid $359,000, without bidding, for "government relations" on the Roche site.
+
+  The box also says that no gift from Prism, its companies or Eugene Diaz was found. The number $148,516 replaces "0 of 2 documents posted", which chapter 5 covers.
+- **Each chapter now carries "Our judgment" under the record**, so the opinion is stated where the proof is. Four are the tactic cards' judgments; chapter 2's is new.
+- **The five commissioners' lines** now name acts the reader sees in the chapters:
+  - Mayor Kelly moved the one-day settlement vote and the Kingsland plan;
+  - Evans introduced the gift-rule repeal;
+  - Petracco introduced the Antonelli awards;
+  - Scarpelli introduced the 2023 Bruno and Ferraro award (checked against Resolution 259-23).
+
+  Mentions of awards that appear nowhere else on the page (the Inglesino Taylor award, the Franklin Avenue fee waiver) are gone.
+- **Chapter 5's short-version line** now says what the missing record hides: two nights that paid the 777 group have no minutes, and the 777 appraisal and the Kingsland settlement are not posted. The flood study moves to chapter 5's detail.
+
+**Removed from the page:**
+
+- **The five-proofs dropdown.** It was a third summary of the short version and the chapter numbers.
+- **The network map** (65 offices, boards, people and firms). Most of its links are the ordinary structure of government: who reports to whom, who sits on which board. "Names on this page" and each chapter's named ties show the insider links more clearly. The map's data stays in `data/network.json`.
+- **Chapter 1's "Follow the money" loop.** It restated the plain words; the recusal chart now carries the point.
+- **Chapter 2's step lists** ("The six weeks step by step", "Before the settlement"). They repeated the timeline chart.
+- **Chapter 2's "What the Board has not done".** It repeated the options.
+- **The Kingsland site's history**: the old wastewater plant, the River Road comparison and other towns' bans.
+- **Two data-center options** (a noise ordinance; bans in other zones). These are land-use policy, not the insider problem.
+- **Two zoning rows** (coverage, parking).
+- **Finding cards that do not show insiders benefiting:**
+  - G1, unnamed suppliers; it concedes most are probably cooperative purchases;
+  - G2, salary ordinances;
+  - G5, the campaigns' printer;
+  - R1, staff hired through their own firms;
+  - P6, notices that do not match resolutions: two of 117;
+  - P1 to P4, which appeared twice; they remain in the firm-by-firm timelines.
+- **Chapter 5's "When someone outside looked".** It mixed in the school district's State monitor, which is not the Board of Commissioners. Its other items repeat the chart and the options.
+- **"Other records, and where they are".** Its posted rows now sit in one fair line in "their side": agendas for all 145 meetings, recordings for 141.
+- **The Greco department-split bars.** Five equal bars now read as one sentence.
+- **One B-graded line in the Tucci family record** (a sewer commission chair). The Township does not choose that commission or set its charges.
+- **Seven glossary entries** no longer used on the page.
+- **The data the page no longer shows** is still built and checked, but not sent to the page. The bundle fell from 720 KB to 428 KB.
+
+**Errors found and fixed:**
+
+- **A malformed row in `research/key-statements.csv`.** S002 (Commissioner Evans on the appraisal) had an unquoted comma, so the build read part of the quotation as the grade. The build had flagged it as a problem since the fourth pass (commit bb551b4). The page had shown that statement with a garbled label and a cut-off quotation. The row is now quoted, and the build reports no problems.
+- **The same kind of error in three other tables.** One trailing note each in `data-center-actions.csv`, `family-ties.csv` and `money-flows.csv` was split. No grade or link was affected.
+- **Chapter 3's plain words implied the four gift-giving firms got the change-order raises.** Six of those eight contracts are Inglesino Taylor's, and no gift from that firm or its people was found. The page now names both firms. Logged in "Corrections we have made".
+- **At the largest text size on a 360 px phone, chapter 4's family records pushed the page 6 px sideways.** The record label now sits above its line on phones at larger sizes.
+
+**Checks:**
+
+- The page opened in full is 19,101 words, down from 23,731. Closed, it is 6,121 words, up from 5,655, because the two charts now sit open in chapter 1.
+- All eight views load cleanly, with no sideways scroll at any text size.
+- All 335 source buttons open their records.
+- The pronoun scan is clean, and every text block reads at or below grade 11.
+- The quotes in the repaired tables verify against their cached sources.

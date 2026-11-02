@@ -102,25 +102,6 @@
         "refs": []
       },
       {
-        "t": "Assessed value and tax rate",
-        "d": "Your home’s value for tax purposes, and the dollars charged per $100 of it. Your municipal tax is the assessed value divided by 100, times the municipal rate.",
-        "refs": [
-          "RF08"
-        ]
-      },
-      {
-        "t": "Tax levy",
-        "d": "The total the town raises from property taxes after subtracting its other income.",
-        "refs": [
-          "RF26"
-        ]
-      },
-      {
-        "t": "Pass-through",
-        "d": "Our word for money the Township pays on to someone else: school and county taxes, health benefits, pensions and debt. The bill lists do not use the term.",
-        "refs": []
-      },
-      {
         "t": "PILOT",
         "d": "“Payment in lieu of taxes.” A yearly payment from a property instead of ordinary property tax.",
         "refs": [
@@ -138,13 +119,6 @@
         "refs": [
           "RF30",
           "RF31"
-        ]
-      },
-      {
-        "t": "Qualified Purchasing Agent",
-        "d": "A certified person who runs a town’s buying. Having one raises the bid limit. Nutley’s staff directory lists one.",
-        "refs": [
-          "RF30"
         ]
       },
       {
@@ -180,11 +154,6 @@
         "refs": []
       },
       {
-        "t": "Itemized gift and lump sum",
-        "d": "Gifts above the reporting line are listed by donor. Small gifts can be reported as one lump sum with no names.",
-        "refs": []
-      },
-      {
         "t": "OPRA",
         "d": "The Open Public Records Act. It lets anyone ask for government records. In Nutley the Municipal Clerk handles requests.",
         "refs": [
@@ -213,11 +182,6 @@
           "RF32",
           "RF41"
         ]
-      },
-      {
-        "t": "Grades A to D",
-        "d": "A is confirmed by an official record. C is our own count, check or reading of official records. B is not confirmed: a party’s own statement or a press report. D is a lead only. The grade says how solid the record is, not how important it is.",
-        "refs": []
       }
     ]
   },

@@ -1145,7 +1145,20 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
             check(not VIEW_BANNED.search(gt["title"] + gt["note"]), f"{where} gift table alleges a crime")
             table = dict(title=gt["title"], grade=gt["grade"], note=gt["note"], extra_title=gt.get("extra_title", ""), rows=trows)
         check(bool(c.get("hook")) and not VIEW_BANNED.search(c["hook"]), f"{where}: hook is missing or alleges a crime")
+        # our judgment, said where the proof is; an opinion, labeled as ours, and never an allegation of a crime
+        check(not VIEW_BANNED.search(c.get("judgment", "")), f"{where}: judgment alleges a crime")
+        # the chapter's exhibits, drawn from the shared figure data
+        for f in c.get("figures", []):
+            check(f in ("ladder", "recusal", "growth", "timeline"), f"{where}: unknown figure {f}")
+        deal = None
+        if c.get("deal"):
+            # who worked a deal: each line rests on official records (A) or our reading of them (C)
+            for x in c["deal"]["lines"]:
+                check(x["grade"] in ("A", "C"), f"{where}: every line of the deal box must rest on A or C records")
+            check(not VIEW_BANNED.search(c["deal"]["title"] + " " + c["deal"].get("note", "")), f"{where}: deal box alleges a crime")
+            deal = dict(title=c["deal"]["title"], note=c["deal"].get("note", ""), lines=checked_facts(ev, used, c["deal"]["lines"], where + " deal", VIEW_BANNED))
         out.append(dict(id=c["id"], n=c["n"], short=c["short"], hook=c["hook"], point=point, tactics=c["tactics"],
+                        judgment=c.get("judgment", ""), figures=c.get("figures", []), deal=deal,
                         flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"], stats=stats, options=options,
                         named_title=c.get("named_title", ""), named=named, named_fold=named_fold, named_note=c.get("named_note", ""), their=their, reply=reply, table=table, family_lede=c.get("family_lede", ""), plain=plain, matters=matters))
     check(sorted(placed) == sorted(tactic_ids), "chapters: every tactic card must sit in exactly one chapter")
@@ -1278,17 +1291,38 @@ def main():
     for where, f in headline:
         check(f["grade"] in "AC", f"{where}: a headline point graded {f['grade']}; only confirmed records (A) or our counts of them (C) may be headlines")
         check(all(ev[r]["grade"][:1] in "AC" for r in f["refs"]), f"{where}: rests on a record graded B or D; move it out of the headlines or find the official record")
+    # the documented-links map is still built and checked, but it is not on the page; its records are not sent
     network = network_bundle()
-    network["guide"] = web_cases_bundle(ev, used, network)
+    network["guide"] = web_cases_bundle(ev, set(), network)
     evidence.update({i: ev[i] for i in used})
     for e in evidence.values():
         if e.get("note"):
             e["note"] = we_voice(e["note"])
     # the page leads with the opinion and keeps only what proves it: the tax-bill, department, One Nutley, campaign-totals and
     # six-number panels are still built and checked above (their notes stay in analysis/), but they are not sent to the page
+    # the page carries only what it shows. The step lists, the site history, the outside checks, the list of other records, the
+    # family-file chart and the finding cards no chapter uses are still built and checked above, but they are not sent to the page
+    page_residents = {k: residents[k] for k in ("title", "lede", "on3_tl", "flood", "adv", "dc_law_title", "dc_law_lede", "dc_law_rows")}
+    page_records = {k: records[k] for k in ("title", "lede", "grid_title", "grid_takeaway", "grid_note", "grid_refs", "years", "grid", "bench")}
+    page_family = {k: family[k] for k in ("lede", "definitions", "blocks")}
+    shown = {x for c in chapters["chapters"] for x in c["cards"]} | {c["card"] for c in cases if c.get("card")}
+    page_cards = dict(cards, cards=[c for c in cards["cards"] if c["id"] in shown])
     bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-31"), plain=plain,
-                  money=dict(top_title=money["top_title"], top=money["suppliers"][0]), cases=cases, cards=cards, family=family, records=records, our_view=our_view,
-                  residents=residents, proofs=proofs, chapters=chapters, evidence=evidence, network=network)
+                  money=dict(top_title=money["top_title"], top=money["suppliers"][0]), cases=cases, cards=page_cards, family=page_family, records=page_records, our_view=our_view,
+                  residents=page_residents, proofs=proofs, chapters=chapters)
+    # and only the records it can open: every evidence ID named anywhere in the page's data, or written into the page's own code
+    named = set()
+    def collect(x):
+        if isinstance(x, dict):
+            for v in x.values(): collect(v)
+        elif isinstance(x, list):
+            for v in x: collect(v)
+        elif isinstance(x, str) and x in evidence:
+            named.add(x)
+    collect(bundle)
+    app_js = open(path("site", "src", "app.js"), encoding="utf-8").read()
+    named |= {i for i in re.findall(r'"([A-Za-z0-9-]+)"', app_js) if i in evidence}
+    bundle["evidence"] = {i: evidence[i] for i in sorted(named)}
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     json.dump(bundle, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     size = os.path.getsize(a.out)
