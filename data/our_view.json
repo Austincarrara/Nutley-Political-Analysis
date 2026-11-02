@@ -16,12 +16,12 @@
       "plain": "Someone close to an official buys property the Township has shown interest in, then sells it to the Township for far more.",
       "standard": {"quote": "improperly used his government position in facilitating a private land deal that brought him substantial profit", "who": "New Jersey State Comptroller, on a Chesterfield Township committeeman, 2013. There the official profited personally; here a relative’s company did.", "refs": ["TX07", "TX08"]},
       "parts": [
-        {"status": "shown", "grade": "A", "text": "In 2021 the Board, on Mayor Tucci’s resolution, put 777 Bloomfield Avenue and the corner lot under a redevelopment study. From 2022 Commissioners Tucci and Evans sat on the committee looking for school space.", "refs": ["TL01", "ON04"]},
+        {"status": "shown", "grade": "A", "text": "In 2021 the Board, on Mayor Tucci’s resolution, put 777 Bloomfield Avenue and the corner lot under a redevelopment study. From 2022 Commissioners Tucci and Evans sat on the committee looking for school space.", "refs": ["TL01", "ON01", "ON04"]},
         {"status": "shown", "grade": "A", "text": "One week before the sale, on December 11, 2023, the school board voted to apply for State preschool expansion aid. The Township later said 777 gave the district “much-needed space” for that program.", "refs": ["TL37", "TL38"]},
         {"status": "shown", "grade": "A", "text": "On December 18, 2023 both were sold for $1.8 million, according to the State’s own sale records. Before the sale, the Township’s tax list sent their bills to 1 DNA Way in South San Francisco.", "refs": ["TL16", "TL17", "TL20"]},
         {"status": "shown", "grade": "A", "text": "Commissioner Tucci told a public meeting: “I have a brother who is part of an investment group who actually purchased that property.” The companies that sold it to the Township are 777 Nutley, LLC and 413 Nutley, LLC; 777 Nutley, LLC lists four owners with a quarter each, one of them Gerard Tucci.", "refs": ["FT02a", "TL23", "TL10"]},
         {"status": "shown", "grade": "A", "text": "About a year later the Township agreed to buy both from the two companies for $9.8 million, about $7 million of it for renovation the sellers would do.", "refs": ["F001", "S002", "S003", "TL23"]},
-        {"status": "reading", "grade": "C", "text": "That is more than any value the Township itself put on the property: about $2.27 million on its tax books when the deal was made, about $2.8 million in its appraisal, and about $8.55 million on its tax books after the renovation.", "refs": ["TL31", "S002"]},
+        {"status": "reading", "grade": "C", "text": "That is more than any value the Township itself put on the property: about $2.27 million on its tax books when the deal was made, about $2.8 million in its appraisal of the building ($2.2 million) and the corner lot ($600,000), and about $8.55 million on its tax books after the renovation.", "refs": ["TL31", "S002"]},
         {"status": "missing", "text": "Whether anyone used the Township’s plans when the group bought. No public record shows who knew what, or when.", "refs": []}
       ],
       "figure": "timeline+ladder",
@@ -40,7 +40,7 @@
         {"status": "shown", "grade": "A", "text": "About $7 million of the $9.8 million paid for renovation by the sellers’ builders. Commissioner Evans said the sellers could do it faster than under “public contracting law which we don’t have to do.”", "refs": ["S002", "S003", "F001"]},
         {"status": "shown", "grade": "A", "text": "The Township paid the two companies $9.03 million, 92% of the price, by September 2025. That month Deputy Mayor Evans said the Township was “about to” own the building.", "refs": ["F014", "S007"]},
         {"status": "reading", "grade": "C", "text": "The State’s sale records, which run to June 2026, show no deed to the Township yet.", "refs": ["TL36", "TL32", "TL34"]},
-        {"status": "missing", "text": "Any bid, estimate or second price for the renovation, and the purchase agreement itself. None of them is public.", "refs": ["AR33"]}
+        {"status": "missing", "text": "Any bid, estimate or second price for the renovation, and the signed purchase agreement. None is among the posted Township files we searched.", "refs": ["AR33"]}
       ],
       "figure": "",
       "their_side": "The Township says the sellers could do the work faster, and that the deal saved about $1.5 million.",
@@ -138,7 +138,7 @@
   "who_title": "All five commissioners are on these records",
   "who_lede": "This is not one commissioner’s doing. Each of the five introduced, seconded or voted for actions behind these cards. Under the commission form, each commissioner introduces the items for their own department, and the Board votes on them together.",
   "who": [
-    {"name": "Thomas J. Evans", "grade": "A", "text": "Moved both ordinances to buy 777. Introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O’Toole Scrivo’s 2025 contract.", "refs": ["V002", "V004", "TX15", "TX16", "TX24"]},
+    {"name": "Thomas J. Evans", "grade": "A", "text": "Moved both ordinances to buy 777. Introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O’Toole Scrivo’s 2025 contract, several of them along with the whole Board.", "refs": ["V002", "V004", "TX15", "TX16", "TX24"]},
     {"name": "Mauro G. Tucci", "grade": "A", "text": "Seconded and voted Aye on three bill lists that paid the group Commissioner Tucci says includes a brother. Seconded the 2024 Inglesino Taylor award, and a change order for O’Toole Scrivo, whose partners gave to Commissioner Tucci’s committee. Seconded the 2022, 2025 and 2026 renewals of the no-bid Thomas Greco Publishing retainer.", "refs": ["TL11", "V007", "V009", "V014", "TX22", "TX25", "OC10", "OC22", "OC29"]},
     {"name": "Joseph P. Scarpelli", "grade": "A", "text": "As Mayor, introduced the 2022 and 2023 renewals of the no-bid Thomas Greco Publishing retainer on behalf of the Board, and the 2024 Inglesino Taylor award.", "refs": ["OC10", "OC13", "TX22"]},
     {"name": "John V. Kelly III", "grade": "A", "text": "As Mayor, introduced the 2024, 2025 and 2026 renewals of the Thomas Greco Publishing retainer on behalf of the Board. Introduced the 2025 Inglesino Taylor award, and the 2025 resolution waiving the Franklin Avenue redeveloper’s development fees.", "refs": ["OC14", "OC22", "OC29", "TX23", "TR07"]},

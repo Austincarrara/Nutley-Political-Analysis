@@ -41,7 +41,7 @@
     },
     {
       "grade": "A",
-      "text": "June 17, 2025: two weeks after the settlement the Board agreed to pay Prism’s company $177,996.71, most of it for escrow charges that a county appeals board had found improper in 2022, and to close its escrow accounts. It passed 4-0, Commissioner Petracco absent, and was paid the same evening. Deputy Mayor Evans said the question was whether the charges could be billed under the escrow agreements, not whether they were appropriate.",
+      "text": "June 17, 2025: two weeks after the settlement the Board agreed to pay Prism’s company $177,996.71, most of it for escrow charges that a county appeals board had found improper in 2022, and to close its escrow accounts. It passed 4-0, Commissioner Petracco absent, and was paid the same evening. Commissioner Evans said the question was whether the charges could be billed under the escrow agreements, not whether they were appropriate.",
       "refs": [
         "OC18",
         "OC08",
@@ -129,7 +129,7 @@
     }
   ],
   "flood_title": "Flooding: a study promised, not posted",
-  "flood_head": "The flood study was due “within a month” in September 2022. {years} years later, no final report is in the Township’s posted files",
+  "flood_head": "In September 2022 the final flood report was promised “within … a month”. {years} years later, none is in the Township’s posted files",
   "flood_sub": "The Township’s flood study after Hurricane Ida, from the award to today. The numbers match the list below.",
   "flood_promised": "2022-09-20",
   "flood_asof": "2026-10-30",
@@ -389,7 +389,7 @@
     {
       "ask": "Flooding (20 speakers)",
       "grade": "C",
-      "text": "An $85,000 no-bid flood study was promised “within a month” in 2022; no final report is posted.",
+      "text": "An $85,000 no-bid flood study’s final report was promised within about a month, in September 2022; none is in the Township’s posted files.",
       "refs": [
         "RC14",
         "RC16",

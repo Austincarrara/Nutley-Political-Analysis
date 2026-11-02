@@ -825,6 +825,12 @@ function termize() {
     });
   });
 }
+function renderPeople() {
+  const C = D.chapters, chs = Object.fromEntries(C.chapters.map((c) => [c.id, c]));
+  $("#people-lede").textContent = C.people_lede;
+  $("#people-body").append(...C.people.map((p) => h("li", null, h("b", null, p.name), " ", gradeChip(p.grade), " ", p.role, " ", evs(p.refs),
+    chs[p.ch] ? h("a", { class: "should-ch", href: "#" + p.ch }, "Chapter " + chs[p.ch].n) : null)));
+}
 function renderWords() {
   const terms = D.plain.glossary.terms.concat(D.chapters.glossary_add).slice().sort((a, b) => a.t.localeCompare(b.t));
   $("#words-body").append(...terms.flatMap((t) => [h("dt", null, t.t), h("dd", null, t.d, " ", evs(t.refs))]));
@@ -1050,7 +1056,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph" && $("#explore-fold").open) renderExplorer(); }
 
 try {
-  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); setupExplorer(); renderWords(); termize(); setupTheme(); setupNav();
+  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); setupExplorer(); renderWords(); renderPeople(); termize(); setupTheme(); setupNav();
   renderCharts();
   openFromHash();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });

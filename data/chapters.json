@@ -40,8 +40,7 @@
           "label": "777 Nutley, LLC's rank among all suppliers paid on the Township's bill lists since 2021. Only tax, pension, benefit and debt payments are larger.",
           "grade": "C",
           "refs": [
-            "TL10",
-            "TL11",
+            "AR38",
             "F014"
           ]
         },
@@ -322,7 +321,7 @@
       "claim": "Each award was certified free of reportable gifts, while the State's filings show gifts from these firms or their partners to Commissioner Petracco's or Commissioner Tucci's committee in or near the year before. The Board also repealed Nutley's stricter gift rule.",
       "point": {
         "grade": "C",
-        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows; the table below names each giver. In January 2024, on Commissioner Evans’s ordinance, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts also grew by change orders the Board approved later.",
+        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows; the table below names each giver. In January 2024, on an ordinance Commissioner Evans introduced on behalf of the Board, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts also grew by change orders the Board approved later.",
         "refs": [
           "S043",
           "S051",
@@ -379,7 +378,7 @@
         },
         {
           "n": "Repealed",
-          "label": "Nutley's stricter local gift rule, January 2024, on Commissioner Evans's ordinance",
+          "label": "Nutley's stricter local gift rule, January 2024, on an ordinance Commissioner Evans introduced on behalf of the Board",
           "grade": "A",
           "refs": [
             "S050"
@@ -467,12 +466,13 @@
             "to": "Commissioner Tucci",
             "total": 2000,
             "when": "Jun 4, 2024",
-            "intro": "Commissioner Evans introduced the awards",
+            "intro": "Commissioner Evans introduced the awards; Commissioner Tucci seconded the 2023 and 2024 ones",
             "case": "B",
             "refs": [
               "F035",
               "F036",
-              "S056"
+              "S056",
+              "S057"
             ]
           },
           {
@@ -482,12 +482,13 @@
             "to": "Commissioner Tucci ($2,000); Commissioner Petracco ($200)",
             "total": 2200,
             "when": "Apr to Jun 2024",
-            "intro": "Commissioner Evans introduced the award",
+            "intro": "Commissioner Evans introduced the 2023 award; Commissioner Tucci seconded it",
             "case": "C",
             "refs": [
               "F037",
               "F038",
-              "F039"
+              "F039",
+              "S060"
             ]
           },
           {
@@ -516,7 +517,8 @@
             "case": "E",
             "refs": [
               "F034",
-              "S062"
+              "S062",
+              "F18a"
             ],
             "extra": true
           },
@@ -576,7 +578,8 @@
           "TL10",
           "FT02d",
           "RF32",
-          "RF41"
+          "RF41",
+          "RF40"
         ]
       },
       "tactics": [
@@ -590,11 +593,12 @@
       ],
       "stats": [
         {
-          "n": "1 brother",
-          "label": "in the group that sold 777 to the Township, by Commissioner Tucci's own statement",
+          "n": "Any relative",
+          "label": "by blood or marriage counts under Nutley’s own nepotism policy, but only for hiring, promotion and transfer",
           "grade": "A",
           "refs": [
-            "FT02a"
+            "RF41",
+            "RF40"
           ]
         },
         {
@@ -672,7 +676,7 @@
       "claim": "Residents cannot check the Board, because the minutes, studies and agreements they would need are not posted.",
       "point": {
         "grade": "C",
-        "text": "Minutes are posted for 7 of the 21 Board meetings held in 2026, and for none of the seven meetings since July 7. Neighboring Belleville and Lyndhurst post nearly all of theirs. The flood study paid for in 2022 has never been posted. The ON3 settlement and its tax-break terms are not posted, and the PSE&G power study the Deputy Mayor described is not in the Board’s hands.",
+        "text": "Minutes are posted for 7 of the 21 Board meetings held in 2026, and for none of the seven meetings since July 7. Neighboring Belleville and Lyndhurst post nearly all of theirs. No final report of the flood study ordered in 2022 is in the Township’s posted files. The ON3 settlement and its tax-break terms are not posted, and the PSE&G power study the Deputy Mayor described is not in the Board’s hands.",
         "refs": [
           "AR37",
           "AR35",
@@ -713,7 +717,7 @@
         },
         {
           "n": "$85,000",
-          "label": "paid in full for a flood study no resident has seen",
+          "label": "paid in full for a flood study whose final report is not in the Township's posted files",
           "grade": "C",
           "refs": [
             "RC27",
@@ -781,6 +785,30 @@
     "corrections_title": "Corrections we have made",
     "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
     "corrections": [
+      {
+        "text": "An earlier draft said the flood study “has never been posted” and that “no resident has seen” it. The record shows only that no final report is among the Township’s posted files, and the page now says so.",
+        "refs": [
+          "RC18"
+        ]
+      },
+      {
+        "text": "An earlier draft quoted the promised flood report as due “within a month”. The transcript reads “hopefully within the - a month”; the page now marks the break or paraphrases.",
+        "refs": [
+          "RC16"
+        ]
+      },
+      {
+        "text": "An earlier draft called the gift-rule repeal (Ordinance 3539) Commissioner Evans’s ordinance. Its header says Commissioner Evans introduced it on behalf of the Board.",
+        "refs": [
+          "S050"
+        ]
+      },
+      {
+        "text": "An earlier draft called Thomas Evans “Deputy Mayor” on June 17, 2025. The minutes use that title from July 15, 2025.",
+        "refs": [
+          "OC32"
+        ]
+      },
       {
         "text": "An earlier draft ranked 777 Nutley, LLC first among all payees on the bill lists. It is first among suppliers; school and county taxes, pensions, benefits and debt payments are larger.",
         "refs": [
@@ -947,5 +975,135 @@
   "options_lede": "What can be done now, by whom, and the fact it rests on.",
   "named_fold_title": "Not confirmed",
   "more_title": "The detail behind this chapter",
-  "more_lede": "For checking our work. Each part opens on tap."
+  "more_lede": "For checking our work. Each part opens on tap.",
+  "people_title": "Names on this page",
+  "people_lede": "The private people and firms the records tie to Township business, by the chapter where each appears. The five commissioners are under “what each one did”.",
+  "people": [
+    {
+      "name": "Robert Grogan, Gerard Tucci, Charles Gambino and John Canella",
+      "role": "Owners, 25% each, of 777 Nutley, LLC, the company that sold 777 Bloomfield Avenue to the Township.",
+      "ch": "ch-deal",
+      "grade": "A",
+      "refs": [
+        "TL10"
+      ]
+    },
+    {
+      "name": "Robert Grogan",
+      "role": "Also listed in November 2023 as a 75% owner of the Diamond Spring redeveloper.",
+      "ch": "ch-deal",
+      "grade": "A",
+      "refs": [
+        "OT02"
+      ]
+    },
+    {
+      "name": "Thomas DiBiasi",
+      "role": "Land-use lawyer for the 777 owners in 2025 and for the Diamond Spring site plan in 2023 and 2024.",
+      "ch": "ch-deal",
+      "grade": "A",
+      "refs": [
+        "OT06",
+        "O010"
+      ]
+    },
+    {
+      "name": "Prism Capital Partners and Eugene Diaz",
+      "role": "The ON3 owner and its principal partner, on the other side of the Kingsland Street settlement.",
+      "ch": "kingsland",
+      "grade": "A",
+      "refs": [
+        "KP25",
+        "O016"
+      ]
+    },
+    {
+      "name": "PB Nutclif Master, LLC",
+      "role": "Prism’s company, named redeveloper of the Kingsland Street parcels on July 15, 2025.",
+      "ch": "kingsland",
+      "grade": "A",
+      "refs": [
+        "OC20"
+      ]
+    },
+    {
+      "name": "Thomas Greco Publishing",
+      "role": "Nutley firm on a no-bid “government relations” retainer for the Roche site since November 2021.",
+      "ch": "ch-money",
+      "grade": "A",
+      "refs": [
+        "OC07"
+      ]
+    },
+    {
+      "name": "Antonelli, Kantor and Rivera",
+      "role": "Labor counsel on no-bid awards Commissioner Petracco introduced.",
+      "ch": "ch-money",
+      "grade": "A",
+      "refs": [
+        "S051",
+        "S052"
+      ]
+    },
+    {
+      "name": "O’Toole Scrivo",
+      "role": "Law firm with no-bid employment and ON3 contracts; its special counsel presented the ON3 settlement.",
+      "ch": "ch-money",
+      "grade": "A",
+      "refs": [
+        "S056",
+        "S059",
+        "RC24"
+      ]
+    },
+    {
+      "name": "Iacullo, Martino & Reinitz",
+      "role": "Tax-appeals counsel on a no-bid award.",
+      "ch": "ch-money",
+      "grade": "A",
+      "refs": [
+        "S060"
+      ]
+    },
+    {
+      "name": "Dassa-Haines Architectural Group",
+      "role": "Architects on a no-bid award Commissioner Tucci introduced.",
+      "ch": "ch-money",
+      "grade": "A",
+      "refs": [
+        "S061"
+      ]
+    },
+    {
+      "name": "Bruno and Ferraro",
+      "role": "The Township Attorney’s firm, hired without bidding as outside counsel.",
+      "ch": "ch-money",
+      "grade": "A",
+      "refs": [
+        "S062",
+        "F18a"
+      ]
+    },
+    {
+      "name": "Inglesino Taylor",
+      "role": "Special development and open-records counsel, the firm with the most change orders.",
+      "ch": "ch-money",
+      "grade": "C",
+      "refs": [
+        "TX10",
+        "TX15"
+      ]
+    },
+    {
+      "name": "Pennoni Associates",
+      "role": "Engineering firm paid $85,000 for the flood study; the Municipal Engineer works for it.",
+      "ch": "records",
+      "grade": "C",
+      "refs": [
+        "RC14",
+        "RC27",
+        "O029"
+      ]
+    }
+  ]
 }

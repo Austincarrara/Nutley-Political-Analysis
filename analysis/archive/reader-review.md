@@ -118,3 +118,38 @@ This pass checked titles by date and checked each sponsor line against the resol
 
 - **Thomas Evans's titles.** The January 7, 2025 minutes list "Thomas J. Evans, Commissioner"; Evans is called Deputy Mayor from September 2025. So "Commissioner Evans" for January 2025 and "Deputy Mayor Evans" for September and December 2025 are both right.
 - **The 2024 Inglesino Taylor award.** It was adopted November 9, 2023, when Scarpelli was Mayor.
+
+## Fourth pass: every source checked (Version 32, November 2, 2026)
+
+**How the check worked.**
+
+- We paired every sourced line on the page (368 lines, 450 records) with the text of the records it cites, and read them side by side. The headline layer came first: chapter openings, numbers, answers, options, names and proof tiles. Then the dropdowns: tactic cards, steps, tables, cards, family records and the glossary.
+- We re-checked every quotation in the 14 cited research tables against the cached source documents: 401 verified, none missing.
+
+**Corrected:**
+
+- **The "No. 1 supplier" number.** It cited three records, none of which shows the ranking. A new row, AR38, records our count: 777 Nutley, LLC received $9,031,750, ahead of F. Basso Jr. Rubbish Removal at $8,239,975. Only pass-through payees received more.
+- **The flood study.**
+  - "Has never been posted" and "no resident has seen" went beyond the record. Both now say what the record supports: no final report is among the Township's posted files.
+  - The promise, "hopefully within the - a month", had been quoted as "within a month". It is now quoted with the break, or paraphrased.
+- **Sponsor wording.** Two more resolutions read "on behalf of the Board", and the page now says so: Ordinance 3539, the gift-rule repeal, and several of Commissioner Evans's change orders.
+  - Card L2's "Commissioner Evans introduced both" read as if Evans introduced the State law. It now says Evans introduced Nutley's rule in 2018 and, on behalf of the Board, its repeal.
+- **Titles by date.** The minutes call Thomas Evans "Commissioner" through July 1, 2025 and "Deputy Mayor" from July 15, 2025.
+  - The June 17, 2025 escrow item is corrected, along with research rows OC16 and OC32.
+  - OC11 (June 2023) now says Mayor Scarpelli.
+- **Missing citations added:**
+  - RF40 for the nepotism policy's scope;
+  - ON01 for the 2022 start of the school-space committee;
+  - F18a for "the Township Attorney's firm".
+- **A missing-record line.** The line about the purchase agreement and renovation estimates now says what the search showed: neither is among the posted files we searched.
+
+**Checked and left as they were:**
+
+- **The $2.8 million appraisal.** The transcript gives the building at about $2.2 million and the corner lot at about $600,000. The S002 quotation now includes the lot, so readers can see the sum.
+- **The gift table's sponsor lines.** They match the resolution headers.
+
+**Added for readers:**
+
+- **"Names on this page".** A dropdown in the header, linked from the section bar, lists the 13 private people and firms with a role, a grade, sources and their chapter.
+- **Chapter 4's first number.** It now contrasts the two rules: any relative by blood or marriage under Nutley's own policy, against two kinds on the State form. It no longer repeats chapter 1's brother.
+- **The seconds.** The gift table names Commissioner Tucci as seconder of the O'Toole Scrivo (2023 and 2024) and Iacullo, Martino & Reinitz (2023) awards. Partners at both firms gave $2,000 each to Commissioner Tucci's committee in 2024.

@@ -969,3 +969,7 @@ details.fold > .proof-tiles { margin-top: 12px; }
 #should-body .panel { margin: 0; }
 .req-panel > .small { margin: 2px 0 8px; }
 .act-h { margin: 24px 0 4px; }
+/* names on this page: one line per person or firm, with its chapter */
+ul.people { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+ul.people li { line-height: 1.5; }
+ul.people li > b { color: var(--ink); }

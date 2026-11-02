@@ -748,7 +748,7 @@ def view_figures():
     ladder = [dict(key="books2023", label="Township tax books, 2023, before the sale", value=round(eq["2023"]), kind="books", refs=["TL25", "TL29", "TL31"]),
               dict(key="deeds", label="Recorded on the deeds, December 2023", value=round(deeds), kind="paid", refs=["TL16", "TL17"]),
               dict(key="books2025", label="Township tax books, 2025, when the deal was made", value=round(eq["2025"]), kind="books", refs=["TL25", "TL26", "TL31"]),
-              dict(key="appraisal", label="Township appraisal, as Commissioner Evans described it", value=2800000, kind="books", refs=["S002"]),
+              dict(key="appraisal", label="Township appraisal, building and lot, as Commissioner Evans described it", value=2800000, kind="books", refs=["S002"]),
               dict(key="price", label="Township price, with the renovation", value=9800000, kind="price", refs=["F001"]),
               dict(key="books2026", label="Township tax books, 2026, after the renovation", value=round(eq["2026"]), kind="books", refs=["TL25", "TL27", "TL31"])]
     growth = []
@@ -1148,7 +1148,13 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
     gloss = [dict(t=g["t"], d=g["d"], refs=resolve_refs(ev, used, g["refs"], "glossary " + g["t"])) for g in spec["glossary_add"]]
     for g in gloss:
         check(not BANNED.search(g["t"] + " " + g["d"]), f"glossary {g['t']} uses a banned word")
+    people = []
+    for x in spec.get("people", []):
+        f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["name"] + " " + x["role"], refs=x["refs"])], "chapters people", VIEW_BANNED)[0]
+        check(bool(f["refs"]) and x["ch"] in {c["id"] for c in out}, f"chapters people: {x['name']} needs a record and a chapter")
+        people.append(dict(name=x["name"], role=x["role"], ch=x["ch"], grade=f["grade"], refs=f["refs"]))
     return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss, named_fold_title=spec["named_fold_title"],
+                people_title=spec.get("people_title", ""), people_lede=spec.get("people_lede", ""), people=people,
                 more_title=spec.get("more_title", ""), more_lede=spec.get("more_lede", ""),
                 options_title=spec["options_title"], options_lede=spec["options_lede"])
 
