@@ -44,7 +44,7 @@ def main():
         f = fidx.get(u) or fidx.get(urllib.parse.unquote(u))
         row = dict(url=u, status="", detail="")
         b = os.path.join(a.fresh, "xcache", f["key"] + ".bin") if f else ""
-        if not f or f.get("status") != 200 or not os.path.exists(b):
+        if not f or f.get("status") != 200 or not os.path.exists(b) or str(f.get("verdict", "")).startswith(("placeholder", "broken")):  # a bot-check screen is not the page
             row.update(status="unreachable", detail=str((f or {}).get("verdict", "no download")))
         elif hashlib.sha256(open(b, "rb").read()).hexdigest() == r["sha256"]:
             row["status"] = "same file"

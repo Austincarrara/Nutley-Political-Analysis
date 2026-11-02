@@ -11,7 +11,7 @@ Left out on purpose, and listed in the dry run:
   - the March 3, 2026 contract notice (it prints a private street address the page does not repeat);
   - the State's statewide tax-list and sale-record zip files (large State datasets the State keeps by year).
 """
-import argparse, csv, json, os, sys, time, urllib.parse, urllib.request
+import argparse, csv, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = os.path.join(ROOT, "research", "source-manifest.csv")
@@ -26,6 +26,18 @@ def reason(u):
         if k in u or k in urllib.parse.quote(u, safe=":/?&=%"):
             return why
     return ""
+
+
+def patiently(fn, u, tries=5):
+    """The Archive answers 429 when asked too often: wait, longer each time, and try again."""
+    wait = 60
+    for n in range(tries):
+        try:
+            return fn(u)
+        except urllib.error.HTTPError as ex:
+            if ex.code != 429 or n == tries - 1:
+                raise
+            time.sleep(wait); wait = min(wait * 2, 600)
 
 
 def existing(u):
@@ -44,7 +56,7 @@ def save(u):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--send", action="store_true")
-    ap.add_argument("--pause", type=float, default=8.0, help="seconds between saves, to stay within the Archive's limits")
+    ap.add_argument("--pause", type=float, default=15.0, help="seconds between saves, to stay within the Archive's limits")
     a = ap.parse_args()
     urls = [r["url"] for r in csv.DictReader(open(MANIFEST, encoding="utf-8"))]
     # only what was verified: the live copy re-checked against what we read (scripts/recheck_sources.py)
@@ -66,10 +78,10 @@ def main():
             continue
         row = dict(url=u, archive_url="", how="", checked=time.strftime("%Y-%m-%d"))
         try:
-            row["archive_url"], row["how"] = existing(u), "existing copy"
+            row["archive_url"], row["how"] = patiently(existing, u), "existing copy"
             if not row["archive_url"]:
-                row["archive_url"], row["how"] = save(u), "saved now"
-                time.sleep(a.pause)
+                row["archive_url"], row["how"] = patiently(save, u), "saved now"
+            time.sleep(a.pause)
         except Exception as ex:  # keep going; a failed link is listed with its error and retried on the next run
             row["how"] = "failed: " + str(ex)[:120]
         done[u] = row
