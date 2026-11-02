@@ -1029,3 +1029,15 @@ details.fam-block > summary::-webkit-details-marker, details.ci > summary::-webk
 .t-chip { display: inline-flex; align-items: center; gap: 5px; }
 .fam-block > summary::before { content: none; display: none; }
 .short-intro { margin: 10px 0 0; font-size: 1.05rem; line-height: 1.6; color: var(--ink); }
+
+/* ===== cleaner opening and chapters ===== */
+.not-saying { max-width: 78ch; margin: 10px 0 14px; color: var(--ink2); }
+.t-who-role { display: block; color: var(--ink2); font-size: .95rem; margin: 2px 0 4px; }
+ol.dates { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 12px; }
+ol.dates li { display: grid; grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr); gap: 4px 14px; align-items: baseline; padding-bottom: 10px; border-bottom: 1px solid var(--hair); }
+ol.dates .d-when { font-weight: 700; color: var(--brand-ink); }
+@media (max-width: 560px) { ol.dates li { grid-template-columns: minmax(0, 1fr); } }
+.short-name { color: var(--brand-ink); }
+.plain-box .matters { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--hair); }
+details.fold.ch-exact { max-width: 78ch; margin: -8px 0 20px; }
+details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }

@@ -2,13 +2,11 @@
   "_about": "How the page is organized: the opinion first, then one chapter per claim, each with its proof. Chapter points are opinion-framed but every fact in them cites records graded A or C. Checked by scripts/build_graph.py (chapters_bundle): every tactic card appears in exactly one chapter, every card and family block named here exists, and no text alleges a crime.",
   "headline": "Nutley’s Board runs the town as an insiders’ network. The Township’s own records show how.",
   "sub": "An opinion, built on official records you can open from this page. Five chapters prove it, and each sets out what can be done.",
-  "claims_title": "The argument, chapter by chapter",
   "chapters": [
     {
       "id": "ch-deal",
       "n": "1",
       "short": "The 777 deal",
-      "claim": "The seller is a group that Commissioner Tucci says includes a brother, and Commissioner Tucci voted on bill lists that paid it.",
       "point": {
         "grade": "A",
         "text": "Two new companies, 777 Nutley, LLC and 413 Nutley, LLC, bought 777 Bloomfield Avenue and the corner lot for $1.8 million in December 2023. A year later the Township agreed to buy them for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding, and paid $9.03 million before it legally owned the building. Commissioner Tucci says a brother is in the buying group. Commissioner Tucci seconded and voted yes on three bill lists that paid the group $3.18 million. A bill list is the list of payments the Board approves at each meeting.",
@@ -224,13 +222,20 @@
           "V009",
           "V014"
         ]
+      },
+      "matters": {
+        "grade": "C",
+        "text": "This was $9.8 million of public money, and the appraisal behind the price is not among the Township’s posted files.",
+        "refs": [
+          "F001",
+          "AR33"
+        ]
       }
     },
     {
       "id": "kingsland",
       "n": "2",
       "short": "Kingsland Street and ON3",
-      "claim": "The biggest land decision in years was negotiated with Prism Capital Partners, owner of the former Hoffmann-La Roche campus now called ON3, and passed in six weeks, on documents the public still cannot read.",
       "point": {
         "grade": "A",
         "text": "The Board adopted the settlement with Prism Capital Partners, the ON3 owner, the evening after receiving it. Prism's principal partner is Eugene Diaz. The Mayor moved the vote with the words “I assume no one has any questions.” The plan the settlement required lets a data center be built by right, meaning no special approval of the use is needed, on 11.5 acres next to homes. It cannot change for 30 years without the owner's consent. The settlement and the tax-break terms are not posted. Prism dropped the warehouse plan residents had fought only after it won approval for its other project on the campus.",
@@ -363,13 +368,22 @@
           "DA01",
           "RC06"
         ]
+      },
+      "matters": {
+        "grade": "A",
+        "text": "The rules for a data center next to homes are now fixed for 30 years. The next public vote, on the redevelopment agreement, is where limits can still be written in.",
+        "refs": [
+          "DA19",
+          "DA20",
+          "DA31",
+          "KP02"
+        ]
       }
     },
     {
       "id": "ch-money",
       "n": "3",
       "short": "Contracts and gifts",
-      "claim": "Each firm signed a statement that it had made no campaign gift that would bar the contract. Yet State campaign records show gifts from these firms, or their partners, to Commissioner Petracco’s or Commissioner Tucci’s campaign in or near the year before. The Board also repealed Nutley’s stricter gift rule.",
       "point": {
         "grade": "C",
         "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows; the table below names each giver. In January 2024, on an ordinance Commissioner Evans introduced on behalf of the Board, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts also grew by change orders the Board approved later.",
@@ -630,13 +644,19 @@
           "F040",
           "TX11"
         ]
+      },
+      "matters": {
+        "grade": "C",
+        "text": "Those legal contracts ended up costing about twice what the Board first approved, and none of them was put out for bids.",
+        "refs": [
+          "TX11"
+        ]
       }
     },
     {
       "id": "family",
       "n": "4",
       "short": "Relatives",
-      "claim": "The State’s disclosure form asks only about a spouse or a dependent child, so it would never show this tie; it is on the record because Commissioner Tucci spoke of it at a public meeting. Nutley’s own nepotism policy reaches siblings, but only in hiring, promotion and transfer.",
       "point": {
         "grade": "A",
         "text": "Commissioner Tucci says a brother is in the group that sold 777 to the Township. In March 2026 a bidder named Gerard Tucci, the same name as one of the group’s four owners, won a surplus Township vehicle on a $200 bid, an item in Commissioner Tucci’s department; the notice does not say whether the two are the same person. Nutley’s own nepotism policy reaches siblings, but only in hiring, promotion and transfer.",
@@ -743,13 +763,19 @@
           "RF40",
           "RF41"
         ]
+      },
+      "matters": {
+        "grade": "A",
+        "text": "Unless an official chooses to say so, a brother’s or sister’s stake in a Township deal does not show up on the yearly State form.",
+        "refs": [
+          "RF32"
+        ]
       }
     },
     {
       "id": "records",
       "n": "5",
       "short": "A thin record",
-      "claim": "Residents cannot check the Board, because the minutes, studies and agreements they would need are not posted.",
       "point": {
         "grade": "C",
         "text": "Minutes are posted for 7 of the 21 Board meetings held in 2026, and for none of the seven meetings since July 7. Neighboring Belleville and Lyndhurst post nearly all of theirs. No final report of the flood study ordered in 2022 is in the Township’s posted files. The ON3 settlement and its tax-break terms are not posted, and the PSE&G power study the Deputy Mayor described is not in the Board’s hands.",
@@ -870,6 +896,14 @@
           "RC18",
           "DA01",
           "RC06"
+        ]
+      },
+      "matters": {
+        "grade": "C",
+        "text": "Without minutes, residents cannot read how each commissioner voted. Two of the nights that paid the 777 group have no minutes at all.",
+        "refs": [
+          "AR40",
+          "AR02"
         ]
       }
     }
@@ -1256,7 +1290,7 @@
   "more_title": "The detail behind this chapter",
   "more_lede": "For checking our work. Each part opens on tap.",
   "people_title": "Names on this page",
-  "people_lede": "The private people and firms the records tie to Township business, by the chapter where each appears. The five commissioners are under “what each one did”.",
+  "people_lede": "The private people and firms the records tie to Township business, by the chapter where each appears. The five commissioners, with their departments, are under “The five commissioners” in Our view.",
   "people": [
     {
       "name": "Robert Grogan, Gerard Tucci, Charles Gambino and John Canella",
@@ -1451,8 +1485,195 @@
   ],
   "short_close": "We believe this adds up to a town run for insiders. You do not have to take our word for it: tap “source” after any line to see the document yourself.",
   "plain_title": "In plain words",
-  "short_intro": "Nutley is run by five elected commissioners. Together they are the Board of Commissioners, and each one also runs a town department. Here is what the town’s own records show about how they work.",
+  "short_intro": "Nutley is run by five elected commissioners: Mayor John V. Kelly III, Deputy Mayor Thomas J. Evans, and Commissioners Alphonse Petracco, Joseph P. Scarpelli and Mauro G. Tucci. Together they are the Board of Commissioners, and each one also runs a town department. Here is what the town’s own records show about how they work.",
   "short_intro_refs": [
-    "RF15"
+    "RF15",
+    "GW-KELLY",
+    "GW-EVANS",
+    "GW-PETRACCO",
+    "GW-SCARPELLI",
+    "GW-TUCCI",
+    "OC20"
+  ],
+  "matters_title": "Why it matters",
+  "dates_title": "Everything in date order, 2021 to 2026",
+  "dates": [
+    {
+      "date": "April 6, 2021",
+      "ch": "ch-deal",
+      "grade": "A",
+      "text": "On Mayor Tucci’s resolution, the Board orders a study of the area that includes 777 Bloomfield Avenue.",
+      "refs": [
+        "TL01"
+      ]
+    },
+    {
+      "date": "October 19, 2021",
+      "ch": "kingsland",
+      "grade": "A",
+      "text": "Prism’s company sues the Township over the Kingsland Street land, and the Board hires lawyers to defend it.",
+      "refs": [
+        "OC04"
+      ]
+    },
+    {
+      "date": "November 30, 2021",
+      "ch": "ch-money",
+      "grade": "A",
+      "text": "The Board hires Thomas Greco Publishing without bidding for “government relations” on the Roche site. It is renewed every year after.",
+      "refs": [
+        "OC07",
+        "OC29"
+      ]
+    },
+    {
+      "date": "January 18, 2022",
+      "ch": "records",
+      "grade": "A",
+      "text": "The Board hires Pennoni Associates without bidding for an $85,000 flood study.",
+      "refs": [
+        "RC14"
+      ]
+    },
+    {
+      "date": "September 20, 2022",
+      "ch": "records",
+      "grade": "A",
+      "text": "Mayor Scarpelli says the final flood report should come within about a month.",
+      "refs": [
+        "RC16"
+      ]
+    },
+    {
+      "date": "December 18, 2023",
+      "ch": "ch-deal",
+      "grade": "A",
+      "text": "A new group buys 777 Bloomfield Avenue and the corner lot for $1.8 million.",
+      "refs": [
+        "TL16",
+        "TL17"
+      ]
+    },
+    {
+      "date": "January 2024",
+      "ch": "ch-money",
+      "grade": "A",
+      "text": "The Board repeals Nutley’s stricter rule on campaign gifts from contractors.",
+      "refs": [
+        "S050",
+        "S048"
+      ]
+    },
+    {
+      "date": "June 4, 2024",
+      "ch": "ch-money",
+      "grade": "C",
+      "text": "Two named partners of O’Toole Scrivo, a law firm the Township hires without bidding, give $1,000 each to Commissioner Tucci’s campaign.",
+      "refs": [
+        "F035",
+        "F036",
+        "S056"
+      ]
+    },
+    {
+      "date": "All of 2024",
+      "ch": "records",
+      "grade": "C",
+      "text": "The Board posts minutes for only 9 of its 25 meetings that year.",
+      "refs": [
+        "AR01"
+      ]
+    },
+    {
+      "date": "January 7, 2025",
+      "ch": "ch-deal",
+      "grade": "A",
+      "text": "The Board agrees to buy 777 Bloomfield Avenue from the group for $9.8 million. Commissioner Tucci abstains.",
+      "refs": [
+        "F001",
+        "V004"
+      ]
+    },
+    {
+      "date": "January to September 2025",
+      "ch": "ch-deal",
+      "grade": "A",
+      "text": "The Township pays the group $9.03 million before it owns the building. Commissioner Tucci votes yes on three of the bill lists and steps aside on four.",
+      "refs": [
+        "F014",
+        "V007",
+        "V009",
+        "V014",
+        "V010",
+        "V012",
+        "V013",
+        "V015"
+      ]
+    },
+    {
+      "date": "June 3, 2025",
+      "ch": "kingsland",
+      "grade": "A",
+      "text": "The Board approves the settlement with Prism the day after receiving it.",
+      "refs": [
+        "RC22"
+      ]
+    },
+    {
+      "date": "July 1, 2025",
+      "ch": "kingsland",
+      "grade": "A",
+      "text": "The Board adopts the Kingsland Street plan: a data center allowed by right, fixed for 30 years.",
+      "refs": [
+        "DA14",
+        "DA15",
+        "DA19"
+      ]
+    },
+    {
+      "date": "September 16, 2025",
+      "ch": "family",
+      "grade": "A",
+      "text": "Commissioner Tucci tells a public meeting that a brother is part of the group that sold 777 to the Township.",
+      "refs": [
+        "FT02a"
+      ]
+    },
+    {
+      "date": "October 7, 2025",
+      "ch": "kingsland",
+      "grade": "A",
+      "text": "The Board gives a Prism company a long-term tax break, on terms kept in a separate document that is not posted.",
+      "refs": [
+        "RC06"
+      ]
+    },
+    {
+      "date": "March 2026",
+      "ch": "family",
+      "grade": "A",
+      "text": "A used Township vehicle is sold for $200 to a bidder named Gerard Tucci.",
+      "refs": [
+        "FT02d"
+      ]
+    },
+    {
+      "date": "July 7, 2026",
+      "ch": "records",
+      "grade": "C",
+      "text": "The last Board minutes posted. None of the seven meetings since has minutes.",
+      "refs": [
+        "AR37"
+      ]
+    },
+    {
+      "date": "October 20, 2026",
+      "ch": "ch-money",
+      "grade": "A",
+      "text": "The Greco retainer is renewed for a sixth year, up to $87,000 more.",
+      "refs": [
+        "OC29"
+      ]
+    }
   ]
 }

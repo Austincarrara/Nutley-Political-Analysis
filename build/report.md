@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 714,595 bytes.
+Bundle `site/data/site-data.json`: 720,266 bytes.
 
 | What | Count |
 |---|---:|
@@ -34,7 +34,8 @@ Bundle `site/data/site-data.json`: 714,595 bytes.
 
 | Block | Words | Grade |
 |---|---:|---:|
-| Headline and the argument, chapter by chapter | 210 | 8.5 |
+| Headline and the chapter headlines | 98 | 3.7 |
+| Plain words: why each chapter matters and the dates | 419 | 6.9 |
 | Plain words: the short version | 219 | 7.1 |
 | Plain words: each chapter | 342 | 6.8 |
 | Chapter points | 442 | 9.5 |

@@ -829,7 +829,8 @@ def our_view_bundle(ev, used):
     who = []
     for w in spec["who"]:
         f = checked_facts(ev, used, [dict(grade=w["grade"], text=w["text"], refs=w["refs"])], "Our view who " + w["name"], VIEW_BANNED)[0]
-        who.append(dict(name=w["name"], **f))
+        role = checked_facts(ev, used, [dict(grade="A", text=w["role"], refs=w["role_refs"])], "Our view who role " + w["name"], VIEW_BANNED)[0] if w.get("role") else None
+        who.append(dict(name=w["name"], role=role, **f))
     check({w["name"] for w in who} == {"Thomas J. Evans", "Mauro G. Tucci", "Joseph P. Scarpelli", "John V. Kelly III", "Alphonse Petracco"}, "Our view: the who-acted panel must name each of the five commissioners")
     who_all = checked_facts(ev, used, [spec["who_all"]], "Our view who_all", VIEW_BANNED)[0]
     fl = spec["flow"]
@@ -1078,7 +1079,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
     every card and family block named exists, each chapter's point rests on confirmed records (A) or our counts of them (C),
     and no text alleges a crime."""
     spec = json.load(open(path("data", "chapters.json"), encoding="utf-8"))
-    for k in ("headline", "sub", "claims_title"):
+    for k in ("headline", "sub"):
         check(not VIEW_BANNED.search(spec[k]), f"chapters {k} alleges a crime")
     tactic_ids = [t["id"] for t in our_view["tactics"]]
     card_ids = {c["id"] for c in cards["cards"]}
@@ -1087,7 +1088,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
     out = []
     for c in spec["chapters"]:
         where = "chapter " + c["id"]
-        for k in ("short", "claim"):
+        for k in ("short",):
             check(bool(c.get(k)) and not VIEW_BANNED.search(c[k]), f"{where} {k} is missing or alleges a crime")
         point = checked_facts(ev, used, [c["point"]], where + " point", VIEW_BANNED)[0]
         for t in c["tactics"]:
@@ -1113,6 +1114,10 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         if c.get("their_side"):
             tg = "A" if all(ev[r]["grade"][:1] == "A" for r in c["their_side"]["refs"] if r in ev) else "C"  # as strong as its weakest source
             their = checked_facts(ev, used, [dict(grade=tg, text=c["their_side"]["text"], refs=c["their_side"]["refs"])], where + " their side", VIEW_BANNED)[0]
+        matters = None
+        if c.get("matters"):
+            check(c["matters"]["grade"] in ("A", "C"), f"{where}: why-it-matters must rest on A or C records")
+            matters = checked_facts(ev, used, [c["matters"]], where + " why it matters", VIEW_BANNED)[0]
         plain = None
         if c.get("plain"):
             # the plain-words paragraph is part of the argument: official records (A) or our counts of them (C) only
@@ -1140,9 +1145,9 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
             check(not VIEW_BANNED.search(gt["title"] + gt["note"]), f"{where} gift table alleges a crime")
             table = dict(title=gt["title"], grade=gt["grade"], note=gt["note"], extra_title=gt.get("extra_title", ""), rows=trows)
         check(bool(c.get("hook")) and not VIEW_BANNED.search(c["hook"]), f"{where}: hook is missing or alleges a crime")
-        out.append(dict(id=c["id"], n=c["n"], short=c["short"], hook=c["hook"], claim=c["claim"], point=point, tactics=c["tactics"],
+        out.append(dict(id=c["id"], n=c["n"], short=c["short"], hook=c["hook"], point=point, tactics=c["tactics"],
                         flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"], stats=stats, options=options,
-                        named_title=c.get("named_title", ""), named=named, named_fold=named_fold, named_note=c.get("named_note", ""), their=their, reply=reply, table=table, family_lede=c.get("family_lede", ""), plain=plain))
+                        named_title=c.get("named_title", ""), named=named, named_fold=named_fold, named_note=c.get("named_note", ""), their=their, reply=reply, table=table, family_lede=c.get("family_lede", ""), plain=plain, matters=matters))
     check(sorted(placed) == sorted(tactic_ids), "chapters: every tactic card must sit in exactly one chapter")
     fr = spec["fair"]
     for k in ("title", "lede", "tested_title", "not_found_title"):
@@ -1160,14 +1165,19 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         short.append(dict(ch=x["ch"], grade=f["grade"], text=x["text"], refs=f["refs"]))
     check(not VIEW_BANNED.search(spec.get("short_close", "")), "chapters short version: closing line alleges a crime")
     short_intro = checked_facts(ev, used, [dict(grade="A", text=spec.get("short_intro", ""), refs=spec.get("short_intro_refs", []))], "chapters short intro", VIEW_BANNED)[0] if spec.get("short_intro") else None
+    dates = []
+    for x in spec.get("dates", []):
+        check(x["grade"] in ("A", "C") and x["ch"] in {c["id"] for c in out}, "chapters dates: A or C records and a chapter for every line")
+        f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["text"], refs=x["refs"])], "chapters dates " + x["date"], VIEW_BANNED)[0]
+        dates.append(dict(date=x["date"], ch=x["ch"], grade=f["grade"], text=x["text"], refs=f["refs"]))
     people = []
     for x in spec.get("people", []):
         f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["name"] + " " + x["role"], refs=x["refs"])], "chapters people", VIEW_BANNED)[0]
         check(bool(f["refs"]) and x["ch"] in {c["id"] for c in out}, f"chapters people: {x['name']} needs a record and a chapter")
         people.append(dict(name=x["name"], role=x["role"], ch=x["ch"], grade=f["grade"], refs=f["refs"]))
-    return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss, named_fold_title=spec["named_fold_title"],
+    return dict(headline=spec["headline"], sub=spec["sub"], chapters=out, fair=fr, glossary_add=gloss, named_fold_title=spec["named_fold_title"],
                 people_title=spec.get("people_title", ""), people_lede=spec.get("people_lede", ""), people=people,
-                short_title=spec.get("short_title", ""), short=short, short_intro=short_intro, short_close=spec.get("short_close", ""), plain_title=spec.get("plain_title", ""),
+                short_title=spec.get("short_title", ""), short=short, short_intro=short_intro, dates_title=spec.get("dates_title", ""), dates=dates, matters_title=spec.get("matters_title", ""), short_close=spec.get("short_close", ""), plain_title=spec.get("plain_title", ""),
                 more_title=spec.get("more_title", ""), more_lede=spec.get("more_lede", ""),
                 options_title=spec["options_title"], options_lede=spec["options_lede"])
 

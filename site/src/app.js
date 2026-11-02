@@ -304,25 +304,27 @@ function srcBtn(refs) {
 const evs = (refs) => { const r = (refs || []).filter((x) => D.evidence[x]); return r.length ? [srcBtn(r), " "] : []; };
 /* the opening: the stance in one line and the five proofs as tiles, each linking to where its proof is shown */
 function renderCase() {
-  // the opening: the thesis, the five proofs, the argument chapter by chapter, and who acted
-  const P = D.proofs, V = D.our_view, C = D.chapters, host = $("#case-body");
+  // our view: the opinion and its limits first, then three dropdowns: who the commissioners are, everything in date order, the five proofs
+  const P = D.proofs, V = D.our_view, C = D.chapters, host = $("#case-body"), chs = Object.fromEntries(C.chapters.map((c) => [c.id, c]));
+  const chLink = (id) => chs[id] ? h("a", { class: "short-go", href: "#" + id }, "Chapter " + chs[id].n + " →") : null;
   $("#h-case").textContent = P.title; $("#case-lede").textContent = P.lede;
   host.append(h("p", { class: "op-thesis" }, V.thesis),
-    h("h3", null, C.claims_title),
-    h("ol", { class: "claims" }, C.chapters.map((c) => h("li", null, h("a", { href: "#" + c.id },
-      h("span", { class: "cl-n", "aria-hidden": "true" }, c.n),
-      h("span", { class: "cl-t" }, h("b", null, c.short), h("span", { class: "cl-nums" }, c.hook)))))),
+    h("p", { class: "not-saying" }, P.not_saying, " ", h("a", { href: "#fair" }, "Their side, and what we are not saying →")),
+    h("details", { class: "fold t-who" }, h("summary", null, V.who_title), h("p", null, V.who_lede),
+      h("ul", { class: "t-who-list" }, V.who.map((w) => h("li", null, h("b", null, w.name),
+        w.role ? h("span", { class: "t-who-role" }, w.role.text, " ", evs(w.role.refs)) : null,
+        h("span", null, gradeChip(w.grade), " ", w.text, " ", evs(w.refs))))),
+      h("p", { class: "t-who-all" }, gradeChip(V.who_all.grade), " ", V.who_all.text, " ", evs(V.who_all.refs))),
+    C.dates && C.dates.length ? h("details", { class: "fold dates-fold", id: "dates" }, h("summary", null, C.dates_title),
+      h("ol", { class: "dates" }, C.dates.map((x) => h("li", null, h("span", { class: "d-when" }, x.date),
+        h("span", { class: "d-what" }, gradeChip(x.grade), " ", x.text, " ", evs(x.refs), chLink(x.ch)))))) : null,
     h("details", { class: "fold" }, h("summary", null, "The five proofs anyone can check with one document each"),
       h("div", { class: "proof-tiles" }, P.tiles.map((t, i) => h("article", { class: "proof-tile" },
         h("span", { class: "pt-k" }, (i + 1) + " · " + t.k),
         h("span", { class: "pt-n" }, t.n),
         h("p", { class: "pt-t" }, gradeChip(t.grade), " ", t.text),
         h("span", { class: "pt-refs" }, evs(t.refs)),
-        h("a", { class: "pt-go", href: "#" + t.href, on: { click: () => setTimeout(openFromHash, 0) } }, "See the record →"))))),
-    h("details", { class: "fold t-who" }, h("summary", null, V.who_title + ": what each one did"), h("p", null, V.who_lede),
-      h("ul", { class: "t-who-list" }, V.who.map((w) => h("li", null, h("b", null, w.name), h("span", null, gradeChip(w.grade), " ", w.text, " ", evs(w.refs))))),
-      h("p", { class: "t-who-all" }, gradeChip(V.who_all.grade), " ", V.who_all.text, " ", evs(V.who_all.refs))),
-    h("p", { class: "small", style: "margin-top:10px;max-width:78ch" }, P.not_saying, " ", h("a", { href: "#fair" }, "Their side, and what we are not saying →")));
+        h("a", { class: "pt-go", href: "#" + t.href, on: { click: () => setTimeout(openFromHash, 0) } }, "See the record →"))))));
 }
 function renderGuide() {
   const g = D.plain.timeline_guide;
@@ -728,13 +730,15 @@ function renderChapters() {
   let keyShown = false;
   C.chapters.forEach((c, ci) => {
     $('.ch-head[data-ch="' + c.id + '"]').append(
-      h("header", null, h("p", { class: "ch-kicker" }, "Chapter " + c.n + " · " + c.short), h("h2", { id: "h-" + c.id }, c.hook), h("p", { class: "ch-claim" }, c.claim)),
+      h("header", null, h("p", { class: "ch-kicker" }, "Chapter " + c.n + " · " + c.short), h("h2", { id: "h-" + c.id }, c.hook)),
       c.plain ? h("div", { class: "plain-box" }, h("div", { class: "plain-head" }, h("p", { class: "plain-h" }, C.plain_title),
-        listenBtn(() => c.hook + ". " + c.plain.text, "Listen to chapter " + c.n + " in plain words")),
-        h("p", null, c.plain.text, " ", evs(c.plain.refs))) : null,
+        listenBtn(() => c.hook + ". " + c.plain.text + (c.matters ? " " + C.matters_title + ": " + c.matters.text : ""), "Listen to chapter " + c.n + " in plain words")),
+        h("p", null, c.plain.text, " ", evs(c.plain.refs)),
+        c.matters ? h("p", { class: "matters" }, h("b", null, C.matters_title + ": "), c.matters.text, " ", evs(c.matters.refs)) : null) : null,
+      h("details", { class: "fold ch-exact" }, h("summary", null, "The exact record, with names, dates and quotes"),
+        h("p", null, gradeChip(c.point.grade), " ", c.point.text, " ", evs(c.point.refs))),
       h("div", { class: "ch-stats" }, c.stats.map((x) => h("div", { class: "ch-stat" },
         h("span", { class: "cs-n" }, x.n), h("span", { class: "cs-l" }, x.label), h("span", { class: "cs-g" }, gradeChip(x.grade), " ", evs(x.refs))))),
-      h("div", { class: "ch-point" }, h("p", { class: "ch-point-h" }, "What the record shows"), h("p", null, gradeChip(c.point.grade), " ", c.point.text, " ", evs(c.point.refs))),
       c.their ? h("div", { class: "ch-answer" },
         h("p", { class: "ch-their" }, h("b", null, "Their side: "), c.their.text, " ", evs(c.their.refs)),
         (c.reply || []).map((r, i) => h("p", { class: "ch-reply" }, i ? null : h("b", null, "The record: "), gradeChip(r.grade), " ", r.text, " ", evs(r.refs)))) : null);
@@ -862,7 +866,7 @@ function renderShort() {
   const said = () => [C.short_title + "."].concat(C.short_intro ? [C.short_intro.text] : [], C.short.map((x) => x.text), [C.short_close]).join(" ");
   $("#short").append(h("div", { class: "short-head" }, h("h2", { class: "short-h" }, C.short_title), listenBtn(said, "Listen to the short version")),
     C.short_intro ? h("p", { class: "short-intro" }, C.short_intro.text, " ", evs(C.short_intro.refs)) : null,
-    h("ol", { class: "short-list" }, C.short.map((x) => h("li", null, x.text, " ", evs(x.refs),
+    h("ol", { class: "short-list" }, C.short.map((x) => h("li", null, chs[x.ch] ? h("b", { class: "short-name" }, chs[x.ch].short + ". ") : null, x.text, " ", evs(x.refs),
       chs[x.ch] ? h("a", { class: "short-go", href: "#" + x.ch }, "Read chapter " + chs[x.ch].n + " →") : null))),
     h("p", { class: "short-close" }, C.short_close));
 }

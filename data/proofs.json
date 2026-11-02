@@ -1,7 +1,7 @@
 {
   "_about": "The page's opening: the stance in one line and the five proofs as one-minute tiles (analysis/archive/final-version-plan.md, G1). Each tile states its grade and cites research rows; scripts/build_graph.py checks every reference, the grade against the weakest source, and the word rules. 'href' is where the proof is shown on the page.",
   "title": "Our view in one minute",
-  "lede": "Our conclusion, then the five chapters that support it. Tap a chapter to go to it.",
+  "lede": "Our conclusion and what we are not saying. Below: who the five commissioners are, everything in date order, and five proofs you can check with one document each.",
   "stance": "Our view: the Board runs Nutley as an insiders' network. The public record cannot show a crime; investigators can, and we ask them to look.",
   "not_saying": "What we are not saying: no public record shows money paid for a vote, and we do not say anyone broke a law. Their side is given with each proof.",
   "tiles": [

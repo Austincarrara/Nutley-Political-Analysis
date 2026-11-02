@@ -229,3 +229,36 @@ We read every statement as someone who has never followed town government, and m
 
 - Every text block reads at grade 10.3 or lower; the plain-words layers read at about grade 7.
 - All eight views load cleanly, the page fits a phone at every text size, all 384 source buttons work, and the pronoun scan is clean.
+
+## Seventh pass: clean-up and reorganization (Version 36, November 2, 2026)
+
+**What the earlier passes had piled up:**
+
+- **The top of the page summarized the five chapters three times in a row:** the short version, the "argument, chapter by chapter" list, and the five-proofs dropdown.
+- **Each chapter stated the same facts in five layers before its first chart:** the headline, the claim line, "In plain words", the numbers, and "What the record shows". In chapter 1, the $1.8 million → $9.8 million and the three "yes" votes appeared again and again.
+- **The page never said who the five commissioners are** or which department each runs, though nearly every line names one. It also didn't explain why the page says "Mayor Tucci" for 2021 and "Mayor Scarpelli" for 2022 and 2023.
+- **Nothing showed the whole story in time order across chapters.**
+- **No chapter said in one line why it matters to a resident.**
+
+**What changed:**
+
+- **The short version names the five commissioners** in its first sentence. Each of its five items now starts with its chapter's name ("The 777 deal.", "Kingsland Street and ON3.", and so on).
+- **Our view is now the opinion and its limits**, then three dropdowns. The duplicate chapter list is gone. The dropdowns are:
+  - **"The five commissioners: who they are and what each did".** Each entry gives the commissioner's role and department, from the May 21, 2024 reorganization minutes (GW-KELLY, GW-EVANS, GW-PETRACCO, GW-SCARPELLI, GW-TUCCI). It also gives Evans's Deputy Mayor title from July 2025, and when Tucci and Scarpelli were Mayor. Order: Mayor, Deputy Mayor, then the other three alphabetically.
+  - **"Everything in date order, 2021 to 2026".** 18 events from all five chapters, each with its sources and a link to its chapter.
+  - **"The five proofs"**, unchanged.
+- **Each chapter now opens:**
+  1. headline;
+  2. "In plain words", ending with a sourced "Why it matters" line;
+  3. a dropdown, "The exact record, with names, dates and quotes", holding the formal record paragraph;
+  4. the three numbers;
+  5. their side and the record's answer.
+
+  The claim line is retired, because the plain-words paragraph says the same thing more simply. "Why it matters" lines are held to official records or our counts of them, like every other line.
+- **The Listen button** now also reads "Why it matters".
+
+**Checks:**
+
+- Readability: the headline block reads at grade 3.7; the plain-words layers at 6.8 to 7.1.
+- On a phone, the page is 33,235 px, down from 34,532 px, despite the additions.
+- All eight views load cleanly at every text size. All 412 source buttons work, and the pronoun scan is clean.
