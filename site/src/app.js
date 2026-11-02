@@ -657,7 +657,8 @@ function giftTable(T) {
 }
 /* each chapter, in the order a reader needs it: the headline, the claim, three numbers, what the record shows, their side and our
    answer from the record, the one exhibit that proves it, the options; then a closed detail band for anyone checking our work */
-const WHO = { Residents: "You", Anyone: "You" };
+// each option says who acts, in words a neighbor would use
+const WHO = { Residents: "You can", Anyone: "You can", "The Board": "The Board should", "Each commissioner": "Each commissioner should" };
 function renderChapters() {
   const V = D.our_view, C = D.chapters, byId = Object.fromEntries(V.tactics.map((t) => [t.id, t]));
   let keyShown = false;
@@ -673,7 +674,7 @@ function renderChapters() {
       h("div", { class: "ch-stats" }, c.stats.map((x) => h("div", { class: "ch-stat" },
         h("span", { class: "cs-n" }, x.n), h("span", { class: "cs-l" }, x.label), h("span", { class: "cs-g" }, gradeChip(x.grade), " ", evs(x.refs))))),
       c.their ? h("div", { class: "ch-answer" },
-        h("p", { class: "ch-their" }, h("b", null, "Their side: "), c.their.text, " ", evs(c.their.refs)),
+        h("p", { class: "ch-their" }, h("b", null, (c.their_label || "Their side") + ": "), c.their.text, " ", evs(c.their.refs)),
         (c.reply || []).map((r, i) => h("p", { class: "ch-reply" }, i ? null : h("b", null, "The record: "), gradeChip(r.grade), " ", r.text, " ", evs(r.refs))),
         c.judgment ? h("p", { class: "ch-judge" }, h("b", null, V.judgment_label + ": "), c.judgment) : null) : null);
     const sec = $("#" + c.id), host = $("#" + c.id + "-body"), more = $("#" + c.id + "-more"), nx = C.chapters[ci + 1];
@@ -699,7 +700,7 @@ function renderChapters() {
       h("ol", { class: "opt-list" }, c.options.map((o) => h("li", null,
         h("span", { class: "opt-who" }, WHO[o.who] || o.who),
         h("p", { class: "opt-do" }, o.do),
-        h("p", { class: "opt-why" }, h("span", { class: "opt-because" }, "Because "), gradeChip(o.grade), " ", o.why, " ", evs(o.refs)))))));
+        h("p", { class: "opt-why" }, h("span", { class: "opt-because" }, "Why: "), o.why, " ", gradeChip(o.grade), " ", evs(o.refs)))))));
     // the detail band: how it is done, then the findings and records behind the chapter, all closed
     const band = [];
     if (c.tactics.length) {

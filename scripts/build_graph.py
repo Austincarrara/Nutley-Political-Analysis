@@ -1158,7 +1158,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
             check(not VIEW_BANNED.search(c["deal"]["title"] + " " + c["deal"].get("note", "")), f"{where}: deal box alleges a crime")
             deal = dict(title=c["deal"]["title"], note=c["deal"].get("note", ""), lines=checked_facts(ev, used, c["deal"]["lines"], where + " deal", VIEW_BANNED))
         out.append(dict(id=c["id"], n=c["n"], short=c["short"], hook=c["hook"], point=point, tactics=c["tactics"],
-                        judgment=c.get("judgment", ""), figures=c.get("figures", []), deal=deal,
+                        judgment=c.get("judgment", ""), figures=c.get("figures", []), deal=deal, their_label=c.get("their_label", "Their side"),
                         flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"], stats=stats, options=options,
                         named_title=c.get("named_title", ""), named=named, named_fold=named_fold, named_note=c.get("named_note", ""), their=their, reply=reply, table=table, family_lede=c.get("family_lede", ""), plain=plain, matters=matters))
     check(sorted(placed) == sorted(tactic_ids), "chapters: every tactic card must sit in exactly one chapter")
@@ -1256,6 +1256,13 @@ def main():
     ap.add_argument("--out", default=path("site", "data", "site-data.json"))
     ap.add_argument("--report", default=path("build", "report.md"))
     a = ap.parse_args()
+    # a table row with an unquoted comma shifts every later column: a quotation turns into a grade. Refuse any ragged row.
+    for f in sorted(os.listdir(path("research"))):
+        if f.endswith(".csv"):
+            with open(path("research", f), encoding="utf-8", newline="") as fh:
+                t = list(csv.reader(fh))
+            bad = [i for i, r in enumerate(t[1:], 2) if len(r) != len(t[0]) and any(c.strip() for c in r)] if t else []
+            check(not bad, f"research/{f}: rows {bad[:5]} do not have {len(t[0]) if t else 0} columns; quote any field that holds a comma")
     ev = load_evidence()
     money = money_bundle()
     comm = committees_bundle()

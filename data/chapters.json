@@ -67,17 +67,18 @@
       "options": [
         {
           "who": "Residents",
-          "do": "Ask the Clerk for the purchase agreement, the appraisal and the sign-off on each of the eleven payments. They are public records.",
-          "why": "$9.03 million was paid before the Township legally owned the building.",
-          "grade": "A",
+          "do": "Ask the Township Clerk for the purchase agreement, the appraisal and the sign-off behind each of the eleven payments. These are public records, and anyone can ask for them.",
+          "why": "The town paid $9.03 million before it even owned the building, and the appraisal behind the price has never been posted.",
+          "grade": "C",
           "refs": [
-            "F014"
+            "F014",
+            "AR33"
           ]
         },
         {
           "who": "The Board",
-          "do": "Pay nothing more on the 777 deal until the deed to the Township is recorded and the closing papers are posted.",
-          "why": "The Township paid $9.03 million of the $9.8 million price by September 2025, and the State’s sale records through June 2026 show no deed to the Township.",
+          "do": "Hold back the last $770,000 until the Township actually owns the building: the deed recorded, and the closing papers posted for anyone to read.",
+          "why": "The town has already paid $9.03 million of the $9.8 million price, and the State’s sale records through June 2026 still show no deed in the Township’s name.",
           "grade": "C",
           "refs": [
             "F014",
@@ -88,17 +89,18 @@
         },
         {
           "who": "Anyone",
-          "do": "File a signed complaint with the Local Finance Board, which enforces the State's Local Government Ethics Law.",
-          "why": "New Jersey's Supreme Court lists a vote that benefits a family member among the conflicts that require an official to step aside.",
+          "do": "If you believe Commissioner Tucci should have sat out those votes, file a signed complaint with the Local Finance Board, the State body that enforces the ethics law for local officials. Any resident can.",
+          "why": "New Jersey’s Supreme Court lists a vote that helps a family member financially among the conflicts that call for an official to step aside.",
           "grade": "A",
           "refs": [
-            "RF58"
+            "RF58",
+            "RF37"
           ]
         },
         {
           "who": "Anyone",
-          "do": "Ask the State Comptroller, the State office that investigates how public money is spent, to review the purchase.",
-          "why": "The Comptroller has found an official's role in a private land deal improper before, in Chesterfield Township in 2013.",
+          "do": "Ask the State Comptroller, the office that looks into how public money is spent, to review the 777 purchase.",
+          "why": "The Comptroller has done it before: in 2013 it found that a Chesterfield Township official had improperly used the office to help a private land deal.",
           "grade": "A",
           "refs": [
             "TX07"
@@ -106,8 +108,8 @@
         },
         {
           "who": "The Board",
-          "do": "Adopt a rule that a member with a family stake steps aside from voting on any payment to that company, with the step-aside written in the minutes.",
-          "why": "It can be done: the minutes record Commissioner Tucci stepping aside from the group’s payment on four 2025 bill lists, but not on three others.",
+          "do": "Adopt a simple rule: a commissioner with a family stake in a company sits out every vote that pays it, and the minutes say so.",
+          "why": "It is clearly possible. The minutes show Commissioner Tucci doing exactly that on four 2025 bill lists, but not on three others.",
           "grade": "A",
           "refs": [
             "V010",
@@ -155,7 +157,7 @@
         },
         {
           "grade": "A",
-          "text": "The Board gave the Diamond Spring redeveloper a long-term tax exemption in September 2024. Three months later it sold the site to Soho Park Realty Urban Renewal, LLC.",
+          "text": "The Board gave the Diamond Spring redeveloper a long-term tax exemption in September 2024. Three months later the redeveloper sold the site to Soho Park Realty Urban Renewal, LLC.",
           "refs": [
             "OT05"
           ]
@@ -184,7 +186,7 @@
           "S006",
           "TL15"
         ],
-        "text": "Commissioner Tucci says: “I recused myself from every vote that had anything to do with any of that building,” and “I have not profited from it.” Deputy Mayor Evans said in September 2025 that Commissioner Tucci abstained on every payment to the group; as Commissioner, in January 2025, Thomas Evans said the deal saved about $1.5 million and a year."
+        "text": "Commissioner Tucci says: “I recused myself from every vote that had anything to do with any of that building,” and “I have not profited from it.” Deputy Mayor Evans said in September 2025 that Commissioner Tucci abstained on every payment to the group; as Commissioner, in January 2025, Thomas Evans said the deal would save about $1.5 million and a year of time."
       },
       "hook": "Bought for $1.8 million, sold to the Township for $9.8 million a year later",
       "reply": [
@@ -234,7 +236,7 @@
           "V009",
           "V014"
         ],
-        "text": "In April 2021, on a resolution by Commissioner Tucci, then Mayor, the Board ordered a study of the area that includes 777 Bloomfield Avenue. In December 2023 a group of four investors, which Commissioner Tucci says includes a brother, bought the building for $1.8 million. About a year later the Township agreed to pay the group $9.8 million to buy it and fix it up. No one else was asked for a price on the work. Commissioner Tucci told a public meeting, “I recused myself from every vote” on the building, meaning Commissioner Tucci took no part. The minutes show Commissioner Tucci stepping aside on four of the bills that paid the group, but voting yes on three others."
+        "text": "In April 2021, on a resolution by Commissioner Tucci, then Mayor, the Board ordered a study of the area that includes 777 Bloomfield Avenue. In December 2023 a group of four investors, which Commissioner Tucci says includes a brother, bought the building for $1.8 million. About a year later the Township agreed to pay the group $9.8 million to buy it and fix it up. No one else was asked for a price on the work. Commissioner Tucci told a public meeting, “I recused myself from every vote” on the building, in other words that Commissioner Tucci had taken no part. The minutes show Commissioner Tucci stepping aside on four of the bills that paid the group, but voting yes on three others."
       },
       "matters": {
         "grade": "C",
@@ -305,8 +307,8 @@
       "options": [
         {
           "who": "The Board",
-          "do": "Write limits on noise, backup generators and water use into the redevelopment agreement before signing it.",
-          "why": "No redevelopment agreement has been approved yet, and building plans cannot be filed without one.",
+          "do": "Before signing the redevelopment agreement, write firm limits on noise, backup generators and water use into it.",
+          "why": "That agreement has not been approved yet, and no building plans can be filed without it. This is where limits can still be set.",
           "grade": "A",
           "refs": [
             "DA20",
@@ -315,8 +317,8 @@
         },
         {
           "who": "The Board",
-          "do": "Hold a public hearing before any tax break or benefit agreement for the site, and first use the State’s tool for estimating what a tax break will cost the town.",
-          "why": "The State's August 2026 guidance strongly encourages hearings, and warns that too rich a tax break shifts costs to other taxpayers.",
+          "do": "Hold a public hearing before granting any tax break for the site, and first use the State’s tool for estimating what a tax break will cost the town, so residents can see the number.",
+          "why": "The State’s August 2026 guidance strongly encourages hearings, and warns that an overly generous tax break shifts costs onto other taxpayers.",
           "grade": "A",
           "refs": [
             "DC05",
@@ -325,8 +327,8 @@
         },
         {
           "who": "The Board",
-          "do": "Post any settlement or redevelopment agreement at least two weeks before the vote on it.",
-          "why": "The ON3 settlement reached the commissioners on or about June 2, 2025, was approved the next evening, and is still not posted.",
+          "do": "Post any settlement or redevelopment agreement at least two weeks before voting on it, so residents, and the commissioners themselves, have time to read it.",
+          "why": "The ON3 settlement reached the commissioners around June 2, 2025. They approved it the next evening, and the public still cannot read it.",
           "grade": "A",
           "refs": [
             "RC22",
@@ -336,7 +338,7 @@
         {
           "who": "The Board",
           "do": "Post O’Toole Scrivo’s bills for the ON3 work, so residents can see what each of the four raises paid for.",
-          "why": "The firm’s no-bid ON3 contract went from $50,000 to $148,516, and two of its named partners gave to Commissioner Tucci’s committee seven months before the award.",
+          "why": "The firm’s no-bid contract grew from $50,000 to $148,516, and two of its named partners had given to Commissioner Tucci’s campaign seven months before it was awarded.",
           "grade": "C",
           "refs": [
             "TX12",
@@ -346,8 +348,8 @@
         },
         {
           "who": "Residents",
-          "do": "Speak at the Board’s vote on the redevelopment agreement, and at the Planning Board’s hearing on the building plans.",
-          "why": "Both are required public steps before anything is built.",
+          "do": "Come and speak when the Board votes on the redevelopment agreement, and when the Planning Board hears the building plans.",
+          "why": "Both are required public steps before anything can be built.",
           "grade": "A",
           "refs": [
             "DA20"
@@ -512,8 +514,8 @@
       "options": [
         {
           "who": "The Board",
-          "do": "Award professional contracts through the fair and open process State law provides: public notice, written criteria, a public score.",
-          "why": "The Board has hired outside lawyers without that process, as in January 2025.",
+          "do": "Hire lawyers and other professionals through the State’s “fair and open” process: a public notice, written criteria and a public score, so anyone can see why a firm was picked.",
+          "why": "The Board has hired outside lawyers without that process, for example in January 2025.",
           "grade": "A",
           "refs": [
             "KP22",
@@ -522,8 +524,8 @@
         },
         {
           "who": "The Board",
-          "do": "Post each firm’s signed campaign-gift statement with the vote that hires it.",
-          "why": "For four firms, the Board’s records say the firm made no gift that would bar the contract, while State campaign records show gifts around that time.",
+          "do": "Post each firm’s signed campaign-gift statement right next to the vote that hires it.",
+          "why": "For four firms, the Board’s papers say the firm made no gift that would bar the contract, while State campaign records show gifts around the same time.",
           "grade": "C",
           "refs": [
             "S051",
@@ -534,8 +536,8 @@
         },
         {
           "who": "The Board",
-          "do": "State a public reason for every change order at the meeting that approves it.",
-          "why": "On 8 legal contracts, change orders added $589,168 to the $535,000 first approved.",
+          "do": "Explain in public, at the meeting, why each change order is needed before approving it.",
+          "why": "On eight legal contracts, later increases added $589,168 to the $535,000 first approved, more than doubling the cost.",
           "grade": "C",
           "refs": [
             "TX11"
@@ -543,7 +545,7 @@
         },
         {
           "who": "Residents",
-          "do": "Ask Nutley's legislators to let towns set stricter gift limits again.",
+          "do": "Ask Nutley’s State legislators to let towns set stricter gift limits again.",
           "why": "A 2023 State law overrode local rules like the one Nutley repealed in January 2024.",
           "grade": "A",
           "refs": [
@@ -775,8 +777,8 @@
       "options": [
         {
           "who": "The Board",
-          "do": "Post the Township's nepotism policy, and extend it to purchases and sales as well as hiring.",
-          "why": "The policy reaches siblings, but covers only hiring, promotion and transfer.",
+          "do": "Post the Township’s nepotism policy, and extend it to cover purchases and sales, not just hiring.",
+          "why": "The policy already covers brothers and sisters, but only when the town hires, promotes or transfers its workers.",
           "grade": "A",
           "refs": [
             "RF40",
@@ -785,8 +787,8 @@
         },
         {
           "who": "Each commissioner",
-          "do": "Disclose a relative's interest in any Township deal in writing, before the vote.",
-          "why": "The State form will never show it: it asks only about a spouse or a dependent child at home.",
+          "do": "Put any relative’s stake in a Township deal in writing before the vote, not after a resident asks.",
+          "why": "The State’s yearly form will never show it, because it asks only about a husband or wife and children living at home.",
           "grade": "A",
           "refs": [
             "RF32"
@@ -794,8 +796,8 @@
         },
         {
           "who": "Residents",
-          "do": "Ask for the bid file on the $200 vehicle sale (Resolution 43-26), including who bid and who the winning bidder is.",
-          "why": "The notice names a Gerard Tucci as winner, the same name as one of the sellers, and does not say whether anyone else bid.",
+          "do": "Ask for the bid file on the $200 vehicle sale (Resolution 43-26): who bid, and who the winning bidder is.",
+          "why": "The notice names a Gerard Tucci as the winner, the same name as one of the 777 sellers, and does not say whether anyone else bid.",
           "grade": "A",
           "refs": [
             "FT02d"
@@ -893,8 +895,8 @@
       "options": [
         {
           "who": "The Board",
-          "do": "Adopt a rule to post minutes within 45 days of every meeting.",
-          "why": "A State appeals court held that minutes released 58 and 94 business days after a meeting were not “promptly available”. Belleville and Lyndhurst post minutes for nearly every meeting, and Nutley’s own Planning Board posts its minutes.",
+          "do": "Set a rule to post the minutes of every meeting within 45 days.",
+          "why": "A State appeals court held that minutes released 58 and 94 business days after a meeting were not “promptly available”. Belleville and Lyndhurst post minutes for nearly every meeting, and Nutley’s own Planning Board posts its minutes too.",
           "grade": "C",
           "refs": [
             "AR39",
@@ -904,8 +906,8 @@
         },
         {
           "who": "The Board",
-          "do": "Post the 777 appraisal and purchase agreement, the ON3 settlement and tax-break terms, and the flood study.",
-          "why": "None is among the posted files, though the settlement and the tax-break terms bind the Township and the flood study was paid in full.",
+          "do": "Post the papers behind the biggest decisions: the 777 appraisal and purchase agreement, the ON3 settlement and tax-break terms, and the flood study residents paid for.",
+          "why": "None of them is among the town’s posted files, even though the settlement and the tax-break terms bind the Township and the flood study was paid in full.",
           "grade": "C",
           "refs": [
             "AR33",
@@ -917,8 +919,8 @@
         },
         {
           "who": "The Board",
-          "do": "Review the minutes of its 74 private sessions and release each one whose reason has passed, with a vote recorded in the minutes.",
-          "why": "State law requires each closed-session resolution to say when the discussion can be made public. We found no vote releasing any of those minutes.",
+          "do": "Go back through the minutes of its 74 private sessions and release every one whose reason has passed, with the vote to release them taken in public.",
+          "why": "State law requires each vote to meet in private to say when the discussion can be made public. We found no vote releasing any of those minutes.",
           "grade": "C",
           "refs": [
             "AR41",
@@ -927,8 +929,8 @@
         },
         {
           "who": "Residents",
-          "do": "Ask for records under the State’s records law (OPRA), and appeal if the Township says no.",
-          "why": "Residents have won before: in 2022 a judge ordered police files released, and the Township settled for $22,500.",
+          "do": "Ask for records under the State’s Open Public Records Act (OPRA), and appeal if the Township says no.",
+          "why": "Residents have won before: in 2022 a judge ordered police files released, and the Township paid $22,500 to settle.",
           "grade": "A",
           "refs": [
             "OV07",
@@ -983,7 +985,8 @@
           "AR02"
         ]
       },
-      "judgment": "Nutley posted minutes for about a third of its 2024 meetings, yet its 2025 contract for legal advice on open records, open meetings and other compliance matters grew to $182,800. Those priorities are backwards."
+      "judgment": "Nutley posted minutes for about a third of its 2024 meetings, yet its 2025 contract for legal advice on open records, open meetings and other compliance matters grew to $182,800. Those priorities are backwards.",
+      "their_label": "In the Township’s favor"
     }
   ],
   "should_id": "act",
@@ -1368,7 +1371,7 @@
     }
   ],
   "options_title": "What can be done, and why",
-  "options_lede": "What can be done now, by whom, and the fact it rests on.",
+  "options_lede": "Who can act, what they can do, and the fact behind each step.",
   "named_fold_title": "Not confirmed",
   "more_title": "The detail behind this chapter",
   "more_lede": "For checking our work. Each part opens on tap.",
@@ -1554,7 +1557,7 @@
     {
       "ch": "family",
       "grade": "A",
-      "text": "The yearly form officials file with the State asks only about a husband or wife and children living at home, so a brother’s business with the town never shows up on it. Commissioner Tucci told a public meeting of a brother in the 777 group in September 2025, answering a resident. The three yes votes came before that.",
+      "text": "The yearly form officials file with the State asks only about a husband or wife and children living at home, so a brother’s business with the town never shows up on it. Commissioner Tucci mentioned a brother in the 777 group at a public meeting in September 2025, when a resident asked. The three yes votes came months before that.",
       "refs": [
         "RF32",
         "FT02a",

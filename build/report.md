@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 428,214 bytes.
+Bundle `site/data/site-data.json`: 429,313 bytes.
 
 | What | Count |
 |---|---:|
@@ -36,23 +36,23 @@ Bundle `site/data/site-data.json`: 428,214 bytes.
 |---|---:|---:|
 | Headline and the chapter headlines | 98 | 3.7 |
 | Plain words: why each chapter matters and the dates | 441 | 6.9 |
-| Plain words: the short version | 318 | 7.7 |
-| Plain words: each chapter | 405 | 7.9 |
+| Plain words: the short version | 320 | 7.6 |
+| Plain words: each chapter | 409 | 7.9 |
 | Chapter points | 442 | 9.5 |
-| Chapter numbers and options | 1157 | 8.8 |
+| Chapter numbers and options | 1292 | 8.9 |
 | Our view: thesis and how to read | 92 | 6.2 |
 | Our view: tactic cards (plain line and parts) | 1279 | 8.9 |
 | Our view: judgments and who acted | 544 | 10.4 |
-| Our view: their side, checks, limits, next steps | 685 | 8.5 |
+| Our view: their side, checks, limits, next steps | 704 | 8.7 |
 | Finding cards in the chapters: plain sentence | 60 | 8.7 |
 | Finding cards in the chapters: why it matters | 48 | 6.5 |
 | Family: framing and statements shown | 551 | 9.9 |
 | Glossary definitions | 1049 | 7.1 |
 | What you can do | 324 | 7.2 |
 | Timeline guide | 122 | 3.5 |
-| Chapters: their side, the record and our judgment | 648 | 10.7 |
+| Chapters: their side, the record and our judgment | 651 | 10.8 |
 | Chapter 2: who worked the deal | 127 | 9.3 |
-| What the Township posts | 127 | 5.1 |
+| What the Township posts | 125 | 5.0 |
 
 ## Checks
 

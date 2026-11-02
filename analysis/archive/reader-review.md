@@ -338,3 +338,37 @@ The question for every part of the page: does it help a resident see how the Boa
   - Chapter 2: post O'Toole Scrivo's ON3 bills, so residents can see what each of the four raises paid for.
   - Chapter 5: review the 74 private-session minutes and release those whose reason has passed. N.J.S.A. 10:4-13, added as AR41 and checked word for word, requires each closed-session resolution to say when the discussion can be made public.
 - **The 45-day minutes option is now a Board rule, not a deadline.** It now cites the Appellate Division's holding that 58 and 94 business days were not "promptly available" (AR39). It no longer implies a court-set deadline, which that court vacated.
+
+## Tenth pass: read as a resident, then as a civic-technology reviewer (Version 39, November 2, 2026)
+
+**As a resident:**
+
+- **Every option is rewritten in a plain, human voice.** Each now says who acts ("You can", "The Board should", "Each commissioner should"). The "Why" line reads as one sentence, with its label and sources at the end instead of breaking it in the middle.
+  - Example: "Hold back the last $770,000 until the Township actually owns the building."
+  - Each option still rests on a record and passes the same checks.
+- **The five closing steps are rewritten the same way.** For example: "Ask the State to look", "Close the gaps in the rules".
+- **Lines that were hard to follow are clearer:**
+  - "saved about $1.5 million and a year" now reads "a year of time";
+  - "meaning Commissioner Tucci took no part" now reads "in other words";
+  - "Three months later it sold the site" now says the redeveloper sold it;
+  - the short version's relatives line now reads naturally;
+  - "Ranked by how much each would settle" now reads "how much each would tell us";
+  - "preempted" now reads "overrode";
+  - "Their side is given with each proof" now reads "in each chapter".
+- **Chapter 5's lede** no longer promises a list of other records that the previous pass removed.
+
+**As a civic-technology reviewer:**
+
+- **Preserving the evidence.** The cited documents were cached only in a temporary workspace. If the Township changed or removed a file, nothing would show what it had said.
+  - `scripts/source_manifest.py` now writes `research/source-manifest.csv`: the SHA-256 fingerprint, size, type and save date of each document the page links to.
+  - 226 of 255 links are fingerprinted. The other 29 are live database pages (the State's campaign-finance search, the towns' meeting lists, the State's tax-list downloads), whose figures are kept in our tables.
+  - The About section explains this to readers.
+- **Guarding the data.** The build now refuses any research table with a row whose column count is wrong. That kind of error garbled S002 for four versions.
+- **Fairness in labels.** Chapter 5's fairness line is a fact in the Township's favor, not a statement anyone made. It is now labeled "In the Township's favor", not "Their side".
+- **A no-JavaScript notice.** The page says plainly that it needs JavaScript, instead of showing a blank screen.
+
+**Checks:**
+
+- All eight views load cleanly, with no sideways scroll at any text size.
+- All 339 source buttons open their records, and all 12 chart click-targets open.
+- The pronoun scan is clean, and every text block reads at or below grade 11.
