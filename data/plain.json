@@ -244,10 +244,11 @@
       },
       {
         "k": "Ask the Clerk for a record",
-        "t": "The Municipal Clerk keeps the Township’s records and handles every OPRA request. The office is in the Municipal Building, first floor, open 8 a.m. to 4 p.m., Monday to Friday. The records to ask for first are listed above.",
+        "t": "The Municipal Clerk keeps the Township’s records and handles every OPRA request. The office is in the Municipal Building, first floor, open 8 a.m. to 4 p.m., Monday to Friday. Bills, vouchers, contracts and salary records less than 24 months old are “immediate access” records under the 2024 records law. The records to ask for first are listed above.",
         "refs": [
           "RF54",
-          "RF55"
+          "RF55",
+          "RF61"
         ]
       },
       {

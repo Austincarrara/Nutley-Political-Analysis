@@ -1859,8 +1859,8 @@
    "authority": "",
    "records": "140;143",
    "evidence_url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf",
-   "grade": "A",
-   "note": ""
+   "grade": "B",
+   "note": "Commissioner Tucci's statement (A) does not name the brother. That the brother is Gerard Tucci rests on a 2021 obituary (B) and on Gerard Tucci being the only Tucci among the owners (our inference), so the link is graded B."
   },
   {
    "rel_id": "F02",
@@ -1868,7 +1868,7 @@
    "source": "BOC",
    "target": "GTUCCI",
    "rel_type": "decision_benefits",
-   "label": "$9.8M purchase from LLC he co-owns (25%)",
+   "label": "$9.8M purchase from an LLC Gerard Tucci co-owns (25%)",
    "detail": "Ord. 3575 / Res. 01-25 (adopted Jan 7, 2025, 4 yes; Comm. Tucci abstained) buy the property from 777 Nutley, LLC (Gerard Tucci 25%) and 413 Nutley, LLC. Bill lists show $9,030,000 paid to 777 Nutley, LLC Jan 21-Sept 2, 2025, plus a $1,750 land-use fee refund (Res. 379-25, Dec 16, 2025).",
    "amount": "9800000",
    "date": "2025-01-07",
@@ -1891,8 +1891,8 @@
    "authority": "Res. 43-26",
    "records": "143;366",
    "evidence_url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf",
-   "grade": "A",
-   "note": ""
+   "grade": "C",
+   "note": "The notice names the bidder only as Gerard Tucci. That the bidder is the 777 co-owner is our inference from the name; no record states it."
   },
   {
    "rel_id": "F04",

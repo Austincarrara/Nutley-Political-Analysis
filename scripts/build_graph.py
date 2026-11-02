@@ -786,7 +786,7 @@ def view_figures():
         amt = float(re.findall(r"\$([\d,]+\.\d\d)", r["item"])[-1].replace(",", ""))
         votes.append(dict(date=r["meeting_date"], amount=amt, vote=r["recorded_vote"], ref=vid, url=r["source_url"]))
     check(abs(sum(v["amount"] for v in votes) - 3180000) < 1, "recusal figure: the three bill lists should carry $3,180,000 to the sellers")
-    recusal = dict(quote=said["quote"].split(" ... ")[0], date=said["meeting_date"], ref="V019", also=["TL11", "FT02a"], votes=votes, stepped_aside=["V002", "V004"])
+    recusal = dict(quote=said["quote"].split(" ... ")[0], date=said["meeting_date"], ref="V019", also=["TL11", "FT02a"], votes=votes, stepped_aside=["V002", "V004", "V010", "V012", "V013", "V015"])
     return dict(ladder=ladder, growth=growth, growth_refs=["TX10", "TX11", "TX12", "TX13"], law_totals=totals, timeline=timeline, recusal=recusal)
 
 

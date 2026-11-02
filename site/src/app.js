@@ -641,7 +641,7 @@ function viewRecusal(F) {
             h("span", { class: "rc-amt" }, f0(v.amount)), h("span", { class: "rc-what" }, "Bill list paying 777 Nutley, LLC · seconded ", h("span", { class: "rc-aye" }, "Aye"))),
             fd(v.date) + ": " + f0(v.amount) + " to 777 Nutley, LLC; seconded and voted Aye", [v.ref], [["Minutes of " + fd(v.date), v.url]]))),
         h("div", { class: "rc-total" }, h("span", null, "Paid to 777 Nutley, LLC on those three votes"), h("span", null, f0(total))))),
-    h("figcaption", { class: "small" }, "Where Commissioner Tucci did step aside: abstained on the purchase and bond ordinances on January 7, 2025. ", evs(R.stepped_aside)));
+    h("figcaption", { class: "small" }, "Where Commissioner Tucci did step aside: abstained on the purchase and bond ordinances on January 7, 2025, and on the group’s payment line in four bill lists from May 6 to July 15, 2025. ", evs(R.stepped_aside)));
 }
 function viewGrowth(F) {
   const max = Math.max(...F.growth.map((g) => g.awarded + g.added)), L = F.law_totals;

@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 693,924 bytes.
+Bundle `site/data/site-data.json`: 703,312 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 693,924 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 26 |
 | cards | 19 |
-| evidence rows cited | 452 |
+| evidence rows cited | 462 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -36,16 +36,16 @@ Bundle `site/data/site-data.json`: 693,924 bytes.
 |---|---:|---:|
 | Headline and the argument, chapter by chapter | 191 | 8.9 |
 | Chapter points | 408 | 9.7 |
-| Chapter numbers and options | 884 | 8.2 |
+| Chapter numbers and options | 915 | 8.1 |
 | Our view: thesis and how to read | 92 | 6.2 |
-| Our view: tactic cards (plain line and parts) | 1254 | 8.8 |
-| Our view: judgments and who acted | 479 | 10.1 |
+| Our view: tactic cards (plain line and parts) | 1279 | 8.9 |
+| Our view: judgments and who acted | 497 | 10.3 |
 | Our view: their side, checks, limits, next steps | 685 | 8.5 |
 | Finding cards in the chapters: plain sentence | 313 | 8.0 |
 | Finding cards in the chapters: why it matters | 308 | 6.4 |
-| Family: framing and statements shown | 603 | 9.5 |
+| Family: framing and statements shown | 614 | 9.6 |
 | Glossary definitions | 731 | 6.4 |
-| What you can do | 304 | 7.1 |
+| What you can do | 324 | 7.2 |
 | Timeline guide | 122 | 3.5 |
 | What the Township posts | 300 | 4.8 |
 

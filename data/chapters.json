@@ -54,12 +54,16 @@
         },
         {
           "n": "3 Aye votes",
-          "label": "by Commissioner Tucci, on bill lists that paid the group $3.18 million",
+          "label": "by Commissioner Tucci with no exception recorded, on bill lists that paid the group $3.18 million. On four others the minutes record an abstention on that line.",
           "grade": "A",
           "refs": [
             "V007",
             "V009",
-            "V014"
+            "V014",
+            "V010",
+            "V012",
+            "V013",
+            "V015"
           ]
         }
       ],
@@ -94,10 +98,16 @@
         {
           "who": "The Board",
           "do": "Adopt a rule that a member with a family stake abstains on that payee's line in every bill list, with the abstention written in the minutes.",
-          "why": "It can be done: the minutes record Commissioner Tucci abstaining on a $1,750 refund to the same company in December 2025.",
+          "why": "It can be done: the minutes record Commissioner Tucci abstaining on the group’s line in four 2025 bill lists, but not in three others.",
           "grade": "A",
           "refs": [
-            "TL33"
+            "V010",
+            "V012",
+            "V013",
+            "V015",
+            "V007",
+            "V009",
+            "V014"
           ]
         }
       ],
@@ -170,14 +180,21 @@
       "reply": [
         {
           "grade": "A",
-          "text": "The minutes record Commissioner Tucci abstaining on the purchase and bond ordinances in January 2025 and on a $1,750 fee refund to the group in December 2025, but seconding and voting Aye on three bill lists that paid the group $3.18 million.",
+          "text": "The minutes bear that out only in part. Commissioner Tucci abstained on the purchase and bond ordinances in January 2025, and on the group’s payment line in four bill lists from May 6 to July 15, 2025. But Commissioner Tucci seconded and voted Aye with no exception on three others, on January 21, April 1 and July 1, which paid the group $3.18 million. Commissioner Tucci was absent for two more, and two have no posted minutes.",
           "refs": [
             "V002",
             "V004",
-            "TL33",
+            "V010",
+            "V012",
+            "V013",
+            "V015",
             "V007",
             "V009",
-            "V014"
+            "V014",
+            "V011",
+            "V016",
+            "V008",
+            "V017"
           ]
         },
         {
@@ -729,11 +746,12 @@
         {
           "who": "The Board",
           "do": "Post minutes within 45 days of every meeting.",
-          "why": "Belleville and Lyndhurst post minutes for nearly every meeting; Nutley's own Planning Board posts its minutes.",
+          "why": "State law asks for records to be posted online “to the extent feasible”. Belleville and Lyndhurst post minutes for nearly every meeting, and Nutley’s own Planning Board posts its minutes.",
           "grade": "C",
           "refs": [
             "AR35",
-            "AR37"
+            "AR37",
+            "RF62"
           ]
         },
         {
@@ -765,15 +783,25 @@
         ]
       },
       "hook": "Minutes posted for 7 of 21 meetings this year",
-      "reply": {
-        "grade": "C",
-        "text": "The written record is still missing: meetings with no posted minutes include two that approved payments for 777 Bloomfield Avenue, and the session that adopted the garbage contract.",
-        "refs": [
-          "AR02",
-          "AR21",
-          "AR22"
-        ]
-      }
+      "reply": [
+        {
+          "grade": "C",
+          "text": "The written record is still missing: meetings with no posted minutes include two that approved payments for 777 Bloomfield Avenue, and the session that adopted the five-year, $8.2 million garbage contract with F. Basso Jr. Rubbish Removal.",
+          "refs": [
+            "AR02",
+            "AR21",
+            "AR22",
+            "AR11"
+          ]
+        },
+        {
+          "grade": "A",
+          "text": "State law requires written minutes of every meeting showing the actions taken and the vote of each member, promptly available to the public.",
+          "refs": [
+            "AR40"
+          ]
+        }
+      ]
     }
   ],
   "should_id": "act",
@@ -785,6 +813,32 @@
     "corrections_title": "Corrections we have made",
     "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
     "corrections": [
+      {
+        "text": "Earlier drafts said the minutes record Commissioner Tucci abstaining on one payment to the 777 group. They record abstentions on the group’s line in four 2025 bill lists, Aye votes with no exception in three, absences at two, and no minutes for two. The page now gives the whole record.",
+        "refs": [
+          "V010",
+          "V012",
+          "V013",
+          "V015",
+          "V007",
+          "V009",
+          "V014"
+        ]
+      },
+      {
+        "text": "An earlier draft said a court once read “promptly” as within 45 days. The trial court did, but in 2017 the Appellate Division vacated that fixed deadline, while agreeing that minutes released 58 and 94 business days after two meetings were not prompt.",
+        "refs": [
+          "AR39"
+        ]
+      },
+      {
+        "text": "In the network map, the link naming Gerard Tucci as Commissioner Tucci’s brother was graded as an official record. Commissioner Tucci did not name the brother; the identification rests on an obituary and our inference, so the link is now graded B. The link from the $200 vehicle sale to the 777 co-owner is now graded C, since the notice names only a bidder called Gerard Tucci.",
+        "refs": [
+          "FT02a",
+          "O009",
+          "FT02d"
+        ]
+      },
       {
         "text": "An earlier draft said the flood study “has never been posted” and that “no resident has seen” it. The record shows only that no final report is among the Township’s posted files, and the page now says so.",
         "refs": [
