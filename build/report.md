@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 708,274 bytes.
+Bundle `site/data/site-data.json`: 714,595 bytes.
 
 | What | Count |
 |---|---:|
@@ -34,11 +34,11 @@ Bundle `site/data/site-data.json`: 708,274 bytes.
 
 | Block | Words | Grade |
 |---|---:|---:|
-| Headline and the argument, chapter by chapter | 191 | 8.9 |
+| Headline and the argument, chapter by chapter | 210 | 8.5 |
 | Plain words: the short version | 219 | 7.1 |
 | Plain words: each chapter | 342 | 6.8 |
-| Chapter points | 408 | 9.7 |
-| Chapter numbers and options | 916 | 8.1 |
+| Chapter points | 442 | 9.5 |
+| Chapter numbers and options | 998 | 8.6 |
 | Our view: thesis and how to read | 92 | 6.2 |
 | Our view: tactic cards (plain line and parts) | 1279 | 8.9 |
 | Our view: judgments and who acted | 497 | 10.3 |
@@ -46,7 +46,7 @@ Bundle `site/data/site-data.json`: 708,274 bytes.
 | Finding cards in the chapters: plain sentence | 313 | 8.0 |
 | Finding cards in the chapters: why it matters | 308 | 6.4 |
 | Family: framing and statements shown | 614 | 9.6 |
-| Glossary definitions | 731 | 6.4 |
+| Glossary definitions | 1217 | 6.8 |
 | What you can do | 324 | 7.2 |
 | Timeline guide | 122 | 3.5 |
 | What the Township posts | 300 | 4.8 |

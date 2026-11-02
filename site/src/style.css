@@ -1028,3 +1028,4 @@ details.fam-block > summary::-webkit-details-marker, details.ci > summary::-webk
 .t-meter { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .88rem; color: var(--ink2); }
 .t-chip { display: inline-flex; align-items: center; gap: 5px; }
 .fam-block > summary::before { content: none; display: none; }
+.short-intro { margin: 10px 0 0; font-size: 1.05rem; line-height: 1.6; color: var(--ink); }

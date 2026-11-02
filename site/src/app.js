@@ -804,28 +804,39 @@ function renderAct() {
 }
 /* plain-word hints: the first use of a hard term in each part of the page opens its meaning in the side panel */
 function termize() {
+  // every hard word gets its plain meaning: the first time each one appears in a chapter (or the short version), it becomes a button
   const defs = Object.fromEntries(D.plain.glossary.terms.concat(D.chapters.glossary_add).map((t) => [t.t, t]));
-  const TERMS = [["PILOT", /\bPILOTs?\b/], ["Bill list", /\bbill lists?\b/i], ["No-bid award", /\bno-bid\b/i], ["Change order", /\bchange orders?\b/i],
-    ["Recuse and abstain", /\b(?:recused|recusal|recuse|abstained|abstain)\b/i], ["Permitted by right", /\bby right\b/i], ["Redevelopment area and redevelopment plan", /\bredevelopment (?:plan|agreement)\b/i],
-    ["Escrow", /\bescrow\b/i], ["Withdrawn with prejudice", /\bwith prejudice\b/i], ["OPRA", /\bOPRA\b/], ["Conditional use", /\bconditional use\b/i],
-    ["Equalized (tax-book) value", /\btax books?\b/i], ["Pay-to-play rule", /\bpay-to-play\b/i]].filter(([t]) => defs[t]);
-  const OK = ".plain-box p, .ch-claim, .ch-point p, .ch-their, .opt-do, .opt-why, .cs-l, .named-list li, .gift-table td, .res-case li, .takeaway, .op-thesis, .t-plain, .t-parts li > span:last-child, .claims .cl-t span span";
-  document.querySelectorAll("main > section").forEach((sec) => {
+  const TERMS = [["PILOT", /\bPILOTs?\b|\btax (?:break|exemption)s?\b/i], ["Bill list", /\bbill lists?\b/i], ["No-bid award", /\bno-bid\b/i], ["Change order", /\bchange orders?\b/i],
+    ["Recuse and abstain", /\b(?:recused|recusal|recuse|abstained|abstaining|abstain|abstention|abstentions)\b/i], ["Permitted by right", /\bby right\b/i],
+    ["Redevelopment area and redevelopment plan", /\bredevelopment (?:plan|agreement|area)\b/i], ["Escrow", /\bescrow\b/i], ["Withdrawn with prejudice", /\bwith prejudice\b/i],
+    ["OPRA", /\bOPRA\b|\brecords law\b/], ["Conditional use", /\bconditional use\b/i], ["Equalized (tax-book) value", /\btax books?\b/i], ["Pay-to-play rule", /\bpay-to-play\b/i],
+    ["Minutes", /\bminutes\b/i], ["Settlement agreement", /\bsettlement\b/i], ["Ordinance and resolution", /\b(?:ordinances?|resolutions?)\b/i], ["LLC", /\bLLC\b/],
+    ["ON3 and the Roche campus", /\bON3\b|\bRoche\b/], ["Prism and its PB companies", /\bPB Nutclif\b|\bPrism\b/], ["Move, second and Aye", /\bseconded\b|\bseconding\b|\bAye\b/],
+    ["Redeveloper", /\bredeveloper\b/i], ["Site plan", /\bsite plans?\b/i], ["Planning Board and Zoning Board", /\bPlanning Board\b|\bZoning Board\b/], ["Overlay zone", /\boverlay zones?\b/i],
+    ["Appraisal", /\bappraisal\b/i], ["Title and deed", /\bdeeds?\b|\bheld title\b/i], ["Municipal Clerk", /\bClerk\b/], ["Local Finance Board", /\bLocal Finance Board\b/],
+    ["State Comptroller", /\bComptroller\b/], ["Nepotism", /\bnepotism\b/i], ["Outside counsel", /\b(?:outside|special) counsel\b/i], ["Surplus sale", /\bsurplus\b/i],
+    ["Closed session", /\bclosed session\b|\bmeet in private\b/i], ["Paper street", /\bpaper street\b|\bvacated\b/i], ["Deputy Mayor", /\bDeputy Mayor\b/], ["Bond", /\bbonds?\b/i],
+    ["Fair and open process", /\bfair and open\b/i], ["M-O zone", /\bM-O\b/], ["Certification", /\bcertif(?:ied|ication|ications)\b/i], ["ELEC", /\bELEC\b/],
+    ["Government relations retainer", /\bretainer\b/i], ["Financial Disclosure Statement", /\bFinancial Disclosure Statements?\b/], ["Immediate family and immediate relative", /\bimmediate family\b/i],
+    ["Pass-through", /\bpass-through\b/i], ["Bid limit", /\bbid limit\b/i], ["Tax levy", /\btax levy\b/i]].filter(([t]) => defs[t]);
+  const SKIP = "button, a, summary, .ev, .gwrap, .grade, svg, .term, blockquote, .rc-q, h1, h2, h3, h4, h5, .ch-kicker, .short-h, .plain-h, .ch-point-h, .opt-who, .opt-because";
+  const btnFor = (t, word) => h("button", { class: "term", type: "button", "aria-label": "What does “" + word + "” mean?",
+    on: { click: (e) => { e.preventDefault(); showDrawer(defs[t].t, [h("p", null, defs[t].d), defs[t].refs.length ? h("p", { class: "small" }, "Source: ", evs(defs[t].refs)) : null].filter(Boolean)); } } }, word);
+  [$("#short"), ...document.querySelectorAll("main > section")].filter(Boolean).forEach((sec) => {
     const done = new Set();
-    sec.querySelectorAll(OK).forEach((el) => {
-      const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-      const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
-      nodes.forEach((n) => {
-        if (n.parentElement.closest("button, a, summary, .ev, .gwrap, svg, .term")) return;
-        for (const [t, re] of TERMS) {
-          if (done.has(t)) continue;
-          const m = re.exec(n.nodeValue); if (!m) continue;
-          done.add(t);
-          const btn = h("button", { class: "term", type: "button", "aria-label": "What does “" + m[0] + "” mean?", on: { click: (e) => { e.preventDefault(); showDrawer(defs[t].t, [h("p", null, defs[t].d), defs[t].refs.length ? h("p", { class: "small" }, "Source: ", evs(defs[t].refs)) : null].filter(Boolean)); } } }, m[0]);
-          const after = n.splitText(m.index); after.nodeValue = after.nodeValue.slice(m[0].length);
-          n.parentNode.insertBefore(btn, after); return;
-        }
-      });
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (!n.nodeValue.trim() || n.parentElement.closest(SKIP)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+    const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+    nodes.forEach((node) => {
+      let n = node;
+      while (n && n.nodeValue) {
+        let best = null;
+        for (const [t, re] of TERMS) { if (done.has(t)) continue; const m = re.exec(n.nodeValue); if (m && (!best || m.index < best.m.index)) best = { t, m }; }
+        if (!best) break;
+        done.add(best.t);
+        const word = n.splitText(best.m.index), rest = word.splitText(best.m[0].length);
+        word.parentNode.replaceChild(btnFor(best.t, best.m[0]), word);
+        n = rest;
+      }
     });
   });
 }
@@ -848,8 +859,9 @@ function listenBtn(getText, label) {
 function renderShort() {
   const C = D.chapters, chs = Object.fromEntries(C.chapters.map((c) => [c.id, c]));
   if (!C.short || !C.short.length) return;
-  const said = () => [C.short_title + "."].concat(C.short.map((x) => x.text), [C.short_close]).join(" ");
+  const said = () => [C.short_title + "."].concat(C.short_intro ? [C.short_intro.text] : [], C.short.map((x) => x.text), [C.short_close]).join(" ");
   $("#short").append(h("div", { class: "short-head" }, h("h2", { class: "short-h" }, C.short_title), listenBtn(said, "Listen to the short version")),
+    C.short_intro ? h("p", { class: "short-intro" }, C.short_intro.text, " ", evs(C.short_intro.refs)) : null,
     h("ol", { class: "short-list" }, C.short.map((x) => h("li", null, x.text, " ", evs(x.refs),
       chs[x.ch] ? h("a", { class: "short-go", href: "#" + x.ch }, "Read chapter " + chs[x.ch].n + " →") : null))),
     h("p", { class: "short-close" }, C.short_close));

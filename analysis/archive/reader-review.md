@@ -184,3 +184,48 @@ We read the page as an older Nutley resident who uses a phone or tablet only a l
 - **No grade letters in running notes.** "(grade C)" and "(A)" were removed from the text.
 
 The page is longer on a phone, 34,500 px, because the type is bigger. A reader who stops after the short version still has the whole argument, with its sources.
+
+## Sixth pass: every statement for a reader with no background in local politics (Version 35, November 2, 2026)
+
+We read every statement as someone who has never followed town government, and marked each word or idea such a reader would not know.
+
+**What we found:**
+
+- The glossary had 32 entries, but only 13 could be tapped where they appear, and only in some kinds of text, one per paragraph.
+- Many common words had no definition at all, and the short version named "Commissioner Tucci" without saying what a commissioner is. The undefined words were:
+
+  | Kind | Words |
+  |---|---|
+  | Records and meetings | minutes, settlement, closed session, Municipal Clerk |
+  | Companies and places | LLC, ON3, Roche, Prism and PB Nutclif, M-O zone |
+  | Board votes and offices | seconded, Aye, Deputy Mayor, Planning Board, Zoning Board |
+  | Land and building | redeveloper, site plan, overlay zone, appraisal, title, deed, paper street |
+  | Money and hiring | bond, surplus sale, outside counsel, fair and open process |
+  | State bodies and rules | Local Finance Board, State Comptroller, nepotism |
+
+- Some numbers and options used insider phrasing:
+  - "held title" and "voted Aye";
+  - "abstains on that payee's line";
+  - "preempted";
+  - "PILOT forecast tool";
+  - "contribution disclosure";
+  - "certify a noise officer".
+
+**What changed:**
+
+- **A plain opening.** The short version now opens by saying who runs Nutley: "Nutley is run by five elected commissioners. Together they are the Board of Commissioners, and each one also runs a town department." (RF15)
+- **23 new plain definitions,** 55 in all. Each is one or two sentences, sourced wherever it states a Nutley fact.
+- **Tap-to-explain rebuilt.** The first use of each hard word in every chapter, and in the short version, is now a dotted-underlined button that opens its plain meaning. It works in any text, several words per paragraph, but not in headings, buttons or quotations. 145 words across the page can now be tapped.
+- **Plain wording in place of insider phrasing.** Facts and sources are unchanged.
+  - "Legally owned the building" replaces "held title", and "voted yes" replaces "voted Aye" in our own sentences.
+  - Chapter 1's opening says what a bill list is.
+  - Chapter 2's claim says what Prism and ON3 are, and its opening says what "by right" means. The warehouse sentence is rewritten.
+  - Chapter 3's claim describes the signed gift statement in plain words. Its headline reads "Nine no-bid contracts to four firms whose people gave to campaigns".
+  - Chapter 5's first number says what minutes are.
+  - The options are rewritten in everyday words: "step aside from voting on any payment to that company", "a 2023 State law overrode local rules", "the State's tool for estimating what a tax break will cost the town", "ask for records under the State's records law (OPRA), and appeal if the Township says no".
+- **Renamed heading.** "Options on the record" is now "What can be done, and why".
+
+**Checks:**
+
+- Every text block reads at grade 10.3 or lower; the plain-words layers read at about grade 7.
+- All eight views load cleanly, the page fits a phone at every text size, all 384 source buttons work, and the pronoun scan is clean.

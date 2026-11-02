@@ -11,7 +11,7 @@
       "claim": "The seller is a group that Commissioner Tucci says includes a brother, and Commissioner Tucci voted on bill lists that paid it.",
       "point": {
         "grade": "A",
-        "text": "Two new companies, 777 Nutley, LLC and 413 Nutley, LLC, bought 777 Bloomfield Avenue and the corner lot for $1.8 million in December 2023. A year later the Township agreed to buy them for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding, and paid $9.03 million before it held title. Commissioner Tucci says a brother is in the buying group, and seconded and voted Aye on three bill lists that paid it $3.18 million.",
+        "text": "Two new companies, 777 Nutley, LLC and 413 Nutley, LLC, bought 777 Bloomfield Avenue and the corner lot for $1.8 million in December 2023. A year later the Township agreed to buy them for $9.8 million, about $7 million of it for renovation the sellers would do without public bidding, and paid $9.03 million before it legally owned the building. Commissioner Tucci says a brother is in the buying group. Commissioner Tucci seconded and voted yes on three bill lists that paid the group $3.18 million. A bill list is the list of payments the Board approves at each meeting.",
         "refs": [
           "TL16",
           "TL17",
@@ -37,7 +37,7 @@
       "stats": [
         {
           "n": "No. 1",
-          "label": "777 Nutley, LLC's rank among all suppliers paid on the Township's bill lists since 2021. Only tax, pension, benefit and debt payments are larger.",
+          "label": "777 Nutley, LLC was paid more than any other company the Township has paid since 2021. Only payments passed on to the schools and county, pensions, health benefits, debt and the sewer authority were larger.",
           "grade": "C",
           "refs": [
             "AR38",
@@ -46,15 +46,15 @@
         },
         {
           "n": "$9.03 million",
-          "label": "paid to 777 Nutley, LLC before the Township held title",
+          "label": "paid to 777 Nutley, LLC before the Township legally owned the building",
           "grade": "A",
           "refs": [
             "F014"
           ]
         },
         {
-          "n": "3 Aye votes",
-          "label": "by Commissioner Tucci with no exception recorded, on bill lists that paid the group $3.18 million. On four others the minutes record an abstention on that line.",
+          "n": "3 yes votes",
+          "label": "by Commissioner Tucci, with no step-aside recorded, on bill lists that paid the group $3.18 million. On four other bill lists the minutes record Commissioner Tucci stepping aside from the group’s payment.",
           "grade": "A",
           "refs": [
             "V007",
@@ -71,7 +71,7 @@
         {
           "who": "Residents",
           "do": "Ask the Clerk for the purchase agreement, the appraisal and the sign-off on each of the eleven payments. They are public records.",
-          "why": "$9.03 million was paid before the Township held title.",
+          "why": "$9.03 million was paid before the Township legally owned the building.",
           "grade": "A",
           "refs": [
             "F014"
@@ -88,7 +88,7 @@
         },
         {
           "who": "Anyone",
-          "do": "Refer the purchase to the State Comptroller.",
+          "do": "Ask the State Comptroller, the State office that investigates how public money is spent, to review the purchase.",
           "why": "The Comptroller has found an official's role in a private land deal improper before, in Chesterfield Township in 2013.",
           "grade": "A",
           "refs": [
@@ -97,8 +97,8 @@
         },
         {
           "who": "The Board",
-          "do": "Adopt a rule that a member with a family stake abstains on that payee's line in every bill list, with the abstention written in the minutes.",
-          "why": "It can be done: the minutes record Commissioner Tucci abstaining on the group’s line in four 2025 bill lists, but not in three others.",
+          "do": "Adopt a rule that a member with a family stake steps aside from voting on any payment to that company, with the step-aside written in the minutes.",
+          "why": "It can be done: the minutes record Commissioner Tucci stepping aside from the group’s payment on four 2025 bill lists, but not on three others.",
           "grade": "A",
           "refs": [
             "V010",
@@ -180,7 +180,7 @@
       "reply": [
         {
           "grade": "A",
-          "text": "The minutes bear that out only in part. Commissioner Tucci abstained on the purchase and bond ordinances in January 2025, and on the group’s payment line in four bill lists from May 6 to July 15, 2025. But Commissioner Tucci seconded and voted Aye with no exception on three others, on January 21, April 1 and July 1, which paid the group $3.18 million. Commissioner Tucci was absent for two more, and two have no posted minutes.",
+          "text": "The minutes bear that out only in part. Commissioner Tucci abstained on the purchase and bond ordinances in January 2025, and on the group’s payment line in four bill lists from May 6 to July 15, 2025. But Commissioner Tucci seconded and voted yes with no exception on three others, on January 21, April 1 and July 1, which paid the group $3.18 million. Commissioner Tucci was absent for two more, and two have no posted minutes.",
           "refs": [
             "V002",
             "V004",
@@ -230,10 +230,10 @@
       "id": "kingsland",
       "n": "2",
       "short": "Kingsland Street and ON3",
-      "claim": "The biggest land decision in years was negotiated with Prism Capital Partners and passed in six weeks, on documents the public still cannot read.",
+      "claim": "The biggest land decision in years was negotiated with Prism Capital Partners, owner of the former Hoffmann-La Roche campus now called ON3, and passed in six weeks, on documents the public still cannot read.",
       "point": {
         "grade": "A",
-        "text": "The Board adopted the settlement with Prism Capital Partners, the ON3 owner, the evening after receiving it. Prism's principal partner is Eugene Diaz. The Mayor moved the vote with the words “I assume no one has any questions.” The plan the settlement required lets a data center be built by right on 11.5 acres next to homes. It cannot change for 30 years without the owner's consent. The settlement and the tax-break terms are not posted. The warehouse residents fought was withdrawn only after Prism's other approval was secured.",
+        "text": "The Board adopted the settlement with Prism Capital Partners, the ON3 owner, the evening after receiving it. Prism's principal partner is Eugene Diaz. The Mayor moved the vote with the words “I assume no one has any questions.” The plan the settlement required lets a data center be built by right, meaning no special approval of the use is needed, on 11.5 acres next to homes. It cannot change for 30 years without the owner's consent. The settlement and the tax-break terms are not posted. Prism dropped the warehouse plan residents had fought only after it won approval for its other project on the campus.",
         "refs": [
           "RC22",
           "DA01",
@@ -255,7 +255,7 @@
       "stats": [
         {
           "n": "1 day",
-          "label": "from the settlement reaching all five commissioners to their 5-0 vote",
+          "label": "between the settlement reaching all five commissioners and their unanimous (5-0) vote approving it",
           "grade": "A",
           "refs": [
             "RC22"
@@ -283,7 +283,7 @@
         {
           "who": "The Board",
           "do": "Write limits on noise, backup generators and water use into the redevelopment agreement before signing it.",
-          "why": "No agreement has been approved, and none can be skipped: only a redeveloper with a signed agreement may file a site plan.",
+          "why": "No redevelopment agreement has been approved yet, and building plans cannot be filed without one.",
           "grade": "A",
           "refs": [
             "DA20",
@@ -292,7 +292,7 @@
         },
         {
           "who": "The Board",
-          "do": "Hold a public hearing before any tax break or benefit agreement for the site, and run the State's PILOT forecast tool first.",
+          "do": "Hold a public hearing before any tax break or benefit agreement for the site, and first use the State’s tool for estimating what a tax break will cost the town.",
           "why": "The State's August 2026 guidance strongly encourages hearings, and warns that too rich a tax break shifts costs to other taxpayers.",
           "grade": "A",
           "refs": [
@@ -302,7 +302,7 @@
         },
         {
           "who": "The Board",
-          "do": "Adopt the noise ordinance the Planning Board recommended, and certify a noise officer to enforce it.",
+          "do": "Adopt the noise ordinance the Planning Board recommended, and have a certified noise officer on staff to enforce it.",
           "why": "The Planning Board recommended the State's model ordinance in June 2026; it was deferred for lack of a certified officer.",
           "grade": "A",
           "refs": [
@@ -323,7 +323,7 @@
         },
         {
           "who": "Residents",
-          "do": "Speak at the redevelopment-agreement vote and at the Planning Board's site-plan hearing.",
+          "do": "Speak at the Board’s vote on the redevelopment agreement, and at the Planning Board’s hearing on the building plans.",
           "why": "Both are required public steps before anything is built.",
           "grade": "A",
           "refs": [
@@ -332,7 +332,7 @@
         }
       ],
       "their_side": {
-        "text": "Mayor Kelly said on June 11, 2026 that no data-center application has been filed and that any would be carefully reviewed, and on July 7, 2026 that limits on power use and reporting are for the Legislature, not the Board.",
+        "text": "Mayor Kelly said on June 11, 2026 that no data-center application has been filed and that any would be carefully reviewed, and on July 7, 2026 that limits on power use and reporting are for the State Legislature to set, not the Board.",
         "refs": [
           "RC07",
           "DC08"
@@ -369,7 +369,7 @@
       "id": "ch-money",
       "n": "3",
       "short": "Contracts and gifts",
-      "claim": "Each award was certified free of reportable gifts, while the State's filings show gifts from these firms or their partners to Commissioner Petracco's or Commissioner Tucci's committee in or near the year before. The Board also repealed Nutley's stricter gift rule.",
+      "claim": "Each firm signed a statement that it had made no campaign gift that would bar the contract. Yet State campaign records show gifts from these firms, or their partners, to Commissioner Petracco’s or Commissioner Tucci’s campaign in or near the year before. The Board also repealed Nutley’s stricter gift rule.",
       "point": {
         "grade": "C",
         "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows; the table below names each giver. In January 2024, on an ordinance Commissioner Evans introduced on behalf of the Board, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts also grew by change orders the Board approved later.",
@@ -408,8 +408,8 @@
       "family": [],
       "stats": [
         {
-          "n": "9 awards",
-          "label": "over $17,500 to four firms that gave, or whose partners gave, in the year before or during the contract",
+          "n": "9 contracts",
+          "label": "contracts over $17,500, given without bidding, to four firms that gave, or whose partners gave, in the year before or during the contract",
           "grade": "C",
           "refs": [
             "F032",
@@ -421,7 +421,7 @@
         },
         {
           "n": "2.1 times",
-          "label": "what 8 no-bid legal contracts finally cost, against what the Board first approved ($535,000)",
+          "label": "what 8 no-bid legal contracts finally cost, compared with what the Board first approved ($535,000), after later increases called change orders",
           "grade": "C",
           "refs": [
             "TX11"
@@ -440,7 +440,7 @@
         {
           "who": "The Board",
           "do": "Award professional contracts through the fair and open process State law provides: public notice, written criteria, a public score.",
-          "why": "The Board has chosen the route outside that process for outside counsel, as in January 2025.",
+          "why": "The Board has hired outside lawyers without that process, as in January 2025.",
           "grade": "A",
           "refs": [
             "KP22",
@@ -449,8 +449,8 @@
         },
         {
           "who": "The Board",
-          "do": "Post each firm's contribution disclosure with its award resolution.",
-          "why": "For four firms, the resolutions certify no reportable gift while the State's filings show gifts in or near the window.",
+          "do": "Post each firm’s signed campaign-gift statement with the vote that hires it.",
+          "why": "For four firms, the Board’s records say the firm made no gift that would bar the contract, while State campaign records show gifts around that time.",
           "grade": "C",
           "refs": [
             "S051",
@@ -471,7 +471,7 @@
         {
           "who": "Residents",
           "do": "Ask Nutley's legislators to let towns set stricter gift limits again.",
-          "why": "The State's 2023 law preempted local rules like the one Nutley repealed in January 2024.",
+          "why": "A 2023 State law overrode local rules like the one Nutley repealed in January 2024.",
           "grade": "A",
           "refs": [
             "S048",
@@ -603,7 +603,7 @@
         ],
         "extra_title": "Two more firms the Township pays"
       },
-      "hook": "Nine no-bid awards to four firms whose people gave",
+      "hook": "Nine no-bid contracts to four firms whose people gave to campaigns",
       "reply": {
         "grade": "C",
         "text": "The certification covers reportable gifts in the year before the award. For four firms the State's filings show gifts in or near that year, and on 8 legal contracts change orders added $589,168 to the $535,000 first approved.",
@@ -670,7 +670,7 @@
         },
         {
           "n": "$200",
-          "label": "a bid by a Gerard Tucci, the same name as one of the sellers, won a surplus Township vehicle in March 2026",
+          "label": "the winning bid, by a buyer named Gerard Tucci (the same name as one of the sellers), for a used Township vehicle sold in March 2026",
           "grade": "C",
           "refs": [
             "FT02d",
@@ -777,7 +777,7 @@
       "stats": [
         {
           "n": "35 of 141",
-          "label": "Board meetings from January 2021 to late August 2026 with no minutes posted",
+          "label": "Board meetings from January 2021 to late August 2026 with no minutes, the written record of the meeting, posted",
           "grade": "C",
           "refs": [
             "AR02"
@@ -826,7 +826,7 @@
         },
         {
           "who": "Residents",
-          "do": "Use the records law, and appeal a denial.",
+          "do": "Ask for records under the State’s records law (OPRA), and appeal if the Township says no.",
           "why": "Residents have won before: in 2022 a judge ordered police files released, and the Township settled for $22,500.",
           "grade": "A",
           "refs": [
@@ -884,7 +884,7 @@
     "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
     "corrections": [
       {
-        "text": "Earlier drafts said the minutes record Commissioner Tucci abstaining on one payment to the 777 group. They record abstentions on the group’s line in four 2025 bill lists, Aye votes with no exception in three, absences at two, and no minutes for two. The page now gives the whole record.",
+        "text": "Earlier drafts said the minutes record Commissioner Tucci abstaining on one payment to the 777 group. They record abstentions on the group’s line in four 2025 bill lists, yes votes with no exception in three, absences at two, and no minutes for two. The page now gives the whole record.",
         "refs": [
           "V010",
           "V012",
@@ -1093,9 +1093,164 @@
       "t": "Minutes",
       "d": "The official written record of a meeting: who moved and seconded each item, how each member voted, and what the public said.",
       "refs": []
+    },
+    {
+      "t": "Township",
+      "d": "Nutley’s local government: the Board of Commissioners, the town departments and the offices that serve residents.",
+      "refs": [
+        "RF15"
+      ]
+    },
+    {
+      "t": "Move, second and Aye",
+      "d": "How the Board votes. One member moves (proposes) an item, another seconds it so it can come to a vote, and each member then votes Aye (yes), Nay (no) or abstains. The minutes record who did what.",
+      "refs": []
+    },
+    {
+      "t": "LLC",
+      "d": "A limited liability company, a common kind of private company. Its owners are not always named in public records; 777 Nutley, LLC named its four owners in a Planning Board filing.",
+      "refs": [
+        "TL10"
+      ]
+    },
+    {
+      "t": "ON3 and the Roche campus",
+      "d": "The former Hoffmann-La Roche drug-company campus on the Nutley–Clifton line, now being redeveloped as ON3 by its owner, Prism Capital Partners.",
+      "refs": [
+        "RC03"
+      ]
+    },
+    {
+      "t": "Prism and its PB companies",
+      "d": "Prism Capital Partners owns the ON3 campus. It works through companies whose names begin with PB, such as PB Nutclif Master, LLC, the company named to build on Kingsland Street.",
+      "refs": [
+        "RC03",
+        "OC20",
+        "KP25"
+      ]
+    },
+    {
+      "t": "Redeveloper",
+      "d": "The company the Board picks to build on a redevelopment site. It must sign a redevelopment agreement with the Township before it can file building plans.",
+      "refs": [
+        "DA20",
+        "DA31"
+      ]
+    },
+    {
+      "t": "Site plan",
+      "d": "The detailed drawings of a building project. The Planning Board must approve them before work starts.",
+      "refs": [
+        "DA20"
+      ]
+    },
+    {
+      "t": "Planning Board and Zoning Board",
+      "d": "Two boards of appointed residents. The Planning Board reviews building plans and the town’s land-use plan. The Zoning Board hears requests for exceptions to the zoning rules. Both are separate from the Board of Commissioners.",
+      "refs": []
+    },
+    {
+      "t": "Overlay zone",
+      "d": "Zoning rules laid on top of an area’s existing zoning, adding uses the old rules did not allow there.",
+      "refs": [
+        "RC02"
+      ]
+    },
+    {
+      "t": "Appraisal",
+      "d": "A professional estimate of what a property is worth.",
+      "refs": []
+    },
+    {
+      "t": "Title and deed",
+      "d": "Holding title means legally owning a property. A deed is the document that transfers ownership; it is recorded with the county and listed in the State’s sales records.",
+      "refs": [
+        "TL16"
+      ]
+    },
+    {
+      "t": "Municipal Clerk",
+      "d": "The Township official who keeps its records, including minutes, contracts and resolutions, and answers public records requests.",
+      "refs": [
+        "RF54"
+      ]
+    },
+    {
+      "t": "Local Finance Board",
+      "d": "The State board that enforces the ethics law for local officials. Anyone may send it a signed complaint.",
+      "refs": [
+        "RF37"
+      ]
+    },
+    {
+      "t": "State Comptroller",
+      "d": "A State office that audits and investigates how towns and other public bodies spend public money.",
+      "refs": [
+        "TX07"
+      ]
+    },
+    {
+      "t": "Nepotism",
+      "d": "Favoring relatives, especially in hiring. Nutley’s own policy covers hiring, promotion and transfer where a relative takes part in the decision.",
+      "refs": [
+        "RF40",
+        "RF41"
+      ]
+    },
+    {
+      "t": "Outside counsel",
+      "d": "A law firm hired for particular legal work, apart from the Township Attorney. Special counsel is the same idea for one project.",
+      "refs": []
+    },
+    {
+      "t": "Surplus sale",
+      "d": "The sale of Township equipment it no longer needs, usually to the highest bidder.",
+      "refs": [
+        "FT02d"
+      ]
+    },
+    {
+      "t": "Closed session",
+      "d": "A part of a Board meeting the public may not attend, allowed for subjects such as lawsuits, personnel and contract talks. Minutes must still be kept.",
+      "refs": [
+        "AR15",
+        "AR40"
+      ]
+    },
+    {
+      "t": "Paper street",
+      "d": "A street drawn on the town map but never built. Vacating it gives up the public’s claim to that strip of land.",
+      "refs": [
+        "RC04"
+      ]
+    },
+    {
+      "t": "Deputy Mayor",
+      "d": "A commissioner the Board chooses to stand in for the Mayor.",
+      "refs": []
+    },
+    {
+      "t": "Bond",
+      "d": "Money the Township borrows and repays, with interest, over many years.",
+      "refs": []
+    },
+    {
+      "t": "Fair and open process",
+      "d": "The State’s way of hiring professionals with public notice and written criteria. Towns may also hire without it, which Nutley often does.",
+      "refs": [
+        "S043",
+        "KP22"
+      ]
+    },
+    {
+      "t": "M-O zone",
+      "d": "The zoning district for manufacturing and offices that covered the Kingsland Street site before the 2025 plan.",
+      "refs": [
+        "KP18"
+      ]
     }
   ],
-  "options_title": "Options on the record",
+  "options_title": "What can be done, and why",
   "options_lede": "What can be done now, by whom, and the fact it rests on.",
   "named_fold_title": "Not confirmed",
   "more_title": "The detail behind this chapter",
@@ -1295,5 +1450,9 @@
     }
   ],
   "short_close": "We believe this adds up to a town run for insiders. You do not have to take our word for it: tap “source” after any line to see the document yourself.",
-  "plain_title": "In plain words"
+  "plain_title": "In plain words",
+  "short_intro": "Nutley is run by five elected commissioners. Together they are the Board of Commissioners, and each one also runs a town department. Here is what the town’s own records show about how they work.",
+  "short_intro_refs": [
+    "RF15"
+  ]
 }

@@ -1159,6 +1159,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["text"], refs=x["refs"])], "chapters short version", VIEW_BANNED)[0]
         short.append(dict(ch=x["ch"], grade=f["grade"], text=x["text"], refs=f["refs"]))
     check(not VIEW_BANNED.search(spec.get("short_close", "")), "chapters short version: closing line alleges a crime")
+    short_intro = checked_facts(ev, used, [dict(grade="A", text=spec.get("short_intro", ""), refs=spec.get("short_intro_refs", []))], "chapters short intro", VIEW_BANNED)[0] if spec.get("short_intro") else None
     people = []
     for x in spec.get("people", []):
         f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["name"] + " " + x["role"], refs=x["refs"])], "chapters people", VIEW_BANNED)[0]
@@ -1166,7 +1167,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         people.append(dict(name=x["name"], role=x["role"], ch=x["ch"], grade=f["grade"], refs=f["refs"]))
     return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss, named_fold_title=spec["named_fold_title"],
                 people_title=spec.get("people_title", ""), people_lede=spec.get("people_lede", ""), people=people,
-                short_title=spec.get("short_title", ""), short=short, short_close=spec.get("short_close", ""), plain_title=spec.get("plain_title", ""),
+                short_title=spec.get("short_title", ""), short=short, short_intro=short_intro, short_close=spec.get("short_close", ""), plain_title=spec.get("plain_title", ""),
                 more_title=spec.get("more_title", ""), more_lede=spec.get("more_lede", ""),
                 options_title=spec["options_title"], options_lede=spec["options_lede"])
 
