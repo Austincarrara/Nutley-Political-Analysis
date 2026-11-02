@@ -78,7 +78,10 @@ def main():
             continue
         row = dict(url=u, archive_url="", how="", checked=time.strftime("%Y-%m-%d"))
         try:
-            row["archive_url"], row["how"] = patiently(existing, u), "existing copy"
+            try:  # a refused lookup must not block the save: the two are separate Archive services
+                row["archive_url"], row["how"] = existing(u), "existing copy"
+            except (urllib.error.URLError, OSError, ValueError):
+                row["archive_url"] = ""
             if not row["archive_url"]:
                 row["archive_url"], row["how"] = patiently(save, u), "saved now"
             time.sleep(a.pause)
