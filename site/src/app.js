@@ -681,13 +681,13 @@ function renderChapters() {
         listenBtn(() => c.hook + ". " + c.plain.text + (c.matters ? " " + C.matters_title + ": " + c.matters.text : ""), "Listen to chapter " + c.n + " in plain words")),
         h("p", null, c.plain.text, " ", evs(c.plain.refs)),
         c.matters ? h("p", { class: "matters" }, h("b", null, C.matters_title + ": "), c.matters.text, " ", evs(c.matters.refs)) : null) : null,
-      h("details", { class: "fold ch-exact" }, h("summary", null, "The exact record, with names, dates and quotes"),
-        h("p", null, gradeChip(c.point.grade), " ", c.point.text, " ", evs(c.point.refs))),
       h("div", { class: "ch-stats" }, c.stats.map((x) => h("div", { class: "ch-stat" },
         h("span", { class: "cs-n" }, x.n), h("span", { class: "cs-l" }, x.label), h("span", { class: "cs-g" }, gradeChip(x.grade), " ", evs(x.refs))))),
+      // their side and the record, side by side on a wide screen and one after the other on a phone; then our judgment
       c.their ? h("div", { class: "ch-answer" },
-        h("p", { class: "ch-their" }, h("b", null, (c.their_label || "Their side") + ": "), c.their.text, " ", evs(c.their.refs)),
-        (c.reply || []).map((r, i) => h("p", { class: "ch-reply" }, i ? null : h("b", null, "The record: "), gradeChip(r.grade), " ", r.text, " ", evs(r.refs))),
+        h("div", { class: "ch-vs" },
+          h("div", { class: "ch-their" }, h("p", { class: "vs-h" }, c.their_label || "Their side"), h("p", null, c.their.text, " ", evs(c.their.refs))),
+          h("div", { class: "ch-reply" }, h("p", { class: "vs-h" }, "The record"), (c.reply || []).map((r) => h("p", null, gradeChip(r.grade), " ", r.text, " ", evs(r.refs))))),
         c.judgment ? h("p", { class: "ch-judge" }, h("b", null, V.judgment_label + ": "), c.judgment) : null) : null);
     const sec = $("#" + c.id), host = $("#" + c.id + "-body"), more = $("#" + c.id + "-more"), nx = C.chapters[ci + 1];
     // the exhibits that prove the chapter, open on the page: what was said beside the votes, and every value put on the property
@@ -712,9 +712,11 @@ function renderChapters() {
       h("ol", { class: "opt-list" }, c.options.map((o) => h("li", null,
         h("span", { class: "opt-who" }, WHO[o.who] || o.who),
         h("p", { class: "opt-do" }, o.do),
-        h("p", { class: "opt-why" }, h("span", { class: "opt-because" }, "Why: "), o.why, " ", gradeChip(o.grade), " ", evs(o.refs)))))));
+        h("p", { class: "opt-why" }, h("span", { class: "opt-because" }, "Why: "), o.why, " ", gradeChip(o.grade), " ", evs(o.refs)),
+        o.how ? h("p", { class: "opt-how" }, h("span", { class: "opt-because" }, "How: "), o.how, " ", evs(o.how_refs)) : null)))));
     // the detail band: how it is done, then the findings and records behind the chapter, all closed
-    const band = [];
+    const band = [h("details", { class: "fold ch-exact" }, h("summary", null, "The exact record, with names, dates and quotes"),
+      h("p", null, gradeChip(c.point.grade), " ", c.point.text, " ", evs(c.point.refs)))];
     if (c.tactics.length) {
       band.push(h("h4", { class: "t-h" }, "How it is done"));
       if (!keyShown) { band.push(tacticKey(V)); keyShown = true; }
@@ -751,12 +753,12 @@ function renderAct() {
   const chs = Object.fromEntries(D.chapters.chapters.map((c) => [c.id, c]));
   const from = (ids) => { const list = ids.split(" ").filter((id) => chs[id]); return list.length ? h("span", { class: "should-ch" }, list.length > 1 ? "Chapters " : "Chapter ",
     list.flatMap((id, i) => [i ? (i === list.length - 1 ? " and " : ", ") : "", h("a", { href: "#" + id }, String(chs[id].n))])) : null; };
-  $("#h-act").textContent = "What should happen, and what you can do"; $("#act-lede").textContent = V.should_lede;
+  $("#h-act").textContent = "What you can do, and what should happen"; $("#act-lede").textContent = V.should_lede;
   $("#should-body").append(h("div", { class: "panel" }, h("h3", null, V.should_title), h("ol", { class: "op-list" }, V.should.map((x) => h("li", null, x.text, " ", evs(x.refs), from(x.ch || ""))))),
     V.requests.length ? h("div", { class: "panel req-panel" }, h("h3", null, V.requests_title), h("p", { class: "small" }, V.requests_lede),
       h("ol", { class: "op-list" }, V.requests.map((x) => h("li", null, x.text, " ", evs(x.refs), from(x.ch || ""))))) : null);
-  host.append(h("h3", { class: "act-h" }, A.title + ": " + A.steps.length + " ordinary tools every resident has"), h("p", { class: "small" }, A.intro),
-    h("ol", { class: "steps" }, A.steps.map((s) => h("li", null, h("b", null, s.k), h("p", null, s.t, " ", evs(s.refs))))),
+  host.append(h("h3", { class: "act-h" }, A.title + ": " + A.steps.length + " ordinary tools"), h("p", { class: "small" }, A.intro),
+    h("ol", { class: "steps" }, A.steps.map((s) => h("li", { id: s.id || null }, h("b", null, s.k), h("p", null, s.t, " ", evs(s.refs))))),
     h("details", { class: "fold" }, h("summary", null, A.questions_title + " (" + A.questions.length + ")"), h("p", { class: "small" }, A.questions_note), h("ul", null, A.questions.map((q) => h("li", null, q)))));
 }
 /* plain-word hints: the first use of a hard term in each part of the page opens its meaning in the side panel */
@@ -819,9 +821,22 @@ function renderShort() {
   const said = () => [C.short_title + "."].concat(C.short_intro ? [C.short_intro.text] : [], C.short.map((x) => x.text), [C.short_close]).join(" ");
   $("#short").append(h("div", { class: "short-head" }, h("h2", { class: "short-h" }, C.short_title), listenBtn(said, "Listen to the short version")),
     C.short_intro ? h("p", { class: "short-intro" }, C.short_intro.text, " ", evs(C.short_intro.refs)) : null,
-    h("ol", { class: "short-list" }, C.short.map((x) => h("li", null, chs[x.ch] ? h("b", { class: "short-name" }, chs[x.ch].short + ". ") : null, x.text, " ", evs(x.refs),
-      chs[x.ch] ? h("a", { class: "short-go", href: "#" + x.ch }, "Read chapter " + chs[x.ch].n + " →") : null))),
+    h("ol", { class: "short-list" }, C.short.map((x) => h("li", null,
+      h("b", { class: "short-name" }, (chs[x.ch] ? chs[x.ch].short : "Pointing elsewhere") + ". "), x.text, " ", evs(x.refs),
+      chs[x.ch] ? h("a", { class: "short-go", href: "#" + x.ch }, "Read chapter " + chs[x.ch].n + " →") : h("a", { class: "short-go", href: "#say" }, "See their words →")))),
     h("p", { class: "short-close" }, C.short_close));
+}
+/* their words beside the record: what was said, where it points, and what the record shows */
+function renderSay() {
+  const S = D.chapters.say, chs = Object.fromEntries(D.chapters.chapters.map((c) => [c.id, c]));
+  if (!S) return;
+  $("#h-say").textContent = S.title; $("#say-lede").textContent = S.lede;
+  $("#say-body").append(...S.groups.map((g) => h("div", { class: "say-group" }, h("h3", null, g.title),
+    h("ol", { class: "say-list" }, g.rows.map((r) => h("li", { class: "say-row" },
+      h("div", { class: "say-said" }, h("p", { class: "vs-h" }, r.who + " · " + r.when),
+        h("blockquote", { class: "q" }, "“" + r.said + "”"), h("p", { class: "small" }, r.points ? ["Points to: ", h("b", null, r.points), " · "] : null, evs(r.said_refs))),
+      h("div", { class: "say-record" }, h("p", { class: "vs-h" }, "The record"), h("p", null, gradeChip(r.grade), " ", r.record, " ", evs(r.refs)),
+        chs[r.ch] ? h("a", { class: "should-ch", href: "#" + r.ch }, "Chapter " + chs[r.ch].n + " →") : null)))))));
 }
 function renderPeople() {
   const C = D.chapters, chs = Object.fromEntries(C.chapters.map((c) => [c.id, c]));
@@ -894,7 +909,7 @@ function setupTheme() {
   const btn = $("#theme"), modes = ["auto", "light", "dark"];
   let i = 0;
   try { const v = localStorage.getItem("theme"); if (modes.includes(v)) i = modes.indexOf(v); } catch (e) { /* storage blocked */ }
-  const apply = () => { const m = modes[i]; if (m === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", m); btn.textContent = "Colors: " + (m === "auto" ? "automatic" : m); try { localStorage.setItem("theme", m); } catch (e) { /* ignore */ } };
+  const apply = () => { const m = modes[i]; if (m === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", m); btn.textContent = "Light or dark: " + (m === "auto" ? "automatic" : m); try { localStorage.setItem("theme", m); } catch (e) { /* ignore */ } };
   btn.addEventListener("click", () => { i = (i + 1) % 3; apply(); });
   apply();
 }
@@ -916,7 +931,7 @@ function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = inne
 try {
   // the page language, for screen readers and the Listen button (the artifact host supplies the document root)
   if (!document.documentElement.lang) document.documentElement.lang = "en";
-  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); renderWords(); renderPeople(); renderShort(); termize(); setupTextSize(); setupTheme(); setupNav();
+  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderSay(); renderAct(); renderFair(); renderWords(); renderPeople(); renderShort(); termize(); setupTextSize(); setupTheme(); setupNav();
   renderCharts();
   openFromHash();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });

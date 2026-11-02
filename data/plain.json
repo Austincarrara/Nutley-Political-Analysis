@@ -192,24 +192,26 @@
   },
   "actions": {
     "title": "What you can do",
-    "intro": "None of these steps needs a lawyer or a political group. They are the ordinary tools every resident has.",
+    "intro": "None of these needs a lawyer or a political group, and you do not need to own a home: renters can do every one of them.",
     "steps": [
       {
         "k": "Go to a Board meeting",
-        "t": "Regular meetings are on Tuesdays at 7:00 p.m. The agenda names the place: usually Commission Chambers at 1 Kennedy Drive, third floor, or the Parks and Recreation Building at 44 Park Avenue, Room 201. Public comment is “on agenda items only,” three minutes. Come to the podium and state your name. Questions about an agenda go to the Municipal Clerk at 973-284-4955.",
+        "t": "Regular meetings are on Tuesdays at 7:00 p.m. The agenda names the place: usually Commission Chambers at 1 Kennedy Drive, third floor, or the Parks and Recreation Building at 44 Park Avenue, Room 201. Public comment is “on agenda items only,” three minutes. Come to the podium and state your name. Questions about an agenda go to the Municipal Clerk at 973‑284‑4955.",
         "refs": [
           "RF50",
           "RF51",
           "RF52",
           "RF53"
-        ]
+        ],
+        "id": "tool-meeting"
       },
       {
         "k": "Read the papers first",
         "t": "Agendas, resolutions and bill lists are posted on nutleynj.org before each meeting. A resolution tells you what the Board will decide and who asked for it.",
         "refs": [
           "RF53"
-        ]
+        ],
+        "id": "tool-papers"
       },
       {
         "k": "Ask the Clerk for a record",
@@ -218,14 +220,16 @@
           "RF54",
           "RF55",
           "RF61"
-        ]
+        ],
+        "id": "tool-clerk"
       },
       {
         "k": "Look up who funds a campaign",
         "t": "The State’s search site lists every gift and expense by candidate or committee: njelecefilesearch.com.",
         "refs": [
           "RF56"
-        ]
+        ],
+        "id": "tool-money"
       },
       {
         "k": "Ask to see a Financial Disclosure Statement",
@@ -235,14 +239,16 @@
           "RF36",
           "RF34",
           "RF38"
-        ]
+        ],
+        "id": "tool-fds"
       },
       {
         "k": "Know where a complaint goes",
         "t": "For an ethics concern, the State’s Local Finance Board accepts a signed written complaint from any person and must acknowledge it within 30 days. A town may have its own ethics board instead. Talk to a lawyer first. This page does not say anyone broke a rule.",
         "refs": [
           "RF37"
-        ]
+        ],
+        "id": "tool-complaint"
       }
     ],
     "questions_title": "Questions you could ask at the microphone",

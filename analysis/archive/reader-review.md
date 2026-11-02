@@ -442,3 +442,61 @@ A second AI-assisted review ("Nutley Civic Map — Review: Areas to Improve With
 - With D3 blocked, the page still loads.
 - The pronoun scan is clean, and every block reads at or below grade 11.
 - 249 of the 278 cited links are now fingerprinted.
+
+## Twelfth pass: one layout for every reader, their words beside the record (Version 41, November 2, 2026)
+
+**Four readers, read through:**
+
+- **A young reader on a phone, skimming.**
+  - Wants: the story in a minute, a reason to care, something to do.
+  - Found: the short version worked, but the action steps sat near the end of the page, and the theme the user named was nowhere stated: the Board points elsewhere, yet it makes the rules.
+- **A middle-aged homeowner near Kingsland Street.**
+  - Wants: what the data center means for the street, who decides, and when to show up.
+  - Found:
+    - Their side and the record were two paragraphs that read alike.
+    - Several options said what to do but not how.
+    - The Mayor's "we can't dictate" was buried in chapter 2.
+- **A renter.**
+  - Wants: to know whether any of this is theirs to act on.
+  - Found: nothing said renters can use the same tools.
+- **A retiree on a fixed income, not at ease with technology.**
+  - Wants: big text, read aloud, a phone number, a meeting time, nothing hidden.
+  - Found:
+    - The text-size button sat below several boxes.
+    - "Colors: automatic" meant nothing.
+    - Phone numbers broke across lines.
+    - The exact-record dropdown sat between the plain words and the numbers.
+
+**The layout that serves all four:**
+
+1. **Top of the page.** The reading tools ("Text size", "Light or dark") come right under the headline.
+2. **The short version.** It gains a sixth line, "Pointing elsewhere", linked to the new section, and is followed by three large buttons: Speak at a Board meeting, Ask the Clerk for a record, File an ethics complaint, "renters included".
+3. **Each chapter, in one order.** Headline, plain words and why it matters, three numbers, their side beside the record (two boxes side by side on a wide screen, stacked on a phone), our judgment, the proof, then what can be done. The exact-record paragraph moves into "The detail behind this chapter".
+4. **Every option says who, what, why and how.** "You can" options come first, each with a How line: the Clerk's phone and hours, the Local Finance Board, the Comptroller's hotline, meeting times, the Legislature's district list, the Government Records Council. Each How line rests on an official record. Phone numbers no longer break across lines.
+5. **New section, "What they say, and what the record shows".** Ten statements, each beside the record. There are two groups:
+   - when Board members say a decision is someone else's (the State, the developer's sign, the Planning Board, the law);
+   - when their words and the record disagree (the recusal statement, "abstained on every payment", the $1.5 million savings no one can check, the flood report "within a month", "committed to transparency").
+
+   The page does not call anyone a liar: the record can show a statement was wrong, not that the speaker knew it.
+6. **"What you can do" comes before "What should happen".** It says plainly that renters can do every step.
+
+**A fairness correction found while building the section.** The page had presented the January 2024 repeal of Nutley's stricter gift rule as the Board's choice ("gave up the stricter local rule"). The State's own notice (S048) says the 2023 law ended local authority and told towns to repeal such rules as housekeeping. The repeal is now described that way and no longer counts against the Board. Chapter 3's third number is now the $359,000 Greco retainer, and the correction is logged on the page.
+
+**New records, quoted word for word:**
+
+- **S073 to S076:** the Township's June 2025 release and the Board's September 2026 FAQ.
+- **RF63:** the Comptroller's hotline.
+- **RF64:** the Government Records Council's complaint page.
+- **RF65:** the Legislature's district list.
+
+**Clean-up for the final version:**
+
+- 135 style rules for parts no longer on the page are removed, and 7 shared rules trimmed. The stylesheet is 14% smaller, and a section-by-section comparison shows the same layout before and after.
+- Unused data no longer ships: the old proof tiles, the money loop and the card kinds.
+
+**Checks:**
+
+- All eight views load cleanly, with no sideways scroll at any text size.
+- All 374 source buttons and all 12 chart targets open.
+- The pronoun scan is clean, and every block reads at or below grade 11.
+- Every quotation in the new section matches its record.

@@ -1161,7 +1161,11 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         for o in c.get("options", []):
             f = checked_facts(ev, used, [dict(grade=o["grade"], text=o["do"] + " " + o["why"], refs=o["refs"])], where + " option", VIEW_BANNED)[0]
             check(bool(f["refs"]), f"{where}: every option rests on a record")
-            options.append(dict(who=o["who"], do=o["do"], why=o["why"], grade=f["grade"], refs=f["refs"]))
+            how = None
+            if o.get("how"):
+                # how to do it: an address, a phone number, a form, each resting on an official record
+                how = checked_facts(ev, used, [dict(grade="A", text=o["how"], refs=o["how_refs"])], where + " option how", VIEW_BANNED)[0]
+            options.append(dict(who=o["who"], do=o["do"], why=o["why"], grade=f["grade"], refs=f["refs"], how=how["text"] if how else "", how_refs=how["refs"] if how else []))
         check(3 <= len(options) <= 5, f"{where}: three to five options")
         named_all = checked_facts(ev, used, c.get("named", []), where + " named", VIEW_BANNED)
         named = [x for x in named_all if x["grade"] == "A"]
@@ -1229,7 +1233,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         check(not BANNED.search(g["t"] + " " + g["d"]), f"glossary {g['t']} uses a banned word")
     short = []
     for x in spec.get("short", []):
-        check(x["grade"] in ("A", "C") and x["ch"] in {c["id"] for c in out}, "chapters short version: A or C records and a chapter for every line")
+        check(x["grade"] in ("A", "C") and x["ch"] in {c["id"] for c in out} | {"say"}, "chapters short version: A or C records and a chapter for every line")
         f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["text"], refs=x["refs"])], "chapters short version", VIEW_BANNED)[0]
         short.append(dict(ch=x["ch"], grade=f["grade"], text=x["text"], refs=f["refs"]))
     check(not VIEW_BANNED.search(spec.get("short_close", "")), "chapters short version: closing line alleges a crime")
@@ -1239,12 +1243,30 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         check(x["grade"] in ("A", "C") and x["ch"] in {c["id"] for c in out}, "chapters dates: A or C records and a chapter for every line")
         f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["text"], refs=x["refs"])], "chapters dates " + x["date"], VIEW_BANNED)[0]
         dates.append(dict(date=x["date"], ch=x["ch"], grade=f["grade"], text=x["text"], refs=f["refs"]))
+    # their words beside the record: each statement is an official record of what was said (A); each answer rests on records or our counts of them
+    say = None
+    if spec.get("say"):
+        sp = spec["say"]
+        check(not VIEW_BANNED.search(sp["title"] + " " + sp["lede"]), "their words: title or lede alleges a crime")
+        groups = []
+        for g in sp["groups"]:
+            rows_ = []
+            for r in g["rows"]:
+                w = "their words: " + r["who"] + ", " + r["when"]
+                check(r["ch"] in {c["id"] for c in out}, w + ": unknown chapter")
+                said = checked_facts(ev, used, [dict(grade="A", text=r["said"], refs=r["said_refs"])], w + " (what was said)")[0]
+                check(r["grade"] in ("A", "C"), w + ": the record must rest on A or C")
+                rec = checked_facts(ev, used, [dict(grade=r["grade"], text=r["record"], refs=r["refs"])], w + " (the record)", VIEW_BANNED)[0]
+                check(not VIEW_BANNED.search(r["points"]), w + ": alleges a crime")
+                rows_.append(dict(who=r["who"], when=r["when"], said=said["text"], said_refs=said["refs"], points=r["points"], record=rec["text"], grade=rec["grade"], refs=rec["refs"], ch=r["ch"]))
+            groups.append(dict(title=g["title"], rows=rows_))
+        say = dict(title=sp["title"], lede=sp["lede"], groups=groups)
     people = []
     for x in spec.get("people", []):
         f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["name"] + " " + x["role"], refs=x["refs"])], "chapters people", VIEW_BANNED)[0]
         check(bool(f["refs"]) and x["ch"] in {c["id"] for c in out}, f"chapters people: {x['name']} needs a record and a chapter")
         people.append(dict(name=x["name"], role=x["role"], ch=x["ch"], grade=f["grade"], refs=f["refs"]))
-    return dict(headline=spec["headline"], sub=spec["sub"], chapters=out, fair=fr, glossary_add=gloss, named_fold_title=spec["named_fold_title"],
+    return dict(headline=spec["headline"], sub=spec["sub"], chapters=out, fair=fr, glossary_add=gloss, named_fold_title=spec["named_fold_title"], say=say,
                 people_title=spec.get("people_title", ""), people_lede=spec.get("people_lede", ""), people=people,
                 short_title=spec.get("short_title", ""), short=short, short_intro=short_intro, dates_title=spec.get("dates_title", ""), dates=dates, matters_title=spec.get("matters_title", ""), short_close=spec.get("short_close", ""), plain_title=spec.get("plain_title", ""),
                 more_title=spec.get("more_title", ""), more_lede=spec.get("more_lede", ""),
@@ -1384,7 +1406,11 @@ def main():
     page_cards = json.loads(shown_paths(json.dumps(dict(cards, cards=[c for c in cards["cards"] if c["id"] in shown]), ensure_ascii=False)))
     bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-31"), plain=plain,
                   money=dict(top_title=money["top_title"], top=money["suppliers"][0]), cases=cases, cards=page_cards, family=page_family, records=page_records, our_view=our_view,
-                  residents=page_residents, proofs=proofs, chapters=chapters)
+                  residents=page_residents, proofs={k: v for k, v in proofs.items() if k not in ("tiles", "stance")},
+                  chapters=chapters)
+    # parts built and checked above but not drawn on the page
+    bundle["our_view"] = {k: v for k, v in our_view.items() if k not in ("flow", "tactics_title")}
+    bundle["cards"] = {k: v for k, v in bundle["cards"].items() if k != "kinds"}
     # and only the records it can open: every evidence ID named anywhere in the page's data, or written into the page's own code
     named = set()
     def collect(x):

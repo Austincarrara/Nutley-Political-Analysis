@@ -73,6 +73,39 @@
           "refs": [
             "F014",
             "AR33"
+          ],
+          "how": "Call the Municipal Clerk at 973‑284‑4955, or go to the Municipal Building, first floor, 8 a.m. to 4 p.m. on weekdays. Bills and contracts less than two years old are “immediate access” records.",
+          "how_refs": [
+            "RF53",
+            "RF55",
+            "RF61"
+          ]
+        },
+        {
+          "who": "Anyone",
+          "do": "If you believe Commissioner Tucci should have sat out those votes, file a signed complaint with the Local Finance Board, the State body that enforces the ethics law for local officials. Any resident can.",
+          "why": "New Jersey’s Supreme Court lists a vote that helps a family member financially among the conflicts that call for an official to step aside.",
+          "grade": "A",
+          "refs": [
+            "RF58",
+            "RF37"
+          ],
+          "how": "Write and sign a complaint and send it to the Local Finance Board, which must acknowledge it within 30 days.",
+          "how_refs": [
+            "RF37"
+          ]
+        },
+        {
+          "who": "Anyone",
+          "do": "Ask the State Comptroller, the office that looks into how public money is spent, to review the 777 purchase.",
+          "why": "The Comptroller has done it before: in 2013 it found that a Chesterfield Township official had improperly used the office to help a private land deal.",
+          "grade": "A",
+          "refs": [
+            "TX07"
+          ],
+          "how": "Call the Comptroller’s hotline, 1‑855‑672‑8477 (1-855-OSC-TIPS), or use the complaint form on its website. You can stay anonymous.",
+          "how_refs": [
+            "RF63"
           ]
         },
         {
@@ -85,25 +118,6 @@
             "TL36",
             "TL32",
             "TL34"
-          ]
-        },
-        {
-          "who": "Anyone",
-          "do": "If you believe Commissioner Tucci should have sat out those votes, file a signed complaint with the Local Finance Board, the State body that enforces the ethics law for local officials. Any resident can.",
-          "why": "New Jersey’s Supreme Court lists a vote that helps a family member financially among the conflicts that call for an official to step aside.",
-          "grade": "A",
-          "refs": [
-            "RF58",
-            "RF37"
-          ]
-        },
-        {
-          "who": "Anyone",
-          "do": "Ask the State Comptroller, the office that looks into how public money is spent, to review the 777 purchase.",
-          "why": "The Comptroller has done it before: in 2013 it found that a Chesterfield Township official had improperly used the office to help a private land deal.",
-          "grade": "A",
-          "refs": [
-            "TX07"
           ]
         },
         {
@@ -308,6 +322,21 @@
       ],
       "options": [
         {
+          "who": "Residents",
+          "do": "Come and speak when the Board votes on the redevelopment agreement, and when the Planning Board hears the building plans.",
+          "why": "Both are required public steps before anything can be built.",
+          "grade": "A",
+          "refs": [
+            "DA20"
+          ],
+          "how": "Board meetings are on Tuesdays at 7 p.m. Each speaker gets three minutes on agenda items. Watch the agendas on nutleynj.org for the redevelopment agreement.",
+          "how_refs": [
+            "RF50",
+            "RF51",
+            "RF53"
+          ]
+        },
+        {
           "who": "The Board",
           "do": "Before signing the redevelopment agreement, write firm limits on noise, backup generators and water use into it.",
           "why": "That agreement has not been approved yet, and no building plans can be filed without it. This is where limits can still be set.",
@@ -346,15 +375,6 @@
             "TX12",
             "F035",
             "F036"
-          ]
-        },
-        {
-          "who": "Residents",
-          "do": "Come and speak when the Board votes on the redevelopment agreement, and when the Planning Board hears the building plans.",
-          "why": "Both are required public steps before anything can be built.",
-          "grade": "A",
-          "refs": [
-            "DA20"
           ]
         }
       ],
@@ -476,7 +496,7 @@
       "short": "Contracts and gifts",
       "point": {
         "grade": "C",
-        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows; the table below names each giver. In January 2024, on an ordinance Commissioner Evans introduced on behalf of the Board, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts also grew by change orders the Board approved later.",
+        "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows; the table below names each giver. In January 2024 the Board repealed Nutley’s stricter local gift rule, because a 2023 State law ended towns’ power to keep one. Small legal contracts also grew by change orders the Board approved later.",
         "refs": [
           "S043",
           "S051",
@@ -526,15 +546,37 @@
           ]
         },
         {
-          "n": "Repealed",
-          "label": "Nutley's stricter local gift rule, January 2024, on an ordinance Commissioner Evans introduced on behalf of the Board",
-          "grade": "A",
+          "n": "$359,000",
+          "label": "paid since 2022, without bidding, to Thomas Greco Publishing. A Thomas Greco who names the firm as employer gave to the campaigns of three commissioners.",
+          "grade": "C",
           "refs": [
-            "S050"
+            "OC10",
+            "OC13",
+            "OC22",
+            "OC25",
+            "OC29",
+            "F042",
+            "F043",
+            "F044",
+            "F045"
           ]
         }
       ],
       "options": [
+        {
+          "who": "Residents",
+          "do": "Ask Nutley’s State legislators to let towns set stricter gift limits again.",
+          "why": "A 2023 State law overrode local rules like the one Nutley repealed in January 2024.",
+          "grade": "A",
+          "refs": [
+            "S048",
+            "S050"
+          ],
+          "how": "The Legislature’s website lists each district’s senator and Assembly members: njleg.state.nj.us/districts.",
+          "how_refs": [
+            "RF65"
+          ]
+        },
         {
           "who": "The Board",
           "do": "Hire lawyers and other professionals through the State’s “fair and open” process: a public notice, written criteria and a public score, so anyone can see why a firm was picked.",
@@ -565,16 +607,6 @@
           "grade": "C",
           "refs": [
             "TX11"
-          ]
-        },
-        {
-          "who": "Residents",
-          "do": "Ask Nutley’s State legislators to let towns set stricter gift limits again.",
-          "why": "A 2023 State law overrode local rules like the one Nutley repealed in January 2024.",
-          "grade": "A",
-          "refs": [
-            "S048",
-            "S050"
           ]
         }
       ],
@@ -725,9 +757,9 @@
           "F035",
           "F037",
           "F040",
-          "S050"
+          "S048"
         ],
-        "text": "The Board may hire lawyers, architects and other professionals without asking for bids. Each firm signs a promise that it made no campaign gift that would bar the contract. But State campaign records show gifts from four of these firms, or their partners, to Commissioner Petracco’s or Commissioner Tucci’s campaigns around the time they were hired. In January 2024 the Board also repealed Nutley’s stricter local gift rule."
+        "text": "The Board may hire lawyers, architects and other professionals without asking for bids. Each firm signs a promise that it made no campaign gift that would bar the contract. But State campaign records show gifts from four of these firms, or their partners, to Commissioner Petracco’s or Commissioner Tucci’s campaigns around the time they were hired. Since a 2023 State law, towns cannot keep stricter gift rules of their own."
       },
       "matters": {
         "grade": "C",
@@ -743,7 +775,7 @@
         ],
         "text": "The signed promise is what the Board relies on. For these four firms, State campaign records show gifts around the time each was hired."
       },
-      "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid, and the Board gave up the stricter local rule that helped."
+      "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid. The Board could post each firm’s contribution list with the vote that hires it."
     },
     {
       "id": "family",
@@ -801,13 +833,20 @@
       ],
       "options": [
         {
-          "who": "The Board",
-          "do": "Post the Township’s nepotism policy, and extend it to cover purchases and sales, not just hiring.",
-          "why": "The policy already covers brothers and sisters, but only when the town hires, promotes or transfers its workers.",
-          "grade": "A",
+          "who": "Residents",
+          "do": "Ask for the bid file on the $200 vehicle sale (Resolution 43-26): who bid, and who the winning bidder is.",
+          "why": "The notice names a Gerard Tucci as the winner, the same name as one of the 777 sellers. Both the call for bids and the award sat in Commissioner Tucci’s own section of the agenda, and the minutes of the March 3, 2026 meeting are not posted, so no one can see how the vote went.",
+          "grade": "C",
           "refs": [
-            "RF40",
-            "RF41"
+            "FT02d",
+            "FT02e",
+            "AR37"
+          ],
+          "how": "Call the Municipal Clerk at 973‑284‑4955, or go to the Municipal Building, first floor, 8 a.m. to 4 p.m. on weekdays. Bills and contracts less than two years old are “immediate access” records.",
+          "how_refs": [
+            "RF53",
+            "RF55",
+            "RF61"
           ]
         },
         {
@@ -820,14 +859,13 @@
           ]
         },
         {
-          "who": "Residents",
-          "do": "Ask for the bid file on the $200 vehicle sale (Resolution 43-26): who bid, and who the winning bidder is.",
-          "why": "The notice names a Gerard Tucci as the winner, the same name as one of the 777 sellers. Both the call for bids and the award sat in Commissioner Tucci’s own section of the agenda, and the minutes of the March 3, 2026 meeting are not posted, so no one can see how the vote went.",
-          "grade": "C",
+          "who": "The Board",
+          "do": "Post the Township’s nepotism policy, and extend it to cover purchases and sales, not just hiring.",
+          "why": "The policy already covers brothers and sisters, but only when the town hires, promotes or transfers its workers.",
+          "grade": "A",
           "refs": [
-            "FT02d",
-            "FT02e",
-            "AR37"
+            "RF40",
+            "RF41"
           ]
         }
       ],
@@ -921,6 +959,22 @@
       ],
       "options": [
         {
+          "who": "Residents",
+          "do": "Ask for records under the State’s Open Public Records Act (OPRA), and appeal if the Township says no.",
+          "why": "Residents have won before: in 2022 a judge ordered police files released, and the Township paid $22,500 to settle.",
+          "grade": "A",
+          "refs": [
+            "OV07",
+            "OV08"
+          ],
+          "how": "Start with the Municipal Clerk, 973‑284‑4955. If the Township says no, you can file a complaint with the State’s Government Records Council.",
+          "how_refs": [
+            "RF53",
+            "RF54",
+            "RF64"
+          ]
+        },
+        {
           "who": "The Board",
           "do": "Set a rule to post the minutes of every meeting within 45 days.",
           "why": "A State appeals court held that minutes released 58 and 94 business days after a meeting were not “promptly available”. Belleville and Lyndhurst post minutes for nearly every meeting, and Nutley’s own Planning Board posts its minutes too.",
@@ -952,16 +1006,6 @@
           "refs": [
             "AR41",
             "AR15"
-          ]
-        },
-        {
-          "who": "Residents",
-          "do": "Ask for records under the State’s Open Public Records Act (OPRA), and appeal if the Township says no.",
-          "why": "Residents have won before: in 2022 a judge ordered police files released, and the Township paid $22,500 to settle.",
-          "grade": "A",
-          "refs": [
-            "OV07",
-            "OV08"
           ]
         }
       ],
@@ -1025,6 +1069,13 @@
     "corrections_title": "Corrections we have made",
     "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
     "corrections": [
+      {
+        "text": "Chapter 3 presented the January 2024 repeal of Nutley’s stricter gift rule as the Board’s choice, and said the Board “gave up” that rule. A 2023 State law ended towns’ power to keep such rules, and the State told towns to repeal them as housekeeping. The repeal is now described that way, and it no longer counts against the Board.",
+        "refs": [
+          "S048",
+          "S050"
+        ]
+      },
       {
         "text": "Chapter 2’s headline said “Settled in a day”. The Board’s own September 2026 FAQ says the settlement followed “several months of negotiations”. What the record shows is narrower: the final agreement was approved the evening after it reached the commissioners. The headline now says so.",
         "refs": [
@@ -1630,6 +1681,19 @@
         "DA01",
         "RC06"
       ]
+    },
+    {
+      "ch": "say",
+      "grade": "C",
+      "refs": [
+        "DC08",
+        "DA15",
+        "DA34",
+        "S074",
+        "V019",
+        "V007"
+      ],
+      "text": "When residents ask, Board members often say the decision belongs to someone else: the State, the developer, the Planning Board. The record shows most of those decisions are the Board’s own, and some of their words do not match the minutes."
     }
   ],
   "short_close": "We believe this adds up to a town run for insiders. You do not have to take our word for it: tap “source” after any line to see the document yourself.",
@@ -1683,16 +1747,6 @@
       "refs": [
         "TL16",
         "TL17"
-      ]
-    },
-    {
-      "date": "January 2024",
-      "ch": "ch-money",
-      "grade": "A",
-      "text": "The Board repeals Nutley’s stricter rule on campaign gifts from contractors.",
-      "refs": [
-        "S050",
-        "S048"
       ]
     },
     {
@@ -1816,5 +1870,193 @@
         "OC29"
       ]
     }
-  ]
+  ],
+  "say": {
+    "title": "What they say, and what the record shows",
+    "lede": "Board members often say a decision belongs to someone else: the State, the developer, the Planning Board, the law. In the cases below, the record shows the decision was the Board’s own, or the words do not match the minutes. We put what was said beside the record. You can judge.",
+    "groups": [
+      {
+        "title": "When they say it is someone else’s decision",
+        "rows": [
+          {
+            "who": "Mayor Kelly",
+            "when": "July 7, 2026, asked about limits on a data center’s power use",
+            "said": "that’s something we can’t dictate as a board",
+            "said_refs": [
+              "DC08"
+            ],
+            "points": "the State Legislature",
+            "record": "The Board wrote the plan that allows a data center on Kingsland Street by right, on Mayor Kelly’s own motion. Limits can still go into the redevelopment agreement, which the Board itself must approve and has not signed. The State’s own guidance urges towns to hold public hearings on such terms.",
+            "grade": "A",
+            "refs": [
+              "DA14",
+              "DA15",
+              "DA20",
+              "DA31",
+              "DC05"
+            ],
+            "ch": "kingsland"
+          },
+          {
+            "who": "Mayor Kelly",
+            "when": "June 11, 2026, in the State of the Township address",
+            "said": "no such application has been filed",
+            "said_refs": [
+              "RC07"
+            ],
+            "points": "a future application",
+            "record": "No application is needed to decide whether a data center can go there: the Board’s plan already allows it. Deputy Mayor Evans said so in December 2025: “That determination was made in the redevelopment plan that was adopted this past summer.”",
+            "grade": "A",
+            "refs": [
+              "DA15",
+              "DA34"
+            ],
+            "ch": "kingsland"
+          },
+          {
+            "who": "The Board",
+            "when": "September 25, 2026, in its data-center FAQ",
+            "said": "Prism placed a sign at the site advertising it as available for a data center. The sign led to residents requesting information",
+            "said_refs": [
+              "S074"
+            ],
+            "points": "the developer’s sign",
+            "record": "The Board’s own plan lists data centers first among the uses allowed there. In June 2025 the Township announced the new zone “so that the property can be transformed into a data center”, and its own lawyer called a data center “a definite plus”.",
+            "grade": "A",
+            "refs": [
+              "DA15",
+              "S073",
+              "S069"
+            ],
+            "ch": "kingsland"
+          },
+          {
+            "who": "The Board",
+            "when": "September 25, 2026, in its data-center FAQ",
+            "said": "residents will be able to participate in the planning board hearings",
+            "said_refs": [
+              "S075"
+            ],
+            "points": "the Planning Board",
+            "record": "The Planning Board can review only the building plans. Whether a data center can go there was already decided by the Board’s plan. The Board’s own vote on the redevelopment agreement is where residents can still ask for limits.",
+            "grade": "A",
+            "refs": [
+              "DA34",
+              "DA20",
+              "DA31"
+            ],
+            "ch": "kingsland"
+          },
+          {
+            "who": "Commissioner Evans",
+            "when": "January 7, 2025, on having the sellers renovate 777",
+            "said": "do it much quicker than if we were to do it through public contracting law which we don’t have to do",
+            "said_refs": [
+              "S003"
+            ],
+            "points": "the law",
+            "record": "Bidding law did not apply because of how the Board set up the deal: about $7 million of renovation was folded into a land purchase. That was the Board’s choice.",
+            "grade": "C",
+            "refs": [
+              "S002",
+              "S003",
+              "F001"
+            ],
+            "ch": "ch-deal"
+          }
+        ]
+      },
+      {
+        "title": "When their words and the record disagree",
+        "rows": [
+          {
+            "who": "Commissioner Tucci",
+            "when": "September 16, 2025, answering a resident",
+            "said": "I recused myself from every vote that had anything to do with any of that building",
+            "said_refs": [
+              "V019"
+            ],
+            "points": "",
+            "record": "The minutes show Commissioner Tucci seconding and voting yes, with no exception, on three bill lists that paid the group $3.18 million: January 21, April 1 and July 1, 2025. Commissioner Tucci did abstain on four others.",
+            "grade": "A",
+            "refs": [
+              "V007",
+              "V009",
+              "V014",
+              "V010",
+              "V012",
+              "V013",
+              "V015"
+            ],
+            "ch": "ch-deal"
+          },
+          {
+            "who": "Deputy Mayor Evans",
+            "when": "September 16, 2025, the same meeting",
+            "said": "on every item of the payments … on our bill list, [Commissioner Tucci] has abstained from voting on that item",
+            "said_refs": [
+              "S006"
+            ],
+            "points": "",
+            "record": "The same three bill lists record a yes vote from Commissioner Tucci, with no exception.",
+            "grade": "A",
+            "refs": [
+              "V007",
+              "V009",
+              "V014"
+            ],
+            "ch": "ch-deal"
+          },
+          {
+            "who": "Commissioner Evans",
+            "when": "January 7, 2025, on the 777 deal",
+            "said": "we’re saving about a million and a half to do it this way",
+            "said_refs": [
+              "TL15"
+            ],
+            "points": "",
+            "record": "The appraisal behind the price has never been posted, so no one outside the Board can check that figure.",
+            "grade": "C",
+            "refs": [
+              "AR33"
+            ],
+            "ch": "ch-deal"
+          },
+          {
+            "who": "Mayor Scarpelli",
+            "when": "September 20, 2022, on the $85,000 flood study",
+            "said": "we’ll have the final report",
+            "said_refs": [
+              "RC16"
+            ],
+            "points": "",
+            "record": "Four years later no final flood report is among the Township’s posted files, though the study was paid in full.",
+            "grade": "C",
+            "refs": [
+              "RC18",
+              "RC27"
+            ],
+            "ch": "records"
+          },
+          {
+            "who": "The Board",
+            "when": "September 25, 2026, in its data-center FAQ",
+            "said": "The Board of Commissioners remains committed to transparency",
+            "said_refs": [
+              "S076"
+            ],
+            "points": "",
+            "record": "The Board has posted minutes for 7 of its 21 meetings this year, and none since July 7. The Kingsland settlement and its tax-break terms are not posted.",
+            "grade": "C",
+            "refs": [
+              "AR37",
+              "RC03",
+              "RC06"
+            ],
+            "ch": "records"
+          }
+        ]
+      }
+    ]
+  }
 }

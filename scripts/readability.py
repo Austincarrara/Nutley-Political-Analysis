@@ -78,6 +78,8 @@ def blocks(d):
         "Chapters: their side, the record and our judgment": [c["their"]["text"] for c in ch["chapters"] if c.get("their")] + [r["text"] for c in ch["chapters"] for r in c.get("reply", [])]
             + [c["judgment"] for c in ch["chapters"] if c.get("judgment")],
         "Chapter 2: who worked the deal": [x["text"] for c in ch["chapters"] if c.get("deal") for x in c["deal"]["lines"]] + [c["deal"]["note"] for c in ch["chapters"] if c.get("deal")],
+        "Their words beside the record": ([ch["say"]["lede"]] + [r["record"] for g in ch["say"]["groups"] for r in g["rows"]]) if ch.get("say") else [],
+        "How to act on each option": [o["how"] for c in ch["chapters"] for o in c["options"] if o.get("how")],
         "What the Township posts": [d["records"]["lede"], d["records"]["grid_note"], d["records"]["grid_takeaway"]],
     }
     return out

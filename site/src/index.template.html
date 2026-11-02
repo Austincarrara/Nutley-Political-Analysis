@@ -22,14 +22,26 @@
   <p class="eyebrow"><span class="op-label">Opinion</span> Final draft · for legal review · not yet published</p>
   <h1 id="headline"></h1>
   <p class="sub" id="headline-sub"></p>
+  <div class="tools-row">
+    <button class="btn" id="textsize" type="button" aria-label="Change text size">Text size: normal</button>
+    <button class="btn" id="theme" type="button" aria-label="Switch between a light and a dark screen">Light or dark: automatic</button>
+  </div>
   <div class="short" id="short"></div>
+  <nav class="quick" aria-label="Three things anyone can do">
+    <p class="quick-h">Want to do something about it? Three things anyone can do, renters included:</p>
+    <ul>
+      <li><a href="#tool-meeting">Speak at a Board meeting</a></li>
+      <li><a href="#tool-clerk">Ask the Clerk for a record</a></li>
+      <li><a href="#tool-complaint">File an ethics complaint</a></li>
+    </ul>
+  </nav>
   <div class="banner howuse">
     <p class="howuse-h"><b>How to use this page</b></p>
     <ul>
       <li>Tap the underlined word <span class="ev-sample">source</span> after a line to see the actual document it comes from.</li>
       <li>Tap a box marked <span class="open-sample">Open</span> to read more. Tap it again to close it.</li>
       <li>Tap a word with a dotted line under it to see what it means.</li>
-      <li>Tap <b>Text size</b> below to make the words bigger.</li>
+      <li>Tap <b>Text size</b> at the top to make the words bigger, and <b>Listen</b> to hear a part read aloud.</li>
     </ul>
     <p class="small">The officials and firms named have not yet been asked to respond; each will be, before release.</p>
   </div>
@@ -51,8 +63,6 @@
       </ul>
       <p class="small">Chapter headlines, numbers and the short version use only official records and our counts of them. In charts, the point is <span class="ck ck-hot">orange</span> and the rest are <span class="ck ck-ctx">gray</span>, for scale; <span class="ck ck-twp">blue</span> is money or action of the Township itself. Every chart opens as a table, and every bar, dot or row opens its records.</p>
     </details>
-    <button class="btn" id="textsize" type="button" aria-label="Change text size">Text size: normal</button>
-    <button class="btn" id="theme" type="button" aria-label="Change color theme">Colors: automatic</button>
   </div>
   <p class="small" id="through"></p>
 </header>
@@ -65,7 +75,8 @@
   <li><a href="#ch-money">3 · Contracts and gifts</a></li>
   <li><a href="#family">4 · Relatives</a></li>
   <li><a href="#records">5 · A thin record</a></li>
-  <li><a href="#act">What should happen</a></li>
+  <li><a href="#say">Their words</a></li>
+  <li><a href="#act">What you can do</a></li>
   <li><a href="#fair">Fair play</a></li>
   <li><a href="#people">Names</a></li>
   <li><a href="#words">Words</a></li>
@@ -106,13 +117,21 @@
   <div class="ch-more" id="records-more"></div>
 </section>
 
+<section id="say" aria-labelledby="h-say">
+  <header>
+    <h2 id="h-say"></h2>
+    <p class="lede" id="say-lede"></p>
+  </header>
+  <div id="say-body"></div>
+</section>
+
 <section id="act" aria-labelledby="h-act">
   <header>
     <h2 id="h-act"></h2>
     <p class="lede" id="act-lede"></p>
   </header>
-  <div id="should-body"></div>
   <div id="act-body"></div>
+  <div id="should-body"></div>
 </section>
 
 <section id="fair" aria-labelledby="h-fair">

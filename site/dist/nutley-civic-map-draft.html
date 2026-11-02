@@ -99,9 +99,7 @@ p { margin: 0 0 .8em; }
 .top h1 { font-size: clamp(2rem, 1.4rem + 3vw, 3.1rem); letter-spacing: -.02em; }
 .top .sub { font-size: 1.125rem; color: var(--ink2); max-width: 62ch; margin-top: .6rem; }
 .banner { margin-top: 18px; padding: 12px 14px; background: var(--note-bg); border: 1px solid var(--note-line); border-radius: 8px; font-size: .9375rem; max-width: 80ch; }
-.legend-row { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 16px; align-items: center; font-size: .875rem; color: var(--ink2); }
-.legend-row .item { display: inline-flex; gap: 6px; align-items: center; }
-.toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
 nav.sec { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--hair); margin: 14px calc(-1 * max(16px, env(safe-area-inset-left, 0px))) 0; padding: 0 max(16px, env(safe-area-inset-left, 0px)); overflow-x: auto; }
 nav.sec ul { display: flex; gap: 4px; list-style: none; margin: 0 auto; padding: 6px 0; max-width: 1040px; white-space: nowrap; }
 nav.sec a { display: inline-block; padding: 8px 12px; border-radius: 999px; text-decoration: none; color: var(--ink2); font-size: .9rem; min-height: 40px; }
@@ -130,35 +128,11 @@ section > header { margin-bottom: 18px; }
 .ev:hover { background: var(--sel); }
 
 /* numbers */
-.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 12px; }
-.tile { display: block; padding: 16px 16px 14px; background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; text-decoration: none; color: inherit; }
-.tile:hover { border-color: var(--axis); box-shadow: var(--shadow); }
-.tile .v { font: 600 clamp(2.4rem, 2rem + 2vw, 3.1rem)/1 var(--sans); letter-spacing: -.02em; }
-.tile .l { margin-top: 6px; font-weight: 600; }
-.tile .s { margin-top: 6px; font-size: .875rem; color: var(--ink2); }
-.tile .grades { margin-top: 10px; }
 
 /* schematic */
-.schematic { max-width: 600px; margin: 8px auto 0; }
-.schematic svg { width: 100%; height: auto; display: block; }
-.sch-box { fill: var(--surface); stroke: var(--axis); stroke-width: 1.2; }
-.sch-box.main { stroke: var(--ink); stroke-width: 1.6; }
-.sch-t { font: 600 13px var(--sans); fill: var(--ink); }
-.sch-s { font: 400 11.5px var(--sans); fill: var(--ink2); }
-.sch-l { font: 500 11px var(--sans); fill: var(--muted); }
-.sch-arrow { stroke: var(--ink2); stroke-width: 1.4; fill: none; }
-.sch-rule { stroke: var(--orange); stroke-width: 2; fill: none; stroke-dasharray: 6 5; }
-.rule-note { margin-top: 14px; padding: 12px 14px; border-left: 3px solid var(--orange); background: var(--surface); border-radius: 0 8px 8px 0; font-size: .9375rem; max-width: 70ch; }
-.seats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 18px; }
-.seat { padding: 10px 12px; background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; font-size: .875rem; }
-.seat b { display: block; font-size: 1rem; }
-.seat .tag { display: inline-block; margin-top: 4px; font-size: .75rem; color: var(--ink2); border: 1px solid var(--axis); border-radius: 999px; padding: 1px 8px; }
 
 /* bars */
-.per100 { display: flex; gap: 2px; height: 34px; margin: 14px 0 10px; }
-.per100 .seg { height: 100%; display: flex; align-items: center; justify-content: center; font: 700 .9rem var(--sans); border-radius: 0; min-width: 0; overflow: visible; }
-.per100 .seg:first-child { border-radius: 6px 0 0 6px; }
-.per100 .seg:last-child { border-radius: 0 6px 6px 0; }
+
 .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; flex: none; }
 .key { display: grid; gap: 6px; font-size: .9375rem; }
 .key div { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
@@ -176,22 +150,18 @@ section > header { margin-bottom: 18px; }
 .sup li > button { all: unset; display: block; width: 100%; box-sizing: border-box; padding: 12px 14px; cursor: pointer; }
 .sup li > button:hover { background: var(--sel); }
 .sup li > button:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
-.sup .r1 { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+
 .sup .nm { font-weight: 600; }
 .sup .amt { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
 .sup .bar { height: 8px; margin: 8px 0 6px; }
 .sup .bar i { display: block; height: 8px; background: var(--blue); border-radius: 0 4px 4px 0; }
-.sup .r3 { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; font-size: .8125rem; color: var(--ink2); }
+
 .chip { display: inline-block; padding: 1px 8px; border: 1px solid var(--axis); border-radius: 999px; font-size: .75rem; color: var(--ink); background: transparent; white-space: nowrap; }
-.chip.warn { border-style: dashed; }
 
 /* committees */
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .8125rem; color: var(--ink2); margin: 10px 0 14px; }
 .legend span { display: inline-flex; align-items: center; }
-.cm { display: grid; gap: 14px; margin-top: 8px; }
-.cm-row .cap { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-bottom: 4px; }
-.cm-row .cap b { font-size: 1rem; }
-.cm-row .cap span { color: var(--ink2); font-size: .875rem; }
+
 .stack { display: flex; gap: 2px; height: 26px; }
 .stack .seg { height: 100%; min-width: 2px; cursor: default; position: relative; }
 .stack .seg:first-child { border-radius: 4px 0 0 4px; }
@@ -202,12 +172,9 @@ table { border-collapse: collapse; width: 100%; font-size: .875rem; }
 th, td { padding: 8px 10px; text-align: left; border-top: 1px solid var(--hair); vertical-align: top; }
 thead th { border-top: 0; font-weight: 600; color: var(--ink2); font-size: .8125rem; background: transparent; position: sticky; top: 0; }
 td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.cell-bar { background: linear-gradient(90deg, var(--seg-light) var(--p, 0%), transparent var(--p, 0%)); }
+
 details.tv { margin-top: 10px; }
 details.tv > summary { cursor: pointer; font-size: .875rem; color: var(--link); padding: 6px 0; }
-.callouts { display: grid; gap: 10px; margin-top: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-.callout { padding: 12px 14px; background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; font-size: .9rem; }
-.callout b { display: block; margin-bottom: 2px; }
 
 /* cases */
 .case { margin-top: 28px; padding: 16px; background: var(--surface); border: 1px solid var(--ring); border-radius: 14px; }
@@ -263,7 +230,7 @@ blockquote.q { margin: 0 0 8px; padding: 0 0 0 12px; border-left: 3px solid var(
 .pv .foot { padding: 10px 16px 14px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; border-top: 1px solid var(--hair); }
 
 /* card index */
-.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 14px; }
+
 .kind { margin-top: 28px; }
 .kind > h3 { margin-bottom: 4px; }
 .kind > p { color: var(--ink2); margin-bottom: 10px; }
@@ -283,7 +250,6 @@ details.ci .pv { margin: 0; }
 .row2 b { color: var(--ink2); font-weight: 600; }
 .nf { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
 .nf li { padding: 12px 14px 12px 16px; background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; border-left: 4px solid var(--axis); }
-
 
 /* drawer and tooltip */
 #drawer { position: fixed; z-index: 50; background: var(--surface); color: var(--ink); box-shadow: var(--shadow); display: flex; flex-direction: column; border: 1px solid var(--ring);
@@ -316,7 +282,7 @@ footer.about ul { padding-left: 1.2em; max-width: 78ch; }
 footer.about li { margin-bottom: 6px; }
 
 @media print {
-  nav.sec, #drawer, .scrim, #tip, .toolbar { display: none !important; }
+  nav.sec, #drawer, .scrim, #tip { display: none !important; }
   body { background: #fff; color: #000; }
   details > * { display: block !important; }
 }
@@ -324,16 +290,12 @@ footer.about li { margin-bottom: 6px; }
 /* anchors land below the sticky section bar */
 main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px; }
 /* filter chips: on = outlined with a check, off = dashed and quiet */
-.btn.chipf { min-height: 36px; padding: 4px 12px; font-size: .85rem; }
-.btn.chipf[aria-pressed="true"] { background: var(--surface); color: var(--ink); border: 2px solid var(--ink); padding: 3px 11px; }
-.btn.chipf[aria-pressed="true"]::before { content: "✓"; font-weight: 700; }
-.btn.chipf[aria-pressed="false"] { border-style: dashed; color: var(--ink2); background: transparent; }
+
 .tl-axis.halo { paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
 .hint { display: none; font-size: .8125rem; color: var(--ink2); margin: 6px 0 0; }
 @media (max-width: 760px) {
   .hint { display: block; }
-  .cm-row .cap { display: block; }
-  .cm-row .cap span { display: block; }
+
 }
 @media (max-width: 520px) {
   .pv dd { margin-bottom: 14px; }
@@ -341,23 +303,21 @@ main > section, .case, details.ci, #how, footer.about { scroll-margin-top: 64px;
 }
 
 /* ---- plain-language layer ---- */
-.start-list, .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-width: 78ch; }
-.start-list { counter-reset: s; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-width: 78ch; }
+
 .steps { counter-reset: a; }
-.start-list li, .steps li { position: relative; padding: 12px 14px 12px 50px; background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; }
-.start-list li { counter-increment: s; }
+.steps li { position: relative; padding: 12px 14px 12px 50px; background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; }
+
 .steps li { counter-increment: a; }
-.start-list li::before, .steps li::before { position: absolute; left: 14px; top: 12px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font: 700 .85rem var(--sans); }
-.start-list li::before { content: counter(s); background: var(--ink); color: var(--bg); }
+.steps li::before { position: absolute; left: 14px; top: 12px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font: 700 .85rem var(--sans); }
+
 .steps li::before { content: counter(a); border: 2px solid var(--ink); color: var(--ink); }
 .steps li > b { display: block; }
 .steps li p { margin: 2px 0 0; }
-.start-q { margin-top: 18px; max-width: 70ch; font-size: 1.125rem; }
-.bars.cmp .fill { background: var(--seg-dark); }
-.bars.cmp .fill.hot { background: var(--blue); }
+
 button.bar-row { font: inherit; color: inherit; background: transparent; border: 0; border-radius: 6px; text-align: left; width: calc(100% + 12px); padding: 4px 6px; margin: 0 -6px; cursor: pointer; }
 button.bar-row:hover { background: var(--sel); }
-.callout.rot { margin-top: 24px; max-width: 78ch; }
+
 .calc { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
 .calc label { display: inline-flex; gap: 8px; align-items: center; }
 .calc input { font: inherit; min-height: 40px; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--axis); background: var(--surface); color: var(--ink); width: 11rem; max-width: 100%; }
@@ -374,7 +334,7 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 @media (max-width: 720px) { .two-col { grid-template-columns: 1fr; } }
 .panel .lab { font: 700 .7rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-.mynote2 { margin-top: 12px; padding: 12px 14px; background: var(--note-bg); border: 1px solid var(--note-line); border-radius: 8px; font-size: .9375rem; max-width: 78ch; }
+
 .fam-blocks { display: grid; gap: 14px; margin-top: 22px; }
 .fam-block { background: var(--surface); border: 1px solid var(--ring); border-radius: 14px; padding: 14px 16px; }
 .fam-block > summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin-bottom: 10px; }
@@ -394,19 +354,7 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 .dc-law td:nth-child(3) { color: var(--ink); }
 .dc-law td, .dc-law th { vertical-align: top; }
 .fam-block .ns, .fam-block .st { margin: 4px 0 0; font-size: .9rem; color: var(--ink2); }
-.fam-others { margin-top: 22px; max-width: 78ch; }
-.fam-chart { margin-top: 22px; }
-.fam-chart h3 { margin-bottom: 8px; }
-.fam-chart h4 { margin: 0 0 8px; font: 700 1rem/1.3 var(--sans); }
-.chart-cols { margin-top: 18px; align-items: start; }
-.fam-chart .mynote2 { margin-top: 16px; }
-.fam-chart .key > div { flex-wrap: nowrap; }
-.fam-chart .key > div > span:last-child { flex: 1 1 0; min-width: 0; }
-.fam-others h3 { margin-bottom: 8px; }
-.qs { margin-top: 18px; max-width: 78ch; }
-.qs h3 { margin-bottom: 4px; }
-.qs ul { margin: 0; padding-left: 1.2em; }
-.qs li { margin-bottom: 6px; }
+
 .gloss { display: grid; grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr); margin: 0; border: 1px solid var(--ring); border-radius: 12px; background: var(--surface); overflow: hidden; }
 .gloss dt { font-weight: 600; padding: 10px 14px; border-top: 1px solid var(--hair); }
 .gloss dd { margin: 0; padding: 10px 14px; border-top: 1px solid var(--hair); }
@@ -417,18 +365,10 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 /* keep the hidden labels inside the table's own scroll box, or they widen the page on phones */
 #records .tbl-wrap { position: relative; }
-.who-grid { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-.who-tile { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 12px 14px; min-width: 0; }
-.who-tile a { font-weight: 600; }
-.who-tile p { margin: 4px 0 0; font-size: .9375rem; color: var(--ink2); }
-.dept .dept-plain { margin: 0 0 12px; max-width: 78ch; }
+
 .dept .ask { margin: 8px 0 0; font-size: .9375rem; }
 .dept .parts { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--hair); }
 .dept .parts .lab { font: 700 .7rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-.part-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.part-list li { font-size: .8125rem; border: 1px solid var(--hair); border-radius: 999px; padding: 2px 10px; background: var(--bg); max-width: 100%; }
-.part-list .amt { margin-left: 6px; color: var(--ink2); font-variant-numeric: tabular-nums; }
-.part-list li.inactive { font-style: italic; color: var(--muted); }
 
 /* ---- what the Township posts ---- */
 .mgrid th[scope="row"] { white-space: nowrap; font-weight: 600; }
@@ -442,26 +382,25 @@ details.ci .exact { margin: 0; color: var(--ink2); font-size: .9375rem; }
 .mg.empty { color: var(--muted); }
 .mg-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; }
 .mg-key .sw { height: 8px; vertical-align: 1px; }
-.rec-main p { margin: 4px 0 0; font-size: .9375rem; }
+
 .gtag { display: inline-block; margin: 0 4px 0 3px; padding: 0 6px; border: 1px dashed var(--axis); border-radius: 999px; font-size: .72rem; line-height: 1.5; color: var(--ink2); vertical-align: 1px; max-width: 100%; }
 /* outside checks: four cards, two across on wide screens */
 .st-posted::before { background: var(--blue); }
 .st-partly::before { background: var(--yellow); }
 .st-missing::before { background: var(--orange); }
 .st-state::before { background: var(--aqua); }
-@media (max-width: 520px) { .rec-list li { grid-template-columns: 1fr; gap: 6px; } .mgrid th[scope="row"] { white-space: normal; min-width: 7.5rem; } .mgrid td.mg { min-width: 4.2rem; } }
+@media (max-width: 520px) { .mgrid th[scope="row"] { white-space: normal; min-width: 7.5rem; } .mgrid td.mg { min-width: 4.2rem; } }
 
 /* ---- our view: the one opinion section, set apart like an editorial page ---- */
 main > section.opinion { border-top: 3px solid var(--ink); }
-.op-kicker { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; margin: 0 0 12px; }
+
 .op-label { font: 700 .75rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--bg); background: var(--ink); border-radius: 4px; padding: 5px 8px; }
-.op-by { font-size: .875rem; font-style: italic; color: var(--ink2); }
+
 .op-thesis { font: 500 1.25rem/1.5 var(--serif); max-width: 62ch; margin: 0; padding: 2px 0 2px 18px; border-left: 4px solid var(--ink); }
-.op-point .facts { margin-bottom: 12px; }
+
 .op-their { margin: 4px 0 0; padding: 10px 12px; max-width: 78ch; font-size: .9375rem; color: var(--ink2); background: var(--bg); border: 1px dashed var(--axis); border-radius: 8px; }
 .op-their b { color: var(--ink); }
-.op-end { margin-top: 18px; }
-.op-end .panel { min-width: 0; }
+
 .op-list { margin: 10px 0 0; padding-left: 1.2em; display: grid; gap: 8px; font-size: .9375rem; }
 
 /* ---- our view: tactic cards ---- */
@@ -530,8 +469,7 @@ main > section.opinion { border-top: 3px solid var(--ink); }
    2. Emphasis: the point is orange, the rest gray for scale; blue is the Township's own money or action.
    3. The comparison is written on the chart, next to the bars it compares.
    4. Values are labeled directly; every chart opens as a table and every number links to its record. */
-.chart-key { margin: 18px 0 0; padding: 10px 14px; border: 1px solid var(--hair); border-radius: 10px; background: var(--surface); font-size: .9rem; color: var(--ink2); max-width: 80ch; }
-.chart-key b { color: var(--ink); }
+
 .ck { font-weight: 600; color: var(--ink); white-space: nowrap; }
 .ck::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; }
 .ck-hot::before { background: var(--orange); }
@@ -544,8 +482,7 @@ main > section.opinion { border-top: 3px solid var(--ink); }
 .sup .bar i { background: var(--seg-mid); }
 .sup li.focus { box-shadow: inset 4px 0 0 var(--orange); }
 .sup li.focus .bar i { background: var(--orange); }
-.sup-note { margin: 0; padding: 0 14px 12px; font-size: .875rem; color: var(--ink2); max-width: 80ch; }
-.chip.nobid { border-color: var(--orange); }
+
 .mgrid td.mg.focus { outline: 2px solid var(--orange); outline-offset: -3px; border-radius: 6px; }
 .sw.k-books, .ladder .fill.k-books { background: var(--seg-mid); }
 .sw.k-paid, .ladder .fill.k-paid { background: var(--ink); }
@@ -563,14 +500,7 @@ details.case-d > summary .cd-t { font: 600 1.05rem/1.3 var(--serif); }
 details.case-d > summary .cd-n { font-size: .875rem; color: var(--ink2); font-variant-numeric: tabular-nums; }
 details.case-d[open] > summary { border-bottom: 1px solid var(--hair); }
 details.case-d > .case { border: 0; margin: 0; }
-details.sup-more { margin-top: 10px; }
-details.sup-more > summary { cursor: pointer; color: var(--link); font-weight: 600; padding: 6px 0; }
-details.outline { margin: 18px 0 0; padding: 12px 16px; border: 1px solid var(--hair); border-left: 4px solid var(--orange); border-radius: 10px; background: var(--surface); max-width: 90ch; }
-details.outline > summary { cursor: pointer; font-weight: 700; }
-.ol-list { margin: 8px 0; padding-left: 1.4em; display: grid; gap: 10px; }
-.ol-list li > a { font-weight: 600; margin-right: 8px; }
-.ol-list .ol-m, .ol-list .ol-g { display: inline-flex; gap: 6px; margin-right: 8px; vertical-align: middle; }
-.ol-list .ol-t { display: block; color: var(--ink2); font-size: .9rem; margin-top: 2px; }
+
 /* the 777 timeline */
 .tl777 { width: 100%; min-width: 0; }
 .tl777 svg { display: block; max-width: 100%; }
@@ -619,9 +549,7 @@ details.outline > summary { cursor: pointer; font-weight: 700; }
 .bench-lab { margin: 6px 0 2px; font-weight: 600; font-size: .875rem; color: var(--ink2); }
 .bench-fig .bar-row { grid-template-columns: minmax(90px, 140px) 1fr auto; }
 /* residents' concerns against the record */
-.res-concerns { list-style: none; margin: 8px 0 16px; padding: 0; display: grid; gap: 10px; max-width: 86ch; }
-.res-concerns li { padding: 10px 12px; background: var(--surface); border: 1px solid var(--hair); border-radius: 8px; }
-.res-concerns li p { margin: 4px 0 0; }
+
 /* the case in one minute */
 .stance { max-width: 72ch; border-left: 3px solid var(--orange); padding: 2px 0 2px 12px; margin: 4px 0 12px; font-weight: 600; }
 /* chart marks that open their sources */
@@ -635,11 +563,7 @@ details.outline > summary { cursor: pointer; font-weight: 700; }
 .src-item h4 { margin: 0 0 4px; font-size: .9rem; }
 /* the retainer's five equal shares */
 .adv-split { margin-top: 12px; }
-.split-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; }
-.split-cell { background: var(--orange); color: var(--on-orange); padding: 6px 6px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.split-cell:first-child { border-radius: 4px 0 0 4px; } .split-cell:last-child { border-radius: 0 4px 4px 0; }
-.split-d { font-size: .72rem; line-height: 1.15; overflow-wrap: anywhere; } .split-v { font-weight: 700; font-size: .85rem; }
-@media (max-width: 520px) { .split-row { grid-template-columns: minmax(0, 1fr); } .split-cell { border-radius: 4px !important; flex-direction: row; justify-content: space-between; } }
+
 /* the flood order's payments */
 .ftl-pay { margin: 4px 0 6px; }
 .ftl-pay-in { position: relative; height: 46px; margin: 0 14px; }
@@ -679,7 +603,6 @@ details.outline > summary { cursor: pointer; font-weight: 700; }
 .o3-tally { display: inline-block; font: 700 .78rem/1 var(--sans); padding: 4px 7px; border-radius: 4px; background: var(--orange); color: var(--on-orange); }
 .o3-day.money .o3-tally { background: var(--blue); color: var(--on-blue); }
 /* the Kingsland site against 492 River Road: two measures, two lots, focus on Kingsland */
-@media (max-width: 520px) { .sc-bars .bar-row { grid-template-columns: 1fr auto; } }
 
 /* opinion-first header: the label, and the two dropdown aids (words, how to read) */
 .top .eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
@@ -697,22 +620,15 @@ details.outline > summary { cursor: pointer; font-weight: 700; }
 @media (max-width: 640px) { .gloss { grid-template-columns: minmax(0, 1fr); } .gloss dd { border-top: 0; padding-top: 0; } }
 
 /* the argument, chapter by chapter */
-.claims { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; max-width: 86ch; }
-.claims a { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); gap: 12px; align-items: start; padding: 10px 12px; border: 1px solid var(--ring); border-radius: 10px; background: var(--surface); color: var(--ink); text-decoration: none; }
-.claims a:hover, .claims a:focus-visible { border-color: var(--ink2); }
-.cl-n { font: 700 1.1rem/2.2rem var(--serif); text-align: center; border-radius: 999px; background: var(--ink); color: var(--bg); height: 2.2rem; }
-.cl-t { display: grid; gap: 2px; }
-.cl-t b { font-family: var(--serif); font-size: 1.05rem; }
-.cl-t span { color: var(--ink2); }
 
 /* each chapter opens with its claim and what the record shows */
 .chapter .ch-head header { margin-bottom: 14px; }
 .ch-kicker { font: 700 .75rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--orange); margin: 0 0 8px; }
-.ch-claim { font: 500 1.15rem/1.5 var(--serif); color: var(--ink); max-width: 64ch; margin: 10px 0 0; }
+
 .ch-point { max-width: 80ch; padding: 12px 16px; border-left: 4px solid var(--orange); background: var(--surface); border-radius: 0 10px 10px 0; margin-bottom: 20px; }
 .ch-point p { margin: 0; }
 .ch-point .ch-point-h { font: 700 .72rem/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-.ch-note { max-width: 80ch; margin-top: 14px; }
+
 .chapter h3 { margin-top: 26px; margin-bottom: 8px; }
 #case-body > h3 { margin-top: 28px; margin-bottom: 8px; }
 
@@ -725,7 +641,6 @@ details.fold[open] > summary { border-bottom: 1px solid var(--hair); }
 details.fold > :not(summary) { margin-left: 14px; margin-right: 14px; }
 details.fold > :last-child { margin-bottom: 14px; }
 details.fold > .tbl-wrap { margin-top: 12px; }
-
 
 /* ===== Nutley design: masthead, chapter openers, headline numbers, options ===== */
 .mast { background: var(--mast-bg); color: var(--on-mast); margin: 0 calc(-1 * max(16px, env(safe-area-inset-right, 0px))) 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding: 0 max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); }
@@ -746,7 +661,7 @@ h2 { font-weight: 700; }
 .chapter .ch-head header { border-top: 3px solid var(--brand); padding-top: 14px; }
 .ch-kicker { color: var(--brand); font-size: .78rem; }
 .chapter h2 { font-size: clamp(1.65rem, 1.25rem + 1.6vw, 2.3rem); max-width: 26ch; }
-.ch-claim { font-size: 1.2rem; }
+
 .ch-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 18px 0 16px; }
 .ch-stat { display: grid; gap: 6px; align-content: start; padding: 14px 14px 12px; background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; min-width: 0; }
 .cs-n { font: 700 clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem)/1.05 var(--serif); color: var(--brand); letter-spacing: -.01em; }
@@ -767,17 +682,14 @@ h2 { font-weight: 700; }
 .opt-why { margin: 0 0 2px; font-size: .9rem; color: var(--ink2); max-width: 78ch; }
 .opt-because { font-weight: 600; }
 .adv-total { margin: 8px 0 4px; font-size: .95rem; }
-.claims .cl-n { background: var(--brand); color: var(--on-mast); }
-:root[data-theme="dark"] .claims .cl-n { color: #141011; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .claims .cl-n { color: #141011; } }
+
 .about { border-top: 3px solid var(--brand); }
 .op-thesis { border-left-color: var(--brand); }
-
 
 /* ===== cleaner pass: near-black text, maroon only as an accent, fewer boxes and badges ===== */
 a { color: var(--link); text-decoration-color: color-mix(in srgb, var(--brand) 70%, transparent); text-decoration-thickness: 1px; }
 a:hover { text-decoration-color: var(--brand); }
-.cs-n, .proof-tile .pt-n, .ch-kicker, .opt-who, .opt-list li::before, .claims .cl-n { color: var(--brand-ink); }
+.cs-n, .ch-kicker, .opt-who, .opt-list li::before { color: var(--brand-ink); }
 .op-label, nav.sec a[aria-current="true"] { background: var(--brand-ink); color: var(--bg); }
 :root[data-theme="dark"] .op-label, :root[data-theme="dark"] nav.sec a[aria-current="true"] { color: #141011; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .op-label, :root:not([data-theme="light"]) nav.sec a[aria-current="true"] { color: #141011; } }
@@ -788,11 +700,7 @@ a:hover { text-decoration-color: var(--brand); }
 .ev.src:hover, .ev.src:focus-visible { background: none; color: var(--ink); text-decoration-style: solid; }
 /* the opening */
 .banner { background: none; border: 0; border-left: 3px solid var(--brand); border-radius: 0; padding: 2px 0 2px 14px; }
-.claims a { border: 0; border-top: 1px solid var(--hair); border-radius: 0; background: none; padding: 12px 0; }
-.claims li:last-child a { border-bottom: 1px solid var(--hair); }
-.claims .cl-n { background: none; font: 700 1.35rem/1.6rem var(--serif); height: auto; text-align: left; }
-:root[data-theme="dark"] .claims .cl-n { color: var(--brand-ink); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .claims .cl-n { color: var(--brand-ink); } }
+
 /* chapter openers: numbers on a rule, no cards */
 .ch-stat { background: none; border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: 10px 2px 0; }
 .ch-point { background: none; padding: 2px 0 2px 16px; }
@@ -810,12 +718,11 @@ a:hover { text-decoration-color: var(--brand); }
 :root[data-theme="dark"] .opt-list li::before { color: var(--brand-ink); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt-list li::before { color: var(--brand-ink); } }
 /* figures and folds: lighter frames */
-.t-fig, .site-cmp, details.fold, .fam-block, .panel { border-color: var(--hair); box-shadow: none; }
+.t-fig, details.fold, .fam-block, .panel { border-color: var(--hair); box-shadow: none; }
 .t-fig { background: var(--surface); }
 
-
 /* ===== review pass: compact opening, tables that stack, folds, plain-word hints ===== */
-.skim { margin: 14px 0 0; max-width: 70ch; color: var(--ink2); }
+
 .ch-their { margin: 4px 0 20px; padding-left: 16px; max-width: 80ch; color: var(--ink2); font-size: .95rem; }
 .next-ch { margin: 12px 0 0; text-align: right; font-weight: 600; font-size: .95rem; }
 .next-ch a { color: var(--link); }
@@ -823,7 +730,7 @@ button.term { font: inherit; color: inherit; background: none; border: 0; paddin
 button.term:hover, button.term:focus-visible { text-decoration-style: solid; text-decoration-color: var(--ink); }
 details.fold.t-howto { max-width: 78ch; }
 details.fold.fam-def .two-col { margin-top: 12px; }
-details.fold .out-list, details.fold .cardlist, details.fold ul.res-case, details.fold ul.named-list { margin-top: 12px; }
+details.fold .cardlist, details.fold ul.res-case, details.fold ul.named-list { margin-top: 12px; }
 details#names > .lede { margin-top: 12px; }
 .gift-table { width: 100%; font-size: .92rem; }
 .gift-table th, .gift-table td { padding: 10px 12px 10px 0; }
@@ -842,9 +749,7 @@ details#names > .lede { margin-top: 12px; }
 }
 
 /* chapter list with each chapter's three numbers */
-.claims .cl-nums { display: flex; flex-wrap: wrap; gap: 2px 14px; font: 700 1.05rem/1.35 var(--serif); color: var(--brand-ink); margin: 2px 0 2px; }
-.claims .cl-nums span:not(:last-child)::after { content: "·"; margin-left: 14px; color: var(--muted); font-weight: 400; }
-.claims .cl-claim { color: var(--ink2); }
+
 @media (max-width: 720px) {
   .gift-table tr { position: relative; padding: 12px 0; }
   .gift-table tbody th { padding: 0 5.2rem 0 0; min-width: 0; }
@@ -859,9 +764,6 @@ details#names > .lede { margin-top: 12px; }
   .gt-work::after { content: " · "; }
 }
 @media (max-width: 720px) { .gift-table tbody th b { display: block; font-size: 1rem; } }
-
-.claims .cl-nums { display: block; font: 700 1.08rem/1.3 var(--serif); }
-.claims .cl-nums span::after { content: none !important; }
 
 /* ===== reader-first pass: their side answered, options before detail, one detail band per chapter ===== */
 .ch-answer { max-width: 80ch; margin: 4px 0 22px; padding-left: 16px; border-left: 2px solid var(--hair); display: grid; gap: 6px; }
@@ -973,6 +875,37 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
 .facts li > span { overflow-wrap: anywhere; }
 @media (max-width: 480px) { html[data-size] .facts li { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
 
+/* pass 12: one layout for every reader. Reading tools first; three actions under the short version; their side beside the record;
+   every option says who, what, why and how; their words beside the record in one place */
+.tools-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 4px; }
+.tools-row .btn { min-height: 44px; font-size: .95rem; }
+.quick { margin: 16px 0 0; padding: 12px 14px; border: 1px solid var(--hair); border-radius: 10px; background: var(--surface); max-width: 80ch; }
+.quick-h { margin: 0 0 8px; font-weight: 600; }
+.quick ul { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.quick a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 14px; border: 1px solid var(--brand); border-radius: 999px; color: var(--brand-ink); font-weight: 600; text-decoration: none; }
+.quick a:hover, .quick a:focus-visible { background: var(--brand-soft); }
+.ch-answer { border-left: 0; padding-left: 0; max-width: 100%; }
+.ch-vs { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+@media (min-width: 760px) { .ch-vs { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.ch-vs > div { min-width: 0; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--hair); background: var(--surface); }
+.ch-vs > div > p { margin: 0 0 6px; }
+.ch-vs .ch-reply { border-color: var(--brand); }
+.vs-h { margin: 0 0 4px; font: 700 .75rem/1.4 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); }
+.ch-reply .vs-h { color: var(--brand-ink); }
+.opt-list li > * { grid-column: 2; }
+.opt-list li::before { grid-row: span 4; }
+.opt-how { margin: 2px 0 0; font-size: .9rem; color: var(--ink); max-width: 78ch; }
+.say-group { margin: 18px 0 0; }
+.say-group > h3 { margin: 0 0 10px; }
+.say-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.say-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 12px 0; border-top: 1px solid var(--hair); }
+@media (min-width: 760px) { .say-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.say-row > div { min-width: 0; }
+.say-said .q { margin: 4px 0 6px; font-size: 1.05rem; }
+.say-record { padding-left: 12px; border-left: 3px solid var(--brand); }
+.say-record > p { margin: 0 0 6px; }
+.ch-vs > .ch-their, .ch-vs > .ch-reply { margin: 0; padding: 10px 14px; }
+
 </style>
 </head>
 <body>
@@ -985,14 +918,26 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   <p class="eyebrow"><span class="op-label">Opinion</span> Final draft · for legal review · not yet published</p>
   <h1 id="headline"></h1>
   <p class="sub" id="headline-sub"></p>
+  <div class="tools-row">
+    <button class="btn" id="textsize" type="button" aria-label="Change text size">Text size: normal</button>
+    <button class="btn" id="theme" type="button" aria-label="Switch between a light and a dark screen">Light or dark: automatic</button>
+  </div>
   <div class="short" id="short"></div>
+  <nav class="quick" aria-label="Three things anyone can do">
+    <p class="quick-h">Want to do something about it? Three things anyone can do, renters included:</p>
+    <ul>
+      <li><a href="#tool-meeting">Speak at a Board meeting</a></li>
+      <li><a href="#tool-clerk">Ask the Clerk for a record</a></li>
+      <li><a href="#tool-complaint">File an ethics complaint</a></li>
+    </ul>
+  </nav>
   <div class="banner howuse">
     <p class="howuse-h"><b>How to use this page</b></p>
     <ul>
       <li>Tap the underlined word <span class="ev-sample">source</span> after a line to see the actual document it comes from.</li>
       <li>Tap a box marked <span class="open-sample">Open</span> to read more. Tap it again to close it.</li>
       <li>Tap a word with a dotted line under it to see what it means.</li>
-      <li>Tap <b>Text size</b> below to make the words bigger.</li>
+      <li>Tap <b>Text size</b> at the top to make the words bigger, and <b>Listen</b> to hear a part read aloud.</li>
     </ul>
     <p class="small">The officials and firms named have not yet been asked to respond; each will be, before release.</p>
   </div>
@@ -1014,8 +959,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       </ul>
       <p class="small">Chapter headlines, numbers and the short version use only official records and our counts of them. In charts, the point is <span class="ck ck-hot">orange</span> and the rest are <span class="ck ck-ctx">gray</span>, for scale; <span class="ck ck-twp">blue</span> is money or action of the Township itself. Every chart opens as a table, and every bar, dot or row opens its records.</p>
     </details>
-    <button class="btn" id="textsize" type="button" aria-label="Change text size">Text size: normal</button>
-    <button class="btn" id="theme" type="button" aria-label="Change color theme">Colors: automatic</button>
   </div>
   <p class="small" id="through"></p>
 </header>
@@ -1028,7 +971,8 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   <li><a href="#ch-money">3 · Contracts and gifts</a></li>
   <li><a href="#family">4 · Relatives</a></li>
   <li><a href="#records">5 · A thin record</a></li>
-  <li><a href="#act">What should happen</a></li>
+  <li><a href="#say">Their words</a></li>
+  <li><a href="#act">What you can do</a></li>
   <li><a href="#fair">Fair play</a></li>
   <li><a href="#people">Names</a></li>
   <li><a href="#words">Words</a></li>
@@ -1069,13 +1013,21 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   <div class="ch-more" id="records-more"></div>
 </section>
 
+<section id="say" aria-labelledby="h-say">
+  <header>
+    <h2 id="h-say"></h2>
+    <p class="lede" id="say-lede"></p>
+  </header>
+  <div id="say-body"></div>
+</section>
+
 <section id="act" aria-labelledby="h-act">
   <header>
     <h2 id="h-act"></h2>
     <p class="lede" id="act-lede"></p>
   </header>
-  <div id="should-body"></div>
   <div id="act-body"></div>
+  <div id="should-body"></div>
 </section>
 
 <section id="fair" aria-labelledby="h-fair">
@@ -1314,11 +1266,11 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   },
   "actions": {
    "title": "What you can do",
-   "intro": "None of these steps needs a lawyer or a political group. They are the ordinary tools every resident has.",
+   "intro": "None of these needs a lawyer or a political group, and you do not need to own a home: renters can do every one of them.",
    "steps": [
     {
      "k": "Go to a Board meeting",
-     "t": "Regular meetings are on Tuesdays at 7:00 p.m. The agenda names the place: usually Commission Chambers at 1 Kennedy Drive, third floor, or the Parks and Recreation Building at 44 Park Avenue, Room 201. Public comment is “on agenda items only,” three minutes. Come to the podium and state your name. Questions about an agenda go to the Municipal Clerk at 973-284-4955.",
+     "t": "Regular meetings are on Tuesdays at 7:00 p.m. The agenda names the place: usually Commission Chambers at 1 Kennedy Drive, third floor, or the Parks and Recreation Building at 44 Park Avenue, Room 201. Public comment is “on agenda items only,” three minutes. Come to the podium and state your name. Questions about an agenda go to the Municipal Clerk at 973‑284‑4955.",
      "refs": [
       "RF50",
       "RF51",
@@ -2422,28 +2374,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   }
  ],
  "cards": {
-  "kinds": [
-   {
-    "id": "paper",
-    "title": "The paper says, the record shows",
-    "blurb": "Two official records that do not agree."
-   },
-   {
-    "id": "gap",
-    "title": "What the public cannot see",
-    "blurb": "Something a resident would expect to find, and cannot."
-   },
-   {
-    "id": "lawful",
-    "title": "Lawful, and worth knowing",
-    "blurb": "How the rules are used. Nothing here is shown to be improper."
-   },
-   {
-    "id": "overlap",
-    "title": "Role overlaps",
-    "blurb": "The same firm or person on two sides of a table. None is shown to be improper."
-   }
-  ],
   "base_rate": "Since 2021 there are 201 no-bid, sole-source or professional-services awards in the table. Eleven have a matched gift in the year before, the year after or inside the term: nine over $17,500 (these four firms) and two under (Bruno and Ferraro). The other 190 have none in the data.",
   "cards": [
    {
@@ -3279,7 +3209,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
   "label": "Opinion",
   "intro": "The sections above report what documents say. This one is our opinion: what we conclude from them. It will be signed by the publisher, and every person named will be asked to respond before the page is released.",
   "thesis": "Nutley’s Board of Commissioners runs the town as an insiders’ network. In the everyday sense of the word, that is corruption: public power used so that insiders benefit, in ways residents cannot easily check. Whether any of it is a crime, the public record cannot say. Investigators can, and we ask them to look.",
-  "tactics_title": "How it is done: seven tactics",
   "how_to_read": "Each card names one tactic and quotes a published standard for it. Then it checks the tactic, part by part, against Nutley’s records.",
   "marks": {
    "shown": "Shown in the records",
@@ -3677,7 +3606,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "check_refs": [
      "RF56"
     ],
-    "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid, and the Board gave up the stricter local rule that helped."
+    "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid. The Board could post each firm’s contribution list with the vote that hires it."
    },
    {
     "id": "t-dark",
@@ -4205,63 +4134,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "contracts": 8
    }
   },
-  "flow": {
-   "title": "Follow the money: four links, all on the record",
-   "lede": "Each arrow is one record. Start at the Township, top left, and follow the money around the loop.",
-   "nodes": {
-    "twp": "Township of Nutley",
-    "llc": "777 Nutley, LLC and 413 Nutley, LLC",
-    "gt": "A brother of Commissioner Tucci",
-    "mt": "Commissioner Mauro G. Tucci"
-   },
-   "note": "",
-   "note_refs": [],
-   "edges": [
-    {
-     "src": "twp",
-     "dst": "llc",
-     "grade": "A",
-     "text": "Paid $9.03 million in 2025, before it owned the building",
-     "refs": [
-      "F014"
-     ]
-    },
-    {
-     "src": "gt",
-     "dst": "llc",
-     "grade": "A",
-     "text": "Part of the investment group that bought the property, in Commissioner Tucci’s own words",
-     "refs": [
-      "FT02a"
-     ]
-    },
-    {
-     "src": "mt",
-     "dst": "gt",
-     "grade": "A",
-     "text": "Brothers, by Commissioner Tucci’s own statement at a public meeting, September 16, 2025",
-     "refs": [
-      "TL11",
-      "FT02a"
-     ]
-    },
-    {
-     "src": "mt",
-     "dst": "twp",
-     "grade": "A",
-     "text": "Seconded and voted yes with no exception on three bill lists that carried $3.18 million of those payments; abstained on that line in four others",
-     "refs": [
-      "V007",
-      "V009",
-      "V014",
-      "V010",
-      "V012",
-      "V013",
-      "V015"
-     ]
-    }
-   ]
-  },
   "who_title": "The five commissioners: who they are and what each did",
   "who_lede": "This is not one commissioner’s doing. Each of the five introduced, seconded or voted for actions behind these cards. Under the commission form, each commissioner introduces the items for their own department, and the Board votes on them together.",
   "who": [
@@ -4296,11 +4168,12 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      ]
     },
     "grade": "A",
-    "text": "Moved both ordinances to buy 777. Introduced, on behalf of the Board, the repeal of Nutley’s stricter gift rule, adopted in January 2024. Introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O’Toole Scrivo’s 2025 contract for the ON3 area, several of them along with the whole Board.",
+    "text": "Moved both ordinances to buy 777. Introduced the 2023 awards to O’Toole Scrivo and to Iacullo, Martino & Reinitz, both seconded by Commissioner Tucci. Introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O’Toole Scrivo’s 2025 contract for the ON3 area, several of them along with the whole Board.",
     "refs": [
      "V002",
      "V004",
-     "S050",
+     "S056",
+     "S060",
      "TX15",
      "TX16",
      "TX24"
@@ -4427,7 +4300,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    }
   ],
   "should_title": "What should happen",
-  "should_lede": "Five steps, each drawn from the chapters above. Below them are the ordinary tools any resident can use; none needs a lawyer.",
+  "should_lede": "First, the ordinary tools any resident can use; none needs a lawyer. Then the records to ask for first, and five steps the Board and the State should take.",
   "should": [
    {
     "name": "",
@@ -6323,78 +6196,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
  "proofs": {
   "title": "Our view in one minute",
   "lede": "Our conclusion and what we are not saying. Below: who the five commissioners are and what each did, and everything in date order.",
-  "stance": "Our view: the Board runs Nutley as an insiders' network. The public record cannot show a crime; investigators can, and we ask them to look.",
-  "not_saying": "What we are not saying: no public record shows money paid for a vote, and we do not say anyone broke a law. Their side is given in each chapter.",
-  "tiles": [
-   {
-    "k": "777 Bloomfield Avenue",
-    "n": "$1.8 million → $9.8 million",
-    "href": "t-buy",
-    "grade": "A",
-    "text": "Bought in December 2023 for $1.8 million. Sold to the Township a year later for $9.8 million. $9.03 million was paid before the Township legally owned the building.",
-    "refs": [
-     "TL16",
-     "TL17",
-     "F001",
-     "F014"
-    ]
-   },
-   {
-    "k": "“I recused myself”",
-    "n": "3 yes votes",
-    "href": "t-recuse",
-    "grade": "A",
-    "text": "Commissioner Tucci said: “I recused myself from every vote” on the building. The minutes show Commissioner Tucci seconding and voting yes, with no exception, on three bill lists that paid 777 Nutley, LLC $3.18 million, while abstaining on that line in four others.",
-    "refs": [
-     "V019",
-     "V007",
-     "V009",
-     "V014",
-     "V010",
-     "V012",
-     "V013",
-     "V015"
-    ]
-   },
-   {
-    "k": "The missing minutes",
-    "n": "7 of 21",
-    "href": "records",
-    "grade": "C",
-    "text": "Board meetings held in 2026 with minutes posted, and none since July 7. In 2024 Nutley posted 9 of 25, while Belleville posted 17 of 17 and Lyndhurst 14 of 14.",
-    "refs": [
-     "AR37",
-     "AR01",
-     "AR35"
-    ]
-   },
-   {
-    "k": "The flood study",
-    "n": "$85,000",
-    "href": "flood",
-    "grade": "C",
-    "text": "The final report of a no-bid flood study was promised within about a month, in September 2022. Four years later none is in the Township's posted files.",
-    "refs": [
-     "RC14",
-     "RC16",
-     "RC18"
-    ]
-   },
-   {
-    "k": "Kingsland Street and ON3",
-    "n": "6 weeks",
-    "href": "kingsland",
-    "grade": "A",
-    "text": "A settlement, two zones, a street, a redeveloper and a $177,996.71 payment to Prism's PB Nutclif, in six weeks of 2025. Every vote unanimous.",
-    "refs": [
-     "RC22",
-     "RC21",
-     "OC18",
-     "OC31",
-     "OC33"
-    ]
-   }
-  ]
+  "not_saying": "What we are not saying: no public record shows money paid for a vote, and we do not say anyone broke a law. Their side is given in each chapter."
  },
  "chapters": {
   "headline": "Nutley’s Board runs the town as an insiders’ network. The Township’s own records show how.",
@@ -6482,6 +6284,39 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "refs": [
        "F014",
        "AR33"
+      ],
+      "how": "Call the Municipal Clerk at 973‑284‑4955, or go to the Municipal Building, first floor, 8 a.m. to 4 p.m. on weekdays. Bills and contracts less than two years old are “immediate access” records.",
+      "how_refs": [
+       "RF53",
+       "RF55",
+       "RF61"
+      ]
+     },
+     {
+      "who": "Anyone",
+      "do": "If you believe Commissioner Tucci should have sat out those votes, file a signed complaint with the Local Finance Board, the State body that enforces the ethics law for local officials. Any resident can.",
+      "why": "New Jersey’s Supreme Court lists a vote that helps a family member financially among the conflicts that call for an official to step aside.",
+      "grade": "A",
+      "refs": [
+       "RF58",
+       "RF37"
+      ],
+      "how": "Write and sign a complaint and send it to the Local Finance Board, which must acknowledge it within 30 days.",
+      "how_refs": [
+       "RF37"
+      ]
+     },
+     {
+      "who": "Anyone",
+      "do": "Ask the State Comptroller, the office that looks into how public money is spent, to review the 777 purchase.",
+      "why": "The Comptroller has done it before: in 2013 it found that a Chesterfield Township official had improperly used the office to help a private land deal.",
+      "grade": "A",
+      "refs": [
+       "TX07"
+      ],
+      "how": "Call the Comptroller’s hotline, 1‑855‑672‑8477 (1-855-OSC-TIPS), or use the complaint form on its website. You can stay anonymous.",
+      "how_refs": [
+       "RF63"
       ]
      },
      {
@@ -6494,26 +6329,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
        "TL36",
        "TL32",
        "TL34"
-      ]
-     },
-     {
-      "who": "Anyone",
-      "do": "If you believe Commissioner Tucci should have sat out those votes, file a signed complaint with the Local Finance Board, the State body that enforces the ethics law for local officials. Any resident can.",
-      "why": "New Jersey’s Supreme Court lists a vote that helps a family member financially among the conflicts that call for an official to step aside.",
-      "grade": "A",
-      "refs": [
-       "RF58",
-       "RF37"
-      ]
-     },
-     {
-      "who": "Anyone",
-      "do": "Ask the State Comptroller, the office that looks into how public money is spent, to review the 777 purchase.",
-      "why": "The Comptroller has done it before: in 2013 it found that a Chesterfield Township official had improperly used the office to help a private land deal.",
-      "grade": "A",
-      "refs": [
-       "TX07"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      },
      {
       "who": "The Board",
@@ -6528,7 +6346,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
        "V007",
        "V009",
        "V014"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      }
     ],
     "named_title": "Who owns the seller, by name",
@@ -6777,6 +6597,21 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     ],
     "options": [
      {
+      "who": "Residents",
+      "do": "Come and speak when the Board votes on the redevelopment agreement, and when the Planning Board hears the building plans.",
+      "why": "Both are required public steps before anything can be built.",
+      "grade": "A",
+      "refs": [
+       "DA20"
+      ],
+      "how": "Board meetings are on Tuesdays at 7 p.m. Each speaker gets three minutes on agenda items. Watch the agendas on nutleynj.org for the redevelopment agreement.",
+      "how_refs": [
+       "RF50",
+       "RF51",
+       "RF53"
+      ]
+     },
+     {
       "who": "The Board",
       "do": "Before signing the redevelopment agreement, write firm limits on noise, backup generators and water use into it.",
       "why": "That agreement has not been approved yet, and no building plans can be filed without it. This is where limits can still be set.",
@@ -6784,7 +6619,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "refs": [
        "DA20",
        "DA31"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      },
      {
       "who": "The Board",
@@ -6794,7 +6631,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "refs": [
        "DC05",
        "DC06"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      },
      {
       "who": "The Board",
@@ -6804,7 +6643,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "refs": [
        "RC22",
        "RC03"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      },
      {
       "who": "The Board",
@@ -6815,16 +6656,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
        "TX12",
        "F035",
        "F036"
-      ]
-     },
-     {
-      "who": "Residents",
-      "do": "Come and speak when the Board votes on the redevelopment agreement, and when the Planning Board hears the building plans.",
-      "why": "Both are required public steps before anything can be built.",
-      "grade": "A",
-      "refs": [
-       "DA20"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      }
     ],
     "named_title": "",
@@ -6899,7 +6733,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "hook": "Nine no-bid contracts to four firms whose people gave to campaigns",
     "point": {
      "grade": "C",
-     "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows; the table below names each giver. In January 2024, on an ordinance Commissioner Evans introduced on behalf of the Board, the Board repealed Nutley’s stricter local gift rule after the State loosened its own. Small legal contracts also grew by change orders the Board approved later.",
+     "text": "Each no-bid resolution certifies that the firm made no reportable campaign gift in the year before. For four firms, the State’s own filings show gifts from the firm or its partners to Commissioner Petracco’s or Commissioner Tucci’s committee in or near those windows; the table below names each giver. In January 2024 the Board repealed Nutley’s stricter local gift rule, because a 2023 State law ended towns’ power to keep one. Small legal contracts also grew by change orders the Board approved later.",
      "refs": [
       "S043",
       "S051",
@@ -6922,7 +6756,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "t-grow",
      "t-gifts"
     ],
-    "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid, and the Board gave up the stricter local rule that helped.",
+    "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid. The Board could post each firm’s contribution list with the vote that hires it.",
     "figures": [],
     "deal": null,
     "their_label": "Their side",
@@ -6956,16 +6790,38 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       ]
      },
      {
-      "n": "Repealed",
-      "label": "Nutley's stricter local gift rule, January 2024, on an ordinance Commissioner Evans introduced on behalf of the Board",
-      "grade": "A",
-      "text": "Repealed Nutley's stricter local gift rule, January 2024, on an ordinance Commissioner Evans introduced on behalf of the Board",
+      "n": "$359,000",
+      "label": "paid since 2022, without bidding, to Thomas Greco Publishing. A Thomas Greco who names the firm as employer gave to the campaigns of three commissioners.",
+      "grade": "C",
+      "text": "$359,000 paid since 2022, without bidding, to Thomas Greco Publishing. A Thomas Greco who names the firm as employer gave to the campaigns of three commissioners.",
       "refs": [
-       "S050"
+       "OC10",
+       "OC13",
+       "OC22",
+       "OC25",
+       "OC29",
+       "F042",
+       "F043",
+       "F044",
+       "F045"
       ]
      }
     ],
     "options": [
+     {
+      "who": "Residents",
+      "do": "Ask Nutley’s State legislators to let towns set stricter gift limits again.",
+      "why": "A 2023 State law overrode local rules like the one Nutley repealed in January 2024.",
+      "grade": "A",
+      "refs": [
+       "S048",
+       "S050"
+      ],
+      "how": "The Legislature’s website lists each district’s senator and Assembly members: njleg.state.nj.us/districts.",
+      "how_refs": [
+       "RF65"
+      ]
+     },
      {
       "who": "The Board",
       "do": "Hire lawyers and other professionals through the State’s “fair and open” process: a public notice, written criteria and a public score, so anyone can see why a firm was picked.",
@@ -6974,7 +6830,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "refs": [
        "KP22",
        "S043"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      },
      {
       "who": "The Board",
@@ -6987,7 +6845,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
        "S052",
        "S056",
        "S057"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      },
      {
       "who": "The Board",
@@ -6996,17 +6856,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "grade": "C",
       "refs": [
        "TX11"
-      ]
-     },
-     {
-      "who": "Residents",
-      "do": "Ask Nutley’s State legislators to let towns set stricter gift limits again.",
-      "why": "A 2023 State law overrode local rules like the one Nutley repealed in January 2024.",
-      "grade": "A",
-      "refs": [
-       "S048",
-       "S050"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      }
     ],
     "named_title": "",
@@ -7151,7 +7003,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "family_lede": "",
     "plain": {
      "grade": "C",
-     "text": "The Board may hire lawyers, architects and other professionals without asking for bids. Each firm signs a promise that it made no campaign gift that would bar the contract. But State campaign records show gifts from four of these firms, or their partners, to Commissioner Petracco’s or Commissioner Tucci’s campaigns around the time they were hired. In January 2024 the Board also repealed Nutley’s stricter local gift rule.",
+     "text": "The Board may hire lawyers, architects and other professionals without asking for bids. Each firm signs a promise that it made no campaign gift that would bar the contract. But State campaign records show gifts from four of these firms, or their partners, to Commissioner Petracco’s or Commissioner Tucci’s campaigns around the time they were hired. Since a 2023 State law, towns cannot keep stricter gift rules of their own.",
      "refs": [
       "S051",
       "S056",
@@ -7161,7 +7013,7 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "F035",
       "F037",
       "F040",
-      "S050"
+      "S048"
      ]
     },
     "matters": {
@@ -7244,13 +7096,20 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     ],
     "options": [
      {
-      "who": "The Board",
-      "do": "Post the Township’s nepotism policy, and extend it to cover purchases and sales, not just hiring.",
-      "why": "The policy already covers brothers and sisters, but only when the town hires, promotes or transfers its workers.",
-      "grade": "A",
+      "who": "Residents",
+      "do": "Ask for the bid file on the $200 vehicle sale (Resolution 43-26): who bid, and who the winning bidder is.",
+      "why": "The notice names a Gerard Tucci as the winner, the same name as one of the 777 sellers. Both the call for bids and the award sat in Commissioner Tucci’s own section of the agenda, and the minutes of the March 3, 2026 meeting are not posted, so no one can see how the vote went.",
+      "grade": "C",
       "refs": [
-       "RF40",
-       "RF41"
+       "FT02d",
+       "FT02e",
+       "AR37"
+      ],
+      "how": "Call the Municipal Clerk at 973‑284‑4955, or go to the Municipal Building, first floor, 8 a.m. to 4 p.m. on weekdays. Bills and contracts less than two years old are “immediate access” records.",
+      "how_refs": [
+       "RF53",
+       "RF55",
+       "RF61"
       ]
      },
      {
@@ -7260,18 +7119,21 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "grade": "A",
       "refs": [
        "RF32"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      },
      {
-      "who": "Residents",
-      "do": "Ask for the bid file on the $200 vehicle sale (Resolution 43-26): who bid, and who the winning bidder is.",
-      "why": "The notice names a Gerard Tucci as the winner, the same name as one of the 777 sellers. Both the call for bids and the award sat in Commissioner Tucci’s own section of the agenda, and the minutes of the March 3, 2026 meeting are not posted, so no one can see how the vote went.",
-      "grade": "C",
+      "who": "The Board",
+      "do": "Post the Township’s nepotism policy, and extend it to cover purchases and sales, not just hiring.",
+      "why": "The policy already covers brothers and sisters, but only when the town hires, promotes or transfers its workers.",
+      "grade": "A",
       "refs": [
-       "FT02d",
-       "FT02e",
-       "AR37"
-      ]
+       "RF40",
+       "RF41"
+      ],
+      "how": "",
+      "how_refs": []
      }
     ],
     "named_title": "",
@@ -7379,6 +7241,22 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     ],
     "options": [
      {
+      "who": "Residents",
+      "do": "Ask for records under the State’s Open Public Records Act (OPRA), and appeal if the Township says no.",
+      "why": "Residents have won before: in 2022 a judge ordered police files released, and the Township paid $22,500 to settle.",
+      "grade": "A",
+      "refs": [
+       "OV07",
+       "OV08"
+      ],
+      "how": "Start with the Municipal Clerk, 973‑284‑4955. If the Township says no, you can file a complaint with the State’s Government Records Council.",
+      "how_refs": [
+       "RF53",
+       "RF54",
+       "RF64"
+      ]
+     },
+     {
       "who": "The Board",
       "do": "Set a rule to post the minutes of every meeting within 45 days.",
       "why": "A State appeals court held that minutes released 58 and 94 business days after a meeting were not “promptly available”. Belleville and Lyndhurst post minutes for nearly every meeting, and Nutley’s own Planning Board posts its minutes too.",
@@ -7387,7 +7265,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
        "AR39",
        "AR35",
        "AR37"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      },
      {
       "who": "The Board",
@@ -7400,7 +7280,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
        "RC06",
        "RC27",
        "RC18"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      },
      {
       "who": "The Board",
@@ -7410,17 +7292,9 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
       "refs": [
        "AR41",
        "AR15"
-      ]
-     },
-     {
-      "who": "Residents",
-      "do": "Ask for records under the State’s Open Public Records Act (OPRA), and appeal if the Township says no.",
-      "why": "Residents have won before: in 2022 a judge ordered police files released, and the Township paid $22,500 to settle.",
-      "grade": "A",
-      "refs": [
-       "OV07",
-       "OV08"
-      ]
+      ],
+      "how": "",
+      "how_refs": []
      }
     ],
     "named_title": "",
@@ -7486,6 +7360,13 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "corrections_title": "Corrections we have made",
    "corrections_lede": "Mistakes found before release, and how they were fixed. Any correction after release will be added here with its date.",
    "corrections": [
+    {
+     "text": "Chapter 3 presented the January 2024 repeal of Nutley’s stricter gift rule as the Board’s choice, and said the Board “gave up” that rule. A 2023 State law ended towns’ power to keep such rules, and the State told towns to repeal them as housekeeping. The repeal is now described that way, and it no longer counts against the Board.",
+     "refs": [
+      "S048",
+      "S050"
+     ]
+    },
     {
      "text": "Chapter 2’s headline said “Settled in a day”. The Board’s own September 2026 FAQ says the settlement followed “several months of negotiations”. What the record shows is narrower: the final agreement was approved the evening after it reached the commissioners. The headline now says so.",
      "refs": [
@@ -7883,6 +7764,194 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    }
   ],
   "named_fold_title": "Not confirmed",
+  "say": {
+   "title": "What they say, and what the record shows",
+   "lede": "Board members often say a decision belongs to someone else: the State, the developer, the Planning Board, the law. In the cases below, the record shows the decision was the Board’s own, or the words do not match the minutes. We put what was said beside the record. You can judge.",
+   "groups": [
+    {
+     "title": "When they say it is someone else’s decision",
+     "rows": [
+      {
+       "who": "Mayor Kelly",
+       "when": "July 7, 2026, asked about limits on a data center’s power use",
+       "said": "that’s something we can’t dictate as a board",
+       "said_refs": [
+        "DC08"
+       ],
+       "points": "the State Legislature",
+       "record": "The Board wrote the plan that allows a data center on Kingsland Street by right, on Mayor Kelly’s own motion. Limits can still go into the redevelopment agreement, which the Board itself must approve and has not signed. The State’s own guidance urges towns to hold public hearings on such terms.",
+       "grade": "A",
+       "refs": [
+        "DA14",
+        "DA15",
+        "DA20",
+        "DA31",
+        "DC05"
+       ],
+       "ch": "kingsland"
+      },
+      {
+       "who": "Mayor Kelly",
+       "when": "June 11, 2026, in the State of the Township address",
+       "said": "no such application has been filed",
+       "said_refs": [
+        "RC07"
+       ],
+       "points": "a future application",
+       "record": "No application is needed to decide whether a data center can go there: the Board’s plan already allows it. Deputy Mayor Evans said so in December 2025: “That determination was made in the redevelopment plan that was adopted this past summer.”",
+       "grade": "A",
+       "refs": [
+        "DA15",
+        "DA34"
+       ],
+       "ch": "kingsland"
+      },
+      {
+       "who": "The Board",
+       "when": "September 25, 2026, in its data-center FAQ",
+       "said": "Prism placed a sign at the site advertising it as available for a data center. The sign led to residents requesting information",
+       "said_refs": [
+        "S074"
+       ],
+       "points": "the developer’s sign",
+       "record": "The Board’s own plan lists data centers first among the uses allowed there. In June 2025 the Township announced the new zone “so that the property can be transformed into a data center”, and its own lawyer called a data center “a definite plus”.",
+       "grade": "A",
+       "refs": [
+        "DA15",
+        "S073",
+        "S069"
+       ],
+       "ch": "kingsland"
+      },
+      {
+       "who": "The Board",
+       "when": "September 25, 2026, in its data-center FAQ",
+       "said": "residents will be able to participate in the planning board hearings",
+       "said_refs": [
+        "S075"
+       ],
+       "points": "the Planning Board",
+       "record": "The Planning Board can review only the building plans. Whether a data center can go there was already decided by the Board’s plan. The Board’s own vote on the redevelopment agreement is where residents can still ask for limits.",
+       "grade": "A",
+       "refs": [
+        "DA34",
+        "DA20",
+        "DA31"
+       ],
+       "ch": "kingsland"
+      },
+      {
+       "who": "Commissioner Evans",
+       "when": "January 7, 2025, on having the sellers renovate 777",
+       "said": "do it much quicker than if we were to do it through public contracting law which we don’t have to do",
+       "said_refs": [
+        "S003"
+       ],
+       "points": "the law",
+       "record": "Bidding law did not apply because of how the Board set up the deal: about $7 million of renovation was folded into a land purchase. That was the Board’s choice.",
+       "grade": "C",
+       "refs": [
+        "S002",
+        "S003",
+        "F001"
+       ],
+       "ch": "ch-deal"
+      }
+     ]
+    },
+    {
+     "title": "When their words and the record disagree",
+     "rows": [
+      {
+       "who": "Commissioner Tucci",
+       "when": "September 16, 2025, answering a resident",
+       "said": "I recused myself from every vote that had anything to do with any of that building",
+       "said_refs": [
+        "V019"
+       ],
+       "points": "",
+       "record": "The minutes show Commissioner Tucci seconding and voting yes, with no exception, on three bill lists that paid the group $3.18 million: January 21, April 1 and July 1, 2025. Commissioner Tucci did abstain on four others.",
+       "grade": "A",
+       "refs": [
+        "V007",
+        "V009",
+        "V014",
+        "V010",
+        "V012",
+        "V013",
+        "V015"
+       ],
+       "ch": "ch-deal"
+      },
+      {
+       "who": "Deputy Mayor Evans",
+       "when": "September 16, 2025, the same meeting",
+       "said": "on every item of the payments … on our bill list, [Commissioner Tucci] has abstained from voting on that item",
+       "said_refs": [
+        "S006"
+       ],
+       "points": "",
+       "record": "The same three bill lists record a yes vote from Commissioner Tucci, with no exception.",
+       "grade": "A",
+       "refs": [
+        "V007",
+        "V009",
+        "V014"
+       ],
+       "ch": "ch-deal"
+      },
+      {
+       "who": "Commissioner Evans",
+       "when": "January 7, 2025, on the 777 deal",
+       "said": "we’re saving about a million and a half to do it this way",
+       "said_refs": [
+        "TL15"
+       ],
+       "points": "",
+       "record": "The appraisal behind the price has never been posted, so no one outside the Board can check that figure.",
+       "grade": "C",
+       "refs": [
+        "AR33"
+       ],
+       "ch": "ch-deal"
+      },
+      {
+       "who": "Mayor Scarpelli",
+       "when": "September 20, 2022, on the $85,000 flood study",
+       "said": "we’ll have the final report",
+       "said_refs": [
+        "RC16"
+       ],
+       "points": "",
+       "record": "Four years later no final flood report is among the Township’s posted files, though the study was paid in full.",
+       "grade": "C",
+       "refs": [
+        "RC18",
+        "RC27"
+       ],
+       "ch": "records"
+      },
+      {
+       "who": "The Board",
+       "when": "September 25, 2026, in its data-center FAQ",
+       "said": "The Board of Commissioners remains committed to transparency",
+       "said_refs": [
+        "S076"
+       ],
+       "points": "",
+       "record": "The Board has posted minutes for 7 of its 21 meetings this year, and none since July 7. The Kingsland settlement and its tax-break terms are not posted.",
+       "grade": "C",
+       "refs": [
+        "AR37",
+        "RC03",
+        "RC06"
+       ],
+       "ch": "records"
+      }
+     ]
+    }
+   ]
+  },
   "people_title": "Names on this page",
   "people_lede": "The private people and firms the records tie to Township business, by the chapter where each appears. The five commissioners, with their departments, are under “The five commissioners” in Our view.",
   "people": [
@@ -8087,6 +8156,19 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
      "DA01",
      "RC06"
     ]
+   },
+   {
+    "ch": "say",
+    "grade": "C",
+    "text": "When residents ask, Board members often say the decision belongs to someone else: the State, the developer, the Planning Board. The record shows most of those decisions are the Board’s own, and some of their words do not match the minutes.",
+    "refs": [
+     "DC08",
+     "DA15",
+     "DA34",
+     "S074",
+     "V019",
+     "V007"
+    ]
    }
   ],
   "short_intro": {
@@ -8140,16 +8222,6 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
     "refs": [
      "TL16",
      "TL17"
-    ]
-   },
-   {
-    "date": "January 2024",
-    "ch": "ch-money",
-    "grade": "A",
-    "text": "The Board repeals Nutley’s stricter rule on campaign gifts from contractors.",
-    "refs": [
-     "S050",
-     "S048"
     ]
    },
    {
@@ -10479,6 +10551,42 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "page": "",
    "what": "Under the records law as amended in 2024, immediate access ordinarily shall be granted to budgets, bills, vouchers, contracts and public employee salary and overtime information; it is not required for documents over 24 months old."
   },
+  "RF63": {
+   "id": "RF63",
+   "table": "resident-facts.csv",
+   "quote": "you can file an anonymous complaint with OSC by filling out the form below",
+   "url": "https://www.nj.gov/comptroller/",
+   "grade": "A",
+   "date": "",
+   "who": "complaints",
+   "note": "Same page: \"OSC Hotline: 1-855-OSC-TIPS (672-8477)\".",
+   "page": "",
+   "what": "The State Comptroller's office takes complaints about the use of public money, including anonymous ones, by an online form or its hotline, 1-855-OSC-TIPS (672-8477)."
+  },
+  "RF64": {
+   "id": "RF64",
+   "table": "resident-facts.csv",
+   "quote": "Register a Denial of Access Complaint",
+   "url": "https://www.nj.gov/grc/",
+   "grade": "A",
+   "date": "",
+   "who": "records",
+   "note": "The Government Records Council handles complaints about denied OPRA requests.",
+   "page": "",
+   "what": "If a records request is denied, the State's Government Records Council takes a complaint."
+  },
+  "RF65": {
+   "id": "RF65",
+   "table": "resident-facts.csv",
+   "quote": "New Jersey Legislative Districts",
+   "url": "https://www.njleg.state.nj.us/districts",
+   "grade": "A",
+   "date": "",
+   "who": "legislators",
+   "note": "Use the district list or map to find the legislators for Nutley.",
+   "page": "",
+   "what": "The Legislature's website lists each district and its senator and Assembly members."
+  },
   "S002": {
    "id": "S002",
    "table": "key-statements.csv",
@@ -10884,6 +10992,50 @@ details.fold.ch-exact > p { margin: 0; padding: 4px 16px 14px; }
    "date": "2026-09-28",
    "who": "Township of Nutley",
    "note": "The Township's case for One Nutley and 777: their side for chapter 1.",
+   "page": ""
+  },
+  "S073": {
+   "id": "S073",
+   "table": "key-statements.csv",
+   "quote": "an overlay zone for the redevelopment so that the property can be transformed into a data center or other uses as specified in the redevelopment plan",
+   "url": "https://www.nutleynj.org/news/post/21307/",
+   "grade": "A",
+   "date": "2025-06-18",
+   "who": "Township of Nutley",
+   "note": "In June 2025 the Township itself announced the Kingsland Street zone as one that lets the property become a data center.",
+   "page": ""
+  },
+  "S074": {
+   "id": "S074",
+   "table": "key-statements.csv",
+   "quote": "Prism placed a sign at the site advertising it as available for a data center. The sign led to residents requesting information about the development of the site as a data center.",
+   "url": "https://www.nutleynj.org/news/post/23273/",
+   "grade": "A",
+   "date": "2026-09-25",
+   "who": "Board of Commissioners",
+   "note": "The Board's FAQ puts the data-center talk on the developer's sign; the Board's own plan lists data centers first (DA15).",
+   "page": ""
+  },
+  "S075": {
+   "id": "S075",
+   "table": "key-statements.csv",
+   "quote": "residents will be able to participate in the planning board hearings",
+   "url": "https://www.nutleynj.org/news/post/23273/",
+   "grade": "A",
+   "date": "2026-09-25",
+   "who": "Board of Commissioners",
+   "note": "The FAQ points residents to the Planning Board, which reviews only the site plan; the use was decided by the Board's plan (DA34).",
+   "page": ""
+  },
+  "S076": {
+   "id": "S076",
+   "table": "key-statements.csv",
+   "quote": "The Board of Commissioners remains committed to transparency",
+   "url": "https://www.nutleynj.org/news/post/23273/",
+   "grade": "A",
+   "date": "2026-09-25",
+   "who": "Board of Commissioners",
+   "note": "Compare AR37: minutes posted for 7 of 21 meetings in 2026, none since July 7.",
    "page": ""
   },
   "TL01": {
@@ -12359,13 +12511,13 @@ function renderChapters() {
         listenBtn(() => c.hook + ". " + c.plain.text + (c.matters ? " " + C.matters_title + ": " + c.matters.text : ""), "Listen to chapter " + c.n + " in plain words")),
         h("p", null, c.plain.text, " ", evs(c.plain.refs)),
         c.matters ? h("p", { class: "matters" }, h("b", null, C.matters_title + ": "), c.matters.text, " ", evs(c.matters.refs)) : null) : null,
-      h("details", { class: "fold ch-exact" }, h("summary", null, "The exact record, with names, dates and quotes"),
-        h("p", null, gradeChip(c.point.grade), " ", c.point.text, " ", evs(c.point.refs))),
       h("div", { class: "ch-stats" }, c.stats.map((x) => h("div", { class: "ch-stat" },
         h("span", { class: "cs-n" }, x.n), h("span", { class: "cs-l" }, x.label), h("span", { class: "cs-g" }, gradeChip(x.grade), " ", evs(x.refs))))),
+      // their side and the record, side by side on a wide screen and one after the other on a phone; then our judgment
       c.their ? h("div", { class: "ch-answer" },
-        h("p", { class: "ch-their" }, h("b", null, (c.their_label || "Their side") + ": "), c.their.text, " ", evs(c.their.refs)),
-        (c.reply || []).map((r, i) => h("p", { class: "ch-reply" }, i ? null : h("b", null, "The record: "), gradeChip(r.grade), " ", r.text, " ", evs(r.refs))),
+        h("div", { class: "ch-vs" },
+          h("div", { class: "ch-their" }, h("p", { class: "vs-h" }, c.their_label || "Their side"), h("p", null, c.their.text, " ", evs(c.their.refs))),
+          h("div", { class: "ch-reply" }, h("p", { class: "vs-h" }, "The record"), (c.reply || []).map((r) => h("p", null, gradeChip(r.grade), " ", r.text, " ", evs(r.refs))))),
         c.judgment ? h("p", { class: "ch-judge" }, h("b", null, V.judgment_label + ": "), c.judgment) : null) : null);
     const sec = $("#" + c.id), host = $("#" + c.id + "-body"), more = $("#" + c.id + "-more"), nx = C.chapters[ci + 1];
     // the exhibits that prove the chapter, open on the page: what was said beside the votes, and every value put on the property
@@ -12390,9 +12542,11 @@ function renderChapters() {
       h("ol", { class: "opt-list" }, c.options.map((o) => h("li", null,
         h("span", { class: "opt-who" }, WHO[o.who] || o.who),
         h("p", { class: "opt-do" }, o.do),
-        h("p", { class: "opt-why" }, h("span", { class: "opt-because" }, "Why: "), o.why, " ", gradeChip(o.grade), " ", evs(o.refs)))))));
+        h("p", { class: "opt-why" }, h("span", { class: "opt-because" }, "Why: "), o.why, " ", gradeChip(o.grade), " ", evs(o.refs)),
+        o.how ? h("p", { class: "opt-how" }, h("span", { class: "opt-because" }, "How: "), o.how, " ", evs(o.how_refs)) : null)))));
     // the detail band: how it is done, then the findings and records behind the chapter, all closed
-    const band = [];
+    const band = [h("details", { class: "fold ch-exact" }, h("summary", null, "The exact record, with names, dates and quotes"),
+      h("p", null, gradeChip(c.point.grade), " ", c.point.text, " ", evs(c.point.refs)))];
     if (c.tactics.length) {
       band.push(h("h4", { class: "t-h" }, "How it is done"));
       if (!keyShown) { band.push(tacticKey(V)); keyShown = true; }
@@ -12429,12 +12583,12 @@ function renderAct() {
   const chs = Object.fromEntries(D.chapters.chapters.map((c) => [c.id, c]));
   const from = (ids) => { const list = ids.split(" ").filter((id) => chs[id]); return list.length ? h("span", { class: "should-ch" }, list.length > 1 ? "Chapters " : "Chapter ",
     list.flatMap((id, i) => [i ? (i === list.length - 1 ? " and " : ", ") : "", h("a", { href: "#" + id }, String(chs[id].n))])) : null; };
-  $("#h-act").textContent = "What should happen, and what you can do"; $("#act-lede").textContent = V.should_lede;
+  $("#h-act").textContent = "What you can do, and what should happen"; $("#act-lede").textContent = V.should_lede;
   $("#should-body").append(h("div", { class: "panel" }, h("h3", null, V.should_title), h("ol", { class: "op-list" }, V.should.map((x) => h("li", null, x.text, " ", evs(x.refs), from(x.ch || ""))))),
     V.requests.length ? h("div", { class: "panel req-panel" }, h("h3", null, V.requests_title), h("p", { class: "small" }, V.requests_lede),
       h("ol", { class: "op-list" }, V.requests.map((x) => h("li", null, x.text, " ", evs(x.refs), from(x.ch || ""))))) : null);
-  host.append(h("h3", { class: "act-h" }, A.title + ": " + A.steps.length + " ordinary tools every resident has"), h("p", { class: "small" }, A.intro),
-    h("ol", { class: "steps" }, A.steps.map((s) => h("li", null, h("b", null, s.k), h("p", null, s.t, " ", evs(s.refs))))),
+  host.append(h("h3", { class: "act-h" }, A.title + ": " + A.steps.length + " ordinary tools"), h("p", { class: "small" }, A.intro),
+    h("ol", { class: "steps" }, A.steps.map((s) => h("li", { id: s.id || null }, h("b", null, s.k), h("p", null, s.t, " ", evs(s.refs))))),
     h("details", { class: "fold" }, h("summary", null, A.questions_title + " (" + A.questions.length + ")"), h("p", { class: "small" }, A.questions_note), h("ul", null, A.questions.map((q) => h("li", null, q)))));
 }
 /* plain-word hints: the first use of a hard term in each part of the page opens its meaning in the side panel */
@@ -12497,9 +12651,22 @@ function renderShort() {
   const said = () => [C.short_title + "."].concat(C.short_intro ? [C.short_intro.text] : [], C.short.map((x) => x.text), [C.short_close]).join(" ");
   $("#short").append(h("div", { class: "short-head" }, h("h2", { class: "short-h" }, C.short_title), listenBtn(said, "Listen to the short version")),
     C.short_intro ? h("p", { class: "short-intro" }, C.short_intro.text, " ", evs(C.short_intro.refs)) : null,
-    h("ol", { class: "short-list" }, C.short.map((x) => h("li", null, chs[x.ch] ? h("b", { class: "short-name" }, chs[x.ch].short + ". ") : null, x.text, " ", evs(x.refs),
-      chs[x.ch] ? h("a", { class: "short-go", href: "#" + x.ch }, "Read chapter " + chs[x.ch].n + " →") : null))),
+    h("ol", { class: "short-list" }, C.short.map((x) => h("li", null,
+      h("b", { class: "short-name" }, (chs[x.ch] ? chs[x.ch].short : "Pointing elsewhere") + ". "), x.text, " ", evs(x.refs),
+      chs[x.ch] ? h("a", { class: "short-go", href: "#" + x.ch }, "Read chapter " + chs[x.ch].n + " →") : h("a", { class: "short-go", href: "#say" }, "See their words →")))),
     h("p", { class: "short-close" }, C.short_close));
+}
+/* their words beside the record: what was said, where it points, and what the record shows */
+function renderSay() {
+  const S = D.chapters.say, chs = Object.fromEntries(D.chapters.chapters.map((c) => [c.id, c]));
+  if (!S) return;
+  $("#h-say").textContent = S.title; $("#say-lede").textContent = S.lede;
+  $("#say-body").append(...S.groups.map((g) => h("div", { class: "say-group" }, h("h3", null, g.title),
+    h("ol", { class: "say-list" }, g.rows.map((r) => h("li", { class: "say-row" },
+      h("div", { class: "say-said" }, h("p", { class: "vs-h" }, r.who + " · " + r.when),
+        h("blockquote", { class: "q" }, "“" + r.said + "”"), h("p", { class: "small" }, r.points ? ["Points to: ", h("b", null, r.points), " · "] : null, evs(r.said_refs))),
+      h("div", { class: "say-record" }, h("p", { class: "vs-h" }, "The record"), h("p", null, gradeChip(r.grade), " ", r.record, " ", evs(r.refs)),
+        chs[r.ch] ? h("a", { class: "should-ch", href: "#" + r.ch }, "Chapter " + chs[r.ch].n + " →") : null)))))));
 }
 function renderPeople() {
   const C = D.chapters, chs = Object.fromEntries(C.chapters.map((c) => [c.id, c]));
@@ -12572,7 +12739,7 @@ function setupTheme() {
   const btn = $("#theme"), modes = ["auto", "light", "dark"];
   let i = 0;
   try { const v = localStorage.getItem("theme"); if (modes.includes(v)) i = modes.indexOf(v); } catch (e) { /* storage blocked */ }
-  const apply = () => { const m = modes[i]; if (m === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", m); btn.textContent = "Colors: " + (m === "auto" ? "automatic" : m); try { localStorage.setItem("theme", m); } catch (e) { /* ignore */ } };
+  const apply = () => { const m = modes[i]; if (m === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", m); btn.textContent = "Light or dark: " + (m === "auto" ? "automatic" : m); try { localStorage.setItem("theme", m); } catch (e) { /* ignore */ } };
   btn.addEventListener("click", () => { i = (i + 1) % 3; apply(); });
   apply();
 }
@@ -12594,7 +12761,7 @@ function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = inne
 try {
   // the page language, for screen readers and the Listen button (the artifact host supplies the document root)
   if (!document.documentElement.lang) document.documentElement.lang = "en";
-  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); renderWords(); renderPeople(); renderShort(); termize(); setupTextSize(); setupTheme(); setupNav();
+  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderSay(); renderAct(); renderFair(); renderWords(); renderPeople(); renderShort(); termize(); setupTextSize(); setupTheme(); setupNav();
   renderCharts();
   openFromHash();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });
