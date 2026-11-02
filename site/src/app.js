@@ -33,8 +33,9 @@ const pct = (v) => Math.round(v) + "%";
 const day = (iso) => new Date(iso.slice(0, 10) + "T00:00:00");
 const GT = { A: "A: official record", B: "B: a party’s own statement or the press, not an official record", C: "C: our count, check or reading of official records", D: "D: a lead only" };
 // B and D carry a visible label, so nothing unconfirmed can pass for a confirmed point
-const GTAG = { B: "not an official record", D: "lead only, not confirmed" };
-const gradeChip = (g) => { const c = h("span", { class: "grade g-" + g, title: GT[g] || g }, h("span", { "aria-hidden": "true" }, g), h("span", { class: "sr" }, "Grade " + g + ". ")); return GTAG[g] ? h("span", { class: "gwrap" }, c, h("span", { class: "gtag" }, GTAG[g])) : c; };
+const GTAG = { D: "not confirmed" };
+const GWORD = { A: "Record", B: "Not an official record", C: "Our count", D: "Lead only" };
+const gradeChip = (g) => { const c = h("span", { class: "grade g-" + g, title: GT[g] || g }, h("span", { "aria-hidden": "true" }, GWORD[g] || g), h("span", { class: "sr" }, (GWORD[g] || g) + ". ")); return GTAG[g] ? h("span", { class: "gwrap" }, c, h("span", { class: "gtag" }, GTAG[g])) : c; };
 const grades = (list) => h("span", { class: "grades" }, list.map(([g, what]) => h("span", { class: "g" }, gradeChip(g), what)));
 const evBtn = (id) => h("button", { class: "ev", type: "button", "data-ev": id, "aria-label": "Open the record " + id }, id);
 const dayDiff = (a, b) => Math.round((day(a) - day(b)) / 86400000);
@@ -686,7 +687,7 @@ function tacticCard(t, i, V) {
   const n = (k) => t.parts.filter((p) => p.status === k).length;
   const det = h("details", { class: "fam-block op-tactic", id: t.id },
     h("summary", null, h("span", { class: "t-num" }, String(i + 1)), h("h3", null, t.name),
-      h("span", { class: "t-meter" }, ["shown", "reading", "missing"].map((k) => n(k) ? h("span", { class: "t-chip", title: V.marks[k] }, h("span", { class: "t-mark t-" + k, "aria-hidden": "true" }, MARK[k]), " " + n(k), h("span", { class: "sr" }, " " + V.marks[k].toLowerCase())) : null))),
+      h("span", { class: "t-meter" }, ["shown", "reading", "missing"].map((k) => n(k) ? h("span", { class: "t-chip", title: V.marks[k] }, h("span", { class: "t-mark t-" + k, "aria-hidden": "true" }, MARK[k]), " " + n(k) + " " + { shown: "shown in the records", reading: "our reading", missing: "not public" }[k]) : null))),
     h("p", { class: "t-plain" }, t.plain),
     h("figure", { class: "t-standard" }, h("blockquote", null, "“" + t.standard.quote + "”"), h("figcaption", null, t.standard.who, " ", evs(t.standard.refs))),
     h("ol", { class: "t-parts" }, t.parts.map((p) => h("li", { class: "t-" + p.status },
@@ -728,6 +729,9 @@ function renderChapters() {
   C.chapters.forEach((c, ci) => {
     $('.ch-head[data-ch="' + c.id + '"]').append(
       h("header", null, h("p", { class: "ch-kicker" }, "Chapter " + c.n + " · " + c.short), h("h2", { id: "h-" + c.id }, c.hook), h("p", { class: "ch-claim" }, c.claim)),
+      c.plain ? h("div", { class: "plain-box" }, h("div", { class: "plain-head" }, h("p", { class: "plain-h" }, C.plain_title),
+        listenBtn(() => c.hook + ". " + c.plain.text, "Listen to chapter " + c.n + " in plain words")),
+        h("p", null, c.plain.text, " ", evs(c.plain.refs))) : null,
       h("div", { class: "ch-stats" }, c.stats.map((x) => h("div", { class: "ch-stat" },
         h("span", { class: "cs-n" }, x.n), h("span", { class: "cs-l" }, x.label), h("span", { class: "cs-g" }, gradeChip(x.grade), " ", evs(x.refs))))),
       h("div", { class: "ch-point" }, h("p", { class: "ch-point-h" }, "What the record shows"), h("p", null, gradeChip(c.point.grade), " ", c.point.text, " ", evs(c.point.refs))),
@@ -805,7 +809,7 @@ function termize() {
     ["Recuse and abstain", /\b(?:recused|recusal|recuse|abstained|abstain)\b/i], ["Permitted by right", /\bby right\b/i], ["Redevelopment area and redevelopment plan", /\bredevelopment (?:plan|agreement)\b/i],
     ["Escrow", /\bescrow\b/i], ["Withdrawn with prejudice", /\bwith prejudice\b/i], ["OPRA", /\bOPRA\b/], ["Conditional use", /\bconditional use\b/i],
     ["Equalized (tax-book) value", /\btax books?\b/i], ["Pay-to-play rule", /\bpay-to-play\b/i]].filter(([t]) => defs[t]);
-  const OK = ".ch-claim, .ch-point p, .ch-their, .opt-do, .opt-why, .cs-l, .named-list li, .gift-table td, .res-case li, .takeaway, .op-thesis, .t-plain, .t-parts li > span:last-child, .claims .cl-t span span";
+  const OK = ".plain-box p, .ch-claim, .ch-point p, .ch-their, .opt-do, .opt-why, .cs-l, .named-list li, .gift-table td, .res-case li, .takeaway, .op-thesis, .t-plain, .t-parts li > span:last-child, .claims .cl-t span span";
   document.querySelectorAll("main > section").forEach((sec) => {
     const done = new Set();
     sec.querySelectorAll(OK).forEach((el) => {
@@ -824,6 +828,31 @@ function termize() {
       });
     });
   });
+}
+/* read aloud: the browser's built-in voice reads a summary; one button starts and stops it */
+const canSpeak = "speechSynthesis" in window && typeof SpeechSynthesisUtterance === "function";
+function listenBtn(getText, label) {
+  if (!canSpeak) return null;
+  const b = h("button", { class: "btn listen", type: "button", "aria-label": label },  "▶ Listen");
+  b.addEventListener("click", () => {
+    const s = window.speechSynthesis;
+    if (b.dataset.on) { s.cancel(); return; }
+    s.cancel(); document.querySelectorAll("button.listen[data-on]").forEach((x) => { delete x.dataset.on; x.textContent = "▶ Listen"; });
+    const u = new SpeechSynthesisUtterance(getText()); u.rate = 0.9;
+    u.onend = u.onerror = () => { delete b.dataset.on; b.textContent = "▶ Listen"; };
+    b.dataset.on = "1"; b.textContent = "■ Stop"; s.speak(u);
+  });
+  return b;
+}
+/* the short version: five plain sentences, one per chapter, each with its records and a link to the chapter */
+function renderShort() {
+  const C = D.chapters, chs = Object.fromEntries(C.chapters.map((c) => [c.id, c]));
+  if (!C.short || !C.short.length) return;
+  const said = () => [C.short_title + "."].concat(C.short.map((x) => x.text), [C.short_close]).join(" ");
+  $("#short").append(h("div", { class: "short-head" }, h("h2", { class: "short-h" }, C.short_title), listenBtn(said, "Listen to the short version")),
+    h("ol", { class: "short-list" }, C.short.map((x) => h("li", null, x.text, " ", evs(x.refs),
+      chs[x.ch] ? h("a", { class: "short-go", href: "#" + x.ch }, "Read chapter " + chs[x.ch].n + " →") : null))),
+    h("p", { class: "short-close" }, C.short_close));
 }
 function renderPeople() {
   const C = D.chapters, chs = Object.fromEntries(C.chapters.map((c) => [c.id, c]));
@@ -1032,11 +1061,20 @@ function renderGraph(host, nodes, vis, byId, match, deg) {
 }
 
 /* ---------- theme, nav, resize ---------- */
+function setupTextSize() {
+  const btn = $("#textsize"), sizes = ["normal", "large", "larger"];
+  let i = 0;
+  try { const v = localStorage.getItem("textsize"); if (sizes.includes(v)) i = sizes.indexOf(v); } catch (e) { /* storage blocked */ }
+  const apply = () => { const v = sizes[i]; if (v === "normal") document.documentElement.removeAttribute("data-size"); else document.documentElement.setAttribute("data-size", v);
+    btn.textContent = "Text size: " + v; try { localStorage.setItem("textsize", v); } catch (e) { /* ignore */ } };
+  btn.addEventListener("click", () => { i = (i + 1) % sizes.length; apply(); });
+  apply();
+}
 function setupTheme() {
   const btn = $("#theme"), modes = ["auto", "light", "dark"];
   let i = 0;
   try { const v = localStorage.getItem("theme"); if (modes.includes(v)) i = modes.indexOf(v); } catch (e) { /* storage blocked */ }
-  const apply = () => { const m = modes[i]; if (m === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", m); btn.textContent = "Theme: " + m; try { localStorage.setItem("theme", m); } catch (e) { /* ignore */ } };
+  const apply = () => { const m = modes[i]; if (m === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", m); btn.textContent = "Colors: " + (m === "auto" ? "automatic" : m); try { localStorage.setItem("theme", m); } catch (e) { /* ignore */ } };
   btn.addEventListener("click", () => { i = (i + 1) % 3; apply(); });
   apply();
 }
@@ -1056,7 +1094,7 @@ let lastW = innerWidth;
 function onResize() { if (Math.abs(innerWidth - lastW) < 8) return; lastW = innerWidth; renderCharts(); if (xs.view === "graph" && $("#explore-fold").open) renderExplorer(); }
 
 try {
-  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); setupExplorer(); renderWords(); renderPeople(); termize(); setupTheme(); setupNav();
+  renderHeader(); renderCase(); renderChapters(); renderResidents(); renderRecords(); renderGuide(); renderCases(); renderAct(); renderFair(); setupExplorer(); renderWords(); renderPeople(); renderShort(); termize(); setupTextSize(); setupTheme(); setupNav();
   renderCharts();
   openFromHash();
   let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(onResize, 160); });

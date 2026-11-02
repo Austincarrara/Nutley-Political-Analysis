@@ -45,7 +45,7 @@
           ]
         },
         {
-          "n": "$9.03M",
+          "n": "$9.03 million",
           "label": "paid to 777 Nutley, LLC before the Township held title",
           "grade": "A",
           "refs": [
@@ -205,7 +205,26 @@
             "TL15"
           ]
         }
-      ]
+      ],
+      "plain": {
+        "grade": "A",
+        "text": "A group of four investors, which Commissioner Tucci says includes a brother, bought a building for $1.8 million. About a year later the Township agreed to pay the group $9.8 million to buy it and have the group fix it up, without asking anyone else for a price on the work. The town paid $9.03 million before it owned the building. Commissioner Tucci stayed out of some of the payment votes, but voted yes on three.",
+        "refs": [
+          "TL16",
+          "TL17",
+          "FT02a",
+          "F001",
+          "S003",
+          "F014",
+          "V010",
+          "V012",
+          "V013",
+          "V015",
+          "V007",
+          "V009",
+          "V014"
+        ]
+      }
     },
     {
       "id": "kingsland",
@@ -329,6 +348,21 @@
           "DA31",
           "DA41"
         ]
+      },
+      "plain": {
+        "grade": "C",
+        "text": "The owner of the old Roche property and the Township had been fighting in court for years. In June 2025 the Board approved a settlement the day after it reached them. A month later the Board changed the zoning so a data center can be built on Kingsland Street, next to homes. That zoning cannot change for 30 years without the owner’s OK. The settlement and the tax-break terms have not been posted.",
+        "refs": [
+          "OC04",
+          "OC11",
+          "RC22",
+          "DA14",
+          "DA15",
+          "KP02",
+          "DA19",
+          "DA01",
+          "RC06"
+        ]
       }
     },
     {
@@ -386,7 +420,7 @@
           ]
         },
         {
-          "n": "2.1×",
+          "n": "2.1 times",
           "label": "what 8 no-bid legal contracts finally cost, against what the Board first approved ($535,000)",
           "grade": "C",
           "refs": [
@@ -447,7 +481,7 @@
       ],
       "named_title": "",
       "named": [],
-      "named_note": "Each gift is in the State's filings; matching a donor to the Township's firm by name or stated employer is our reading (C).",
+      "named_note": "Each gift is in the State's filings; matching a donor to the Township's firm by name or stated employer is our reading.",
       "their_side": {
         "text": "Each resolution says the firm certified that it made no gift that would bar the contract, and State law lets towns hire professionals without bidding. Legal work is billed by the hour and can run past an estimate; each change order was adopted by resolution at a public meeting.",
         "refs": [
@@ -459,7 +493,7 @@
       "gift_table": {
         "title": "Who gave, by name",
         "grade": "C",
-        "note": "Each gift is in the State's campaign filings. Matching a giver to the Township's firm, by the firm's name or the giver's stated employer, is our reading (C).",
+        "note": "Each gift is in the State's campaign filings. Matching a giver to the Township's firm, by the firm's name or the giver's stated employer, is our reading.",
         "rows": [
           {
             "firm": "Antonelli, Kantor and Rivera",
@@ -580,6 +614,22 @@
           "S057",
           "TX11"
         ]
+      },
+      "plain": {
+        "grade": "C",
+        "text": "The Board may hire lawyers, architects and other professionals without asking for bids. Each firm signs a promise that it made no campaign gift that would bar the contract. But State campaign records show gifts from four of these firms, or their partners, to Commissioner Petracco’s or Commissioner Tucci’s campaigns around the time they were hired. Eight legal contracts ended up costing about twice what the Board first approved.",
+        "refs": [
+          "S043",
+          "S051",
+          "S056",
+          "S060",
+          "S061",
+          "F032",
+          "F035",
+          "F037",
+          "F040",
+          "TX11"
+        ]
       }
     },
     {
@@ -684,7 +734,16 @@
           "V014"
         ]
       },
-      "family_lede": "Two commissioners’ relatives appear in Township records. Tap a name for the records, graded line by line."
+      "family_lede": "Two commissioners’ relatives appear in Township records. Tap a name for the records, graded line by line.",
+      "plain": {
+        "grade": "A",
+        "text": "When a relative of an official does business with the town, the public should be able to see it. But the yearly State form officials fill out asks only about a husband or wife and children living at home. A brother or sister never shows up. Nutley’s own rule counts any relative, but only when the town hires or promotes its workers.",
+        "refs": [
+          "RF32",
+          "RF40",
+          "RF41"
+        ]
+      }
     },
     {
       "id": "records",
@@ -801,7 +860,18 @@
             "AR40"
           ]
         }
-      ]
+      ],
+      "plain": {
+        "grade": "C",
+        "text": "Minutes are the written record of a meeting: what was decided and how each member voted. State law says they must be kept and made available promptly. The Board has posted them for only 7 of its 21 meetings this year. Other papers residents would need, like the flood study and the Kingsland Street deal, are not among the town’s posted files.",
+        "refs": [
+          "AR40",
+          "AR37",
+          "RC18",
+          "DA01",
+          "RC06"
+        ]
+      }
     }
   ],
   "should_id": "act",
@@ -1159,5 +1229,71 @@
         "O029"
       ]
     }
-  ]
+  ],
+  "short_title": "The short version, in plain words",
+  "short": [
+    {
+      "ch": "ch-deal",
+      "grade": "A",
+      "text": "A group of investors that Commissioner Tucci says includes a brother bought a building at 777 Bloomfield Avenue for $1.8 million. About a year later the Township agreed to pay the group $9.8 million to buy it and fix it up. Commissioner Tucci voted yes on three of the bills that paid them.",
+      "refs": [
+        "TL16",
+        "TL17",
+        "F001",
+        "FT02a",
+        "V007",
+        "V009",
+        "V014"
+      ]
+    },
+    {
+      "ch": "kingsland",
+      "grade": "A",
+      "text": "The Board approved a deal with the owner of the old Roche land the day after receiving it. Then it changed the zoning so a data center can be built next to homes on Kingsland Street. That zoning cannot be changed for 30 years without the owner’s OK.",
+      "refs": [
+        "RC22",
+        "DA01",
+        "DA15",
+        "KP02",
+        "DA19"
+      ]
+    },
+    {
+      "ch": "ch-money",
+      "grade": "C",
+      "text": "Four firms that gave money, or whose partners gave money, to the campaigns of Commissioner Petracco or Commissioner Tucci were hired without bidding.",
+      "refs": [
+        "F032",
+        "F035",
+        "F036",
+        "F037",
+        "F040",
+        "S051",
+        "S056",
+        "S060",
+        "S061"
+      ]
+    },
+    {
+      "ch": "family",
+      "grade": "A",
+      "text": "The yearly form officials file with the State asks only about a husband or wife and children living at home. So a brother’s business with the town never shows up on it.",
+      "refs": [
+        "RF32",
+        "FT02a"
+      ]
+    },
+    {
+      "ch": "records",
+      "grade": "C",
+      "text": "The Board has posted the written minutes of only 7 of its 21 meetings this year. The final report of an $85,000 flood study is not among the town’s posted files.",
+      "refs": [
+        "AR37",
+        "RC27",
+        "RC18"
+      ]
+    }
+  ],
+  "short_close": "We believe this adds up to a town run for insiders. You do not have to take our word for it: tap “source” after any line to see the document yourself.",
+  "plain_title": "In plain words"
 }

@@ -59,6 +59,8 @@ def blocks(d):
     cards = {x for c in ch["chapters"] for x in c["cards"]}
     out = {
         "Headline and the argument, chapter by chapter": [ch["headline"], ch["sub"]] + [c["claim"] for c in ch["chapters"]],
+        "Plain words: the short version": [x["text"] for x in ch.get("short", [])] + [ch.get("short_close", "")],
+        "Plain words: each chapter": [c["plain"]["text"] for c in ch["chapters"] if c.get("plain")],
         "Chapter points": [c["point"]["text"] for c in ch["chapters"]],
         "Chapter numbers and options": [x["n"] + " " + x["label"] for c in ch["chapters"] for x in c["stats"]] + [o["do"] + " " + o["why"] for c in ch["chapters"] for o in c["options"]],
         "Our view: thesis and how to read": [d["our_view"]["thesis"], d["our_view"]["how_to_read"], d["our_view"]["how_note"]],

@@ -1113,6 +1113,11 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         if c.get("their_side"):
             tg = "A" if all(ev[r]["grade"][:1] == "A" for r in c["their_side"]["refs"] if r in ev) else "C"  # as strong as its weakest source
             their = checked_facts(ev, used, [dict(grade=tg, text=c["their_side"]["text"], refs=c["their_side"]["refs"])], where + " their side", VIEW_BANNED)[0]
+        plain = None
+        if c.get("plain"):
+            # the plain-words paragraph is part of the argument: official records (A) or our counts of them (C) only
+            check(c["plain"]["grade"] in ("A", "C"), f"{where}: the plain-words paragraph must rest on A or C records")
+            plain = checked_facts(ev, used, [c["plain"]], where + " plain words", VIEW_BANNED)[0]
         reply = []
         for r in (c["reply"] if isinstance(c.get("reply"), list) else [c["reply"]] if c.get("reply") else []):
             # our answer to their side is part of the argument: it rests only on official records (A) or our counts of them (C)
@@ -1137,7 +1142,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         check(bool(c.get("hook")) and not VIEW_BANNED.search(c["hook"]), f"{where}: hook is missing or alleges a crime")
         out.append(dict(id=c["id"], n=c["n"], short=c["short"], hook=c["hook"], claim=c["claim"], point=point, tactics=c["tactics"],
                         flow=bool(c.get("flow")), payee=bool(c.get("payee")), cards=c["cards"], family=c["family"], stats=stats, options=options,
-                        named_title=c.get("named_title", ""), named=named, named_fold=named_fold, named_note=c.get("named_note", ""), their=their, reply=reply, table=table, family_lede=c.get("family_lede", "")))
+                        named_title=c.get("named_title", ""), named=named, named_fold=named_fold, named_note=c.get("named_note", ""), their=their, reply=reply, table=table, family_lede=c.get("family_lede", ""), plain=plain))
     check(sorted(placed) == sorted(tactic_ids), "chapters: every tactic card must sit in exactly one chapter")
     fr = spec["fair"]
     for k in ("title", "lede", "tested_title", "not_found_title"):
@@ -1148,6 +1153,12 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
     gloss = [dict(t=g["t"], d=g["d"], refs=resolve_refs(ev, used, g["refs"], "glossary " + g["t"])) for g in spec["glossary_add"]]
     for g in gloss:
         check(not BANNED.search(g["t"] + " " + g["d"]), f"glossary {g['t']} uses a banned word")
+    short = []
+    for x in spec.get("short", []):
+        check(x["grade"] in ("A", "C") and x["ch"] in {c["id"] for c in out}, "chapters short version: A or C records and a chapter for every line")
+        f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["text"], refs=x["refs"])], "chapters short version", VIEW_BANNED)[0]
+        short.append(dict(ch=x["ch"], grade=f["grade"], text=x["text"], refs=f["refs"]))
+    check(not VIEW_BANNED.search(spec.get("short_close", "")), "chapters short version: closing line alleges a crime")
     people = []
     for x in spec.get("people", []):
         f = checked_facts(ev, used, [dict(grade=x["grade"], text=x["name"] + " " + x["role"], refs=x["refs"])], "chapters people", VIEW_BANNED)[0]
@@ -1155,6 +1166,7 @@ def chapters_bundle(ev, used, our_view, cards, family, cases):
         people.append(dict(name=x["name"], role=x["role"], ch=x["ch"], grade=f["grade"], refs=f["refs"]))
     return dict(headline=spec["headline"], sub=spec["sub"], claims_title=spec["claims_title"], chapters=out, fair=fr, glossary_add=gloss, named_fold_title=spec["named_fold_title"],
                 people_title=spec.get("people_title", ""), people_lede=spec.get("people_lede", ""), people=people,
+                short_title=spec.get("short_title", ""), short=short, short_close=spec.get("short_close", ""), plain_title=spec.get("plain_title", ""),
                 more_title=spec.get("more_title", ""), more_lede=spec.get("more_lede", ""),
                 options_title=spec["options_title"], options_lede=spec["options_lede"])
 

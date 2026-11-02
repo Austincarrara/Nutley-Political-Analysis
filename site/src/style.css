@@ -973,3 +973,58 @@ details.fold > .proof-tiles { margin-top: 12px; }
 ul.people { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
 ul.people li { line-height: 1.5; }
 ul.people li > b { color: var(--ink); }
+
+/* ===== easier for every reader: bigger type, words not letters, clear "Open" cues, plain words first ===== */
+/* type: one size step up by default, and three steps a reader can choose (Text size button) */
+html { font-size: 100%; }
+html[data-size="large"] { font-size: 115%; }
+html[data-size="larger"] { font-size: 132%; }
+body { font-size: 1.0625rem; line-height: 1.62; }
+.small { font-size: .9375rem; }
+.cs-l, .opt-why, .ch-their, .ch-reply, .fig-sub, figcaption.small { font-size: .9375rem; }
+nav.sec a { font-size: .95rem; }
+/* "source": a real, visible, tappable link */
+.ev.src { font: 600 .85rem/1.3 var(--sans); color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; padding: 4px 2px; margin: -4px 0; }
+.ev.src:hover, .ev.src:focus-visible { color: var(--ink); text-decoration-thickness: 2px; }
+.ev-sample { font: 600 .9rem/1 var(--sans); color: var(--link); text-decoration: underline; padding: 0 2px; border: 0; background: none; }
+/* labels in words: "Record", "Our count", "Not an official record" */
+.grade { width: auto; min-width: 0; height: auto; padding: 2px 7px; font: 700 .72rem/1.2 var(--sans); letter-spacing: .02em; border-radius: 999px; white-space: nowrap; vertical-align: 1px; }
+.cs-g .grade { font-size: .74rem; }
+/* words with a meaning behind them: a clear dotted line in the link colour */
+button.term { text-decoration-color: var(--link); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+/* every dropdown says "Open" or "Close" in words */
+details.fold > summary, details.aid > summary, details.fam-block > summary, details.ci > summary { position: relative; padding-right: 5.5rem; }
+details.fold > summary::after, details.aid > summary::after, details.fam-block > summary::after, details.ci > summary::after {
+  content: "Open ▾"; position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font: 600 .82rem/1 var(--sans); color: var(--link);
+  border: 1px solid var(--ring); border-radius: 999px; padding: 6px 10px; background: var(--bg); }
+details.fold[open] > summary::after, details.aid[open] > summary::after, details.fam-block[open] > summary::after, details.ci[open] > summary::after { content: "Close ▴"; }
+details.fam-block > summary::after, details.ci > summary::after { top: 14px; transform: none; }
+.open-sample { display: inline-block; font: 600 .82rem/1 var(--sans); color: var(--link); border: 1px solid var(--ring); border-radius: 999px; padding: 4px 9px; background: var(--bg); }
+/* how to use the page: four short steps */
+.howuse { display: grid; gap: 6px; }
+.howuse p { margin: 0; }
+.howuse ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+/* the short version at the top */
+.short { margin: 18px 0 6px; padding: 16px 18px; border-radius: 12px; background: var(--surface); border: 1px solid var(--hair); border-left: 5px solid var(--brand); max-width: 78ch; }
+.short-head, .plain-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
+.short-h { margin: 0; font: 700 1.3rem/1.25 var(--serif); color: var(--ink); }
+.short-list { margin: 12px 0 0; padding-left: 1.3em; display: grid; gap: 12px; font-size: 1.08rem; line-height: 1.6; }
+.short-go { display: inline-block; margin-left: 6px; font-weight: 600; color: var(--link); white-space: nowrap; }
+.short-close { margin: 14px 0 0; font-weight: 600; }
+/* each chapter: plain words first */
+.plain-box { max-width: 78ch; margin: 4px 0 20px; padding: 14px 16px; border-radius: 12px; background: var(--brand-soft); border: 1px solid var(--hair); }
+.plain-box p { margin: 6px 0 0; font-size: 1.08rem; line-height: 1.62; }
+.plain-h { margin: 0 !important; font: 700 .8rem/1.2 var(--sans) !important; letter-spacing: .08em; text-transform: uppercase; color: var(--brand-ink); }
+/* listen and the header buttons: big enough to hit */
+.btn.listen { font: 600 .9rem/1 var(--sans); padding: 9px 14px; min-height: 40px; border-radius: 999px; }
+.aids .btn { min-height: 44px; font-size: .95rem; }
+details.ci { max-width: 100%; min-width: 0; }
+details.ci > summary { grid-template-columns: auto minmax(0, 1fr); }
+details.ci > summary > * { min-width: 0; overflow-wrap: anywhere; }
+/* the "Open" cue replaces the small triangle; tactic counts read as words */
+details.fam-block > summary, details.ci > summary { list-style: none; }
+details.fam-block > summary::-webkit-details-marker, details.ci > summary::-webkit-details-marker { display: none; }
+.op-tactic > summary .t-num { display: none; }
+.t-meter { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .88rem; color: var(--ink2); }
+.t-chip { display: inline-flex; align-items: center; gap: 5px; }
+.fam-block > summary::before { content: none; display: none; }

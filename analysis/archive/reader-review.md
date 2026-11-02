@@ -153,3 +153,34 @@ This pass checked titles by date and checked each sponsor line against the resol
 - **"Names on this page".** A dropdown in the header, linked from the section bar, lists the 13 private people and firms with a role, a grade, sources and their chapter.
 - **Chapter 4's first number.** It now contrasts the two rules: any relative by blood or marriage under Nutley's own policy, against two kinds on the State form. It no longer repeats chapter 1's brother.
 - **The seconds.** The gift table names Commissioner Tucci as seconder of the O'Toole Scrivo (2023 and 2024) and Iacullo, Martino & Reinitz (2023) awards. Partners at both firms gave $2,000 each to Commissioner Tucci's committee in 2024.
+
+## Fifth pass: read as an older resident (Version 34, November 2, 2026)
+
+We read the page as an older Nutley resident who uses a phone or tablet only a little.
+
+**What got in the way:**
+
+1. Small print. Body text was 16 px, and the "source" links were about 12 px, pale, with a dotted underline.
+2. Letter grades ("A", "C") that mean nothing without opening a legend.
+3. No plain-words account. The chapter openings use "bill lists", "redeveloper", "no-bid", "PILOT" and "by right".
+4. Dropdowns that do not look tappable.
+5. Abbreviations: "$9.03M", "2.1×", and symbols on the tactic cards (✓5 ≈1 ?1).
+6. No help for someone who reads with difficulty.
+
+**What changed:**
+
+- **A short version first.** "The short version, in plain words" now sits right under the headline. It has five sentences, one per chapter, each with its sources and a "Read chapter N" link, and a closing line that says it is our opinion and how to check it. It reads at grade 7.1.
+- **Plain words in every chapter.** An "In plain words" paragraph sits under each headline (grade 6.8). The build holds these, like the rest of the page, to official records or our counts of them, and checks them against the banned-word list.
+- **"Listen" buttons.** They read the short version, or a chapter's plain-words paragraph, aloud in the browser's own voice. Where a browser has no voice, the button does not appear.
+- **"Text size" button.** It has three steps (normal, large, larger) and is remembered on the device. The default text is one step larger: body 17 px, small text 15 px. The page fits a 360 px phone at every size.
+- **"source" is a visible, underlined link** in the link colour, with a bigger tap area.
+- **Labels in words.** "Record", "Our count", "Not an official record" and "Lead only" replace the letters A, C, B and D. The "What the labels and charts mean" legend gives both.
+- **Every dropdown says "Open" or "Close"** in a button-like label. The small triangle is gone.
+- **"How to use this page"** gives four steps in plain words: tap source, tap Open, tap a dotted word, use Text size.
+- **Plain amounts and words:**
+  - "$9.03 million" and "2.1 times" replace the abbreviations.
+  - The tactic counts read "5 shown in the records · 1 our reading · 1 not public".
+  - "Colors: automatic" replaces "Theme: auto".
+- **No grade letters in running notes.** "(grade C)" and "(A)" were removed from the text.
+
+The page is longer on a phone, 34,500 px, because the type is bigger. A reader who stops after the short version still has the whole argument, with its sources.

@@ -192,7 +192,7 @@
     "refs": ["OV10", "OV17"]
   },
   "bench_title": "Do neighboring towns post their minutes?",
-  "bench_note": "Our count of each town's own meeting listing, October 30, 2026 (grade C); every listed minutes file was opened. Each town is counted by the meetings it lists; Nutley's list includes continued and special sessions the others may not list.",
+  "bench_note": "Our count of each town's own meeting listing, October 30, 2026; every listed minutes file was opened. Each town is counted by the meetings it lists; Nutley's list includes continued and special sessions the others may not list.",
   "bench_refs": [
     "AR35"
   ]
