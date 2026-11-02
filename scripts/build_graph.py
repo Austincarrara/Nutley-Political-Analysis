@@ -735,6 +735,12 @@ CHECK_AT = {**{i: PORTAL for i in ("AR33", "AR38", "F014", "FT01j", "OC25", "RC1
             "RC13": ELEC, "FT05c": ELEC, "TL31": TAXLIST, "TL34": SALES, "TL36": SALES}
 
 
+# a public copy of each cited document, saved to the Internet Archive by scripts/archive_sources.py (only with the owner's approval)
+_arch = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "research", "source-archive.csv")
+ARCHIVED = {r["url"]: r["archive_url"] for r in csv.DictReader(open(_arch, encoding="utf-8"))} if os.path.exists(_arch) else {}
+ARCHIVED = {k: v for k, v in ARCHIVED.items() if v.startswith("https://web.archive.org/")}
+
+
 def shown_paths(t):
     """A reader of the page cannot open our working files, so their paths read as plain names: 'our payments table', 'our notes'."""
     t = re.sub(r"\bresearch/([\w-]+)\.csv\b", lambda m: "the " + m.group(1).replace("-", " ") + " table", t)
@@ -1361,6 +1367,10 @@ def main():
             e["note"] = shown_paths(e["note"])
         if not e.get("url") and e["id"] in CHECK_AT:
             e["check"] = CHECK_AT[e["id"]]
+        if e.get("url"):
+            saved = ARCHIVED.get(e["url"].replace(" ", "%20")) or ARCHIVED.get(e["url"])
+            if saved:
+                e["archived"] = saved
     # the page leads with the opinion and keeps only what proves it: the tax-bill, department, One Nutley, campaign-totals and
     # six-number panels are still built and checked above (their notes stay in analysis/), but they are not sent to the page
     # the page carries only what it shows. The step lists, the site history, the outside checks, the list of other records, the

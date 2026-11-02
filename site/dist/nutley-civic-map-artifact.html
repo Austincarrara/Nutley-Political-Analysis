@@ -11760,7 +11760,7 @@ function evidenceNodes(e) {
   if (e.what) k.push(h("p", { class: "small" }, e.what));
   if (e.quote) k.push(h("blockquote", { class: "q" }, "“" + e.quote + "”"));
   if (e.vote) k.push(h("p", null, h("b", null, "Recorded: "), e.vote));
-  if (e.url) k.push(h("p", null, extLink(e.url, "Open the source document")));
+  if (e.url) k.push(h("p", null, extLink(e.url, "Open the source document"), e.archived ? [" · ", extLink(e.archived, "Saved copy (Internet Archive)")] : null));
   else if (e.check) k.push(h("p", null, "This is our count or search across many documents. To check it yourself, start with ", extLink(e.check[1], e.check[0]), "."));
   if (e.note) k.push(h("div", { class: "mynote" }, h("b", null, "Our note"), e.note));
   k.push(h("p", { class: "small muted" }, "Our reference: " + e.id + ", in our " + String(e.table || "").replace(/\.csv$/, "").replace(/-/g, " ") + " table"));
