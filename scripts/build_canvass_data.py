@@ -220,7 +220,7 @@ def main():
                 continue
             road_out.append([sidx.get(name, -1) if name else -1, name,
                              [[round(p[0], 6), round(p[1], 6)] for p in path],
-                             (a.get("ROADCLASS") or "")[:2]])
+                             a.get("ROADCLASS") or ""])
     # Map unmatched road names (e.g. 'Kingsland St' vs parcels) by name; keep name for labels
     data = {
         "source": "NJ Office of GIS: Parcels Composite (MOD-IV), NG911 road centerlines, municipal boundaries",

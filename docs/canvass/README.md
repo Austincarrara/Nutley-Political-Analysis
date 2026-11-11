@@ -26,3 +26,14 @@ The app is then at `https://<user>.github.io/<repo>/canvass/`.
 
 Condo units at one address are combined into one stop. No owner names or property values are stored.
 That gives 7,813 homes, 88 apartment or condo buildings, and 402 commercial lots.
+
+## Walking routes
+
+`routes.json` is built by `scripts/build_canvass_routes.py` (run it after `build_canvass_data.py`).
+It splits Nutley into 53 walks of about 150 houses, which is roughly 2 hours at 30 seconds per house plus walking at 3 mph.
+Each walk is ordered to keep doubling back to a minimum:
+- Quiet streets: zigzag and cover both sides in one pass.
+- Busy county roads (Franklin, Centre, Passaic, Bloomfield, River Rd and others): one side out, the other side back.
+
+All 53 walks add up to about 97 miles and 99 hours. Every house is in exactly one route.
+In the app, tap **Routes**, pick one, and follow the pink line from START. **Show next house** jumps to the next undelivered house on the route.

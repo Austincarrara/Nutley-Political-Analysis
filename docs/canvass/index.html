@@ -24,6 +24,7 @@
   --accent: #0f5c3a;
   --accent-ink: #ffffff;
   --road: #b9c2bc;
+  --route: #c0267e;
   --danger: #b42318;
   --shadow: 0 6px 24px rgba(20, 30, 25, .18);
   --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
@@ -34,14 +35,14 @@
   :root:not([data-theme="light"]) {
     --bg: #101512; --surface: #1a211d; --ink: #e9eeea; --muted: #9aa8a0; --line: #2c3631;
     --todo: #6b7783; --done: #34c26f; --sugg: #f5b133; --you: #5b8cff; --accent: #34c26f;
-    --accent-ink: #08120c; --road: #3a4640; --danger: #ff6b5e; --shadow: 0 6px 24px rgba(0,0,0,.5);
+    --accent-ink: #08120c; --road: #3a4640; --route: #ff6fb5; --danger: #ff6b5e; --shadow: 0 6px 24px rgba(0,0,0,.5);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #101512; --surface: #1a211d; --ink: #e9eeea; --muted: #9aa8a0; --line: #2c3631;
   --todo: #6b7783; --done: #34c26f; --sugg: #f5b133; --you: #5b8cff; --accent: #34c26f;
-  --accent-ink: #08120c; --road: #3a4640; --danger: #ff6b5e; --shadow: 0 6px 24px rgba(0,0,0,.5);
+  --accent-ink: #08120c; --road: #3a4640; --route: #ff6fb5; --danger: #ff6b5e; --shadow: 0 6px 24px rgba(0,0,0,.5);
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -59,8 +60,8 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--you); outli
   padding: calc(env(safe-area-inset-top, 0px) + 10px) max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
   display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center;
 }
-#left-num { font: 800 34px/1 var(--f-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-#left-num small { font: 600 15px var(--f-body); color: var(--muted); letter-spacing: 0; margin-left: 6px; }
+#left-num { white-space: nowrap; min-width: 0; font: 800 32px/1 var(--f-display); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+#left-num small { font: 600 13px var(--f-body); color: var(--muted); letter-spacing: 0; margin-left: 6px; }
 #sub { grid-column: 1 / 2; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
 #bar { grid-column: 1 / -1; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
 #bar i { display: block; height: 100%; width: 0; background: var(--done); transition: width .3s; }
@@ -71,7 +72,30 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--you); outli
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .btn.warn { color: var(--danger); }
 .btn:disabled { opacity: .45; cursor: default; }
-#streets-btn { grid-row: 1 / 3; grid-column: 2; }
+#top-btns { grid-row: 1 / 3; grid-column: 2; display: flex; gap: 6px; }
+#top-btns .btn { flex-direction: column; gap: 2px; padding: 6px 8px; min-width: 62px; font-size: 12px; line-height: 1.1; }
+#top-btns .btn svg { width: 20px; height: 20px; }
+#route-bar { background: var(--surface); border: 2px solid var(--route); border-radius: 14px; padding: 10px 12px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 8px; }
+#route-bar .rb-top { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+#route-bar .rb-title { font: 800 18px/1.1 var(--f-display); color: var(--route); flex: none; }
+#route-bar .rb-meta { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+#route-bar .rb-next { font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#route-bar .rb-next span { color: var(--muted); font-weight: 500; }
+#route-bar .row { gap: 8px; }
+#route-bar .row .btn { flex: 1; padding: 8px 10px; min-height: 42px; text-decoration: none; color: var(--ink); }
+#route-bar .row .btn.route { color: #fff; }
+#route-bar .rb-x { flex: none !important; width: 42px; padding: 0 !important; font-size: 20px; }
+.btn.route { background: var(--route); border-color: var(--route); color: #fff; }
+#route-sheet { height: 86%; }
+#route-intro { margin: 0; color: var(--muted); font-size: 13px; max-width: 60ch; }
+#route-list { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; min-height: 0; }
+#route-list li button { width: 100%; display: grid; grid-template-columns: 52px 1fr auto; gap: 2px 12px; align-items: center; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); padding: 11px 2px; }
+#route-list .rn { grid-row: 1 / 3; font: 800 22px/1 var(--f-display); color: var(--route); text-align: center; font-variant-numeric: tabular-nums; }
+#route-list .rs { font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#route-list .rm { grid-column: 2; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+#route-list .rl { grid-row: 1 / 3; grid-column: 3; text-align: right; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+#route-list .rl b { display: block; font: 700 18px var(--f-display); color: var(--ink); }
+#route-list .rl.fin b { color: var(--done); }
 
 /* ---- map ---- */
 #map { flex: 1; min-height: 0; background: var(--bg); }
@@ -163,10 +187,16 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--you); outli
 <div id="app">
   <header id="top">
     <div id="left-num" aria-live="polite">–<small>houses left</small></div>
-    <button class="btn" id="streets-btn" type="button" aria-label="Open street list">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
-      Streets
-    </button>
+    <div id="top-btns">
+      <button class="btn" id="routes-btn" type="button" aria-label="Open walking routes" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8.5a3.5 3.5 0 0 0 0-7h-9a3.5 3.5 0 0 1 0-7H16"/></svg>
+        Routes
+      </button>
+      <button class="btn" id="streets-btn" type="button" aria-label="Open street list">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        Streets
+      </button>
+    </div>
     <div id="sub">Loading houses…</div>
     <div id="bar"><i></i></div>
   </header>
@@ -174,6 +204,15 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--you); outli
   <div id="map" role="application" aria-label="Map of Nutley houses"></div>
 
   <div id="controls">
+    <div id="route-bar" hidden>
+      <div class="rb-top"><span class="rb-title" id="rb-title">Route</span><span class="rb-meta" id="rb-meta"></span></div>
+      <div class="rb-next" id="rb-next"></div>
+      <div class="row">
+        <button class="btn route" id="rb-go" type="button">Show next house</button>
+        <a class="btn" id="rb-dir" href="#" target="_blank" rel="noopener">Directions</a>
+        <button class="btn rb-x" id="rb-exit" type="button" aria-label="Leave this route">×</button>
+      </div>
+    </div>
     <div id="legend" aria-hidden="true">
       <span><b style="background:var(--todo)"></b>To do</span>
       <span><b style="background:var(--sugg)"></b>Walked past</span>
@@ -218,6 +257,21 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--you); outli
       <button class="btn primary" id="ss-confirm-yes" type="button">Confirm</button>
       <button class="btn" id="ss-confirm-no" type="button">Cancel</button>
     </div>
+  </section>
+
+  <section class="sheet" id="route-sheet" hidden aria-label="Walking routes">
+    <div class="grab"></div>
+    <button class="close" type="button" data-close aria-label="Close">×</button>
+    <div id="list-head">
+      <h2>Walking routes</h2>
+      <p id="route-intro"></p>
+      <div class="chips" role="group" aria-label="Filter routes">
+        <button type="button" data-rf="todo" aria-pressed="true">Not finished</button>
+        <button type="button" data-rf="all" aria-pressed="false">All</button>
+        <button type="button" data-rf="near" aria-pressed="false" id="near-chip">Nearest to me</button>
+      </div>
+    </div>
+    <ul id="route-list"></ul>
   </section>
 
   <section class="sheet" id="list-sheet" hidden aria-label="Streets">
@@ -288,7 +342,11 @@ const M_LAT = 111320, M_LON = 111320 * Math.cos(40.82 * Math.PI / 180);
 const distM = (a, b, c, d) => Math.hypot((a - c) * M_LAT, (b - d) * M_LON);
 
 // ---------- data ----------
-fetch("nutley.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(init).catch(err => {
+let R = []; // walking routes
+fetch("nutley.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
+  init(data);
+  return fetch("routes.json").then(r => r.ok ? r.json() : null).then(initRoutes).catch(() => {});
+}).catch(err => {
   const l = $("loading"); l.classList.add("err");
   l.textContent = "Couldn't load the house list (" + err.message + "). Check your connection and reload.";
 });
@@ -330,7 +388,7 @@ function buildMap() {
   setBase();
   const rr = L.canvas({ padding: 0.3 });
   L.polygon(ring, { renderer: rr, color: css("--accent"), weight: 2, dashArray: "6 6", fill: false, interactive: false }).addTo(map);
-  roadLayer = L.layerGroup(D.roads.map(r => L.polyline(r[2].map(p => [p[1], p[0]]), { renderer: rr, color: css("--road"), weight: r[3] === "S1" ? 5 : 3, opacity: .9, interactive: false }))).addTo(map);
+  roadLayer = L.layerGroup(D.roads.map(r => L.polyline(r[2].map(p => [p[1], p[0]]), { renderer: rr, color: css("--road"), weight: r[3] === "S1200" ? 5 : 3, opacity: .9, interactive: false }))).addTo(map);
   selLayer = L.layerGroup().addTo(map);
   trailLine = L.polyline(store.trail.map(p => [p[0], p[1]]), { renderer: rr, color: css("--you"), weight: 4, opacity: .75, interactive: false });
   if (store.opts.trail) trailLine.addTo(map);
@@ -376,6 +434,8 @@ const houseCanvas = {
     const c = this.ctx; c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, s.x, s.y);
     const sz = this.sizePx(), b = map.getBounds().pad(0.05);
     const col = { todo: css("--todo"), done: css("--done"), sugg: css("--sugg"), sel: css("--ink"), surf: css("--surface") };
+    if (curRoute) this.drawRoute(c, s);
+    const inRoute = curRoute ? curRoute.set : null, next = curRoute ? nextHouse() : null;
     const layers = [[], [], []];
     for (const h of H) {
       if (!active(h) || !b.contains([h.lat, h.lon])) continue;
@@ -388,12 +448,17 @@ const houseCanvas = {
         const w = h.cls === "a" ? sz * 1.5 : sz;
         c.fillStyle = fills[li];
         if (h.cls === "c") { c.globalAlpha = .75; }
+        if (inRoute && !inRoute.has(h.i)) { c.globalAlpha = .28; }
         c.fillRect(p.x - w / 2, p.y - w / 2, w, w);
         c.globalAlpha = 1;
         if (sz > 7) { c.lineWidth = 1; c.strokeStyle = col.surf; c.strokeRect(p.x - w / 2 + .5, p.y - w / 2 + .5, w - 1, w - 1); }
         if (h.s === selStreet) { c.lineWidth = 2.5; c.strokeStyle = col.sel; c.strokeRect(p.x - w / 2 - 2, p.y - w / 2 - 2, w + 4, w + 4); }
       }
     });
+    if (next) {
+      const p = map.latLngToContainerPoint([next.lat, next.lon]), r = Math.max(10, sz);
+      c.lineWidth = 3; c.strokeStyle = css("--route"); c.beginPath(); c.arc(p.x, p.y, r, 0, Math.PI * 2); c.stroke();
+    }
     if (sz >= 16) { // house numbers when zoomed in
       c.fillStyle = col.surf; c.font = "600 " + Math.min(11, sz * .42) + "px Inter, system-ui, sans-serif"; c.textAlign = "center"; c.textBaseline = "middle";
       for (const arr of layers) for (const h of arr) {
@@ -401,6 +466,37 @@ const houseCanvas = {
         const p = map.latLngToContainerPoint([h.lat, h.lon]); c.fillText(h.num.split(/[- &]/)[0], p.x, p.y + .5);
       }
     }
+  },
+  // Route line with direction chevrons every ~70px, plus Start / Finish markers.
+  drawRoute(c, s) {
+    const pts = curRoute.path.map(p => map.latLngToContainerPoint([p[1], p[0]]));
+    const col = css("--route");
+    c.lineJoin = "round"; c.lineCap = "round";
+    c.strokeStyle = css("--surface"); c.lineWidth = 9; c.globalAlpha = .7;
+    c.beginPath(); pts.forEach((p, k) => k ? c.lineTo(p.x, p.y) : c.moveTo(p.x, p.y)); c.stroke();
+    c.globalAlpha = 1; c.strokeStyle = col; c.lineWidth = 4.5;
+    c.beginPath(); pts.forEach((p, k) => k ? c.lineTo(p.x, p.y) : c.moveTo(p.x, p.y)); c.stroke();
+    let acc = 35; c.fillStyle = css("--surface");
+    for (let k = 1; k < pts.length; k++) {
+      const a = pts[k - 1], b = pts[k], L = Math.hypot(b.x - a.x, b.y - a.y); if (!L) continue;
+      const ang = Math.atan2(b.y - a.y, b.x - a.x);
+      while (acc < L) {
+        const x = a.x + (b.x - a.x) * acc / L, y = a.y + (b.y - a.y) * acc / L;
+        if (x > -20 && y > -20 && x < s.x + 20 && y < s.y + 20) {
+          c.save(); c.translate(x, y); c.rotate(ang); c.beginPath(); c.moveTo(4, 0); c.lineTo(-3, -3.5); c.lineTo(-1.5, 0); c.lineTo(-3, 3.5); c.closePath(); c.fill(); c.restore();
+        }
+        acc += 70;
+      }
+      acc -= L;
+    }
+    const pin = (p, label, fill) => {
+      c.font = "800 11px Archivo, Arial, sans-serif"; const w = c.measureText(label).width + 14;
+      c.fillStyle = fill; c.beginPath(); c.roundRect ? c.roundRect(p.x - w / 2, p.y - 26, w, 18, 9) : c.rect(p.x - w / 2, p.y - 26, w, 18); c.fill();
+      c.beginPath(); c.moveTo(p.x - 5, p.y - 9); c.lineTo(p.x + 5, p.y - 9); c.lineTo(p.x, p.y - 2); c.fill();
+      c.fillStyle = "#fff"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(label, p.x, p.y - 17);
+    };
+    pin(pts[pts.length - 1], "FINISH", css("--ink"));
+    pin(pts[0], "START", col);
   }
 };
 
@@ -493,6 +589,8 @@ function refresh() {
   $("sub").textContent = fmt(d) + " of " + fmt(t) + " delivered · " + (pct > 0 && pct < 0.1 ? "<0.1" : pct < 10 && pct > 0 ? pct.toFixed(1) : Math.round(pct)) + "%";
   $("bar").firstElementChild.style.width = pct + "%";
   $("sugg-n").textContent = sg; $("sugg-banner").hidden = sg === 0;
+  if (curRoute) renderRouteBar();
+  if (!$("route-sheet").hidden) renderRoutes();
   houseCanvas.draw();
   if (!$("street-sheet").hidden) renderStreet();
   if (!$("list-sheet").hidden) renderList();
@@ -500,7 +598,7 @@ function refresh() {
 
 // ---------- street sheet ----------
 function openStreet(s) {
-  selStreet = s; $("list-sheet").hidden = true; $("street-sheet").hidden = false; $("ss-confirm").hidden = true;
+  selStreet = s; $("list-sheet").hidden = true; $("route-sheet").hidden = true; $("street-sheet").hidden = false; $("ss-confirm").hidden = true;
   selLayer.clearLayers();
   for (const path of roadsByStreet.get(s) || []) L.polyline(path.map(p => [p[1], p[0]]), { color: css("--ink"), weight: 7, opacity: .55, interactive: false }).addTo(selLayer);
   renderStreet(); houseCanvas.draw();
@@ -535,14 +633,14 @@ function zoomStreet(s) {
   if (pts.length) map.fitBounds(L.latLngBounds(pts).pad(0.15), { maxZoom: 18, paddingBottomRight: [0, 220] });
 }
 function closeSheets() {
-  $("street-sheet").hidden = true; $("list-sheet").hidden = true;
+  $("street-sheet").hidden = true; $("list-sheet").hidden = true; $("route-sheet").hidden = true;
   if (selStreet >= 0) { selStreet = -1; selLayer.clearLayers(); houseCanvas.draw(); }
 }
 document.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheets);
 
 // ---------- street list ----------
 let filter = "todo", sortByLeft = false;
-$("streets-btn").onclick = () => { $("street-sheet").hidden = true; $("list-sheet").hidden = false; renderList(); };
+$("streets-btn").onclick = () => { $("street-sheet").hidden = true; $("route-sheet").hidden = true; $("list-sheet").hidden = false; renderList(); };
 $("search").oninput = renderList;
 document.querySelectorAll(".chips [data-f]").forEach(b => b.onclick = () => {
   filter = b.dataset.f; document.querySelectorAll(".chips [data-f]").forEach(x => x.setAttribute("aria-pressed", x === b)); renderList();
@@ -567,6 +665,88 @@ function renderList() {
     const ct = document.createElement("span"); ct.className = "ct"; ct.innerHTML = "<b>" + r.left + "</b> left of " + r.t;
     const pb = document.createElement("span"); pb.className = "pb"; const pi = document.createElement("i"); pi.style.width = (r.d / r.t * 100) + "%"; pb.appendChild(pi);
     b.append(nm, ct, pb); b.onclick = () => { openStreet(r.s); zoomStreet(r.s); };
+    li.appendChild(b); frag.appendChild(li);
+  }
+  ul.appendChild(frag);
+}
+
+// ---------- walking routes ----------
+let curRoute = null, routeFilter = "todo", RINFO = {};
+function initRoutes(data) {
+  if (!data || !data.routes) return;
+  RINFO = data;
+  R = data.routes.map(r => Object.assign(r, { set: new Set(r.houses) }));
+  $("routes-btn").hidden = false;
+  const hrs = Math.round(R.reduce((a, r) => a + r.minutes, 0) / 60);
+  $("route-intro").textContent = "Nutley split into " + R.length + " walks of about 2 hours each (~" + hrs + " hours in all). " +
+    "Follow the pink line: on quiet streets zigzag and do both sides as you go; on busy roads do one side out and the other side back. " +
+    "Route numbers run north to south.";
+  const saved = R.find(r => r.n === store.route);
+  if (saved) startRoute(saved, false);
+}
+function routeStats(r) {
+  let t = 0, d = 0;
+  for (const i of r.houses) { const h = H[i]; if (!active(h)) continue; t++; if (isDone(h)) d++; }
+  return { t, d, left: t - d };
+}
+function nextHouse() {
+  if (!curRoute) return null;
+  for (const i of curRoute.houses) { const h = H[i]; if (active(h) && !isDone(h)) return h; }
+  return null;
+}
+const hm = (m) => m >= 60 ? Math.floor(m / 60) + "h " + String(Math.round(m % 60)).padStart(2, "0") + "m" : Math.round(m) + " min";
+function startRoute(r, zoom = true) {
+  curRoute = r; store.route = r.n; save(); closeSheets();
+  $("legend").hidden = true; $("route-bar").hidden = false;
+  renderRouteBar(); houseCanvas.draw();
+  if (zoom) {
+    const pts = r.path.map(p => [p[1], p[0]]);
+    map.fitBounds(L.latLngBounds(pts).pad(0.08), { paddingTopLeft: [0, 0], paddingBottomRight: [0, 200], maxZoom: 18 });
+  }
+}
+function exitRoute() {
+  curRoute = null; store.route = null; save();
+  $("route-bar").hidden = true; $("legend").hidden = false; houseCanvas.draw();
+}
+function renderRouteBar() {
+  const r = curRoute, st = routeStats(r), nx = nextHouse();
+  $("rb-title").textContent = "Route " + r.n;
+  const mins = st.t ? r.minutes * st.left / st.t : 0;
+  $("rb-meta").textContent = st.left ? st.left + " of " + st.t + " left · about " + hm(mins) : "All " + st.t + " delivered";
+  $("rb-next").innerHTML = "";
+  const lab = document.createElement("span");
+  if (nx) { lab.textContent = st.d ? "Next: " : "Start at: "; $("rb-next").append(lab, addr(nx)); }
+  else { lab.textContent = "Route finished. Pick another from Routes."; $("rb-next").append(lab); }
+  $("rb-go").disabled = !nx;
+  const tgt = nx ? [nx.lat, nx.lon] : [r.path[0][1], r.path[0][0]];
+  $("rb-dir").href = "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=" + tgt[0].toFixed(6) + "," + tgt[1].toFixed(6);
+}
+$("rb-go").onclick = () => { const h = nextHouse(); if (h) { follow = false; map.setView([h.lat, h.lon], Math.max(map.getZoom(), 18)); } };
+$("rb-exit").onclick = exitRoute;
+$("routes-btn").onclick = () => { $("street-sheet").hidden = true; $("list-sheet").hidden = true; $("route-sheet").hidden = false; renderRoutes(); };
+document.querySelectorAll(".chips [data-rf]").forEach(b => b.onclick = () => {
+  if (b.dataset.rf === "near" && !lastFix) { toast("Turn on GPS (arrow button) to sort by distance.", null); return; }
+  routeFilter = b.dataset.rf; document.querySelectorAll(".chips [data-rf]").forEach(x => x.setAttribute("aria-pressed", x === b)); renderRoutes();
+});
+function renderRoutes() {
+  let rows = R.map(r => Object.assign({ r }, routeStats(r)));
+  if (routeFilter === "todo") rows = rows.filter(x => x.left > 0);
+  if (routeFilter === "near" && lastFix) {
+    const dTo = (x) => { const h = x.r.houses.map(i => H[i]).find(h => active(h) && !isDone(h)) || H[x.r.houses[0]]; return distM(h.lat, h.lon, lastFix.lat, lastFix.lon); };
+    rows = rows.filter(x => x.left > 0).map(x => Object.assign(x, { dist: dTo(x) })).sort((a, b) => a.dist - b.dist);
+  }
+  const ul = $("route-list"); ul.textContent = "";
+  if (!rows.length) { const li = document.createElement("li"); li.className = "note"; li.style.padding = "16px 2px"; li.textContent = "Every route is finished."; ul.appendChild(li); return; }
+  const frag = document.createDocumentFragment();
+  for (const x of rows) {
+    const li = document.createElement("li"), b = document.createElement("button"); b.type = "button";
+    const rn = document.createElement("span"); rn.className = "rn"; rn.textContent = x.r.n;
+    const rs = document.createElement("span"); rs.className = "rs"; rs.textContent = x.r.streets.join(", ");
+    const rm = document.createElement("span"); rm.className = "rm";
+    rm.textContent = x.t + " houses · " + hm(x.r.minutes) + " · " + (x.r.meters / 1609).toFixed(1) + " mi" + (x.dist != null ? " · " + (x.dist / 1609).toFixed(1) + " mi away" : "");
+    const rl = document.createElement("span"); rl.className = "rl" + (x.left ? "" : " fin");
+    const bb = document.createElement("b"); bb.textContent = x.left ? x.left : "✓"; rl.append(bb, x.left ? "left" : "done");
+    b.append(rn, rs, rl, rm); b.onclick = () => startRoute(x.r);
     li.appendChild(b); frag.appendChild(li);
   }
   ul.appendChild(frag);
