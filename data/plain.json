@@ -196,12 +196,13 @@
     "steps": [
       {
         "k": "Go to a Board meeting",
-        "t": "Regular meetings are on Tuesdays at 7:00 p.m. The agenda names the place: usually Commission Chambers at 1 Kennedy Drive, third floor, or the Parks and Recreation Building at 44 Park Avenue, Room 201. Public comment is “on agenda items only,” three minutes. Come to the podium and state your name. Questions about an agenda go to the Municipal Clerk at 973‑284‑4955.",
+        "t": "Regular meetings are on the first and third Tuesday of each month at 7:00 p.m. (the 2027 dates are set, with one Thursday, November 4). The agenda names the place: usually Commission Chambers at 1 Kennedy Drive, third floor, or the Parks and Recreation Building at 44 Park Avenue, Room 201. Public comment is “on agenda items only,” three minutes. Come to the podium and state your name. Questions about an agenda go to the Municipal Clerk at 973‑284‑4955.",
         "refs": [
           "RF50",
           "RF51",
           "RF52",
-          "RF53"
+          "RF53",
+          "RF66"
         ],
         "id": "tool-meeting"
       },

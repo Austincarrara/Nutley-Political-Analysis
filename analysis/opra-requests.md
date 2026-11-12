@@ -325,7 +325,7 @@ Background: `analysis/venezia-data-center.md` (DC01 to DC15).
 
 ## S. The Kingsland Street data-center zoning
 
-Background: `analysis/data-center-review.md` (DA01 to DA43).
+Background: `analysis/data-center-review.md` (DA01 to DA46).
 
 1. **The settlement.** Ask for the global settlement agreement with PB Nutclif Master, LLC (Res. 141-25, June 3, 2025; re-authorized by Res. 190-25, July 15, 2025) and the changes made between the two, including every term on the Kingsland Street parcels and the redevelopment plan.
 2. **The plan as introduced.** Ask for the "Roche Southside Kingsland Street Redevelopment Plan" as introduced on June 17, 2025, and a list of the "de minimis modifications" made before adoption on July 1. The copies posted for both meetings are the adopted version.

@@ -547,3 +547,19 @@ Searched the cached minutes for statements that show the pattern, and checked ea
 - **The cut-off date is now November 10, 2026.**
 
 **Checks:** build clean; every new quotation verified; 258 of 284 cited links fingerprinted; all eight views load with no sideways scroll at any text size; all chart targets open; pronoun scan clean.
+
+## Fifteenth pass: the Planning Board, the 2027 schedule, and a collision repaired (Version 44, November 12, 2026)
+
+**New records, each quoted word for word from its source:**
+
+- **RF66, the 2027 meeting schedule** (Resolution 318-26, November 5, 2026): first and third Tuesday of every month, 7:00 p.m., third-floor Commission Chambers, 1 Kennedy Drive, with Thursday, November 4, 2027 and a possible December 30 year-end meeting as the exceptions. The "Go to a Board meeting" tool and the chapter 2 how-line now say so.
+- **DA44, no Kingsland Street application yet.** The Planning Board's 2026 agendas and minutes were read through November 4 (the three scanned agendas were machine-read; two of them timed out and their minutes were used instead). No site plan for the Kingsland parcels has reached the board. The only ON3 item is a sewer-metering notice for the Innovation Center, noted October 21, 2026. The November 4 hearing concerned 437-441 Franklin Avenue. Chapter 2's record now says so, and that this is why the redevelopment agreement is the moment for limits.
+- **DA46, the definitions still pending.** Since February 5, 2025 the Planning Board's agendas have carried "Review Status of Prohibited Uses and Definitions Submitted to the Board of Commissioners" as old business; on November 4, 2026 it was still there, and the October minutes record "Old Business: None".
+- **DA45, Ordinance 3608** (adopted April 7, 2026, introduced by Commissioner Evans): the warehouse part of that package. It added warehouse, cold-storage and truck-terminal definitions and put those uses on the townwide prohibited list, fourteen months after the Planning Board sent them. It does not mention data centers.
+- **S085, the Mayor at the Planning Board, May 21, 2025.** Asked about the package, the Mayor said (as the minutes record) that the list "was sent to Paul Ricci and Mr. Bruno, Township Attorney, who will address the recommendations with the Commissioners." A new "their words" row sets this beside the record: the Commissioners adopted the warehouse part eleven months later; the data-center definition the Zoning Board has asked for three years running is still not in the code.
+
+**Also checked:** the Zoning Board's October 19 and November 16, 2026 agendas (machine-read) carry nothing on data centers. The October 20 and November 5 bill lists carry no payment to 777 Nutley, LLC.
+
+**A mistake made and repaired in this pass.** The id DA43 was already taken, by the April 2026 warehouse-ban reading. My new record was written under the same id, which left the table reading DA43 with the old quotation and a wrong grade for one build. The original DA43 row is restored exactly as it was; the new record is DA46; the page's references were repointed; and the table parses cleanly again. Nothing wrong was published: the build's own grade check caught it ("stated grade A is stronger than its weakest source") before the page went out.
+
+**Checks:** build clean; pronoun scan clean; 46 quotations in the data-center table verified, 85 in the statements table, 54 in the resident-facts table; 263 of 289 cited links fingerprinted; all eight views load with no sideways scroll at any text size; all 386 source buttons and 12 chart targets open.

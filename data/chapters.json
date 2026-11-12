@@ -328,11 +328,12 @@
           "refs": [
             "DA20"
           ],
-          "how": "Board meetings are on Tuesdays at 7 p.m. Each speaker gets three minutes on agenda items. Watch the agendas on nutleynj.org for the redevelopment agreement.",
+          "how": "Board meetings are on the first and third Tuesday of the month at 7 p.m. Each speaker gets three minutes on agenda items. Watch the agendas on nutleynj.org for the redevelopment agreement.",
           "how_refs": [
             "RF50",
             "RF51",
-            "RF53"
+            "RF53",
+            "RF66"
           ]
         },
         {
@@ -405,6 +406,14 @@
             "DA41"
           ],
           "text": "No application is needed to allow the use: the plan already permits a data center by right. Limits can still be written into the redevelopment agreement, which the Board has not approved."
+        },
+        {
+          "grade": "C",
+          "refs": [
+            "DA44",
+            "S074"
+          ],
+          "text": "As of the Planning Board’s November 4, 2026 meeting, no application for Kingsland Street had reached it. That matches the Board’s FAQ, and it is also why the time to set limits is now, in the redevelopment agreement, not later at a hearing on plans."
         }
       ],
       "plain": {
@@ -2027,6 +2036,23 @@
               "AR33"
             ],
             "ch": "ch-deal"
+          },
+          {
+            "who": "Mayor Kelly",
+            "when": "May 21, 2025, at the Planning Board, asked about the definitions and prohibited uses that board had sent to the Commissioners (as the minutes record the answer)",
+            "said": "the issue list was sent to Paul Ricci and Mr. Bruno, Township Attorney, who will address the recommendations with the Commissioners",
+            "said_refs": [
+              "S085"
+            ],
+            "points": "the planner and the Township Attorney",
+            "record": "Only the Board of Commissioners can adopt those changes, by ordinance. It adopted the warehouse definitions, and a townwide ban on truck terminals, eleven months later, in April 2026. The data-center definition the Zoning Board has asked for three years running is still not in the code, and on November 4, 2026 the Planning Board’s agenda still listed the package as old business.",
+            "grade": "A",
+            "refs": [
+              "DA45",
+              "DA46",
+              "DA40"
+            ],
+            "ch": "kingsland"
           }
         ]
       },

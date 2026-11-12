@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 464,493 bytes.
+Bundle `site/data/site-data.json`: 472,503 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 464,493 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 30 |
 | cards | 19 |
-| evidence rows cited | 474 |
+| evidence rows cited | 479 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -48,12 +48,12 @@ Bundle `site/data/site-data.json`: 464,493 bytes.
 | Finding cards in the chapters: why it matters | 48 | 6.5 |
 | Family: framing and statements shown | 497 | 10.1 |
 | Glossary definitions | 1077 | 7.1 |
-| What you can do | 326 | 7.2 |
+| What you can do | 343 | 7.1 |
 | Timeline guide | 122 | 3.5 |
-| Chapters: their side, the record and our judgment | 828 | 10.6 |
+| Chapters: their side, the record and our judgment | 873 | 10.6 |
 | Chapter 2: who worked the deal | 268 | 10.1 |
-| Their words beside the record | 514 | 7.5 |
-| How to act on each option | 177 | 5.9 |
+| Their words beside the record | 577 | 7.8 |
+| How to act on each option | 184 | 5.9 |
 | What the Township posts | 125 | 5.0 |
 
 ## Checks
