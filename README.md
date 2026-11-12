@@ -28,7 +28,7 @@ By Commissioner Tucci's own statement, a brother is in the group that sold 777 t
 
 ### 5. A thin record: minutes posted for 7 of 21 meetings this year
 
-Minutes are posted for 7 of the 21 Board meetings held in 2026, and for none of the seven since July 7 [AR37]. In 2024, the year the 777 deal took shape, 9 of 25 were posted, while Belleville posted 17 of 17 and Lyndhurst 14 of 14 [AR01, AR35]. The final report of the $85,000 flood study, promised "within ... a month" in September 2022, is not in any posted Township file [RC14, RC16, RC18]. The Board voted 74 times to meet in private [AR15].
+Minutes are posted for 7 of the 22 Board meetings held in 2026 (through November 5), and for none of the eight since July 7 [AR42]. In 2024, the year the 777 deal took shape, 9 of 25 were posted, while Belleville posted 17 of 17 and Lyndhurst 14 of 14 [AR01, AR35]. The final report of the $85,000 flood study, promised "within ... a month" in September 2022, is not in any posted Township file [RC14, RC16, RC18]. The Board voted 74 times to meet in private [AR15].
 
 ### What they say, and what the record shows
 
@@ -39,7 +39,7 @@ Board members often say a decision belongs to someone else. The page sets their 
 - Commissioner Tucci: "I recused myself from every vote" on the building; Deputy Mayor Evans: Commissioner Tucci abstained on every payment [V019, S006]. The minutes record three yes votes that paid the group $3.18 million [V007, V009, V014].
 - Commissioner Evans, October 2024, to a resident: "because of relationship, they must recuse themselves from this matter" [S077]. Asked in May 2025 about a "triple bid" on the 777 renovation: "public contract law, which we're not required to do because it's a capital purchase" [S078].
 - The Board's own planner, July 7, 2026, asked who decides: "That was a board of commissioners' responsibility" [S079, S080].
-- The FAQ says the Board "remains committed to transparency" [S076]; minutes are posted for 7 of 21 meetings this year [AR37].
+- The FAQ says the Board "remains committed to transparency" [S076]; minutes are posted for 7 of 22 meetings this year [AR42].
 
 We show what was said beside the record and do not call anyone a liar; whether a statement was knowingly false is not something the record can show.
 

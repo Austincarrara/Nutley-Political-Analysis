@@ -555,7 +555,7 @@ function viewTimeline(F) {
     // no deed to the Township from the purchase to the end of the State's file
     const nd0 = x(day("2025-01-07")), nd1 = x(day("2026-06-30"));
     svg.append(sv("rect", { class: "tl-nodeed", x: nd0, y: m.t + 22, width: nd1 - nd0, height: H - m.b - m.t - 22 }),
-      sv("text", { class: "tl-ax", x: nd0 + 4, y: H - m.b - 6 }, narrow ? "No deed to the Township" : "No deed to the Township recorded (State file, through June 2026)"));
+      sv("text", { class: "tl-ax", x: nd0 + 4, y: H - m.b - 6 }, narrow ? "No deed to the Township" : "No deed to the Township recorded (State file, through October 20, 2026)"));
     // the price line and the payments, as a running total
     svg.append(sv("line", { class: "tl-price", x1: x(day("2025-01-07")), x2: W - m.r, y1: y(T.price), y2: y(T.price) }),
       sv("text", { class: "tl-ax", x: m.l - 4, y: y(T.price) + 4, "text-anchor": "end" }, "$9.8M"),

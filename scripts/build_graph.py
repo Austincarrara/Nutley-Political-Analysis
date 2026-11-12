@@ -668,7 +668,7 @@ def records_bundle(ev, used):
     for y, c in bench["Nutley"].items():
         check(tuple(c) == (boc[y]["minutes"], boc[y]["held"]), f"records: benchmark Nutley {y} {c} does not match the minutes grid")
     check((bench["Belleville"]["2024"], bench["Lyndhurst"]["2024"]) == ([17, 17], [14, 14]), "records: benchmark 2024 counts do not match AR35")
-    LIST = {"Nutley": "https://www.nutleynj.org/agendas/691/", "Belleville": "https://www.bellevillenj.org/Meetings", "Lyndhurst": "https://www.lyndhurstnj.org/Meetings"}
+    LIST = {"Nutley": "https://www.nutleynj.org/meetingdashboard", "Belleville": "https://www.bellevillenj.org/Meetings", "Lyndhurst": "https://www.lyndhurstnj.org/Meetings"}
     bench_rows = [dict(town=t, y2024=bench[t]["2024"], all=[sum(c[0] for c in bench[t].values()), sum(c[1] for c in bench[t].values())], url=LIST[t])
                   for t in ("Nutley", "Belleville", "Lyndhurst")]
     check(not BANNED.search(spec["bench_title"] + spec["bench_note"]), "records benchmark text uses a banned word")
@@ -727,7 +727,7 @@ TITLE_SCAN = [(re.compile(r"\$(\d{1,3}) (\d),(\d{3}\.\d\d)"), r"$\1\2,\3"), (re.
 
 
 # a count or a search across many documents has no single source file; the reader gets the place to repeat it
-PORTAL = ["the Township's meeting files: agendas, minutes, resolutions and bill lists", "https://www.nutleynj.org/agendas/691/"]
+PORTAL = ["the Township's meeting files: agendas, minutes, resolutions and bill lists", "https://www.nutleynj.org/meetingdashboard"]
 ELEC = ["the State's campaign-finance search (ELEC)", "https://www.njelecefilesearch.com/"]
 SALES = ["the State's sale records for July 2025 to June 2026 (a zip file)", "https://www.nj.gov/treasury/taxation/lpt/statdata/YTDSR1A2026.zip"]
 TAXLIST = ["the State's 2023 tax list (a zip file)", "https://www.nj.gov/treasury/taxation/pdf/lpt/modiv-2023.zip"]
@@ -831,7 +831,7 @@ def view_figures():
               dict(date="2025-01-21", text="First payment, $2.5 million, on a bill list Commissioner Tucci seconded", refs=["V007"]),
               dict(date="2025-09-02", text="Last payment: $9.03 million in all, 92% of the price", refs=["F014"]),
               dict(date="2025-10-01", text="Two $1 deeds split the old condominium between its owners", refs=["TL32"]),
-              dict(date="2026-06-30", text="The State's sales file, through this date, shows no deed to the Township", refs=["TL36"])]
+              dict(date="2026-10-20", text="The State’s sales file, through this date, shows no deed to the Township", refs=["TL40", "TL36"])]
     timeline = dict(payments=pay, events=events, price=9800000, domain=["2023-09-01", "2026-09-30"])
     # recusal, said against did: the statement (V019) beside the three bill-list votes that paid the sellers (V007, V009, V014)
     vl = {r["vote_id"]: r for r in rows("vote-log.csv")}
@@ -1404,7 +1404,7 @@ def main():
                        blocks=[b for b in family["blocks"] if b["id"] in shown_blocks])
     shown = {x for c in chapters["chapters"] for x in c["cards"]} | {c["card"] for c in cases if c.get("card")}
     page_cards = json.loads(shown_paths(json.dumps(dict(cards, cards=[c for c in cards["cards"] if c["id"] in shown]), ensure_ascii=False)))
-    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-10-31"), plain=plain,
+    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-11-10"), plain=plain,
                   money=dict(top_title=money["top_title"], top=money["suppliers"][0]), cases=cases, cards=page_cards, family=page_family, records=page_records, our_view=our_view,
                   residents=page_residents, proofs={k: v for k, v in proofs.items() if k not in ("tiles", "stance")},
                   chapters=chapters)

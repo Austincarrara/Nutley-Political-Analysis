@@ -111,13 +111,12 @@
         {
           "who": "The Board",
           "do": "Hold back the last $770,000 until the Township actually owns the building: the deed recorded, and the closing papers posted for anyone to read.",
-          "why": "The town has already paid $9.03 million of the $9.8 million price, and the State’s sale records through June 2026 still show no deed in the Township’s name.",
+          "why": "The town has already paid $9.03 million of the $9.8 million price, and the State’s sale records, which now run to deeds recorded October 20, 2026, still show no deed in the Township’s name.",
           "grade": "C",
           "refs": [
             "F014",
-            "TL36",
-            "TL32",
-            "TL34"
+            "TL40",
+            "TL36"
           ]
         },
         {
@@ -457,6 +456,13 @@
             "text": "O’Toole Scrivo’s no-bid contract for the ON3 area (Resolution 9-25, January 7, 2025) started at $50,000. Four raises brought it to $148,516."
           },
           {
+            "grade": "A",
+            "refs": [
+              "S081"
+            ],
+            "text": "On November 5, 2026 the Board took up the firm’s ON3 contract for 2027, again without bidding, at up to $35,000. Mayor Kelly introduced it on behalf of the Board. The minutes are not posted, so the vote cannot be read."
+          },
+          {
             "grade": "C",
             "refs": [
               "F035",
@@ -735,17 +741,29 @@
         "extra_title": "Two more firms the Township pays"
       },
       "hook": "Nine no-bid contracts to four firms whose people gave to campaigns",
-      "reply": {
-        "grade": "C",
-        "text": "The certification covers reportable gifts in the year before the award. For four firms the State's filings show gifts in or near that year, and on 8 legal contracts change orders added $589,168 to the $535,000 first approved.",
-        "refs": [
-          "S051",
-          "S052",
-          "S056",
-          "S057",
-          "TX11"
-        ]
-      },
+      "reply": [
+        {
+          "grade": "C",
+          "text": "The certification covers reportable gifts in the year before the award. For four firms the State's filings show gifts in or near that year, and on 8 legal contracts change orders added $589,168 to the $535,000 first approved.",
+          "refs": [
+            "S051",
+            "S052",
+            "S056",
+            "S057",
+            "TX11"
+          ]
+        },
+        {
+          "grade": "A",
+          "refs": [
+            "S081",
+            "S082",
+            "S083",
+            "S084"
+          ],
+          "text": "The pattern continued on November 5, 2026: in one evening the Board took up 2027 contracts, all without bidding, for O’Toole Scrivo (three, $102,000 in all), Antonelli, Kantor and Rivera ($75,000) and Inglesino & Taylor (two, $90,000). Each resolution again certifies that the firm made no barring gift."
+        }
+      ],
       "plain": {
         "grade": "C",
         "refs": [
@@ -942,10 +960,10 @@
         },
         {
           "n": "0",
-          "label": "sets of minutes posted for the seven meetings since July 7, 2026",
+          "label": "sets of minutes posted for the eight meetings since July 7, 2026, up to and including November 5",
           "grade": "C",
           "refs": [
-            "AR37"
+            "AR42"
           ]
         },
         {
@@ -982,7 +1000,7 @@
           "refs": [
             "AR39",
             "AR35",
-            "AR37"
+            "AR42"
           ]
         },
         {
@@ -1016,7 +1034,7 @@
         ],
         "text": "Agendas are posted for all 145 Board meetings since January 2021, and recordings for 141 of them, so votes can be heard."
       },
-      "hook": "Minutes posted for 7 of 21 meetings this year",
+      "hook": "Minutes posted for 7 of 22 meetings this year",
       "reply": [
         {
           "grade": "C",
@@ -1040,13 +1058,13 @@
         "grade": "C",
         "refs": [
           "AR40",
-          "AR37",
           "AR33",
           "RC03",
           "DA01",
-          "RC06"
+          "RC06",
+          "AR42"
         ],
-        "text": "Minutes are the written record of a meeting: what was decided and how each member voted. State law says they must be kept and made available promptly. The Board has posted them for only 7 of its 21 meetings this year. Other papers residents would need, like the 777 appraisal and the Kingsland Street settlement, are not among the town’s posted files."
+        "text": "Minutes are the written record of a meeting: what was decided and how each member voted. State law says they must be kept and made available promptly. The Board has posted them for only 7 of its 22 meetings this year. Other papers residents would need, like the 777 appraisal and the Kingsland Street settlement, are not among the town’s posted files."
       },
       "matters": {
         "grade": "C",
@@ -1672,14 +1690,14 @@
     {
       "ch": "records",
       "grade": "C",
-      "text": "The Board has posted the written minutes of only 7 of its 21 meetings this year. Two nights that paid the 777 group have no minutes at all. The 777 appraisal and the Kingsland Street settlement are not among the town’s posted files.",
+      "text": "The Board has posted the written minutes of only 7 of its 22 meetings this year. Two nights that paid the 777 group have no minutes at all. The 777 appraisal and the Kingsland Street settlement are not among the town’s posted files.",
       "refs": [
-        "AR37",
         "AR02",
         "AR33",
         "RC03",
         "DA01",
-        "RC06"
+        "RC06",
+        "AR42"
       ]
     },
     {
@@ -1856,9 +1874,9 @@
       "date": "July 7, 2026",
       "ch": "records",
       "grade": "C",
-      "text": "The last Board minutes posted. None of the seven meetings since has minutes.",
+      "text": "The last Board minutes posted. None of the eight meetings since, through November 5, has minutes.",
       "refs": [
-        "AR37"
+        "AR42"
       ]
     },
     {
@@ -1869,6 +1887,18 @@
       "refs": [
         "OC29"
       ]
+    },
+    {
+      "date": "November 5, 2026",
+      "ch": "ch-money",
+      "grade": "A",
+      "refs": [
+        "S081",
+        "S082",
+        "S083",
+        "S084"
+      ],
+      "text": "In one evening the Board takes up six 2027 contracts without bidding: three for O’Toole Scrivo, one for Antonelli, Kantor and Rivera, two for Inglesino & Taylor. Mayor Kelly introduces the ON3 counsel contract on behalf of the Board."
     }
   ],
   "say": {
@@ -2099,10 +2129,10 @@
               "S076"
             ],
             "points": "",
-            "record": "The Board has posted minutes for 7 of its 21 meetings this year, and none since July 7. The Kingsland settlement and its tax-break terms are not posted.",
+            "record": "The Board has posted minutes for 7 of its 22 meetings this year, and none since July 7. The Kingsland settlement and its tax-break terms are not posted.",
             "grade": "C",
             "refs": [
-              "AR37",
+              "AR42",
               "RC03",
               "RC06"
             ],

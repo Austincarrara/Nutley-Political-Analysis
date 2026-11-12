@@ -528,3 +528,22 @@ Searched the cached minutes for statements that show the pattern, and checked ea
 **Also noted for the lawyer:** the Planning Board's members and counsel disclose and step aside from conflicts openly in their minutes (for example, May 21, 2025), which is a local example that recusal can be done in plain view. It is not added to the page, because the contrast needs a closer look at each case.
 
 **Checks:** all quotes verify against the cached minutes. All eight views load cleanly, with no sideways scroll at any text size. All 380 source buttons and 12 chart targets open. The pronoun scan is clean (two pronouns found and removed).
+
+## Fourteenth pass: sources expanded and re-verified (Version 43, November 10, 2026)
+
+**Re-verified.** Every quotation the page rests on was checked again against the cached documents: 629 passages across 19 research tables, 0 missing. The refreshed campaign-finance pull for the five commissioners' committees (all 7 entities, 394 rows) found no contribution newer than June 2, 2026, so the gift tables are current to November 10.
+
+**What changed in the world since October 31, and what the page now says:**
+
+- **The Township replaced its meeting portal.** The old address (nutleynj.org/agendas/691/) returns 404; /agendas now redirects to a meeting dashboard that loads each board's year from /meetings/year_events/. The page's "where to check" links and the records AR01, AR02, AR22, AR29, AR30 and AR31 now point at the dashboard.
+- **Minutes: 7 of 22.** The dashboard list and all 29 Board event pages for 2026 were read on November 10. The Board met on November 5 (a Thursday; Election Day was November 3). No new minutes have been posted since October 31: still January 6, January 20, February 3, February 18, March 17, June 16 and July 7. None of the eight meetings since July 7 has minutes. November 17 is listed as cancelled. New record AR42; the headline, short version, "their words" row and records request now say 7 of 22 and 15 meetings without minutes.
+- **Still no deed to the Township.** The State posted a new sales file on November 5, 2026 (YTDSR1A2027.zip) covering deeds recorded July 1 to October 20, 2026: 158 Nutley sales and none for Block 2304. New record TL40. The chapter 1 option, the "build through the seller" card and the timeline chart's marker now say "through October 20, 2026" instead of June.
+- **Six more no-bid awards, November 5, 2026.** The agenda and the posted resolution packet carry 2027 contracts, each labelled a non-fair and open contract with the usual certification:
+  - O'Toole Scrivo: tax counsel $42,000 (294-26) and employment counsel $25,000 (306-26), both introduced by Commissioner Evans; ON3 counsel $35,000 (307-26), introduced by Mayor Kelly along with the Board. $102,000 in one evening.
+  - Antonelli, Kantor and Rivera: labor counsel $75,000 (295-26), introduced by Commissioner Petracco, the fifth yearly award in the series.
+  - Inglesino & Taylor: OPRA and OPMA counsel $75,000 (297-26), the contract that grew to $182,800 in 2025, and affordable housing $15,000 (308-26).
+
+  New records S081 to S084; rows added to the actions and award-windows tables so the firm timelines show them. No gift from these firms' people appears in the twelve months before the awards, so the count of nine contracts is unchanged. The minutes are not posted, so the votes cannot be read. The October 20 and November 5 bill lists carry no payment to 777 Nutley, LLC; payment sums on the page still run through October 6, and the About section says so.
+- **The cut-off date is now November 10, 2026.**
+
+**Checks:** build clean; every new quotation verified; 258 of 284 cited links fingerprinted; all eight views load with no sideways scroll at any text size; all chart targets open; pronoun scan clean.
