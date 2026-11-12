@@ -149,6 +149,9 @@ def load_evidence():
     for r in rows("area-review-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="area-review-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("budget-facts.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="budget-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
     for r in rows("boe-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="boe-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who="Board of Education: " + r["topic"], note=r["note"], page="", what=r["fact"])

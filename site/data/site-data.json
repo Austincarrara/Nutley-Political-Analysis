@@ -3177,8 +3177,8 @@
       "OC20"
      ]
     },
-    "grade": "A",
-    "text": "Moved both ordinances to buy 777. Introduced the 2023 awards to O’Toole Scrivo and to Iacullo, Martino & Reinitz, both seconded by Commissioner Tucci, and on November 5, 2026 two more O’Toole Scrivo awards for 2027. Introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O’Toole Scrivo’s 2025 contract for the ON3 area, several of them along with the whole Board.",
+    "grade": "C",
+    "text": "Moved both ordinances to buy 777. Introduced the 2023 awards to O’Toole Scrivo and to Iacullo, Martino & Reinitz, both seconded by Commissioner Tucci, and on November 5, 2026 two more O’Toole Scrivo awards for 2027. Introduced the open-records counsel contract and its change orders, and the change orders that nearly tripled O’Toole Scrivo’s 2025 contract for the ON3 area, several of them along with the whole Board. Told residents in January 2025 that the district’s rent would cover the interest on the 777 notes; the 2026 budget shows it covers about two-thirds of the interest and none of the principal.",
     "refs": [
      "V002",
      "V004",
@@ -3187,7 +3187,10 @@
      "S082",
      "TX15",
      "TX16",
-     "TX24"
+     "TX24",
+     "ON12",
+     "ON13",
+     "BF76"
     ]
    },
    {
@@ -3373,6 +3376,16 @@
     "ch": "ch-deal",
     "refs": [
      "F014",
+     "AR33"
+    ]
+   },
+   {
+    "name": "",
+    "text": "The lease of 777 Bloomfield Avenue from the Township to the school district, with what the district pays; and the district’s lease for 371 Franklin Avenue, its old offices, which its October 2026 bills still pay at $15,027.50 a month. Ask the school district’s business office for these.",
+    "ch": "ch-deal",
+    "refs": [
+     "ON13",
+     "ON34",
      "AR33"
     ]
    },
@@ -5461,6 +5474,19 @@
        "AR33",
        "TL15"
       ]
+     },
+     {
+      "grade": "C",
+      "text": "The Board said the lease would cover the first interest payment and would not affect the municipal budget. Its own 2026 budget shows $340,104 of note interest on the 777 building plus a $250,000 principal payment, against $220,000 expected from the lease. The $370,104 difference is carried by municipal taxpayers this year, and the notes stay with the Township until 2032.",
+      "refs": [
+       "ON12",
+       "ON13",
+       "BF72",
+       "BF73",
+       "BF74",
+       "BF75",
+       "BF76"
+      ]
      }
     ],
     "table": null,
@@ -5540,10 +5566,12 @@
        ]
       },
       {
-       "grade": "A",
-       "text": "On November 5, 2026 the Board took up the firm’s ON3 contract for 2027, again without bidding, at up to $35,000. Mayor Kelly introduced it on behalf of the Board. The minutes are not posted, so the vote cannot be read.",
+       "grade": "C",
+       "text": "On November 5, 2026 the Board took up the firm’s ON3 contract for 2027, again without bidding, at up to $35,000, introduced by Mayor Kelly on behalf of the Board. The Clerk’s notice of the contracts awarded that night lists the firm’s two other contracts but not this one, and the minutes are not posted, so whether it passed cannot be read.",
        "refs": [
-        "S081"
+        "S081",
+        "S086",
+        "OC37"
        ]
       },
       {
@@ -5783,9 +5811,81 @@
      "t-grow",
      "t-gifts"
     ],
-    "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid. The Board could post each firm’s contribution list with the vote that hires it.",
+    "judgment": "The checks are small and the contracts are not. What money buys in Nutley is not a vote; it is a place in the circle: a few hundred dollars at a fundraiser, a contract renewed each December without competition, and a signed promise that the law was kept. The Board chooses the no-bid route every time, and the law lets it. It could choose the open one.",
     "figures": [],
-    "deal": null,
+    "deal": {
+     "title": "How the money moves",
+     "note": "Counts are ours, from the State’s campaign filings and the Township’s bill lists; every row is in the repository’s tables.",
+     "lines": [
+      {
+       "grade": "C",
+       "text": "In: the five commissioners’ campaigns have reported $440,503 in named gifts over every cycle on file. Most of it comes from individuals; one in five dollars comes from businesses; the largest single donor is an out-of-state trade PAC with no Township business we could find.",
+       "refs": [
+        "AR43"
+       ]
+      },
+      {
+       "grade": "C",
+       "text": "From people the Township pays: 15 names the Township pays gave $23,875 in 30 gifts, and the Township paid those 15 about $2.06 million. 54 donors list the Township itself as their employer.",
+       "refs": [
+        "AR44",
+        "AR47"
+       ]
+      },
+      {
+       "grade": "A",
+       "text": "Out, without bidding: the Board awards lawyers, architects and consultants by resolution, each with a signed promise that no barring gift was made. On November 5, 2026 it awarded at least five such contracts for 2027 in one evening.",
+       "refs": [
+        "S051",
+        "S086",
+        "S087",
+        "S084"
+       ]
+      },
+      {
+       "grade": "C",
+       "text": "The four firms whose people gave around their awards hold nine of those contracts. The gifts run $200 to $1,000; the contracts run $25,000 to $75,000 a year, and most renew every December.",
+       "refs": [
+        "F032",
+        "F033",
+        "F035",
+        "F036",
+        "F037",
+        "F038",
+        "F039",
+        "F040",
+        "F041"
+       ]
+      },
+      {
+       "grade": "C",
+       "text": "Shared vendors: one printer took $69,578 from the campaigns and $103,452 from the Township, and no Board document names it. Two vendors paid by a campaign in spring 2024 were on the Township’s payroll by the fall.",
+       "refs": [
+        "AR45",
+        "AR46"
+       ]
+      },
+      {
+       "grade": "C",
+       "text": "Back out to the town: the campaigns gave $59,920 to 129 local groups, churches and parent groups. The Township separately pays $87,000 a year, without bidding, for “proactive media support” from the firm whose owner hosts the Township’s podcast.",
+       "refs": [
+        "AR46",
+        "OC36",
+        "OC34"
+       ]
+      },
+      {
+       "grade": "C",
+       "text": "The big money is not campaign money. It is the Board’s own: $9.8 million for a building from a group that includes a commissioner’s brother, $2.56 million a year in tax-deal payments from the ON3 campus, and $370,104 of 777 debt cost this year that the lease does not cover.",
+       "refs": [
+        "F001",
+        "FT02a",
+        "BF77",
+        "BF76"
+       ]
+      }
+     ]
+    },
     "their_label": "Their side",
     "flow": false,
     "payee": false,
@@ -5914,13 +6014,16 @@
       ]
      },
      {
-      "grade": "A",
-      "text": "The pattern continued on November 5, 2026: in one evening the Board took up 2027 contracts, all without bidding, for O’Toole Scrivo (three, $102,000 in all), Antonelli, Kantor and Rivera ($75,000) and Inglesino & Taylor (two, $90,000). Each resolution again certifies that the firm made no barring gift.",
+      "grade": "C",
+      "text": "The pattern continued on November 5, 2026: in one evening the Board awarded 2027 contracts, all without bidding, to O’Toole Scrivo (two, $67,000; a third, for ON3, was on the agenda but is not on the Clerk’s award notice), Antonelli, Kantor and Rivera ($75,000) and Inglesino & Taylor (two, $90,000). Each resolution again certifies that the firm made no barring gift.",
       "refs": [
        "S081",
        "S082",
        "S083",
-       "S084"
+       "S084",
+       "S086",
+       "S087",
+       "OC37"
       ]
      }
     ],
@@ -6055,7 +6158,7 @@
     },
     "matters": {
      "grade": "C",
-     "text": "The signed promise is what the Board relies on. For these four firms, State campaign records show gifts around the time each was hired.",
+     "text": "The signed promise is what the Board relies on. For these four firms, State campaign records show gifts around the time each was hired. And the money that matters most is not the gifts; it is what the Board hands out without competition, year after year.",
      "refs": [
       "S051",
       "S056",
@@ -7023,6 +7126,26 @@
        "ch": "ch-deal"
       },
       {
+       "who": "Commissioner Evans",
+       "when": "January 7 and 21, 2025, on paying for the 777 building",
+       "said": "The first interest payment associated with this would be in 2026, which would be covered by the lease agreement with 777, so it won't affect the municipal budget.",
+       "said_refs": [
+        "ON13",
+        "ON12"
+       ],
+       "points": "",
+       "record": "The Township’s 2026 budget puts the note interest on the 777 building at $340,104 and adds a $250,000 principal payment, against $220,000 expected from the lease. The $370,104 difference falls on the municipal budget this year.",
+       "grade": "C",
+       "refs": [
+        "BF72",
+        "BF73",
+        "BF74",
+        "BF75",
+        "BF76"
+       ],
+       "ch": "ch-deal"
+      },
+      {
        "who": "Mayor Scarpelli",
        "when": "September 20, 2022, on the $85,000 flood study",
        "said": "we’ll have the final report",
@@ -7455,13 +7578,17 @@
    {
     "date": "November 5, 2026",
     "ch": "ch-money",
-    "grade": "A",
-    "text": "In one evening the Board takes up six 2027 contracts without bidding: three for O’Toole Scrivo, one for Antonelli, Kantor and Rivera, two for Inglesino & Taylor. Mayor Kelly introduces the ON3 counsel contract on behalf of the Board.",
+    "grade": "C",
+    "text": "In one evening the Board awards 2027 contracts without bidding: two to O’Toole Scrivo, one to Antonelli, Kantor and Rivera, two to Inglesino & Taylor, and hires its planner to revise the zoning ordinance. A third O’Toole Scrivo contract, for ON3, is on the agenda but not on the Clerk’s award notice.",
     "refs": [
      "S081",
      "S082",
      "S083",
-     "S084"
+     "S084",
+     "S086",
+     "S087",
+     "DA47",
+     "OC37"
     ]
    }
   ],
@@ -7697,6 +7824,138 @@
    "note": "The Township replaced its meeting portal in early November 2026 with a dashboard (nutleynj.org/meetingdashboard) that loads each board's year from /meetings/year_events/. Our check read that list and all 29 Board event pages for 2026 (22 regular meetings held, one cancelled, two continued sessions, one budget workshop, and three future dates). A minutes file is linked for January 6, January 20, February 3, February 18, March 17, June 16 and July 7 only. The November 5, 2026 meeting (a Thursday; Election Day fell on November 3) has its agenda, resolutions and bill list posted. Supersedes AR37's count of 7 of 21 through October 20.",
    "page": "",
    "what": "On the Township's meeting dashboard, checked November 10, 2026, minutes are posted for 7 of the 22 Board of Commissioners meetings held in 2026 (through November 5). The last posted minutes are for July 7, 2026; none of the eight meetings since has minutes posted. The November 17 meeting is listed as cancelled."
+  },
+  "AR43": {
+   "id": "AR43",
+   "table": "area-review-facts.csv",
+   "quote": "",
+   "url": "https://www.njelecefilesearch.com/",
+   "grade": "C",
+   "date": "",
+   "who": "campaign money: who gives",
+   "note": "Our count from the State's ELEC filings (the elec donor summary table, elec-contributions-nutley.csv; the pull is current to June 2, 2026). The PAC is F046 to F048; no Township contract or other tie to it was found.",
+   "page": "",
+   "what": "Itemized receipts of the five sitting commissioners' campaign committees, all cycles on file: $440,503 in 894 gifts. Setting aside the candidates' own money and unnamed lump sums, individuals gave 64 percent, business entities 20 percent ($71,800 from 88 donors), political action committees 10 percent, nearly all of it one out-of-state trade PAC ($32,800 to Commissioner Petracco's committee), unions 1 percent."
+  },
+  "AR44": {
+   "id": "AR44",
+   "table": "area-review-facts.csv",
+   "quote": "",
+   "url": "https://www.njelecefilesearch.com/",
+   "grade": "C",
+   "date": "",
+   "who": "campaign money: donors the Township pays",
+   "note": "the elec vendor contributions table, every row with its matching rule. The clearest fits with no-bid awards are the four firms in chapter 3 (F032 to F041). An employee is not an owner; a name match is not an identity.",
+   "page": "",
+   "what": "By name, 30 gifts totalling $23,875 came from 20 donor names that match 15 names the Township pays or awards; the bill lists show the Township paid those 15 about $2.06 million. Another 45 gifts ($21,150) came from 26 people who give one of 16 Township-paid firms as their employer."
+  },
+  "AR45": {
+   "id": "AR45",
+   "table": "area-review-facts.csv",
+   "quote": "",
+   "url": "https://www.njelecefilesearch.com/",
+   "grade": "C",
+   "date": "",
+   "who": "campaign money: a shared printer",
+   "note": "the elec expense payees table and the payments table. The Township's lines are mostly Water Utility, Revenue and Finance and Public Works. Purchases under the bid threshold need no resolution; who owns the printer is not established.",
+   "page": "",
+   "what": "Delgen Press was paid $69,578 by the five commissioners' committees (Petracco $25,967, Kelly $15,582, Evans $14,030, Scarpelli $13,817, Tucci $181), $62,997 of it in 2024, and $103,452 by the Township in 180 bill-list lines from 2021 to August 2026. No agenda, resolution, ordinance, set of minutes or Clerk's notice names the printer; it appears only in bill lists."
+  },
+  "AR46": {
+   "id": "AR46",
+   "table": "area-review-facts.csv",
+   "quote": "",
+   "url": "https://www.njelecefilesearch.com/",
+   "grade": "C",
+   "date": "",
+   "who": "campaign money: where it goes",
+   "note": "the elec expense summary table and elec-expense-payees.csv. Two vendors paid by a campaign in spring 2024 were paid by the Township from April and September 2024 (Sign Explosion $18,022; The New Fun Services $33,065).",
+   "page": "",
+   "what": "The five committees reported 1,002 expenditures totalling $642,950. Printing, mail and postage took $197,062; 313 payments totalling $59,920 went to 129 local groups, churches, school parent groups and parades (Commissioner Petracco's committee 116 of them, Commissioner Tucci's 165)."
+  },
+  "AR47": {
+   "id": "AR47",
+   "table": "area-review-facts.csv",
+   "quote": "",
+   "url": "https://www.njelecefilesearch.com/",
+   "grade": "C",
+   "date": "",
+   "who": "campaign money: Township employees",
+   "note": "Donors' own employer statements in the ELEC filings. Giving is lawful; the filings do not say whether anyone was asked. We have not tied the donors to the roster or to the departments they work in.",
+   "page": "",
+   "what": "71 gifts totalling $16,280, from 54 donors who list the Township of Nutley as their employer, went to the commissioners' committees: 30 to Commissioner Tucci's ($7,150), 27 to Commissioner Petracco's ($4,455), 11 to Commissioner Scarpelli's ($4,225), 2 to Commissioner Evans's and 1 to Mayor Kelly's. Nutley FMBA 44 and PBA Local 33 gave to Commissioner Petracco, who directs the police and fire departments."
+  },
+  "BF72": {
+   "id": "BF72",
+   "table": "budget-facts.csv",
+   "quote": "Interest on Notes 45-935 340,104.37",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 debt cost",
+   "note": "Sheet 27, page 66 of the posted PDF: Municipal Debt Service, excluded from caps. The 2025 columns for this line show a dash. BF74 gives the presentation's label.",
+   "page": "",
+   "what": "The 2026 adopted budget appropriates $340,104.37 for interest on notes, a line that was blank in 2025. The budget presentation assigns the note interest to the 777 building."
+  },
+  "BF73": {
+   "id": "BF73",
+   "table": "budget-facts.csv",
+   "quote": "Payment of Bond Anticipation Notes and Capital Notes 45-925 250,000.00",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 debt cost",
+   "note": "Same sheet as BF72. The presentation calls it the annual note principal payment on the 777 building (BF74).",
+   "page": "",
+   "what": "The 2026 adopted budget also appropriates $250,000 to pay down bond anticipation notes and capital notes, a line that was blank in 2025."
+  },
+  "BF74": {
+   "id": "BF74",
+   "table": "budget-facts.csv",
+   "quote": "777 BUILDING (NEW SCHOOL) — $7.75M outstanding Annual Note Interest $340,104 ~2.5% Annual Note Principal Payment $250,000",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 debt cost",
+   "note": "Page 14 of the presentation, table '2026 Annual Debt Service'. The same page says the note balance 'transitions to the Nutley School District in 2032 when their major debt matures'.",
+   "page": "",
+   "what": "The Township's 2026 budget presentation states the 777 building's debt as $7.75 million in short-term notes, with annual note interest of $340,104 at about 2.5 percent and an annual principal payment of $250,000, financed short-term until the debt transfers to the school district in 2032."
+  },
+  "BF75": {
+   "id": "BF75",
+   "table": "budget-facts.csv",
+   "quote": "$220,000 New lease agreement related to 777 Bldg",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 lease revenue",
+   "note": "Page 11, '2026 Revenue Changes'. The adopted budget carries the line as 'BOE Lease Payment - 777 Building', $220,000 (F015).",
+   "page": "",
+   "what": "The same presentation lists the district's lease payment as a new $220,000 revenue in 2026, labelled a new lease agreement related to the 777 building, against $0 in 2025."
+  },
+  "BF76": {
+   "id": "BF76",
+   "table": "budget-facts.csv",
+   "quote": "777 BUILDING (NEW SCHOOL) — $7.75M outstanding Annual Note Interest $340,104 ~2.5% Annual Note Principal Payment $250,000",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "C",
+   "date": "",
+   "who": "777 debt cost",
+   "note": "220,000 / 340,104 = 0.647; 220,000 / 590,104 = 0.373; 590,104 - 220,000 = 370,104. In January 2025 the Board was told the lease would cover the first interest payment so that it 'won't affect the municipal budget' (ON13), and that $220,000 was 'about the amount of the interest cost on the debt' (ON12).",
+   "page": "",
+   "what": "Arithmetic: the $220,000 lease covers 65 percent of the $340,104 note interest on the 777 building and 37 percent of the year's $590,104 interest and principal; the remaining $370,104 in 2026 is carried by the municipal budget."
+  },
+  "BF77": {
+   "id": "BF77",
+   "table": "budget-facts.csv",
+   "quote": "PILOT Revenues $2,562,000 $2,162,000 $400,000 Increased PILOT billings",
+   "url": "https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "PILOT revenue",
+   "note": "Page 11. In 2025 the ON3 campus owners paid $900,000 (100 Metro) and $800,000 (200 Metro) under PILOT II agreements (F019, F020). PILOT agreements are adopted by the Board; the presentation counts them among the revenues that 'reduce your tax burden'.",
+   "page": "",
+   "what": "The 2026 budget anticipates $2,562,000 in PILOT revenue, up $400,000 from 2025, which the presentation attributes to increased PILOT billings."
   },
   "DA01": {
    "id": "DA01",
@@ -7985,6 +8244,18 @@
    "note": "Planning Board agenda of November 4, 2026 (scanned; machine-read). The same item appears on the agendas of February 5 and 19, March 19, April 2 and 30, May 21 and June 4, 2025 and April 15 and 29 and May 20, 2026; the April 30, 2025 minutes record counsel saying he would remind the Commissioners of the changes 'sent to them several weeks ago'. The October 7 and 21, 2026 minutes record 'Old Business: None', so the item is a standing line. The package's full contents are not in a posted document; the warehouse definitions were adopted as Ordinance 3608 (DA45); the Zoning Board's separate yearly request for a data-center definition is DA40.",
    "page": "",
    "what": "Since February 5, 2025 the Planning Board's agendas have carried, as old business, the status of the prohibited uses and definition changes it sent to the Board of Commissioners. The Commissioners adopted the warehouse part in April 2026 (Ordinance 3608). On November 4, 2026 the agenda item was still there: “Review Status of Prohibited Uses and Definitions Submitted to the Board of Commissioners.” No ordinance defines data centers townwide."
+  },
+  "DA47": {
+   "id": "DA47",
+   "table": "data-center-actions.csv",
+   "quote": "Awarded to: Ricci Planning, 177 Monmouth Avenue, Atlantic Heights, New Jersey 07716 Duration: January 1, 2027 through December 31, 2027 Nature and Type of Contract: Planning expert for zoning Ordinance revisions Amount of Contract: Not to exceed: $5,000.00",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20-%2011-5-26.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "The Board hires its own planner for the zoning rewrite",
+   "note": "Resolution 317-26, Clerk's notice of contracts awarded, November 5, 2026, page 3. Paul Ricci of Ricci Planning is the planner the Planning Board's May 21, 2025 minutes say received the definitions issue list (S085).",
+   "page": "",
+   "what": "On November 5, 2026 the Board awarded Ricci Planning a 2027 contract as “planning expert for zoning Ordinance revisions”, up to $5,000, as a professional service without bidding. The zoning ordinance, including the definitions and prohibited uses that have waited since February 2025, is rewritten by the Board's own paid planner, not by the Planning Board."
   },
   "DC05": {
    "id": "DC05",
@@ -8998,6 +9269,30 @@
    "page": "",
    "what": "A 2026 release from Thomas Greco Publishing, posted on Patch, says its paid student interns \"cover Township of Nutley events\" and help with social media, and quotes Thomas Greco, the firm's president, on how \"public relations and social media help tell the story of Nutley\"."
   },
+  "OC36": {
+   "id": "OC36",
+   "table": "case-on3-timeline.csv",
+   "quote": "Awarded to: Thomas Greco Publishing, Inc., 244 Chestnut Street, Nutley, New Jersey 07110 Duration: November 1, 2026 through October 31, 2027 Nature and Type of Contract: Local public relations and proactive media support Amount of Contract: Not to exceed $87,000.00",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%2010-20-26.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Greco: the 2026 renewal confirmed",
+   "note": "Resolution 284-26. Confirms OC29 from the Clerk's side.",
+   "page": "",
+   "what": "The Clerk's notice for the October 20, 2026 meeting lists the Thomas Greco Publishing retainer among the contracts awarded: non-fair and open, November 1, 2026 through October 31, 2027, for local public relations and proactive media support, not to exceed $87,000."
+  },
+  "OC37": {
+   "id": "OC37",
+   "table": "case-on3-timeline.csv",
+   "quote": "The Township of Nutley has awarded the following contracts at their meeting held on November 5, 2026",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20-%2011-5-26.pdf",
+   "grade": "C",
+   "date": "",
+   "who": "ON3 counsel for 2027: not on the award notice",
+   "note": "Our reading of the notice (four pages, posted November 6, 2026). The agenda and resolution packet for 307-26 are S081. A records request for the November 5 minutes or the resolution's adoption record would settle it.",
+   "page": "",
+   "what": "The Clerk's notice of contracts awarded at the November 5, 2026 meeting lists 23 contracts, among them O'Toole Scrivo's tax-counsel (294-26) and employment-matters (306-26) contracts, but not Resolution 307-26, the firm's $35,000 ON3 counsel contract that was on the same agenda. With no minutes posted, whether 307-26 was adopted, held or withdrawn cannot be read."
+  },
   "ON01": {
    "id": "ON01",
    "table": "one-nutley-facts.csv",
@@ -9021,6 +9316,42 @@
    "note": "Commissioner Tucci is the Commissioner whose brother is among the owners of the building (case-777-bloomfield.md).",
    "page": "",
    "what": "The same statement says Commissioners Tucci and Evans served on the ad-hoc committee, and the Mayor continued its work with Commissioner Petracco added."
+  },
+  "ON12": {
+   "id": "ON12",
+   "table": "one-nutley-facts.csv",
+   "quote": "the school district will pay the municipality the equivalent of $220,000, which is about the amount of the interest cost on the debt",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 building",
+   "note": "",
+   "page": "",
+   "what": "Deputy Mayor Evans said the district would pay the Township $220,000 a year, about the interest cost on the debt."
+  },
+  "ON13": {
+   "id": "ON13",
+   "table": "one-nutley-facts.csv",
+   "quote": "The first interest payment associated with this would be in 2026, which would be covered by the lease agreement with 777, so it won't affect the municipal budget.",
+   "url": "https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15462.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 building",
+   "note": "No lease or district-side payment appears in the files (OPRA L-7).",
+   "page": "",
+   "what": "On Jan 21, 2025 the Board was told the first interest payment, in 2026, would be covered by the lease and would not affect the municipal budget."
+  },
+  "ON34": {
+   "id": "ON34",
+   "table": "one-nutley-facts.csv",
+   "quote": "371 FRANKLIN AVE NUTLEY, LLC 15,027.50 MONTHLY RENT AND UTILITIES",
+   "url": "https://boe.nutleyschools.org/sites/default/files/boeagendas/2026-09-28AppendixC.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "777 building: the district still pays rent elsewhere",
+   "note": "Board of Education bill list (Appendix C, September 28, 2026 meeting), page 8; the district's 2024 FAQ and 2024-2026 budget give 371 Franklin Avenue, 2nd floor, as the Board office, and its 2026-27 budget gives 777 Bloomfield Avenue, 2nd floor. What the district still uses at 371 Franklin Avenue, and when that lease ends, is not in a posted record; the 777 lease itself is not posted by either side (AR33).",
+   "page": "",
+   "what": "The school district's bill list of September 28, 2026 pays $15,027.50 to 371 Franklin Ave Nutley, LLC for “monthly rent and utilities” for October 2026. 371 Franklin Avenue was the district's office address until it moved into 777 Bloomfield Avenue in 2025. The same list shows no payment to the Township for 777; no posted record of either side shows what the district pays for the building."
   },
   "OT01": {
    "id": "OT01",
@@ -10327,6 +10658,28 @@
    "who": "Mayor John V. Kelly III, as a member of the Planning Board",
    "note": "Asked by a Planning Board member about the definitions and prohibited uses the Planning Board had sent to the Commissioners, the Mayor pointed to the planner and the Township Attorney. The minutes paraphrase the answer. Eighteen months later the item was still on the Planning Board's agenda as old business (DA46).",
    "page": "4"
+  },
+  "S086": {
+   "id": "S086",
+   "table": "key-statements.csv",
+   "quote": "Awarded to: O’Toole Scrivo, LLC, 14 Village Park Road, Cedar Grove, New Jersey 07009 Duration: January 1, 2027 through December 31, 2027 Nature and Type of Contract: Municipal tax counsel concerning Municipal Tax Appeals Amount of Contract: Not to exceed: $42,000.00",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20-%2011-5-26.pdf",
+   "grade": "A",
+   "date": "2026-11-05",
+   "who": "Municipal Clerk (notice of contracts awarded)",
+   "note": "The Clerk's notice is the Township's official confirmation that the award was made: O'Toole Scrivo's 2027 tax-counsel contract, non-fair and open, up to $42,000. The same notice lists the firm's employment-matters contract (306-26, $25,000) but not Resolution 307-26, the ON3 counsel contract on the same agenda. The minutes are not posted.",
+   "page": "1"
+  },
+  "S087": {
+   "id": "S087",
+   "table": "key-statements.csv",
+   "quote": "Awarded to: Law Offices of Antonelli, Kantor, and Rivera, 354 Eisenhower Parkway, Suite 100, Livingston, New Jersey 07039 Duration: January 1, 2027 through December 31, 2027 Nature and Type of Contract: To provide labor counsel Amount of Contract: Not to exceed: $75,000.00",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20-%2011-5-26.pdf",
+   "grade": "A",
+   "date": "2026-11-05",
+   "who": "Municipal Clerk (notice of contracts awarded)",
+   "note": "Official confirmation of the fifth yearly labor-counsel award to Antonelli, Kantor and Rivera, non-fair and open, up to $75,000. The notice gives the term as January 1 through December 31, 2027; the agenda packet gave December 1, 2026 through December 31, 2027. The notice also confirms Inglesino & Taylor's two awards (297-26, $75,000; 308-26, $15,000).",
+   "page": "1"
   },
   "TL01": {
    "id": "TL01",

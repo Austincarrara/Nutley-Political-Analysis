@@ -1,6 +1,6 @@
 # Build report
 
-Bundle `site/data/site-data.json`: 472,503 bytes.
+Bundle `site/data/site-data.json`: 494,387 bytes.
 
 | What | Count |
 |---|---:|
@@ -13,7 +13,7 @@ Bundle `site/data/site-data.json`: 472,503 bytes.
 | gifts in cases (2021 on) | 10 |
 | awards in cases | 30 |
 | cards | 19 |
-| evidence rows cited | 479 |
+| evidence rows cited | 497 |
 | awards over $17,500 with a gift in the prior year or term | 9 |
 | firms behind them (first 12 letters of name) | 4 |
 | suppliers $150,000+ named in no document | 14 |
@@ -35,14 +35,14 @@ Bundle `site/data/site-data.json`: 472,503 bytes.
 | Block | Words | Grade |
 |---|---:|---:|
 | Headline and the chapter headlines | 100 | 4.1 |
-| Plain words: why each chapter matters and the dates | 473 | 7.3 |
+| Plain words: why each chapter matters and the dates | 508 | 7.5 |
 | Plain words: the short version | 361 | 7.8 |
 | Plain words: each chapter | 411 | 7.8 |
 | Chapter points | 436 | 9.2 |
 | Chapter numbers and options | 1374 | 9.0 |
 | Our view: thesis and how to read | 92 | 6.2 |
 | Our view: tactic cards (plain line and parts) | 1283 | 8.9 |
-| Our view: judgments and who acted | 576 | 10.7 |
+| Our view: judgments and who acted | 609 | 10.8 |
 | Our view: their side, checks, limits, next steps | 704 | 8.7 |
 | Finding cards in the chapters: plain sentence | 60 | 8.7 |
 | Finding cards in the chapters: why it matters | 48 | 6.5 |
@@ -50,9 +50,9 @@ Bundle `site/data/site-data.json`: 472,503 bytes.
 | Glossary definitions | 1077 | 7.1 |
 | What you can do | 343 | 7.1 |
 | Timeline guide | 122 | 3.5 |
-| Chapters: their side, the record and our judgment | 873 | 10.6 |
-| Chapter 2: who worked the deal | 268 | 10.1 |
-| Their words beside the record | 577 | 7.8 |
+| Chapters: their side, the record and our judgment | 976 | 10.7 |
+| Chapter 2: who worked the deal | 596 | 9.7 |
+| Their words beside the record | 617 | 7.9 |
 | How to act on each option | 184 | 5.9 |
 | What the Township posts | 125 | 5.0 |
 

@@ -140,6 +140,18 @@ The five committees reported **1,002 expenditures totalling $642,950** (Tucci $3
 
 The requests are in [opra-requests.md](opra-requests.md), items G and H: the Business Entity Disclosure Certifications, determinations of value and contract files for Res. 350-22, 305-23, 294-24, 322-25, 296-23, 361-24, 8-25, 9-25, 323-23 and 323-24, and any correspondence about political contributions with those firms; ELEC's Form BE filings for the same firms (2023 to 2025); the quotes or purchase records for Delgen Press, Sign Explosion and The New Fun Services; and the agreement behind the Township's payments to the Nutley Jr. Raider Booster Club.
 
+## 8. What the money does (added November 12, 2026)
+
+Read together, sections 2 to 5 support a narrower claim than "donors buy contracts", and a sharper one.
+
+- **The gifts are small; the awards are not.** The four firms whose people gave around their no-bid awards gave $200 to $1,000 at a time; their contracts run $25,000 to $75,000 a year and most renew every December (section 4; F032 to F041). By name, 15 Township-paid names gave $23,875 in 30 gifts across thirteen years, while the Township paid them about $2.06 million (section 3; AR44). Nobody in these filings bought a contract with a check. What a check buys is a place in the circle: the firm stays known, the award stays non-fair-and-open, and the resolution carries a signed promise that the law's line was not crossed.
+- **The Board chooses the route.** Every one of these awards could have been fair and open. The law allows the no-bid route; it does not require it. The choice is the Board's, each time, and on November 5, 2026 it made that choice at least five times in one evening (S086, S087, S084).
+- **The campaigns and the Township shop at the same counter.** Delgen Press: $69,578 from the five committees, $103,452 from the Township, named in no Board document (AR45). Two spring-2024 campaign vendors were Township vendors by the fall (AR46).
+- **The campaigns give back.** $59,920 to 129 local groups, churches, parent groups and parades (AR46). Township employees gave 71 gifts to the commissioners who run their departments, and the police and fire unions gave to the commissioner who directs them (AR47). This is lawful; it is also how a small town's loyalties are kept.
+- **The big money is the Board's own.** $9.8 million to a group that includes a commissioner's brother (F001, FT02a); $2.56 million a year in tax-deal payments from the ON3 campus under agreements the Board signs (BF77, F019, F020); $359,000 to a publisher, without bidding, for "proactive media support" and the Township's podcast (OC29, OC34, OC36); and $370,104 of 777 debt cost in 2026 that the lease the Board promised would cover it does not (BF72 to BF76). None of these beneficiaries is a notable campaign donor in the filings. Money shapes Nutley's politics less through what comes into the campaigns than through what the Board sends out without competition, and through who is positioned to receive it.
+
+The page carries this as the money chapter's "How the money moves" box and judgment line (Version 45).
+
 ## Files
 
 | File | What it holds |

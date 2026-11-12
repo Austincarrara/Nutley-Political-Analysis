@@ -231,6 +231,19 @@
             "AR33",
             "TL15"
           ]
+        },
+        {
+          "text": "The Board said the lease would cover the first interest payment and would not affect the municipal budget. Its own 2026 budget shows $340,104 of note interest on the 777 building plus a $250,000 principal payment, against $220,000 expected from the lease. The $370,104 difference is carried by municipal taxpayers this year, and the notes stay with the Township until 2032.",
+          "refs": [
+            "ON12",
+            "ON13",
+            "BF72",
+            "BF73",
+            "BF74",
+            "BF75",
+            "BF76"
+          ],
+          "grade": "C"
         }
       ],
       "plain": {
@@ -465,11 +478,13 @@
             "text": "O’Toole Scrivo’s no-bid contract for the ON3 area (Resolution 9-25, January 7, 2025) started at $50,000. Four raises brought it to $148,516."
           },
           {
-            "grade": "A",
+            "grade": "C",
             "refs": [
-              "S081"
+              "S081",
+              "S086",
+              "OC37"
             ],
-            "text": "On November 5, 2026 the Board took up the firm’s ON3 contract for 2027, again without bidding, at up to $35,000. Mayor Kelly introduced it on behalf of the Board. The minutes are not posted, so the vote cannot be read."
+            "text": "On November 5, 2026 the Board took up the firm’s ON3 contract for 2027, again without bidding, at up to $35,000, introduced by Mayor Kelly on behalf of the Board. The Clerk’s notice of the contracts awarded that night lists the firm’s two other contracts but not this one, and the minutes are not posted, so whether it passed cannot be read."
           },
           {
             "grade": "C",
@@ -763,14 +778,17 @@
           ]
         },
         {
-          "grade": "A",
+          "grade": "C",
           "refs": [
             "S081",
             "S082",
             "S083",
-            "S084"
+            "S084",
+            "S086",
+            "S087",
+            "OC37"
           ],
-          "text": "The pattern continued on November 5, 2026: in one evening the Board took up 2027 contracts, all without bidding, for O’Toole Scrivo (three, $102,000 in all), Antonelli, Kantor and Rivera ($75,000) and Inglesino & Taylor (two, $90,000). Each resolution again certifies that the firm made no barring gift."
+          "text": "The pattern continued on November 5, 2026: in one evening the Board awarded 2027 contracts, all without bidding, to O’Toole Scrivo (two, $67,000; a third, for ON3, was on the agenda but is not on the Clerk’s award notice), Antonelli, Kantor and Rivera ($75,000) and Inglesino & Taylor (two, $90,000). Each resolution again certifies that the firm made no barring gift."
         }
       ],
       "plain": {
@@ -800,9 +818,82 @@
           "F037",
           "F040"
         ],
-        "text": "The signed promise is what the Board relies on. For these four firms, State campaign records show gifts around the time each was hired."
+        "text": "The signed promise is what the Board relies on. For these four firms, State campaign records show gifts around the time each was hired. And the money that matters most is not the gifts; it is what the Board hands out without competition, year after year."
       },
-      "judgment": "The gifts are small and the contracts are not. Residents should not have to match names across two State databases to learn who gives and who gets paid. The Board could post each firm’s contribution list with the vote that hires it."
+      "judgment": "The checks are small and the contracts are not. What money buys in Nutley is not a vote; it is a place in the circle: a few hundred dollars at a fundraiser, a contract renewed each December without competition, and a signed promise that the law was kept. The Board chooses the no-bid route every time, and the law lets it. It could choose the open one.",
+      "deal": {
+        "title": "How the money moves",
+        "note": "Counts are ours, from the State’s campaign filings and the Township’s bill lists; every row is in the repository’s tables.",
+        "lines": [
+          {
+            "grade": "C",
+            "text": "In: the five commissioners’ campaigns have reported $440,503 in named gifts over every cycle on file. Most of it comes from individuals; one in five dollars comes from businesses; the largest single donor is an out-of-state trade PAC with no Township business we could find.",
+            "refs": [
+              "AR43"
+            ]
+          },
+          {
+            "grade": "C",
+            "text": "From people the Township pays: 15 names the Township pays gave $23,875 in 30 gifts, and the Township paid those 15 about $2.06 million. 54 donors list the Township itself as their employer.",
+            "refs": [
+              "AR44",
+              "AR47"
+            ]
+          },
+          {
+            "grade": "A",
+            "text": "Out, without bidding: the Board awards lawyers, architects and consultants by resolution, each with a signed promise that no barring gift was made. On November 5, 2026 it awarded at least five such contracts for 2027 in one evening.",
+            "refs": [
+              "S051",
+              "S086",
+              "S087",
+              "S084"
+            ]
+          },
+          {
+            "grade": "C",
+            "text": "The four firms whose people gave around their awards hold nine of those contracts. The gifts run $200 to $1,000; the contracts run $25,000 to $75,000 a year, and most renew every December.",
+            "refs": [
+              "F032",
+              "F033",
+              "F035",
+              "F036",
+              "F037",
+              "F038",
+              "F039",
+              "F040",
+              "F041"
+            ]
+          },
+          {
+            "grade": "C",
+            "text": "Shared vendors: one printer took $69,578 from the campaigns and $103,452 from the Township, and no Board document names it. Two vendors paid by a campaign in spring 2024 were on the Township’s payroll by the fall.",
+            "refs": [
+              "AR45",
+              "AR46"
+            ]
+          },
+          {
+            "grade": "C",
+            "text": "Back out to the town: the campaigns gave $59,920 to 129 local groups, churches and parent groups. The Township separately pays $87,000 a year, without bidding, for “proactive media support” from the firm whose owner hosts the Township’s podcast.",
+            "refs": [
+              "AR46",
+              "OC36",
+              "OC34"
+            ]
+          },
+          {
+            "grade": "C",
+            "text": "The big money is not campaign money. It is the Board’s own: $9.8 million for a building from a group that includes a commissioner’s brother, $2.56 million a year in tax-deal payments from the ON3 campus, and $370,104 of 777 debt cost this year that the lease does not cover.",
+            "refs": [
+              "F001",
+              "FT02a",
+              "BF77",
+              "BF76"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "family",
@@ -1900,14 +1991,18 @@
     {
       "date": "November 5, 2026",
       "ch": "ch-money",
-      "grade": "A",
+      "grade": "C",
       "refs": [
         "S081",
         "S082",
         "S083",
-        "S084"
+        "S084",
+        "S086",
+        "S087",
+        "DA47",
+        "OC37"
       ],
-      "text": "In one evening the Board takes up six 2027 contracts without bidding: three for O’Toole Scrivo, one for Antonelli, Kantor and Rivera, two for Inglesino & Taylor. Mayor Kelly introduces the ON3 counsel contract on behalf of the Board."
+      "text": "In one evening the Board awards 2027 contracts without bidding: two to O’Toole Scrivo, one to Antonelli, Kantor and Rivera, two to Inglesino & Taylor, and hires its planner to revise the zoning ordinance. A third O’Toole Scrivo contract, for ON3, is on the agenda but not on the Clerk’s award notice."
     }
   ],
   "say": {
@@ -2128,6 +2223,26 @@
             "grade": "C",
             "refs": [
               "AR33"
+            ],
+            "ch": "ch-deal"
+          },
+          {
+            "who": "Commissioner Evans",
+            "when": "January 7 and 21, 2025, on paying for the 777 building",
+            "said": "The first interest payment associated with this would be in 2026, which would be covered by the lease agreement with 777, so it won't affect the municipal budget.",
+            "said_refs": [
+              "ON13",
+              "ON12"
+            ],
+            "points": "",
+            "record": "The Township’s 2026 budget puts the note interest on the 777 building at $340,104 and adds a $250,000 principal payment, against $220,000 expected from the lease. The $370,104 difference falls on the municipal budget this year.",
+            "grade": "C",
+            "refs": [
+              "BF72",
+              "BF73",
+              "BF74",
+              "BF75",
+              "BF76"
             ],
             "ch": "ch-deal"
           },
