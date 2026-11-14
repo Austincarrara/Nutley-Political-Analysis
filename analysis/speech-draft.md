@@ -1,6 +1,6 @@
 # Five people, one circle: a speech for Nutley residents
 
-*Draft, November 13, 2026. About eight minutes at a speaking pace; the three examples and the close alone run about five. The bracketed IDs at the end of each paragraph are the records on the page that carry each fact (research/*.csv). The word "corruption" is used in its everyday sense and the speech says so; nothing here alleges a crime. Before this is delivered or printed, the same read by a New Jersey lawyer that the page will get applies to it.*
+*Draft, November 13, 2026. About eight minutes at a speaking pace; the three examples and the close alone run about five. The bracketed IDs at the end of each paragraph are the records on the page that carry each fact (research/*.csv). The word "corruption" is used in its everyday sense and the speech says so; nothing here alleges a crime. A claim that Township generators were used for a commissioner's business was checked and left out: no record found supports it (see the note at the end). Before this is delivered or printed, the same read by a New Jersey lawyer that the page will get applies to it.*
 
 ---
 
@@ -32,6 +32,12 @@ Nobody is buying a contract with a five-hundred-dollar check. That is not how it
 
 There is also the matter of the Township's voice. The Township pays a local publisher 87 thousand dollars a year, without bidding, for what the contract calls "proactive media support": 359 thousand dollars since 2022. The firm is Thomas Greco Publishing. The host the Township names for its own podcast is Thomas Greco, and a donor of that name, listing the firm as employer, gave to the campaigns of three commissioners before the first contract. [OC36, OC29, OC34, F042 to F045]
 
+**One more, about Commissioner Petracco.**
+
+Commissioner Petracco runs Public Safety: the police, the fire department, and the hiring of the Township's labor lawyer. Every year since 2022, Commissioner Petracco has introduced the resolution that gives that labor-counsel contract, 75 thousand dollars a year, to the same firm without bidding. The State's filings show that firm giving to Commissioner Petracco's campaign: 300 dollars in October 2023 and a thousand dollars in April 2024. In October 2024, Commissioner Petracco read into the record a resolution certifying that the firm "has not made any reportable contributions to a political candidate, committee in the Township of Nutley in the previous one year." Both gifts fall inside that year. Maybe there is an explanation. The signed certification would show it. It has never been posted. [S051, S055, F032, F033]
+
+Look at one day: October 19, 2023. Thirty-eight gifts, 14 thousand dollars, arrived at Commissioner Petracco's campaign. Among them: the labor lawyer, the firefighters' union, and the law firm of the Township Attorney, which had been handed a 15-thousand-dollar contract two days earlier. All on the same day, to the commissioner who directs the departments they work with. And 27 gifts to that campaign came from people who list the Township of Nutley as their employer. That is all legal. Ask yourself whether it is right. [F034, S062, AR43, AR47]
+
 **Fourth.**
 
 How would you check any of this? You would read the minutes. This year the Board has held 22 meetings and posted minutes for 7. None since July. Two of the nights that paid the 777 group have no minutes at all. Since 2021 the Board has voted 74 times to meet in private, and I could not find a single vote to release those minutes afterward. Belleville posts minutes for nearly every meeting. So does Lyndhurst. So does Nutley's own Planning Board. Only this Board cannot seem to manage it. [AR42, AR01, AR02, V008, V017]
@@ -49,3 +55,7 @@ To the Board: post the 777 purchase agreement, the appraisal, the lease and the 
 To my neighbors: this Board meets the first and third Tuesday of every month at seven o'clock. Come. Ask the Clerk for these records; they are public, and anyone can ask. If you think a vote should have been sat out, the Local Finance Board takes signed complaints. If you think the 777 money deserves a look, the State Comptroller has a hotline, and you can stay anonymous. [RF66, RF63]
 
 Five people decided all of this. There are a lot more of us. Thank you.
+
+---
+
+*Left out on purpose.* The claim that Commissioner Petracco used Township generators for a private business does not appear in any document we hold: 981 Board documents, the bill lists, the Clerk's notices, the budgets, the campaign filings, or the local press we have cached. The Township's own generator spending is all for its own buildings (Warshauer Generator, $48,920 since 2021; the $1,124,000 Montillo Electric standby-generator project, bid in 2024). If a resident has a date and a storm, a records request to the Clerk for the Office of Emergency Management's and Public Works' equipment loan or deployment logs and fuel logs for those dates would settle it. Until then it stays out of the speech.
