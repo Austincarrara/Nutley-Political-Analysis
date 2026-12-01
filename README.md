@@ -86,6 +86,7 @@ No public record shows money paid for a vote or a contract, and we do not claim 
 |---|---|
 | [`analysis/one-page-summary.md`](analysis/one-page-summary.md) | **For residents:** the case on one page, five things anyone can check |
 | [`analysis/case-outline.md`](analysis/case-outline.md) | **Start here to review the case:** each area, its claim, its strength, where to look on the page and in `research/`, and what would settle it |
+| [`analysis/meeting-2026-12-01.md`](analysis/meeting-2026-12-01.md) | **Tonight, December 1, 2026:** each agenda item, its connections, the questions to ask, and what could not be established |
 | [`analysis/our-view.md`](analysis/our-view.md) | The full case, signed as opinion: seven tactics, each measured against a published standard, with our judgment on each |
 | [`analysis/data-center-review.md`](analysis/data-center-review.md), [`analysis/kingsland-property.md`](analysis/kingsland-property.md) | Chapter 2 in depth: every Board action on the Kingsland Street data center, what the plan changed, and the land itself |
 | [`analysis/work-plan.md`](analysis/work-plan.md) | What comes next, in order, and what only the publisher can do |
