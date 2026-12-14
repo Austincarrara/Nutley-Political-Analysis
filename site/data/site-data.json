@@ -1,11 +1,11 @@
 {
  "meta": {
-  "built": "2026-11-12",
+  "built": "2026-12-14",
   "bill_lists": [
    "2021-01-05",
    "2026-10-06"
   ],
-  "through": "2026-11-10"
+  "through": "2026-12-14"
  },
  "plain": {
   "start": {
@@ -1927,8 +1927,8 @@
      },
      {
       "year": "2026",
-      "held": 21,
-      "minutes": 7
+      "held": 25,
+      "minutes": 9
      }
     ]
    },
@@ -3089,13 +3089,22 @@
        "TL40",
        "TL36"
       ]
+     },
+     {
+      "date": "2026-12-01",
+      "text": "Another $15,000 to the group, with no stated purpose and no deed on record",
+      "refs": [
+       "F055",
+       "TL41"
+      ]
      }
     ],
     "price": 9800000,
     "domain": [
      "2023-09-01",
-     "2026-09-30"
-    ]
+     "2026-12-31"
+    ],
+    "deeds_through": "2026-10-20"
    },
    "recusal": {
     "quote": "recused myself from every vote that had anything to do with any of that building.",
@@ -3156,7 +3165,7 @@
      ]
     },
     "grade": "A",
-    "text": "Moved the one-day vote on the ON3 settlement, saying “I assume no one has any questions,” and the Kingsland Street plan that allows a data center by right. As Mayor, introduced the 2024, 2025 and 2026 renewals of the Thomas Greco Publishing retainer on behalf of the Board, and on November 5, 2026 O’Toole Scrivo’s 2027 ON3 counsel contract.",
+    "text": "Moved the one-day vote on the ON3 settlement, saying “I assume no one has any questions,” and the Kingsland Street plan that allows a data center by right. As Mayor, introduced the 2024, 2025 and 2026 renewals of the Thomas Greco Publishing retainer on behalf of the Board, and on November 5 and December 1, 2026 O’Toole Scrivo’s 2027 ON3 counsel contract.",
     "refs": [
      "RC22",
      "DA14",
@@ -3164,7 +3173,8 @@
      "OC14",
      "OC22",
      "OC29",
-     "S081"
+     "S081",
+     "MT01"
     ]
    },
    {
@@ -3412,10 +3422,11 @@
    },
    {
     "name": "",
-    "text": "The minutes and tally sheets for the 15 Board meetings of 2026 with none posted.",
+    "text": "The minutes and tally sheets for the 16 Board meetings of 2026 with none posted, including September 1 and 15, approved in October.",
     "ch": "records",
     "refs": [
-     "AR42"
+     "AR48",
+     "AR49"
     ]
    },
    {
@@ -5347,10 +5358,11 @@
      {
       "who": "The Board",
       "do": "Hold back the last $770,000 until the Township actually owns the building: the deed recorded, and the closing papers posted for anyone to read.",
-      "why": "The town has already paid $9.03 million of the $9.8 million price, and the State’s sale records, which now run to deeds recorded October 20, 2026, still show no deed in the Township’s name.",
+      "why": "The town has already paid $9.03 million of the $9.8 million price, and $15,000 more on December 1, 2026 with no stated purpose. The State’s sale records, which run to deeds recorded October 20, 2026, still show no deed in the Township’s name.",
       "grade": "C",
       "refs": [
        "F014",
+       "F055",
        "TL40",
        "TL36"
       ],
@@ -5487,6 +5499,15 @@
        "BF75",
        "BF76"
       ]
+     },
+     {
+      "grade": "C",
+      "text": "On December 1, 2026 the bill list paid the group another $15,000, with no stated purpose, and the State’s sale records still show no deed in the Township’s name.",
+      "refs": [
+       "F055",
+       "TL41",
+       "TL40"
+      ]
      }
     ],
     "table": null,
@@ -5567,11 +5588,13 @@
       },
       {
        "grade": "C",
-       "text": "On November 5, 2026 the Board took up the firm’s ON3 contract for 2027, again without bidding, at up to $35,000, introduced by Mayor Kelly on behalf of the Board. The Clerk’s notice of the contracts awarded that night lists the firm’s two other contracts but not this one, and the minutes are not posted, so whether it passed cannot be read.",
+       "text": "On November 5 and again on December 1, 2026 the Board took up the firm’s ON3 contract for 2027, without bidding, at up to $35,000, introduced by Mayor Kelly on behalf of the Board. Neither night’s notice of contracts awarded lists it, and no minutes are posted for either meeting, so what happened to it cannot be read.",
        "refs": [
         "S081",
         "S086",
-        "OC37"
+        "OC37",
+        "OC38",
+        "MT01"
        ]
       },
       {
@@ -5743,10 +5766,12 @@
      },
      {
       "grade": "C",
-      "text": "As of the Planning Board’s November 4, 2026 meeting, no application for Kingsland Street had reached it. That matches the Board’s FAQ, and it is also why the time to set limits is now, in the redevelopment agreement, not later at a hearing on plans.",
+      "text": "As of the Planning Board’s December 2, 2026 meeting, no application for Kingsland Street had reached it. But the Mayor told residents on October 6 that the Board’s development committee “has been meeting with the developer,” and no posted record says who sits on that committee or what it discussed. The time to set limits is now, in the redevelopment agreement, not later at a hearing on plans.",
       "refs": [
+       "DA48",
        "DA44",
-       "S074"
+       "S074",
+       "S088"
       ]
      }
     ],
@@ -6015,7 +6040,7 @@
      },
      {
       "grade": "C",
-      "text": "The pattern continued on November 5, 2026: in one evening the Board awarded 2027 contracts, all without bidding, to O’Toole Scrivo (two, $67,000; a third, for ON3, was on the agenda but is not on the Clerk’s award notice), Antonelli, Kantor and Rivera ($75,000) and Inglesino & Taylor (two, $90,000). Each resolution again certifies that the firm made no barring gift.",
+      "text": "The pattern continued on November 5, 2026: in one evening the Board awarded 2027 contracts, all without bidding, to O’Toole Scrivo (two, $67,000; a third, for ON3, was on the agenda but is not on the Clerk’s award notice), Antonelli, Kantor and Rivera ($75,000) and Inglesino & Taylor (two, $90,000). Each resolution again certifies that the firm made no barring gift. On December 1 the Board renewed its redevelopment consultant and its grant consultant the same way.",
       "refs": [
        "S081",
        "S082",
@@ -6023,7 +6048,8 @@
        "S084",
        "S086",
        "S087",
-       "OC37"
+       "OC37",
+       "MT41"
       ]
      }
     ],
@@ -6323,12 +6349,13 @@
     "id": "records",
     "n": "5",
     "short": "A thin record",
-    "hook": "Minutes posted for 7 of 22 meetings this year",
+    "hook": "Minutes posted for 9 of 25 meetings this year",
     "point": {
      "grade": "C",
-     "text": "Minutes are posted for 7 of the 21 Board meetings held in 2026, and for none of the seven meetings since July 7. Neighboring Belleville and Lyndhurst post nearly all of theirs. No final report of the flood study ordered in 2022 is in the Township’s posted files. The ON3 settlement and its tax-break terms are not posted, and the PSE&G power study the Deputy Mayor described is not in the Board’s hands.",
+     "text": "Minutes are posted for 9 of the 25 Board meetings held in 2026. The minutes of September 1 and 15 were approved on October 20 and are still not posted. Neighboring Belleville and Lyndhurst post nearly all of theirs. No final report of the flood study ordered in 2022 is in the Township’s posted files. The ON3 settlement and its tax-break terms are not posted, and the PSE&G power study the Deputy Mayor described is not in the Board’s hands.",
      "refs": [
-      "AR37",
+      "AR48",
+      "AR49",
       "AR35",
       "RC18",
       "RC27",
@@ -6361,12 +6388,13 @@
       ]
      },
      {
-      "n": "0",
-      "label": "sets of minutes posted for the eight meetings since July 7, 2026, up to and including November 5",
+      "n": "2 of 11",
+      "label": "meetings since July 7, 2026, through December 3, with minutes posted. Two more sets, for September 1 and 15, were approved on October 20 and are still not posted.",
       "grade": "C",
-      "text": "0 sets of minutes posted for the eight meetings since July 7, 2026, up to and including November 5",
+      "text": "2 of 11 meetings since July 7, 2026, through December 3, with minutes posted. Two more sets, for September 1 and 15, were approved on October 20 and are still not posted.",
       "refs": [
-       "AR42"
+       "AR48",
+       "AR49"
       ]
      },
      {
@@ -7169,10 +7197,11 @@
         "S076"
        ],
        "points": "",
-       "record": "The Board has posted minutes for 7 of its 22 meetings this year, and none since July 7. The Kingsland settlement and its tax-break terms are not posted.",
+       "record": "The Board has posted minutes for 9 of its 25 meetings this year, and two sets it approved in October are still not posted. The Kingsland settlement and its tax-break terms are not posted.",
        "grade": "C",
        "refs": [
-        "AR42",
+        "AR48",
+        "AR49",
         "RC03",
         "RC06"
        ],
@@ -7377,14 +7406,15 @@
    {
     "ch": "records",
     "grade": "C",
-    "text": "The Board has posted the written minutes of only 7 of its 22 meetings this year. Two nights that paid the 777 group have no minutes at all. The 777 appraisal and the Kingsland Street settlement are not among the town’s posted files.",
+    "text": "The Board has posted the written minutes of only 9 of its 25 meetings this year, and two sets it approved in October are still not posted. Two nights that paid the 777 group have no minutes at all. The 777 appraisal and the Kingsland Street settlement are not among the town’s posted files.",
     "refs": [
      "AR02",
      "AR33",
      "RC03",
      "DA01",
      "RC06",
-     "AR42"
+     "AR48",
+     "AR49"
     ]
    },
    {
@@ -7561,9 +7591,10 @@
     "date": "July 7, 2026",
     "ch": "records",
     "grade": "C",
-    "text": "The last Board minutes posted. None of the eight meetings since, through November 5, has minutes.",
+    "text": "After these minutes, the next posted are for October 6 and 20, approved on December 1. The minutes of September 1 and 15, approved on October 20, are still not posted.",
     "refs": [
-     "AR42"
+     "AR48",
+     "AR49"
     ]
    },
    {
@@ -7589,6 +7620,27 @@
      "S087",
      "DA47",
      "OC37"
+    ]
+   },
+   {
+    "date": "December 1, 2026",
+    "ch": "ch-deal",
+    "grade": "C",
+    "text": "The bill list pays 777 Nutley, LLC another $15,000, with no deed to the Township on record.",
+    "refs": [
+     "F055",
+     "TL41",
+     "TL40"
+    ]
+   },
+   {
+    "date": "December 1, 2026",
+    "ch": "kingsland",
+    "grade": "C",
+    "text": "For the second meeting in a row, the ON3 counsel contract is on the agenda and not on the Clerk’s notice of contracts awarded.",
+    "refs": [
+     "OC38",
+     "MT40"
     ]
    }
   ],
@@ -7629,7 +7681,7 @@
    "id": "AR03",
    "table": "area-review-facts.csv",
    "quote": "",
-   "url": "https://www.nutleynj.org/agendas/693/",
+   "url": "https://www.nutleynj.org/meetingdashboard",
    "grade": "C",
    "date": "",
    "who": "records posting",
@@ -7884,6 +7936,30 @@
    "note": "Donors' own employer statements in the ELEC filings. Giving is lawful; the filings do not say whether anyone was asked. We have not tied the donors to the roster or to the departments they work in.",
    "page": "",
    "what": "71 gifts totalling $16,280, from 54 donors who list the Township of Nutley as their employer, went to the commissioners' committees: 30 to Commissioner Tucci's ($7,150), 27 to Commissioner Petracco's ($4,455), 11 to Commissioner Scarpelli's ($4,225), 2 to Commissioner Evans's and 1 to Mayor Kelly's. Nutley FMBA 44 and PBA Local 33 gave to Commissioner Petracco, who directs the police and fire departments."
+  },
+  "AR48": {
+   "id": "AR48",
+   "table": "area-review-facts.csv",
+   "quote": "BOC Minutes - 10-20-26.pdf",
+   "url": "https://www.nutleynj.org/meetings/year_events/?calendar_id=691&year=2026",
+   "grade": "C",
+   "date": "",
+   "who": "records posting",
+   "note": "Same counting rule as AR42 (held meetings, not counting the continued sessions of March 5 and April 20). the minutes posting table updated on December 14, 2026.",
+   "page": "",
+   "what": "On the Township's meeting dashboard, checked December 14, 2026, minutes are posted for 9 of the 25 Board of Commissioners meetings held in 2026, through the December 3 special meeting. The two newest are October 6 and October 20, approved on December 1. None is posted for November 5, December 1, or the special meetings of November 23 and December 3."
+  },
+  "AR49": {
+   "id": "AR49",
+   "table": "area-review-facts.csv",
+   "quote": "We have Board of Commissioner meeting minutes for September 1st, 2026, and September 15th, 2026.",
+   "url": "https://www.nutleynj.org/meetingfiles/98493/minutes/1e5ee694579440adbf26f035adf9866f.pdf",
+   "grade": "C",
+   "date": "",
+   "who": "records posting",
+   "note": "The approval vote follows in the October 20 minutes (all five 'Aye'). The dashboard checked December 14, 2026 lists no minutes for either meeting.",
+   "page": "",
+   "what": "The minutes of September 1 and September 15, 2026 were approved at the October 20 meeting, and eight weeks later neither is posted."
   },
   "BF72": {
    "id": "BF72",
@@ -8241,7 +8317,7 @@
    "grade": "A",
    "date": "",
    "who": "rules asked for, not adopted",
-   "note": "Planning Board agenda of November 4, 2026 (scanned; machine-read). The same item appears on the agendas of February 5 and 19, March 19, April 2 and 30, May 21 and June 4, 2025 and April 15 and 29 and May 20, 2026; the April 30, 2025 minutes record counsel saying he would remind the Commissioners of the changes 'sent to them several weeks ago'. The October 7 and 21, 2026 minutes record 'Old Business: None', so the item is a standing line. The package's full contents are not in a posted document; the warehouse definitions were adopted as Ordinance 3608 (DA45); the Zoning Board's separate yearly request for a data-center definition is DA40.",
+   "note": "Planning Board agenda of November 4, 2026 (scanned; machine-read). The same item appears on the agendas of February 5 and 19, March 19, April 2 and 30, May 21 and June 4, 2025 and April 15 and 29 and May 20, 2026; the April 30, 2025 minutes record counsel saying counsel would remind the Commissioners of the changes 'sent to them several weeks ago'. The October 7 and 21, 2026 minutes record 'Old Business: None', so the item is a standing line. The package's full contents are not in a posted document; the warehouse definitions were adopted as Ordinance 3608 (DA45); the Zoning Board's separate yearly request for a data-center definition is DA40.",
    "page": "",
    "what": "Since February 5, 2025 the Planning Board's agendas have carried, as old business, the status of the prohibited uses and definition changes it sent to the Board of Commissioners. The Commissioners adopted the warehouse part in April 2026 (Ordinance 3608). On November 4, 2026 the agenda item was still there: “Review Status of Prohibited Uses and Definitions Submitted to the Board of Commissioners.” No ordinance defines data centers townwide."
   },
@@ -8256,6 +8332,18 @@
    "note": "Resolution 317-26, Clerk's notice of contracts awarded, November 5, 2026, page 3. Paul Ricci of Ricci Planning is the planner the Planning Board's May 21, 2025 minutes say received the definitions issue list (S085).",
    "page": "",
    "what": "On November 5, 2026 the Board awarded Ricci Planning a 2027 contract as “planning expert for zoning Ordinance revisions”, up to $5,000, as a professional service without bidding. The zoning ordinance, including the definitions and prohibited uses that have waited since February 2025, is rewritten by the Board's own paid planner, not by the Planning Board."
+  },
+  "DA48": {
+   "id": "DA48",
+   "table": "data-center-actions.csv",
+   "quote": "Adopted resolutions memorizing the following final decisions of the Board from the meeting of the Board on the 2nd of December 2026",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Planning%20Board/Planning%20Board%20Notice%20of%20Action%20-%2012-2-26.pdf",
+   "grade": "C",
+   "date": "",
+   "who": "the Planning Board: still no Kingsland application",
+   "note": "Extends DA44 (November 4) to December 2, 2026. November 18 notice: MT38.",
+   "page": "",
+   "what": "The Planning Board's notices of action for its November 18 and December 2, 2026 meetings list only the Franklin Avenue liquor-store site plan. Nothing on Kingsland Street has reached the Planning Board through December 2."
   },
   "DC05": {
    "id": "DC05",
@@ -8370,7 +8458,7 @@
    "grade": "A (record); C (person's link to the firm, by the donor's stated employer)",
    "date": "2024-06-04",
    "who": "Kevin J. O'Toole (gives O'Toole Scrivo as employer) to Mauro G. Tucci, candidate committee (Director of Parks and Public Property)",
-   "note": "Inside the term of Res. 296-23 (Nov 20, 2023 to Nov 19, 2024); 182 days before Res. 361-24 and 217 days before Res. 8-25 and 9-25 (S056-S059). Whether his interest in the firm is above 10%, which decides if the gift counts as the firm's, is not in the Township's records; S064 shows him heading the firm in 2017.",
+   "note": "Inside the term of Res. 296-23 (Nov 20, 2023 to Nov 19, 2024); 182 days before Res. 361-24 and 217 days before Res. 8-25 and 9-25 (S056-S059). Whether the partner's interest in the firm is above 10%, which decides if the gift counts as the firm's, is not in the Township's records; S064 shows the same partner heading the firm in 2017.",
    "page": "",
    "what": "campaign contribution reported to NJ ELEC (individual)",
    "amount": "1000.00"
@@ -8505,6 +8593,19 @@
    "what": "campaign contribution reported to NJ ELEC (individual)",
    "amount": "500.00"
   },
+  "F055": {
+   "id": "F055",
+   "table": "money-flows.csv",
+   "quote": "26-04166 777 NUTLEY, LLC 15,000.00",
+   "url": "https://www.nutleynj.org/meetingfiles/102877/bill_list/5bb7716379ac49aea6098c8159bc2a56.pdf",
+   "grade": "A",
+   "date": "2026-12-01",
+   "who": "Township of Nutley (Revenue & Finance) to 777 Nutley, LLC",
+   "note": "December 1, 2026 bill list. The bill list gives no description. The first payment to the group since the $1,750 fee refund of February 2026; with it the Township has paid 777 Nutley, LLC $9,046,750 since January 2025. No minutes are posted for December 1, so whether Commissioner Tucci abstained on this line cannot be read.",
+   "page": "",
+   "what": "payment on bill list (new 2026 purchase order)",
+   "amount": "15000.00"
+  },
   "F18a": {
    "id": "F18a",
    "table": "family-file-claims.csv",
@@ -8539,7 +8640,7 @@
    "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
    "note": "An organization's statement, not a Township record. With FT01a it fixes the tie.",
    "page": "",
-   "what": "The Nutley Music Boosters' executive-board page, in Salvatore Scarpelli's biography, says he is the Commissioner's son."
+   "what": "The Nutley Music Boosters' executive-board page, in Salvatore Scarpelli's biography, says Salvatore Scarpelli is the Commissioner's son."
   },
   "FT01c": {
    "id": "FT01c",
@@ -8549,7 +8650,7 @@
    "grade": "A",
    "date": "",
    "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "Township employee, shown by job title on the resident page. How he was hired is not in the files collected.",
+   "note": "Township employee, shown by job title on the resident page. How the job was filled is not in the files collected.",
    "page": "",
    "what": "The Township's Office of Information Technology directory lists Salvatore Scarpelli as Senior Computer Service Technician."
   },
@@ -8563,7 +8664,7 @@
    "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
    "note": "A self-description. No Township document in the files collected names an Assistant Water Operator.",
    "page": "",
-   "what": "The same Music Boosters biography says he holds a water-distribution license and serves as the Township's Assistant Water Operator."
+   "what": "The same Music Boosters biography says Salvatore Scarpelli holds a water-distribution license and serves as the Township's Assistant Water Operator."
   },
   "FT01e": {
    "id": "FT01e",
@@ -8585,7 +8686,7 @@
    "grade": "A",
    "date": "",
    "who": "Commissioner Joseph P. Scarpelli (Public Works)",
-   "note": "So the job the Music Boosters page describes sits in the department the Commissioner directs. Whether he took part in the decision to give it is not in the files collected.",
+   "note": "So the job the Music Boosters page describes sits in the department the Commissioner directs. Whether the Commissioner took part in the decision to give it is not in the files collected.",
    "page": "",
    "what": "The Department of Public Works page says the department runs the water system."
   },
@@ -8597,7 +8698,7 @@
    "grade": "A",
    "date": "",
    "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "Appointing authority and term: the staff roster table S0010 and FT01k.",
+   "note": "Appointing authority and term: the staff roster table S0010 and FT01k. December 14, 2026 recheck: the Library's site did not return the page through this environment's proxy; FT01k carries the same trustee listing from the Township's page.",
    "page": "",
    "what": "The Library's own page lists Salvatore Scarpelli as a trustee (member at large); the Township roster gives the term as 2025 to 2029 and the Mayor appoints trustees."
   },
@@ -8611,7 +8712,7 @@
    "who": "Commissioner Joseph P. Scarpelli (Public Works) · Peter C. Scarpelli (father); Peter Scarpelli, Sr. (grandfather)",
    "note": "Context: a family with three generations in town affairs, by its own account.",
    "page": "",
-   "what": "The Commissioner's bio says his father was a former Mayor with over 39 years on the Board of Commissioners and his grandfather was a community activist."
+   "what": "The Commissioner's bio says the Commissioner's father was a former Mayor with over 39 years on the Board of Commissioners and the Commissioner's grandfather was a community activist."
   },
   "FT01i": {
    "id": "FT01i",
@@ -8621,7 +8722,7 @@
    "grade": "A",
    "date": "",
    "who": "Commissioner Joseph P. Scarpelli (Public Works) · Salvatore Scarpelli",
-   "note": "The resolution is a list of about two dozen role holders, introduced by Commissioner Petracco. The minutes of that meeting are not among the files collected, so his vote is not shown. The State definition of 'immediate family' (spouse or dependent child in the same household) may not reach an adult son who lives elsewhere.",
+   "note": "The resolution is a list of about two dozen role holders, introduced by Commissioner Petracco. The minutes of that meeting are not among the files collected, so Commissioner Scarpelli's vote is not shown. The State definition of 'immediate family' (spouse or dependent child in the same household) may not reach an adult son who lives elsewhere.",
    "page": "",
    "what": "Res. 372-24 (Dec 17, 2024) appointed the Emergency Management Council for 2025 to 2027 and lists Salvatore Scarpelli as Emergency Operations Center / Deputy Alert and Warning Coordinator; the resolution shows Commissioner Scarpelli as the seconder."
   },
@@ -8673,9 +8774,9 @@
    "grade": "A",
    "date": "",
    "who": "Commissioner Mauro G. Tucci (Parks and Public Property)",
-   "note": "His statement. The vote records for Ord. 3575 and Res. 01-25 show an abstention (vote-log V004, V005).",
+   "note": "The Commissioner's own statement. The vote records for Ord. 3575 and Res. 01-25 show an abstention (vote-log V004, V005).",
    "page": "",
-   "what": "In the same answer the Commissioner said he recused himself from every vote that had anything to do with the building."
+   "what": "In the same answer the Commissioner claimed a recusal from every vote that had anything to do with the building."
   },
   "FT02c": {
    "id": "FT02c",
@@ -8723,7 +8824,7 @@
    "who": "Commissioner Mauro G. Tucci (Parks and Public Property) · Thomas Tucci Jr.",
    "note": "The paper gives the Commissioner's office as 'Councilman'. Grade C on its own; B with the sibling list in R02/F01.",
    "page": "",
-   "what": "The Observer (2015) calls Thomas Tucci Jr. a brother of 'Nutley Township Councilman Dr. Mauro Tucci' and says he was appointed to the Passaic Valley Sewerage Commission in 2014."
+   "what": "The Observer (2015) calls Thomas Tucci Jr. a brother of 'Nutley Township Councilman Dr. Mauro Tucci' and says Thomas Tucci Jr. was appointed to the Passaic Valley Sewerage Commission in 2014."
   },
   "FT04a": {
    "id": "FT04a",
@@ -8735,7 +8836,7 @@
    "who": "Deputy Mayor Thomas J. Evans (Revenue and Finance) · Yolanda Perrotta Evans (late)",
    "note": "Dates and appointing authority are not stated. Included because the Board of Adjustment Attorney portfolio is assigned to the Mayor in the reorganization resolution.",
    "page": "",
-   "what": "The Commissioner's official bio says his late wife was an attorney who served as counsel to the Zoning Board of Adjustment."
+   "what": "The Commissioner's official bio says the Commissioner's late wife was an attorney who served as counsel to the Zoning Board of Adjustment."
   },
   "FT05b": {
    "id": "FT05b",
@@ -8747,7 +8848,7 @@
    "who": "Commissioner Alphonse Petracco (Public Safety) · Petracco & Sons (business)",
    "note": "The bio does not say who owns the business now.",
    "page": "",
-   "what": "The bio says he built the store now known as Petracco and Sons."
+   "what": "The bio says the Commissioner built the store now known as Petracco and Sons."
   },
   "GW-EVANS": {
    "id": "GW-EVANS",
@@ -8893,6 +8994,42 @@
    "page": "",
    "what": "On November 6, 2025 the applicant's lawyer formally withdrew the 275 Kingsland Street site plan application with prejudice, the same evening the Planning Board re-voted and memorialized the Innovation Center approval."
   },
+  "MT01": {
+   "id": "MT01",
+   "table": "meeting-2026-12-01.csv",
+   "quote": "No. 367-26 / Professional Services Contract Award / O’Toole Scrivo / Legal Counsel for ON3 Redevelopment Area / January 1, 2027 through December 31, 2027 / Not to exceed: $35,000.00",
+   "url": "https://www.nutleynj.org/meetingfiles/102877/agendas/f3d5ea21bda3468ead5c268ee643c070.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "Res. 367-26: ON3 counsel for 2027",
+   "note": "Same firm, title, term and amount as Resolution 307-26 on the November 5 agenda (S081, MT02). The Township replaced the first agenda file (SHA-256 a5605fb8...) at about 4 p.m. on December 1; this quotation is in both versions.",
+   "page": "",
+   "what": "Tonight's agenda lists Resolution 367-26, in Mayor Kelly's section: a professional services contract for O'Toole Scrivo as legal counsel for the ON3 redevelopment area, January 1 to December 31, 2027, up to $35,000."
+  },
+  "MT40": {
+   "id": "MT40",
+   "table": "meeting-2026-12-01.csv",
+   "quote": "The Township of Nutley has awarded the following contracts at their meeting held on December 1, 2026",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/20261201%20CONTRACT%20AD.pdf",
+   "grade": "C",
+   "date": "",
+   "who": "December 1: ON3 counsel missing from the award notice again",
+   "note": "OC38. A newsletter written by AI from the meeting video reports it was tabled after Commissioner Evans raised concerns (B).",
+   "page": "",
+   "what": "The Clerk's notice of contracts awarded on December 1 lists 11 awards and change orders and not Resolution 367-26, the O'Toole Scrivo ON3 counsel contract, for the second meeting in a row."
+  },
+  "MT41": {
+   "id": "MT41",
+   "table": "meeting-2026-12-01.csv",
+   "quote": "Resolution Number: 343-26 Contract Award Type: Non-fair-and-open pursuant to N.J.S.A. 19:44A-20.5 Awarded to: The Banker Group LLC",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/20261201%20CONTRACT%20AD.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "December 1: the Banker Group and Millennium awarded",
+   "note": "A newsletter written by AI from the video reports Commissioner Evans voted no on 343-26 (B); not confirmed by any official record.",
+   "page": "",
+   "what": "The notice lists the Banker Group's 2027 redevelopment consulting contract (343-26, up to $35,000) and Millennium Strategies' grant consulting (342-26, up to $43,200) as non-fair-and-open awards."
+  },
   "O003": {
    "id": "O003",
    "table": "vendor-owners.csv",
@@ -8913,7 +9050,7 @@
    "grade": "B",
    "date": "",
    "who": "Gerard Tucci",
-   "note": "Press caption (Essex County photo credit). Kinship is documented for Gerard; that he is 'the brother' in O008 is an inference from the two documents.",
+   "note": "Press caption (Essex County photo credit). Kinship is documented for Gerard; that Gerard Tucci is 'the brother' in O008 is an inference from the two documents. December 14, 2026 recheck: the newspaper has moved to essexunionnews.com and the article's new address returns 404; it was not found elsewhere. The quote was last matched against our copy on November 10, 2026. Essex County's own release on the same dedication names Thomas Tucci Jr. and Mauro Tucci as sons and does not list the other children.",
    "page": "",
    "what": "listed as a child of Thomas J. Tucci Sr. with Mauro Tucci"
   },
@@ -9169,7 +9306,7 @@
    "grade": "B",
    "date": "",
    "who": "government relations: the firm",
-   "note": "CollisionWeek, July 15, 2016. The same item quotes 'TGP, Inc. President Thomas Greco'. The campaign donor of the same name gives the firm as employer and, in one filing, 'business owner' as occupation; matching the donor to the president is our reading (C). The Township's own posts name a Thomas Greco as host of its 'Inside Nutley' podcast (OC34), and the firm's 2026 release says its interns cover Township events (OC35); that the host is the firm's president is our reading (C).",
+   "note": "CollisionWeek, July 15, 2016. The same item quotes 'TGP, Inc. President Thomas Greco'. The campaign donor of the same name gives the firm as employer and, in one filing, 'business owner' as occupation; matching the donor to the president is our reading (C). The Township's own posts name a Thomas Greco as host of its 'Inside Nutley' podcast (OC34), and the firm's 2026 release says its interns cover Township events (OC35); that the host is the firm's president is our reading (C). December 14, 2026 recheck: the trade-press site returned server errors (HTTP 500); the quote was last matched against our copy on November 10, 2026.",
    "page": "",
    "what": "Trade press in 2016 described Thomas Greco Publishing, Inc. as the publisher of five automotive trade-association magazines and named its president as Thomas Greco. No record collected shows the firm publishing local news about the Township."
   },
@@ -9292,6 +9429,18 @@
    "note": "Our reading of the notice (four pages, posted November 6, 2026). The agenda and resolution packet for 307-26 are S081. A records request for the November 5 minutes or the resolution's adoption record would settle it.",
    "page": "",
    "what": "The Clerk's notice of contracts awarded at the November 5, 2026 meeting lists 23 contracts, among them O'Toole Scrivo's tax-counsel (294-26) and employment-matters (306-26) contracts, but not Resolution 307-26, the firm's $35,000 ON3 counsel contract that was on the same agenda. With no minutes posted, whether 307-26 was adopted, held or withdrawn cannot be read."
+  },
+  "OC38": {
+   "id": "OC38",
+   "table": "case-on3-timeline.csv",
+   "quote": "The Township of Nutley has awarded the following contracts at their meeting held on December 1, 2026",
+   "url": "https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/20261201%20CONTRACT%20AD.pdf",
+   "grade": "C",
+   "date": "",
+   "who": "ON3 counsel for 2027: held again",
+   "note": "Newsletter (B): 'Legal counsel contract for ON3 Kingsland redevelopment tabled after Commissioner Evans raised concerns' (https://nutleynjgovthruline.substack.com/p/lawyer-for-on3-redevelopment-area). The newsletter also reports Friend & Wenzel as tabled and the uniform-bid resolution as passed; the Clerk's notice lists Friend and Wenzel as awarded, and the revised agenda had dropped the uniform item. The minutes of December 1 are not posted. OC37 covers November 5.",
+   "page": "",
+   "what": "Resolution 367-26, O'Toole Scrivo's $35,000 ON3 counsel contract for 2027, was on the December 1 agenda. The Clerk's notice of contracts awarded that night lists 11 awards and change orders and not this one, the second meeting in a row. A local newsletter written by AI from the meeting video reports it was tabled after Commissioner Evans raised concerns; that newsletter's account of two other items conflicts with the Clerk's notice."
   },
   "ON01": {
    "id": "ON01",
@@ -9519,7 +9668,7 @@
    "who": "Kingsland Street data center",
    "note": "Township news post. Read with RC02: the Board's own 2025 ordinance zoned the site so it can become a data center.",
    "page": "",
-   "what": "In his June 11, 2026 State of the Township address the Mayor said no data center application had been filed and that any would be carefully reviewed."
+   "what": "In the June 11, 2026 State of the Township address the Mayor said no data center application had been filed and that any would be carefully reviewed."
   },
   "RC09": {
    "id": "RC09",
@@ -9675,7 +9824,7 @@
    "who": "Kingsland Street: the settlement vote",
    "note": "Minutes of June 3, 2025 (Res. 141-25): 'in the same or similar form as Prism/Nutley Global Settlement Agreement provided to the Board of Commissioners on or about June 2nd, 2025.'",
    "page": "",
-   "what": "The Prism settlement was provided to the commissioners on or about June 2, 2025 and adopted 5 to 0 the next evening. The Mayor moved it saying he assumed no one had questions; none was asked."
+   "what": "The Prism settlement was provided to the commissioners on or about June 2, 2025 and adopted 5 to 0 the next evening. The Mayor moved it saying, 'I assume no one has any questions'; none was asked."
   },
   "RC23": {
    "id": "RC23",
@@ -10023,7 +10172,7 @@
    "who": "ethics law",
    "note": "Section 40A:9-22.5(c). Unlike subsection (d) (RF33), it is not limited to 'immediate family' (RF32). Whether it applies to any act described in this repository is a legal question.",
    "page": "",
-   "what": "The State Ethics Law also bars an officer from using the office to secure unwarranted privileges or advantages for himself or for others."
+   "what": "The State Ethics Law also bars an officer from using the office to secure unwarranted privileges or advantages for the officer or for others."
   },
   "RF58": {
    "id": "RF58",
@@ -10161,7 +10310,7 @@
    "grade": "A",
    "date": "2025-09-16",
    "who": "Commissioner Mauro G. Tucci",
-   "note": "His denial of personal interest; read with O008 (his brother is one of the investors).",
+   "note": "The Commissioner's denial of personal interest; read with O008 (a brother is one of the investors).",
    "page": "48"
   },
   "S016": {
@@ -10590,7 +10739,7 @@
    "grade": "A",
    "date": "2026-07-07",
    "who": "Fran Reiner, FAR Planning, the Board's planning expert",
-   "note": "Said in answer to a resident on July 7, 2026, the meeting where Mayor Kelly said limits were not something the Board could dictate (DC08). Mayor Kelly introduced him as \"one of our planning experts\".",
+   "note": "Said in answer to a resident on July 7, 2026, the meeting where Mayor Kelly said limits were not something the Board could dictate (DC08). Mayor Kelly introduced the planner as \"one of our planning experts\".",
    "page": "71"
   },
   "S080": {
@@ -10681,6 +10830,17 @@
    "note": "Official confirmation of the fifth yearly labor-counsel award to Antonelli, Kantor and Rivera, non-fair and open, up to $75,000. The notice gives the term as January 1 through December 31, 2027; the agenda packet gave December 1, 2026 through December 31, 2027. The notice also confirms Inglesino & Taylor's two awards (297-26, $75,000; 308-26, $15,000).",
    "page": "1"
   },
+  "S088": {
+   "id": "S088",
+   "table": "key-statements.csv",
+   "quote": "The development committee has been meeting with the developer, but that's not related to just the -- a proposed potential data center.",
+   "url": "https://www.nutleynj.org/meetingfiles/98492/minutes/cc32288ab179471583735368d20ab26c.pdf",
+   "grade": "A",
+   "date": "2026-10-06",
+   "who": "Mayor John V. Kelly III, answering residents",
+   "note": "The Mayor confirms a Board development committee meets privately with the ON3 developer. No posted record says who sits on it, when it met, or what was discussed. The same answer names Reckitt as planning an innovation center on the site (S092).",
+   "page": "62"
+  },
   "TL01": {
    "id": "TL01",
    "table": "case-777-timeline.csv",
@@ -10715,7 +10875,7 @@
    "who": "the commissioner's account",
    "note": "Same answer as vote-log V019 and family-ties FT02a.",
    "page": "",
-   "what": "On September 16, 2025 Commissioner Tucci said his brother's investment group bought the property along with 800 Bloomfield Avenue and the corner parking lot, and that the group answered a for-sale sign."
+   "what": "On September 16, 2025 Commissioner Tucci said an investment group that includes the Commissioner's brother bought the property along with 800 Bloomfield Avenue and the corner parking lot, and that the group answered a for-sale sign."
   },
   "TL13": {
    "id": "TL13",
@@ -10743,7 +10903,7 @@
    "who": "the group's land-use lawyer",
    "note": "From the elec contributions nutley table (ELEC itemized filings; six gifts, $825 in all). Small gifts by a local land-use lawyer to several officials are common; this is context, not a sign of influence by itself.",
    "page": "",
-   "what": "The group's counsel before the Planning Board, Thomas DiBiasi, gave $100 to Commissioner Petracco's committee on September 28, 2025, a month after the Planning Board approved the group's subdivision; he and his firm gave small gifts to four of the five commissioners' committees from 2015 to 2025."
+   "what": "The group's counsel before the Planning Board, Thomas DiBiasi, gave $100 to Commissioner Petracco's committee on September 28, 2025, a month after the Planning Board approved the group's subdivision; the attorney and the attorney's firm gave small gifts to four of the five commissioners' committees from 2015 to 2025."
   },
   "TL15": {
    "id": "TL15",
@@ -10971,7 +11131,7 @@
    "who": "who bought in 2023",
    "note": "the elec contributions nutley table (gifts to the five sitting commissioners' committees, 2013 to 2026). Shown for balance: no gift ties the 777 deal's owners to the Board's votes.",
    "page": "",
-   "what": "In the State's campaign filings, Gerard Tucci gave five small gifts, $535 in all, to his brother's committee from 2013 to 2016, and none to the other four commissioners. The LLC's other three owners gave nothing to any of the five."
+   "what": "In the State's campaign filings, Gerard Tucci gave five small gifts, $535 in all, to Commissioner Tucci's committee from 2013 to 2016, and none to the other four commissioners. The LLC's other three owners gave nothing to any of the five."
   },
   "TL40": {
    "id": "TL40",
@@ -10984,6 +11144,18 @@
    "note": "Our read of YTDSR1A2027.txt (SR1A layout; district 0716 rows), using the same parser as the earlier extract (our checking script). Recorded dates in the file run 2026-07-01 to 2026-10-20. The file does not carry grantor or grantee names, so the check is by block and lot. A deed recorded after October 20 would not appear yet.",
    "page": "",
    "what": "The State's newest sales file, posted November 5, 2026, covers deeds recorded from July 1 to October 20, 2026. It lists 158 Nutley sales and no deed for Block 2304 (777 or 789 Bloomfield Avenue, or 413 Kingsland Street). So the State's records show no deed to the Township through October 20, 2026, more than a year after the Township had paid $9.03 million."
+  },
+  "TL41": {
+   "id": "TL41",
+   "table": "case-777-timeline.csv",
+   "quote": "26-04166 777 NUTLEY, LLC 15,000.00",
+   "url": "https://www.nutleynj.org/meetingfiles/102877/bill_list/5bb7716379ac49aea6098c8159bc2a56.pdf",
+   "grade": "A",
+   "date": "",
+   "who": "after the purchase",
+   "note": "F055; TL40. The minutes of December 1 are not posted.",
+   "page": "",
+   "what": "On December 1, 2026 the Board's bill list paid 777 Nutley, LLC another $15,000 under a new purchase order, with no description. The State's newest sales file, unchanged since November 5, still shows no deed to the Township for the 777 block."
   },
   "TR07": {
    "id": "TR07",
@@ -11053,9 +11225,9 @@
    "grade": "A",
    "date": "",
    "who": "standard: insider land deals",
-   "note": "Office of the State Comptroller press release, January 29, 2013, on its investigative report. The facts differ from Nutley's: there the official himself profited. It shows the State's own watchdog reviews this kind of deal.",
+   "note": "Office of the State Comptroller press release, January 29, 2013, on its investigative report. The facts differ from Nutley's: there the official personally profited. It shows the State's own watchdog reviews this kind of deal.",
    "page": "",
-   "what": "In 2013 the State Comptroller found that a Chesterfield Township committeeman improperly used his position to help a private land deal that brought him a large profit."
+   "what": "In 2013 the State Comptroller found that a Chesterfield Township committeeman improperly used the office to help a private land deal that brought the committeeman a large profit."
   },
   "TX08": {
    "id": "TX08",
@@ -11193,7 +11365,7 @@
    "grade": "A",
    "date": "",
    "who": "test: open-records counsel",
-   "note": "Resolution 246-25, minutes of September 16, 2025, pages 36 and 37 (the roll call follows the resolution: 'COMMISSIONER TUCCI: Second ... COMMISSIONER TUCCI: Aye'). The same meeting at which he said he had recused himself from every vote on 777 Bloomfield (vote-log V019).",
+   "note": "Resolution 246-25, minutes of September 16, 2025, pages 36 and 37 (the roll call follows the resolution: 'COMMISSIONER TUCCI: Second ... COMMISSIONER TUCCI: Aye'). The same meeting at which Commissioner Tucci claimed a recusal from every vote on 777 Bloomfield (vote-log V019).",
    "page": "",
    "what": "Three months earlier, on September 16, 2025, Commissioner Tucci seconded and voted Aye on the first change order to the same contract, $25,000. All five commissioners voted Aye."
   },
@@ -11472,7 +11644,7 @@
    "grade": "A",
    "date": "2025-09-16",
    "who": "Mauro G. Tucci",
-   "note": "The statement says he recused from 'every vote'; the transcript shows Aye on three bill lists (V007, V009, V014) that carried payments to 777 Nutley, LLC with no exception recorded.",
+   "note": "The statement says Commissioner Tucci recused from 'every vote'; the transcript shows Aye on three bill lists (V007, V009, V014) that carried payments to 777 Nutley, LLC with no exception recorded.",
    "page": "48-49",
    "what": "Public comment answer (statement, not a vote)",
    "vote": "Statement: recused from every vote about the building; brother is one of the investors"

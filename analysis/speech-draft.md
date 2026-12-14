@@ -10,7 +10,7 @@ I'm going to use a word tonight that people don't like to hear at a public meeti
 
 **Here is the first example.**
 
-In December 2023, four investors bought the office building at 777 Bloomfield Avenue for 1.8 million dollars. One of them, by Commissioner Tucci's own words at this microphone, is Commissioner Tucci's brother. About a year later, this Board agreed to pay that group 9.8 million dollars for the building and the work on it. Nobody else was asked for a price. The Township paid out 9.03 million dollars in eight months, before it owned the building. In the State's sale records, which run through deeds recorded this October, there is still no deed to the Township. The appraisal that is supposed to justify the price has never been posted. [TL16, TL17, FT02a, F001, F014, TL40, AR33]
+In December 2023, four investors bought the office building at 777 Bloomfield Avenue for 1.8 million dollars. One of them, by Commissioner Tucci's own words at this microphone, is Commissioner Tucci's brother. About a year later, this Board agreed to pay that group 9.8 million dollars for the building and the work on it. Nobody else was asked for a price. The Township paid out 9.03 million dollars in eight months, before it owned the building. In the State's sale records, which run through deeds recorded this October, there is still no deed to the Township. On December 1, the bill list paid the group another fifteen thousand dollars, with no stated purpose. The appraisal that is supposed to justify the price has never been posted. [TL16, TL17, FT02a, F001, F014, TL40, F055, AR33]
 
 Commissioner Tucci told us: "I recused myself from every vote that had anything to do with any of that building." The minutes say otherwise. On four bill lists, Commissioner Tucci stepped aside from the payment to that group. On three others, Commissioner Tucci voted yes with no exception, and those three paid the group 3.18 million dollars. A recusal that does not show up in the votes is not a recusal. [V019, V010, V012, V013, V015, V007, V009, V014]
 
@@ -40,7 +40,7 @@ Look at one day: October 19, 2023. Thirty-eight gifts, 14 thousand dollars, arri
 
 **Fourth.**
 
-How would you check any of this? You would read the minutes. This year the Board has held 22 meetings and posted minutes for 7. None since July. Two of the nights that paid the 777 group have no minutes at all. Since 2021 the Board has voted 74 times to meet in private, and I could not find a single vote to release those minutes afterward. Belleville posts minutes for nearly every meeting. So does Lyndhurst. So does Nutley's own Planning Board. Only this Board cannot seem to manage it. [AR42, AR01, AR02, V008, V017]
+How would you check any of this? You would read the minutes. This year the Board has held 25 meetings and posted minutes for 9. Two sets it approved in October still aren't posted. Two of the nights that paid the 777 group have no minutes at all. Since 2021 the Board has voted 74 times to meet in private, and I could not find a single vote to release those minutes afterward. Belleville posts minutes for nearly every meeting. So does Lyndhurst. So does Nutley's own Planning Board. Only this Board cannot seem to manage it. [AR48, AR49, AR01, AR02, V008, V017]
 
 **So what is it?**
 

@@ -1,9 +1,28 @@
 url,status,detail
+https://ballotpedia.org/Michael_Venezia,quotes still present,1 passages found
+https://boe.nutleyschools.org/sites/default/files/boeagendas/2024-04-17DistrictFinancesFAQs.pdf,quotes still present,5 passages found
+https://boe.nutleyschools.org/sites/default/files/boeagendas/2024-04-17Presentation_0_0.pdf,quotes still present,2 passages found
+https://boe.nutleyschools.org/sites/default/files/boeagendas/2024-05-07BudgetPresentation_0.pdf,quotes still present,6 passages found
+https://boe.nutleyschools.org/sites/default/files/boeagendas/2025-03-08PreliminaryBudgetPresentation.pdf,quotes still present,1 passages found
+https://boe.nutleyschools.org/sites/default/files/boeagendas/2025-04-10TaxLevyIncentivePresentation.pdf,quotes still present,2 passages found
+https://boe.nutleyschools.org/sites/default/files/boeagendas/2025-04-28PresentationPublicBudgetHearing2025_2026.pdf,quotes still present,3 passages found
+https://boe.nutleyschools.org/sites/default/files/boeagendas/2026-09-28AppendixC.pdf,same file,
+https://boe.nutleyschools.org/sites/default/files/boeagendas/2026-10-26ForensicAuditPresentation.pdf,quotes still present,4 passages found
+https://boe.nutleyschools.org/sites/default/files/boeagendas/2026-10-26StateMonitorPresentation.pdf,quotes still present,1 passages found
+https://boe.nutleyschools.org/sites/default/files/boeminutes/2023-08-08.pdf,quotes still present,4 passages found
 https://boe.nutleyschools.org/sites/default/files/boeminutes/2023-12-11.pdf,same file,
-https://collisionweek.com/2016/07/15/chloe-durante-named-editorial-assistant-greco-publishing/,quotes still present,1 passages found
+https://boe.nutleyschools.org/sites/default/files/budgets/2024-2026-AdvertisedBudget.pdf,quotes still present,1 passages found
+https://boe.nutleyschools.org/sites/default/files/budgets/2026-2027AdvertisedBudget.pdf,quotes still present,1 passages found
+https://boe.nutleyschools.org/sites/default/files/budgets/AMR25.pdf,quotes still present,3 passages found
+https://cleanview.co/data-centers/new-jersey/1836/prism-on3,quotes still present,1 passages found
+https://collisionweek.com/2016/07/15/chloe-durante-named-editorial-assistant-greco-publishing/,unreachable,broken (HTTP 500)
 https://ecode360.com/NU0665/document/753129268.pdf,same file,
 https://essexnewsdaily.com/news/cedar-grove/cedar-grove-playground-renamed-in-honor-of-nutley-mayors-father,unreachable,broken (HTTP 429)
+https://evogov.s3.amazonaws.com/media/20/media/4100.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/15879.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/17375.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/19610.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/20099.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/21747.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/24183.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/24522.pdf,same file,
@@ -16,15 +35,20 @@ https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31677.pdf,same fil
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/31777.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32030.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32366.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/32700.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/33759.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/34489.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35227.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35309.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35452.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35605.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/35819.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36268.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/36740.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/agendas/37089.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/10524.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16130.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/16397.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/18815.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/19003.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/attachments/9549.pdf,same file,
@@ -90,114 +114,280 @@ https://evogov.s3.us-west-2.amazonaws.com/meetings/20/bill_list/82.pdf,same file
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/bill_list/84.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/bill_list/88.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/bill_list/97.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/10572.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/10573.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/10574.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/10746.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11017.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11019.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11450.pdf,quotes still present,4 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/11452.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/12076.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13326.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13358.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13538.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13822.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/13943.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/14567.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/14769.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15020.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15135.pdf,quotes still present,2 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15377.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15459.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15460.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15461.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15462.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15524.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15553.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15554.pdf,quotes still present,2 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15708.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15811.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15854.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15855.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15856.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/15857.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16058.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16092.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16134.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16135.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16192.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16210.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16654.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/16655.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/8840.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/9397.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/minutes/9650.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/131.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/149.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/150.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/157.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/189.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/193.pdf,quotes still present,2 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/195.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/205.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/207.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/220.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/221.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/238.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/25.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/26.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/261.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/262.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/293.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/311.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/313.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/353.pdf,quotes still present,4 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/365.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/366.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/372.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/439.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/441.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/442.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/452.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/470.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/471.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/481.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/538.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/558.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/ordinances/92.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1029.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1071.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1097.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1161.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1201.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1232.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1272.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1289.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1328.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1356.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1371.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1377.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1412.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1431.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/1529.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/222.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/260.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/263.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/287.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/323.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/324.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/328.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/331.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/343.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/346.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/371.pdf,quotes still present,2 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/372.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/373.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/464.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/488.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/543.pdf,quotes still present,3 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/558.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/565.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/593.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/598.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/600.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/614.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/619.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/622.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/625.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/639.pdf,quotes still present,1 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/696.pdf,quotes still present,2 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/758.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/770.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/773.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/834.pdf,same file,
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/850.pdf,quotes still present,1 passages found
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/854.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/858.pdf,same file,
 https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/872.pdf,same file,
-https://guide.iacrc.org/proof/most-common-schemes/potential-scheme-change-order-abuse/,quotes still present,2 passages found
+https://evogov.s3.us-west-2.amazonaws.com/meetings/20/resolution/939.pdf,quotes still present,1 passages found
+https://guide.iacrc.org/proof/most-common-schemes/potential-scheme-change-order-abuse/,quotes still present,3 passages found
+https://guide.iacrc.org/proof/most-common-schemes/potential-schemes-hidden-interests/,quotes still present,1 passages found
 https://guide.iacrc.org/proof/most-common-schemes/unjustified-sole-source-awards/,quotes still present,2 passages found
+https://home.treasury.gov/system/files/136/SLFRF-Final-Rule-FAQ.pdf,quotes still present,1 passages found
 https://images.law.com/contrib/content/uploads/documents/399/74937/Merchant-v.-Nutley-Decision-Feb-2022-1.pdf,same file,
+https://jerseydigs.com/soho-park-residences-nutley/,quotes still present,1 passages found
+https://jmfproperties.com/our-founder/,quotes still present,1 passages found
+https://mansfieldtownship-nj.gov/media/attachments/2026/06/25/019-2026b---publication-of-adoption.pdf,quotes still present,1 passages found
 https://newjersey.news12.com/residents-push-back-against-proposed-warehouse-in-nutley,quotes still present,1 passages found
+https://newjerseyglobe.com/?p=31215,quotes still present,2 passages found
 https://nj.gov/comptroller/news/docs/investigative_press_release_chesterfield_01_29_13.pdf,same file,
 https://nj.gov/dca/divisions/dlgs/programs/lpcl_docs/p2pbusentdisccert.docx,same file,
 https://nj.gov/dca/dlgs/lfns/2025/2025-08.pdf,same file,
+https://nj.gov/education/budget/ufb/2526/reports/13/UFB26_3750.pdf,quotes still present,2 passages found
 https://nj.gov/njoem/serc/pdf/Open_Public_Meetings_Act_N.J.S.A._10_4-6-21.pdf,same file,
+https://njlp.org/special-projects/opengovernment/724-new-jersey-cases-regarding-qpromptq-public-access-to-meeting-minutes,quotes still present,1 passages found
+https://njparcels.com/property/0716/2304/18/C0002,quotes still present,1 passages found
+https://njparcels.com/sales/0716_2100_9_C0001,quotes still present,1 passages found
+https://njparcels.com/sales/0716_2304_17,quotes still present,1 passages found
+https://njparcels.com/sales/0716_2304_18_C0001,quotes still present,1 passages found
 https://njschoollawblog.com/wp-content/uploads/sites/4/2017/02/Published-Kean-opinion.pdf,same file,
-https://nutleynjgovthruline.substack.com/p/kingsland-street-data-center-still,quotes still present,1 passages found
-https://nutleypubliclibrary.org/board-of-trustees/,quotes still present,1 passages found
+https://norrismclaughlin.com/Attorneys/john-v-kelly-iii/,quotes still present,1 passages found
+https://nutleynj.org/media/WaterDept/WaterSewerUtility/Sewer%20Utility%20Resident%20Letter%20-%202024.pdf,quotes still present,3 passages found
+https://nutleynj.org/news/post/16532,quotes still present,1 passages found
+https://nutleynjgovthruline.substack.com/p/kingsland-street-data-center-still,quotes still present,3 passages found
+https://nutleynjgovthruline.substack.com/p/kingsland-street-stormwater-rules,quotes still present,1 passages found
+https://nutleynjgovthruline.substack.com/p/residents-pack-room-past-9pm-data,quotes still present,1 passages found
+https://nutleypubliclibrary.org/board-of-trustees/,unreachable,broken (ProxyError)
+https://patch.com/new-jersey/belleville/belleville-nutley-2024-election-results-see-local-updates,quotes still present,2 passages found
+https://patch.com/new-jersey/belleville/major-data-center-may-be-coming-on3-site-nutley-other-updates-announced,quotes still present,1 passages found
 https://patch.com/new-jersey/belleville/media-company-opens-internships-nutley-high-school-students,quotes still present,1 passages found
+https://patch.com/new-jersey/belleville/nutley-excellent-financial-shape-despite-tax-hike-proposal-official-says,quotes still present,1 passages found
+https://patch.com/new-jersey/belleville/nutley-loses-court-battle-over-warehouse-on3-report,quotes still present,1 passages found
+https://patch.com/new-jersey/belleville/nutley-posts-faq-on-roche-groundwater-investigation,quotes still present,1 passages found
+https://patch.com/new-jersey/belleville/power-plant-upgrades-planned-on3-complex-nutley-clifton,quotes still present,1 passages found
+https://pbnlaw.com/media/836234/Kean-I.pdf,quotes still present,1 passages found
+https://pub.njleg.gov/Bills/2026/A4500/4096_I1.HTM,quotes still present,1 passages found
+https://pub.njleg.gov/Bills/2026/S3500/3379_R2.HTM,quotes still present,2 passages found
 https://pub.njleg.state.nj.us/Bills/2022/PL23/30_.PDF,same file,
 https://pub.njleg.state.nj.us/Bills/2024/PL24/16_.HTM,same file,
+https://rebusinessonline.com/prism-capital-completes-acquisition-of-116-acre-former-hoffmann-la-roche-campus-in-new-jersey/,quotes still present,1 passages found
 https://static.case.law/nj/132/html/0509-01.html,same file,
+https://www.bellevillenj.org/Meetings,"reachable, no fingerprint",
+https://www.bellevillenj.org/api/data/GetMeetings,"reachable, no fingerprint",
+https://www.dassahaines.com/about,quotes still present,1 passages found
+https://www.eastrutherfordnj.net/DocumentCenter/View/662/Ord-2026-12-Adopted-PDF,quotes still present,1 passages found
+https://www.elec.nj.gov/pdffiles/elec_tronic/elec_tronic_2024/elec_tronic_issue174_042024.pdf,quotes still present,2 passages found
+https://www.gene.com/about-us,quotes still present,1 passages found
+https://www.gene.com/contact-us,quotes still present,1 passages found
+https://www.gipartners.com/news/gi-partners-announces-acquisition-of-492-river-road-in-nutley-new-jersey,quotes still present,1 passages found
+https://www.insidernj.com/essex-county-commissioner-brendan-gill-announces-campaign-for-congress-in-new-jerseys-11th-congressional-district/,quotes still present,1 passages found
+https://www.insidernj.com/press-release/nutley-commissioners-alphonse-petracco-and-thomas-j-evans-endorse-brendan-gill-for-congress-in-nj-11/,quotes still present,1 passages found
+https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-18-12-1-1,quotes still present,1 passages found
+https://www.lyndhurstnj.org/Meetings,"reachable, no fingerprint",
+https://www.lyndhurstnj.org/api/data/GetMeetings,"reachable, no fingerprint",
+https://www.nj.gov/comptroller/,quotes still present,1 passages found
 https://www.nj.gov/dca/divisions/dlgs/programs/ethics_docs/lgethics.pdf,same file,
 https://www.nj.gov/dca/divisions/dlgs/resources/fds_docs/fds_general_form_instructions.pdf,same file,
 https://www.nj.gov/dca/divisions/dlgs/resources/poli_docs/consolidated_laws.pdf,same file,
 https://www.nj.gov/dca/dlgs/lfns/2023/2023-14.pdf,same file,
+https://www.nj.gov/dca/dlgs/lfns/2026/2026-07.pdf,quotes still present,1 passages found
 https://www.nj.gov/dca/dlgs/lfns/2026/2026-13.pdf,same file,
-https://www.njelecefilesearch.com/,same file,
-https://www.nutleymusicboosters.org/executive-board/executive-board,quotes still present,2 passages found
+https://www.nj.gov/education/budget/ufb/2627/reports/13/UFB27_3750.pdf,quotes still present,2 passages found
+https://www.nj.gov/education/finance/fp/acfr/search/23/amr/3750.pdf,quotes still present,1 passages found
+https://www.nj.gov/education/finance/fp/acfr/search/24/3750.pdf,quotes still present,3 passages found
+https://www.nj.gov/education/finance/fp/acfr/search/24/amr/3750.pdf,quotes still present,2 passages found
+https://www.nj.gov/governor/news/2026/20260827a.shtml,quotes still present,1 passages found
+https://www.nj.gov/grc/,quotes still present,1 passages found
+https://www.nj.gov/grc/decisions/pdf/2017-05.pdf,quotes still present,1 passages found
+https://www.nj.gov/pvsc/home/public/agenda/pdf/20250417.pdf,quotes still present,2 passages found
+https://www.nj.gov/pvsc/home/public/agenda/pdf/20260416.pdf,quotes still present,2 passages found
+https://www.nj.gov/treasury/taxation/lpt/statdata/Sales2024.zip,"reachable, no fingerprint",
+https://www.nj.gov/treasury/taxation/lpt/statdata/YTDSR1A2026.zip,"reachable, no fingerprint",
+https://www.nj.gov/treasury/taxation/lpt/statdata/YTDSR1A2027.zip,same file,
+https://www.nj.gov/treasury/taxation/pdf/lpt/modiv-2023.zip,"reachable, no fingerprint",
+https://www.nj.gov/treasury/taxation/pdf/lpt/modiv-2025.zip,"reachable, no fingerprint",
+https://www.njelecefilesearch.com/,quotes still present,1 passages found
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=1266079,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=1506421,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=1549103,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=1549578,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=1550506,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2033684,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2033687,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2052051,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2052056,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2099529,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2099548,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2160884,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2160885,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2160886,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2160887,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njelecefilesearch.com/ViewContributorDetails2?cid=2542332,record matches,"rechecked against the State's record endpoint on December 14, 2026 (88 cited records, all match)"
+https://www.njleg.state.nj.us/districts,same file,
+https://www.njportal.com/DOR/BusinessNameSearch/Search/BusinessName,quotes still present,1 passages found
+https://www.nutleyfamily.org/about-us/board-of-trustees/,quotes still present,1 passages found
+https://www.nutleymusicboosters.org/executive-board/executive-board,quotes still present,3 passages found
+https://www.nutleynj.org/Mayor-John-V-Kelly-III,quotes still present,3 passages found
+https://www.nutleynj.org/agendas/693/,unreachable,old portal address (HTTP 404); AR03 now cites https://www.nutleynj.org/meetingdashboard
 https://www.nutleynj.org/board-of-commissioners,quotes still present,1 passages found
-https://www.nutleynj.org/commissioner-alphonse-petracco,quotes still present,1 passages found
-https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli,quotes still present,2 passages found
-https://www.nutleynj.org/commissioner-thomas-j-evans,quotes still present,1 passages found
-https://www.nutleynj.org/dpw,quotes still present,1 passages found
-https://www.nutleynj.org/events/98493/,same file,
-https://www.nutleynj.org/internalaffairs,same file,
-https://www.nutleynj.org/library-board-of-trustees,quotes still present,2 passages found
+https://www.nutleynj.org/code-enforcement-contact-information,quotes still present,2 passages found
+https://www.nutleynj.org/commissioner-alphonse-petracco,quotes still present,2 passages found
+https://www.nutleynj.org/commissioner-dr-joseph-p-scarpelli,quotes still present,5 passages found
+https://www.nutleynj.org/commissioner-thomas-j-evans,quotes still present,2 passages found
+https://www.nutleynj.org/dpw,quotes still present,2 passages found
+https://www.nutleynj.org/events/102877/,quotes still present,1 passages found
+https://www.nutleynj.org/events/98493/,quotes still present,1 passages found
+https://www.nutleynj.org/fire-department-contact-information,quotes still present,2 passages found
+https://www.nutleynj.org/internalaffairs,quotes still present,2 passages found
+https://www.nutleynj.org/legal-department,quotes still present,1 passages found
+https://www.nutleynj.org/library-board-of-trustees,quotes still present,3 passages found
+https://www.nutleynj.org/media/Budget and Financial Documents/Budget/2025 Adopted User Friendly Budget.pdf,quotes still present,2 passages found
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2021%20Audit.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2022%20Audit.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2023%20Audit.pdf,quotes still present,2 passages found
 https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2024%20Audit.pdf,same file,
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Audits/2025-audit.pdf,quotes still present,8 passages found
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2023%20Adopted%20Municipal%20Budget.pdf,quotes still present,2 passages found
 https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2023%20Adopted%20User%20Friendly%20Budget.pdf,same file,
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2024%20Adopted%20Municipal%20Budget.pdf,quotes still present,3 passages found
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2024%20Adopted%20User%20Friendly%20Budget.pdf,quotes still present,5 passages found
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2024%20Municipal%20Budget%20Presentation.pdf,quotes still present,4 passages found
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2025%20Adopted%20Municipal%20Budget%20Presentation.pdf,quotes still present,8 passages found
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2025%20Adopted%20Municipal%20Budget.pdf,quotes still present,9 passages found
 https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2025%20Adopted%20User%20Friendly%20Budget.pdf,same file,
 https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026%20Adopted%20Municipal%20Budget%20Presentation%20with%20Certified%20Tax%20Rate.pdf,same file,
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-Adopted-Municipal-Budget.pdf,same file,
+https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-municipal-budget.pdf,quotes still present,3 passages found
 https://www.nutleynj.org/media/Budget%20and%20Financial%20Documents/Budget/2026-adopted-user-friendly-budget.pdf,same file,
+https://www.nutleynj.org/media/Forms-Permits-Applications/Police Department/Annual Major Discipline Reporting form-2022.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Forms-Permits-Applications/Police Department/Annual Major Discipline Reporting form-2024.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Forms-Permits-Applications/Police Department/Professional Standards Report 2022.pdf,quotes still present,2 passages found
+https://www.nutleynj.org/media/Forms-Permits-Applications/Police Department/Professional Standards Report 2023.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Forms-Permits-Applications/Police Department/Professional Standards Report 2024.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Forms-Permits-Applications/Police Department/Professional Standards Report 2025.pdf,quotes still present,4 passages found
+https://www.nutleynj.org/media/Government%20/2022%20Master%20Plan%20Reexamination.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Meetings and Agendas/Board of Commissioners/2018/Agendas/BOC Agenda - 11-7-18 Draft.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Meetings and Agendas/Planning Board/2015/2-24-15_PB_Powerpoint_Presentation.pdf,quotes still present,5 passages found
 https://www.nutleynj.org/media/Meetings%20and%20Agendas/Board%20of%20Commissioners/2018/Agendas/BOC%20Agenda%20-%2011-7-18%20Draft.pdf,same file,
+https://www.nutleynj.org/media/Meetings%20and%20Agendas/Zoning%20Board%20of%20Adjustment/2020/Applications/5-18-2020/789%20Bloomfield%20Ave%20-%205.18.20%20ZBA%20Application.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public Notices/2021/Awarded Contracts/2021 Award Contract  F  O Revenue Guard Reso 111-21.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public Notices/2021/Awarded Contracts/2021 Award of Contract  Millenium Strategies LLC Reso 182-21to reimbursement  Disaster Recovery Administrative Services.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public Notices/2021/Intent to Award - National Coops/2021 Award of Contract Under a National Coop Purchasing Agreement to Atlantic Machinery.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public Notices/2022/2022 Award Contract Professional Services  Pennoni Associates Hydraulic  Hydrologic Study 28-22.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public Notices/2025/2025 Contracts Awarded Reso 277-25 279-25 280-25 282-25 283-25.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public Notices/2026/Contracts and Change Orders Awarded/Contracts Awarded and Extended - 1-20-26.pdf,quotes still present,2 passages found
+https://www.nutleynj.org/media/Public Notices/2026/Contracts and Change Orders Awarded/contracts-and-change-orders---5-5-26.pdf,quotes still present,1 passages found
 https://www.nutleynj.org/media/Public%20Notices/2022/2022%20Award%20Contract%20Professional%20Services%20%20Pennoni%20Associates%20Hydraulic%20%20Hydrologic%20Study%2028-22.pdf,same file,
 https://www.nutleynj.org/media/Public%20Notices/2022/2022%20Change%20Order%20No%201%20%20Inglesino%20Special%20Development%20Reso%20351-22.pdf,same file,
 https://www.nutleynj.org/media/Public%20Notices/2022/2022%20Change%20Order%20No%202%20%20Inglesino%20Special%20Development%20Reso%20352-22.pdf,same file,
@@ -212,9 +402,25 @@ https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Inglesino%20Change%2
 https://www.nutleynj.org/media/Public%20Notices/2025/2025%20Inglesino%20Taylor%20Change%20Order%20No.%201%20Compliance%20Procedural%20%20Legal%20Issues%20Reso%20246-25.pdf,same file,
 https://www.nutleynj.org/media/Public%20Notices/2025/2025%20OToole%20Scrivo%20Change%20Order%20No.%201%20On3%20Redevelopment%20Reso%20193-25.pdf,same file,
 https://www.nutleynj.org/media/Public%20Notices/2025/2025%20OToole%20Scrivo%20Change%20Order%20No.%202%20On3%20Redevelopment%20Reso%20222-25.pdf,same file,
+https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/20261201%20CONTRACT%20AD.pdf,quotes still present,7 passages found
 https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Change%20Order%20Awarded%20-%201-6-26.pdf,same file,
-https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf,unreachable,no download
+https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20-%2011-5-26.pdf,same file,
+https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%2010-20-26.pdf,same file,
+https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/Contracts%20Awarded%20and%20Extended%20-%203-3-26.pdf,same file,
 https://www.nutleynj.org/media/Public%20Notices/2026/Contracts%20and%20Change%20Orders%20Awarded/contracts-and-change-orders-awarded---6-4-26.pdf,same file,
+https://www.nutleynj.org/media/Public%20Notices/2026/Planning%20Board/Planning%20Board%20Notice%20of%20Action%20-%201-7-26.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public%20Notices/2026/Planning%20Board/Planning%20Board%20Notice%20of%20Action%20-%2011-18-26.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public%20Notices/2026/Planning%20Board/Planning%20Board%20Notice%20of%20Action%20-%2012-2-26.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public%20Notices/2026/Sunshine%20Notices/2026%20BOC%20Special%20Meeting%20Ordinance%20Amendment%20ARPA%20Public%20Hearing.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/media/Public%20Notices/2026/Sunshine%20Notices/2026%20BOC%20Special%20Meeting%20Ordinance%20Amendment%20ARPA.pdf,quotes still present,2 passages found
+https://www.nutleynj.org/media/Township%20News/Newsletters/Nutley%20Winter%202024%20Newsletter.pdf,quotes still present,2 passages found
+https://www.nutleynj.org/media/WaterDept/Water%20and%20Sewer%20Rates%20-%205-26-25.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/meetingdashboard,changed,no passage is quoted from it; the file differs from the November 10 copy
+https://www.nutleynj.org/meetingfiles/102877/agendas/f3d5ea21bda3468ead5c268ee643c070.pdf,quotes still present,15 passages found
+https://www.nutleynj.org/meetingfiles/102877/bill_list/5bb7716379ac49aea6098c8159bc2a56.pdf,quotes still present,3 passages found
+https://www.nutleynj.org/meetingfiles/102877/ordinances/5890e90bb9e14dfeb531ff7f6447d4e9.pdf,quotes still present,2 passages found
+https://www.nutleynj.org/meetingfiles/102877/ordinances/93f5b88666d24b84ad2693ad8509ca0b.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/meetingfiles/102877/ordinances/cbc5c24f756d4bcfbaa5c58807fcf7c2.pdf,quotes still present,2 passages found
 https://www.nutleynj.org/meetingfiles/54391/minutes/99d582b3282b4d3f90cf3d3f786af9fb.pdf,same file,
 https://www.nutleynj.org/meetingfiles/98482/agendas/cc0c5d514eea4fdfa7edb20e2fff16ef.pdf,same file,
 https://www.nutleynj.org/meetingfiles/98482/bill_list/8c4965c8ed734eeda80786fc0da57d57.pdf,same file,
@@ -224,28 +430,61 @@ https://www.nutleynj.org/meetingfiles/98483/resolution/9316ed9114e74d5ea431fb880
 https://www.nutleynj.org/meetingfiles/98484/bill_list/81e998586a5d4f0bb7eacfd9c20242db.pdf,same file,
 https://www.nutleynj.org/meetingfiles/98484/resolution/5b2bd5a30ab6448984a685b362d70d96.pdf,same file,
 https://www.nutleynj.org/meetingfiles/98485/agendas/e3c14babf9cf400c827bb6ca6da3490f.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98485/ordinances/275dfb7f065e46829a008d40a6e57ae6.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/meetingfiles/98485/ordinances/4c54878d2fc8429daea7a586325dfa5a.pdf,quotes still present,1 passages found
 https://www.nutleynj.org/meetingfiles/98486/bill_list/8bdd792aa99b4ca8b08f37d0c4649959.pdf,same file,
 https://www.nutleynj.org/meetingfiles/98486/minutes/957005e07899495ab2bf75c7de4b4623.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98486/ordinances/2a3952c0a1e64db683d8205cd751e074.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/meetingfiles/98486/resolution/9b339c5b33fb487ea50949eea8ae723e.pdf,quotes still present,1 passages found
 https://www.nutleynj.org/meetingfiles/98488/bill_list/2f392e0f09f04b678cb05110ca61e444.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98488/resolutions/d880f566f9f6432c88bc7ab22363198c.pdf,quotes still present,1 passages found
 https://www.nutleynj.org/meetingfiles/98489/bill_list/e8f35ee587224a6fbae605322852ce73.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98489/ordinances/37737363b1cf4c8aa4023b672eba4f4d.pdf,quotes still present,2 passages found
 https://www.nutleynj.org/meetingfiles/98490/bill_list/c4187603bb2b4973ab2118c2cf699013.pdf,same file,
 https://www.nutleynj.org/meetingfiles/98491/agendas/03350b6fa5c74b35b731c6852075557d.pdf,same file,
 https://www.nutleynj.org/meetingfiles/98491/resolutions/828c8256a5164537b6bfbc164bdcfed9.pdf,same file,
 https://www.nutleynj.org/meetingfiles/98492/bill_list/781ebbe2b067407382ec873d07d87228.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98492/minutes/cc32288ab179471583735368d20ab26c.pdf,quotes still present,2 passages found
 https://www.nutleynj.org/meetingfiles/98493/agendas/d5657a6a1c58482f95a211de760a1864.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98493/minutes/1e5ee694579440adbf26f035adf9866f.pdf,quotes still present,4 passages found
+https://www.nutleynj.org/meetingfiles/98493/ordinances/bf9842f9e7d641c39f12e77259c17746.pdf,quotes still present,1 passages found
 https://www.nutleynj.org/meetingfiles/98493/resolutions/a1c9e305682448ec97972fa517d95c5f.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98494/agendas/187a026d77e64329a02a0e745caad2d4.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98494/ordinances/9f058f1191044fd0aabb1a6e70b51eda.pdf,quotes still present,2 passages found
+https://www.nutleynj.org/meetingfiles/98494/resolutions/ddaa930b805e406f8acc3b60431baff4.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98496/ordinances/17607de1d59b4b93b2c325a53386a4c3.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/meetingfiles/98496/ordinances/c0ed2e5ff06d4b908ee98a65c30d8dde.pdf,quotes still present,1 passages found
 https://www.nutleynj.org/meetingfiles/98505/minutes/a4c63f79415543e39ffdea014fb2da9b.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98506/attachments/1c1c7a0cd935434d95a5838f0e9cdb65.pdf,quotes still present,4 passages found
+https://www.nutleynj.org/meetingfiles/98506/minutes/bc98881455954b1da7369d86ee572492.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/meetingfiles/98508/minutes/e3f10cc00ce44c21bfb509e66c33ea26.pdf,quotes still present,1 passages found
+https://www.nutleynj.org/meetingfiles/98512/minutes/99ae3113116445f0b89f0c33a0e77412.pdf,same file,
+https://www.nutleynj.org/meetingfiles/98513/agendas/418443d5ef634999ae018e866d500650.pdf,same file,
+https://www.nutleynj.org/meetings/year_events/?calendar_id=691&year=2026,quotes still present,2 passages found
 https://www.nutleynj.org/municipalclerk,quotes still present,2 passages found
-https://www.nutleynj.org/news/post/15225/,same file,
-https://www.nutleynj.org/news/post/15368/,same file,
-https://www.nutleynj.org/news/post/21307/,same file,
-https://www.nutleynj.org/news/post/21625/,same file,
-https://www.nutleynj.org/news/post/22824/,quotes still present,1 passages found
-https://www.nutleynj.org/news/post/23273/,quotes still present,1 passages found
-https://www.nutleynj.org/news/post/23287/,quotes still present,2 passages found
-https://www.nutleynj.org/news/post/23422/,same file,
-https://www.nutleynj.org/office-of-information-technology-contact-information,quotes still present,1 passages found
-https://www.nutleynj.org/public-works-contact-information,quotes still present,1 passages found
-https://www.oslaw.com/news/2017-03-08-christie-chief-counsel-goes-to-private-practice-joined-by-6-from-mcelroy,quotes still present,2 passages found
-https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/,quotes still present,1 passages found
-https://www.zoneomics.com/code/nutley-NJ/chapter_5,same file,
+https://www.nutleynj.org/news/post/15225/,changed,no passage is quoted from it; the file differs from the November 10 copy
+https://www.nutleynj.org/news/post/15368/,quotes still present,1 passages found
+https://www.nutleynj.org/news/post/20572/,quotes still present,3 passages found
+https://www.nutleynj.org/news/post/21306/,quotes still present,3 passages found
+https://www.nutleynj.org/news/post/21307/,quotes still present,3 passages found
+https://www.nutleynj.org/news/post/21457/,quotes still present,1 passages found
+https://www.nutleynj.org/news/post/21625/,quotes still present,2 passages found
+https://www.nutleynj.org/news/post/22048/,quotes still present,1 passages found
+https://www.nutleynj.org/news/post/22824/,quotes still present,6 passages found
+https://www.nutleynj.org/news/post/23273/,quotes still present,4 passages found
+https://www.nutleynj.org/news/post/23287/,quotes still present,7 passages found
+https://www.nutleynj.org/news/post/23422/,quotes still present,1 passages found
+https://www.nutleynj.org/office-of-information-technology-contact-information,quotes still present,5 passages found
+https://www.nutleynj.org/planning-board,quotes still present,5 passages found
+https://www.nutleynj.org/police-department-directory,quotes still present,3 passages found
+https://www.nutleynj.org/public-works-contact-information,quotes still present,7 passages found
+https://www.nutleynj.org/rent-leveling-board,quotes still present,1 passages found
+https://www.nutleynj.org/shade-tree-committee,quotes still present,1 passages found
+https://www.nutleynj.org/zoning-board-of-adjustment,quotes still present,4 passages found
+https://www.nutleyschools.org/departments/business-office,quotes still present,1 passages found
+https://www.nutleyschools.org/district/boe/members,quotes still present,1 passages found
+https://www.oslaw.com/news/2017-03-08-christie-chief-counsel-goes-to-private-practice-joined-by-6-from-mcelroy,quotes still present,1 passages found
+https://www.pennoni.com/careers/employee-ownership/,unreachable,broken (SSLError)
+https://www.theobserver.com/2015/11/24/nutleys-tucci-jr-to-chair-pvsc-board/,quotes still present,2 passages found
+https://www.youtube.com/watch?v=ulAMnjNUgrA,unreachable,YouTube refuses this environment (HTTP 429); the link works for readers
+https://www.zoneomics.com/code/nutley-NJ/chapter_5,quotes still present,1 passages found

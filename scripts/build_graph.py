@@ -152,6 +152,9 @@ def load_evidence():
     for r in rows("budget-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="budget-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who=r["topic"], note=r["note"], page="", what=r["fact"])
+    for r in rows("meeting-2026-12-01.csv"):
+        ev[r["fact_id"]] = dict(id=r["fact_id"], table="meeting-2026-12-01.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
+                                who=r["topic"], note=r["note"], page="", what=r["fact"])
     for r in rows("boe-facts.csv"):
         ev[r["fact_id"]] = dict(id=r["fact_id"], table="boe-facts.csv", quote=r["quote"], url=r["source_url"], grade=r["grade"], date="",
                                 who="Board of Education: " + r["topic"], note=r["note"], page="", what=r["fact"])
@@ -834,8 +837,9 @@ def view_figures():
               dict(date="2025-01-21", text="First payment, $2.5 million, on a bill list Commissioner Tucci seconded", refs=["V007"]),
               dict(date="2025-09-02", text="Last payment: $9.03 million in all, 92% of the price", refs=["F014"]),
               dict(date="2025-10-01", text="Two $1 deeds split the old condominium between its owners", refs=["TL32"]),
-              dict(date="2026-10-20", text="The State’s sales file, through this date, shows no deed to the Township", refs=["TL40", "TL36"])]
-    timeline = dict(payments=pay, events=events, price=9800000, domain=["2023-09-01", "2026-09-30"])
+              dict(date="2026-10-20", text="The State’s sales file, through this date, shows no deed to the Township", refs=["TL40", "TL36"]),
+              dict(date="2026-12-01", text="Another $15,000 to the group, with no stated purpose and no deed on record", refs=["F055", "TL41"])]
+    timeline = dict(payments=pay, events=events, price=9800000, domain=["2023-09-01", "2026-12-31"], deeds_through="2026-10-20")
     # recusal, said against did: the statement (V019) beside the three bill-list votes that paid the sellers (V007, V009, V014)
     vl = {r["vote_id"]: r for r in rows("vote-log.csv")}
     said = vl["V019"]
@@ -1407,7 +1411,7 @@ def main():
                        blocks=[b for b in family["blocks"] if b["id"] in shown_blocks])
     shown = {x for c in chapters["chapters"] for x in c["cards"]} | {c["card"] for c in cases if c.get("card")}
     page_cards = json.loads(shown_paths(json.dumps(dict(cards, cards=[c for c in cards["cards"] if c["id"] in shown]), ensure_ascii=False)))
-    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-11-10"), plain=plain,
+    bundle = dict(meta=dict(built=dt.date.today().isoformat(), bill_lists=[money["first"], money["last"]], through="2026-12-14"), plain=plain,
                   money=dict(top_title=money["top_title"], top=money["suppliers"][0]), cases=cases, cards=page_cards, family=page_family, records=page_records, our_view=our_view,
                   residents=page_residents, proofs={k: v for k, v in proofs.items() if k not in ("tiles", "stance")},
                   chapters=chapters)

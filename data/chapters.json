@@ -111,10 +111,11 @@
         {
           "who": "The Board",
           "do": "Hold back the last $770,000 until the Township actually owns the building: the deed recorded, and the closing papers posted for anyone to read.",
-          "why": "The town has already paid $9.03 million of the $9.8 million price, and the State’s sale records, which now run to deeds recorded October 20, 2026, still show no deed in the Township’s name.",
+          "why": "The town has already paid $9.03 million of the $9.8 million price, and $15,000 more on December 1, 2026 with no stated purpose. The State’s sale records, which run to deeds recorded October 20, 2026, still show no deed in the Township’s name.",
           "grade": "C",
           "refs": [
             "F014",
+            "F055",
             "TL40",
             "TL36"
           ]
@@ -244,6 +245,15 @@
             "BF76"
           ],
           "grade": "C"
+        },
+        {
+          "grade": "C",
+          "text": "On December 1, 2026 the bill list paid the group another $15,000, with no stated purpose, and the State’s sale records still show no deed in the Township’s name.",
+          "refs": [
+            "F055",
+            "TL41",
+            "TL40"
+          ]
         }
       ],
       "plain": {
@@ -423,10 +433,12 @@
         {
           "grade": "C",
           "refs": [
+            "DA48",
             "DA44",
-            "S074"
+            "S074",
+            "S088"
           ],
-          "text": "As of the Planning Board’s November 4, 2026 meeting, no application for Kingsland Street had reached it. That matches the Board’s FAQ, and it is also why the time to set limits is now, in the redevelopment agreement, not later at a hearing on plans."
+          "text": "As of the Planning Board’s December 2, 2026 meeting, no application for Kingsland Street had reached it. But the Mayor told residents on October 6 that the Board’s development committee “has been meeting with the developer,” and no posted record says who sits on that committee or what it discussed. The time to set limits is now, in the redevelopment agreement, not later at a hearing on plans."
         }
       ],
       "plain": {
@@ -482,9 +494,11 @@
             "refs": [
               "S081",
               "S086",
-              "OC37"
+              "OC37",
+              "OC38",
+              "MT01"
             ],
-            "text": "On November 5, 2026 the Board took up the firm’s ON3 contract for 2027, again without bidding, at up to $35,000, introduced by Mayor Kelly on behalf of the Board. The Clerk’s notice of the contracts awarded that night lists the firm’s two other contracts but not this one, and the minutes are not posted, so whether it passed cannot be read."
+            "text": "On November 5 and again on December 1, 2026 the Board took up the firm’s ON3 contract for 2027, without bidding, at up to $35,000, introduced by Mayor Kelly on behalf of the Board. Neither night’s notice of contracts awarded lists it, and no minutes are posted for either meeting, so what happened to it cannot be read."
           },
           {
             "grade": "C",
@@ -786,9 +800,10 @@
             "S084",
             "S086",
             "S087",
-            "OC37"
+            "OC37",
+            "MT41"
           ],
-          "text": "The pattern continued on November 5, 2026: in one evening the Board awarded 2027 contracts, all without bidding, to O’Toole Scrivo (two, $67,000; a third, for ON3, was on the agenda but is not on the Clerk’s award notice), Antonelli, Kantor and Rivera ($75,000) and Inglesino & Taylor (two, $90,000). Each resolution again certifies that the firm made no barring gift."
+          "text": "The pattern continued on November 5, 2026: in one evening the Board awarded 2027 contracts, all without bidding, to O’Toole Scrivo (two, $67,000; a third, for ON3, was on the agenda but is not on the Clerk’s award notice), Antonelli, Kantor and Rivera ($75,000) and Inglesino & Taylor (two, $90,000). Each resolution again certifies that the firm made no barring gift. On December 1 the Board renewed its redevelopment consultant and its grant consultant the same way."
         }
       ],
       "plain": {
@@ -1030,9 +1045,10 @@
       "short": "A thin record",
       "point": {
         "grade": "C",
-        "text": "Minutes are posted for 7 of the 21 Board meetings held in 2026, and for none of the seven meetings since July 7. Neighboring Belleville and Lyndhurst post nearly all of theirs. No final report of the flood study ordered in 2022 is in the Township’s posted files. The ON3 settlement and its tax-break terms are not posted, and the PSE&G power study the Deputy Mayor described is not in the Board’s hands.",
+        "text": "Minutes are posted for 9 of the 25 Board meetings held in 2026. The minutes of September 1 and 15 were approved on October 20 and are still not posted. Neighboring Belleville and Lyndhurst post nearly all of theirs. No final report of the flood study ordered in 2022 is in the Township’s posted files. The ON3 settlement and its tax-break terms are not posted, and the PSE&G power study the Deputy Mayor described is not in the Board’s hands.",
         "refs": [
-          "AR37",
+          "AR48",
+          "AR49",
           "AR35",
           "RC18",
           "RC27",
@@ -1059,11 +1075,12 @@
           ]
         },
         {
-          "n": "0",
-          "label": "sets of minutes posted for the eight meetings since July 7, 2026, up to and including November 5",
+          "n": "2 of 11",
+          "label": "meetings since July 7, 2026, through December 3, with minutes posted. Two more sets, for September 1 and 15, were approved on October 20 and are still not posted.",
           "grade": "C",
           "refs": [
-            "AR42"
+            "AR48",
+            "AR49"
           ]
         },
         {
@@ -1134,7 +1151,7 @@
         ],
         "text": "Agendas are posted for all 145 Board meetings since January 2021, and recordings for 141 of them, so votes can be heard."
       },
-      "hook": "Minutes posted for 7 of 22 meetings this year",
+      "hook": "Minutes posted for 9 of 25 meetings this year",
       "reply": [
         {
           "grade": "C",
@@ -1790,14 +1807,15 @@
     {
       "ch": "records",
       "grade": "C",
-      "text": "The Board has posted the written minutes of only 7 of its 22 meetings this year. Two nights that paid the 777 group have no minutes at all. The 777 appraisal and the Kingsland Street settlement are not among the town’s posted files.",
+      "text": "The Board has posted the written minutes of only 9 of its 25 meetings this year, and two sets it approved in October are still not posted. Two nights that paid the 777 group have no minutes at all. The 777 appraisal and the Kingsland Street settlement are not among the town’s posted files.",
       "refs": [
         "AR02",
         "AR33",
         "RC03",
         "DA01",
         "RC06",
-        "AR42"
+        "AR48",
+        "AR49"
       ]
     },
     {
@@ -1974,9 +1992,10 @@
       "date": "July 7, 2026",
       "ch": "records",
       "grade": "C",
-      "text": "The last Board minutes posted. None of the eight meetings since, through November 5, has minutes.",
+      "text": "After these minutes, the next posted are for October 6 and 20, approved on December 1. The minutes of September 1 and 15, approved on October 20, are still not posted.",
       "refs": [
-        "AR42"
+        "AR48",
+        "AR49"
       ]
     },
     {
@@ -2003,6 +2022,27 @@
         "OC37"
       ],
       "text": "In one evening the Board awards 2027 contracts without bidding: two to O’Toole Scrivo, one to Antonelli, Kantor and Rivera, two to Inglesino & Taylor, and hires its planner to revise the zoning ordinance. A third O’Toole Scrivo contract, for ON3, is on the agenda but not on the Clerk’s award notice."
+    },
+    {
+      "date": "December 1, 2026",
+      "ch": "ch-deal",
+      "grade": "C",
+      "text": "The bill list pays 777 Nutley, LLC another $15,000, with no deed to the Township on record.",
+      "refs": [
+        "F055",
+        "TL41",
+        "TL40"
+      ]
+    },
+    {
+      "date": "December 1, 2026",
+      "ch": "kingsland",
+      "grade": "C",
+      "text": "For the second meeting in a row, the ON3 counsel contract is on the agenda and not on the Clerk’s notice of contracts awarded.",
+      "refs": [
+        "OC38",
+        "MT40"
+      ]
     }
   ],
   "say": {
@@ -2270,10 +2310,11 @@
               "S076"
             ],
             "points": "",
-            "record": "The Board has posted minutes for 7 of its 22 meetings this year, and none since July 7. The Kingsland settlement and its tax-break terms are not posted.",
+            "record": "The Board has posted minutes for 9 of its 25 meetings this year, and two sets it approved in October are still not posted. The Kingsland settlement and its tax-break terms are not posted.",
             "grade": "C",
             "refs": [
-              "AR42",
+              "AR48",
+              "AR49",
               "RC03",
               "RC06"
             ],
